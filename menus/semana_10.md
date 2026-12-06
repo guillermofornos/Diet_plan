@@ -6,7 +6,7 @@
 
 | Día | Desayuno | Comida | Merienda | Cena | Total del día |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Lunes 14 dic (E)** | Batido proteico + tostada integral y kiwi | 🎬 Solomillo de cerdo en salsa de pimientos del piquillo con patatas | Natillas +Proteínas con plátano y pipas | Ensalada cremosa de huevo y gambas | ≈1938 kcal · 131 g prot. |
+| **Lunes 14 dic (E)** | Batido proteico + tostada integral y kiwi | 🎬 Carrilleras de ternera al estilo Pedro Ximénez con puré | Natillas +Proteínas con plátano y pipas | Ensalada cremosa de huevo y gambas | ≈1934 kcal · 131 g prot. |
 | **Martes 15 dic (E)** | Batido proteico + tostada integral y kiwi | 🎬 Pulpo a la gallega con cachelos | Batido de proteínas con leche y plátano | 🎬 Pizza de avena y yogur proteico con jamón cocido | ≈1940 kcal · 135 g prot. |
 | **Miércoles 16 dic (D)** | Tostada integral con aguacate y huevo | 🤖 Potaje de garbanzos con acelgas y huevo | Batido de proteínas con leche y kiwi | 🎬 Kebab de pollo con patatas y salsa blanca | ≈1635 kcal · 124 g prot. |
 | **Jueves 17 dic (E)** | Batido proteico + tostada integral y kiwi | 🤖 Albóndigas caseras en salsa de tomate con arroz integral | Natillas +Proteínas con plátano y pipas | 🎬 Tortilla de patata con claras | ≈1927 kcal · 120 g prot. |
@@ -16,8 +16,8 @@
 
 **Batch cooking del domingo 13 de diciembre** (paso a paso en `recetas/batch_cooking.md`):
 - Ese día comes la lubina a la sal con pisto (en la tanda de mediodía) y cenas la crema de verduras, hecha el sábado.
-- **Mediodía (táperes):** 1 h 40 min, aproximadamente: a la 1 h 25 están los táperes y a la 1 h 40 coméis la lubina a la sal.
-  - A la nevera: Solomillo de cerdo en salsa de piquillos, 2 raciones, y sus patatas (lunes); Cachelos del pulpo, cocidos y pelados (martes; el pulpo, en su envase); Potaje de garbanzos con acelgas, 2 raciones, y 2 huevos duros con cáscara (miércoles).
+- **Mediodía (táperes):** 3 h 15 min, aproximadamente, por las carrilleras: a la 1 h 30 están los demás táperes y a la 1 h 40 coméis la lubina a la sal; luego las carrilleras acaban solas, a fuego mínimo (en ese rato cabe la tanda de cenas).
+  - A la nevera: Carrilleras de ternera con su salsa y su puré, 2 raciones (lunes); Cachelos del pulpo, cocidos y pelados (martes; el pulpo, en su envase); Potaje de garbanzos con acelgas, 2 raciones, y 2 huevos duros con cáscara (miércoles).
   - Al congelador (pásalo a la nevera la noche antes): Albóndigas en salsa con su arroz, 2 raciones (jueves); Arroz con pollo y judías verdes, 2 raciones (viernes); Secreto ibérico crudo del arroz del sábado, en bolsa.
 - **Cenas:** 25 min, aproximadamente. Cabe después de comer.
   - A la nevera: 6 huevos cocidos con cáscara para la ensalada (lunes); Pimiento y cebolla en tiras para la pizza (martes).

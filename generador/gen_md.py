@@ -7,7 +7,7 @@ from lib import texto, macros_receta
 
 REPO = Path(__file__).resolve().parent.parent   # el repositorio Diet_plan
 MESES = {"01": "ene", "02": "feb", "03": "mar", "04": "abr", "05": "may", "06": "jun", "07": "jul", "08": "ago", "09": "sep", "10": "oct", "11": "nov", "12": "dic"}
-COMIDAS = ["LENT1", "LENT2", "PILPIL", "VIZCA_A", "RIOJ", "RAPE", "SEPIA", "FISHCHIPS", "DORADA", "LUBSAL", "PULPO", "RODA", "DORSAL", "SALM1", "SALM2", "GCAL", "ARRGAMB", "ARRSEC", "CARNEG", "ESTOF", "SOLPIQ", "TOFU", "GUIS_T", "BBQ", "CURRY", "TERI", "BURR", "CERSAL", "ARR3D", "PASTEL", "PASTAF", "MISO", "BOLO"]
+COMIDAS = ["LENT1", "LENT2", "PILPIL", "VIZCA_A", "RIOJ", "RAPE", "SEPIA", "FISHCHIPS", "DORADA", "LUBSAL", "PULPO", "RODA", "DORSAL", "SALM1", "SALM2", "GCAL", "ARRGAMB", "ARRSEC", "CARNEG", "ESTOF", "SOLPIQ", "TOFU", "GUIS_T", "BBQ", "CURRY", "TERI", "BURR", "CERSAL", "ARR3D", "PASTEL", "PASTAF", "MISO", "CARRI", "BOLO"]
 CENAS = ["MERTAC", "TOR", "PZA", "FCE", "TOM", "FPZ", "BEX", "CENAV", "CENAC", "SANDTOR", "SANDMIX", "SANDPOL", "ENSHUEVO"]   # sin atún: fuera los tacos de atún y la ensaladilla
 ROBOT = ["LENTJ", "POTG", "JARD", "ARRPOL", "ALBON", "TERESC", "RISOT", "CREMCAL", "CREMZAN", "CREMZAN2", "CREMVER", "SOPA", "SOPAV", "CASTA"]
 VARIANTES = {"TOFU": "TOFU_D"}

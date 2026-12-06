@@ -1036,6 +1036,51 @@
 
 ---
 
+### Carrilleras de ternera al estilo Pedro Ximénez con puré
+*Fuente: Tu receta (captura del 3 de diciembre); en vídeo, Las Recetas de MJ, y con los tiempos para ternera, Food and Glory · ≈ 661 kcal · 48 g proteína · 70 g HC · 17 g grasa · por persona*
+
+▶ **Vídeo:** <https://www.youtube.com/watch?v=eeTf-NT0uKc>  
+▶ **Otro vídeo:** <https://www.youtube.com/watch?v=bahthc_xrr8>
+
+**Ingredientes (Carrilleras):**
+- 360 g de carrilleras de ternera (carrillada de vacuno).
+- 10 g de harina, para enharinarlas.
+- 120 g de cebolla.
+- 100 g de zanahoria.
+- 100 g de puerro.
+- 100 g de tomate triturado natural.
+- 16 ml de AOVE.
+- 4 cucharaditas de vinagre balsámico (con la miel, en vez del Pedro Ximénez).
+- 2 cucharaditas de miel.
+- 500 ml de caldo de carne bajo en sal (lo justo para cubrir).
+- Pimentón de la Vera, una hoja de laurel, sal y pimienta negra.
+
+**Ingredientes (Puré):**
+- 360 g de patata.
+- 80 ml de leche.
+- Sal y una pizca de nuez moscada.
+
+**Ingredientes (Para mojar):**
+- 60 g de pan integral.
+
+**Instrucciones:**
+1. Limpia las carrilleras retirando el exceso de grasa y las telillas. Salpiméntalas y pásalas ligeramente por la harina.
+2. En la Le Creuset, con el aceite bien caliente, dóralas por los dos lados y resérvalas.
+3. En la misma olla, sofríe la cebolla, la zanahoria y el puerro picados hasta que empiecen a coger color, unos 10 minutos. Añade el pimentón de la Vera y el tomate triturado, 2–3 minutos.
+4. Añade el balsámico y la miel (van en lugar del Pedro Ximénez) y deja que hierva un minuto.
+5. Vuelve a meter las carrilleras, añade caldo hasta cubrirlas y el laurel, y tapa.
+6. Cuece a fuego mínimo 2 h 30 a 3 horas, dándoles la vuelta a mitad, hasta que estén completamente tiernas (se cortan con la cuchara). Como el estofado: a fuego lento es como quedan melosas.
+7. Saca las carrilleras y el laurel y cuela la salsa (si la quieres con más cuerpo, tritura antes las verduras con el caldo). Redúcela a fuego medio 10–15 minutos, hasta que quede brillante y untuosa.
+8. Vuelve a meter las carrilleras en la salsa unos minutos antes de servir.
+9. Puré: cuece la patata en dados en agua con sal 15–20 minutos (o 8–10 minutos de microondas, tapada con un poco de agua) y aplástala con la leche caliente, sal y nuez moscada.
+10. Sirve las carrilleras con su salsa, el puré y el pan para mojar.
+
+*Tupper:* 4 días en la nevera (al día siguiente están aún mejores); se congelan muy bien con su salsa. El puré, 3 días en la nevera.
+*Batch cooking:* En el batch, en la Le Creuset a fuego mínimo desde el principio de la tanda de mediodía (unas 3 horas en total, casi solas): 4 días en la nevera o congeladas. Nunca la misma semana que el estofado ni que la ternera al miso, que usan la misma olla.
+*Cambios respecto a la fuente:* De ternera, como dijiste; sin Pedro Ximénez (alcohol 51 en tu test): dos cucharaditas de balsámico y una de miel por persona le dan el punto dulce, y la cocción es igual de lenta; 180 g de carne por persona (la receta pone 1 kg sin decir para cuántos); el aceite, medido; el pimentón y el tomate, que salen en los pasos pero no en los ingredientes, van en la lista; con puré de patata y pan para mojar, para que sea un plato completo de táper.
+
+---
+
 ### Macarrones a la boloñesa con carne picada
 *Fuente: Karlos Arguiñano (Hogarmania) · ≈ 655 kcal · 47 g proteína · 71 g HC · 19 g grasa · por persona*
 

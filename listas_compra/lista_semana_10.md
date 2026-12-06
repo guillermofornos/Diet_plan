@@ -4,7 +4,7 @@
 
 *Truco: compra el pescado congelado. Casi todo el pollo se cocina o se marina en el batch del domingo; el del fin de semana va crudo al congelador y se pasa a la nevera la noche antes (ver «Recordatorios de la semana» en el menú).*
 
-> **Ojo:** El secreto ibérico del arroz del sábado va al congelador en el batch de mañana. El pulpo del martes viene cocido y envasado: mirad la fecha.
+> **Ojo:** Las carrilleras de ternera (carrillada de vacuno) son para el batch de mañana: si las compráis congeladas, a la nevera en cuanto lleguéis a casa. El secreto ibérico del arroz del sábado va al congelador en el batch de mañana. El pulpo del martes viene cocido y envasado: mirad la fecha.
 
 ## Fruta y verdura
 - 14 Plátanos (desayunos y meriendas)
@@ -13,11 +13,11 @@
 - 430 g Pimientos rojos o de colores
 - 160 g Pimientos verdes italianos
 - 720 g Cebollas (incluye cebolleta y morada)
-- 490 g Zanahorias
+- 590 g Zanahorias
 - 500 g Tomates (incluye cherrys)
-- 2,43 kg Patatas
+- 2,19 kg Patatas
 - 50 g Ajos frescos (ajetes) (un manojo pequeño)
-- 110 g Puerros
+- 210 g Puerros
 - 1 Apio (paquete de ramas o una mata pequeña; se usan 150 g)
 - 200 g Acelgas
 - 1 bolsa Rúcula o canónigos (unos 40 g)
@@ -32,7 +32,7 @@
 - 60 g Taquitos de jamón serrano
 - 140 g Jamón cocido extra
 - 320 g Carne picada magra, mitad ternera y mitad cerdo (pídela en la carnicería y cocínala en 24 horas)
-- 340 g Solomillo de cerdo (una pieza grande o dos pequeñas)
+- 360 g Carrilleras de ternera (carrillada de vacuno, 2 o 3 piezas; si son congeladas, a la nevera en cuanto lleguéis)
 
 ## Pescado
 - 200 g Gambas o langostinos cocidos y pelados (congelados) (para la ensalada de huevo; a la nevera la noche antes)
@@ -44,28 +44,29 @@
 - 4 Yogur +Proteínas natural (vasitos de 120 g, en packs de 4)
 - 8 Natillas +Proteínas (2 packs de 4)
 - 2 bolas Mozzarella fresca light (se usan 220 g)
-- 1,27 L Leche o bebida de soja sin azúcar
+- 1,35 L Leche o bebida de soja sin azúcar
 
 ## Pan y tortillas
-- 1,25 kg Pan integral (100% integral)
+- 1,23 kg Pan integral (100% integral)
 - 2 Panes de pita (mejor integrales)
 
 ## Despensa
-- 1 bote Pimientos del piquillo (bote o lata) (se usan 160 g)
 - 400 g Garbanzos cocidos (escurridos, unos 2 botes)
 - 120 g Arroz integral
 - 280 g Arroz redondo
+- 1 bote Miel (si no te queda; se usan 15 g)
 - 340 g Copos de avena
+- 1 paquete Harina de trigo (si no te queda; se usan 10 g)
 - 120 g Pipas de calabaza sin sal
 - 180 g Proteína whey en polvo (para los batidos de la merienda; mira cuánta os queda)
-- 400 g Tomate triturado natural
+- 500 g Tomate triturado natural
 - 1 Tomate concentrado (tubo o lata pequeña; si no te queda)
 - 1 bote Carne de pimiento choricero (se usan 15 g)
-- 1 brik de 1 L Caldo de carne bajo en sal (se usan 600 ml)
+- 2 briks de 1 L Caldo de carne bajo en sal (se usan 1,1 L)
 - 1 brik de 1 L Caldo de pescado bajo en sal (se usan 750 ml)
 - 1 Mostaza (si no te queda)
 - 1 Vinagre balsámico (si no te queda; no crema de balsámico)
-- 1 brik de 1 L Caldo de pollo bajo en sal (se usan 900 ml)
+- 1 brik de 1 L Caldo de pollo bajo en sal (se usan 700 ml)
 - 1 brik de 1 L Caldo de verduras bajo en sal (se usan 800 ml)
 - 180 ml Aceite de oliva virgen extra (se usan esta semana)
 - Mostaza en grano, a la antigua (si no os queda)
@@ -74,7 +75,7 @@
 - 200 g Judías verdes troceadas congeladas
 
 ## Especias y condimentos
-- Ajo, Azafrán, Comino, Curry en polvo, Laurel, Orégano, Pimentón dulce (revisa lo que tienes)
+- Azafrán, Comino, Curry en polvo, Laurel, Nuez moscada, Orégano, Pimentón de la Vera, Pimentón dulce (revisa lo que tienes)
 - Sal, pimienta, ajo en polvo y cebolla en polvo (básicos)
 
 ## Opcional: Big Mac en casa el sábado (x2)

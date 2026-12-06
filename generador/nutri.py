@@ -122,6 +122,8 @@ T = {
  "magro_cerdo":  dict(n=(135, 21.0, 5.5, 0.0)),  # magro de cerdo en dados (lomo o jamón fresco, sin grasa visible)
  "pasta":        dict(n=(355, 12.0, 1.5, 72.0)), # pasta corta de trigo, en seco
  "miso":         dict(n=(199, 12.0, 6.0, 25.0)),  # pasta de miso blanco
+ # Sus carrilleras (3 de diciembre)
+ "carrillera":   dict(n=(120, 20.0, 4.0, 0.0)),  # carrillada de vacuno cruda (la de Hacendado: 119 kcal, 20 g de proteína, 4 g de grasa)
 }
 
 def macros(items):

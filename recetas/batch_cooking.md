@@ -412,10 +412,10 @@
 
 ### Mediodía (táperes)
 
-*Duración: 1 h 40 min, aproximadamente: a la 1 h 25 están los táperes y a la 1 h 40 coméis la lubina a la sal.*
+*Duración: 3 h 15 min, aproximadamente, por las carrilleras: a la 1 h 30 están los demás táperes y a la 1 h 40 coméis la lubina a la sal; luego las carrilleras acaban solas, a fuego mínimo (en ese rato cabe la tanda de cenas).*
 
 **A la nevera:**
-- Solomillo de cerdo en salsa de piquillos, 2 raciones, y sus patatas (lunes)
+- Carrilleras de ternera con su salsa y su puré, 2 raciones (lunes)
 - Cachelos del pulpo, cocidos y pelados (martes; el pulpo, en su envase)
 - Potaje de garbanzos con acelgas, 2 raciones, y 2 huevos duros con cáscara (miércoles)
 
@@ -428,24 +428,27 @@
 
 | Hora | Dónde | Qué hacer |
 | :--- | :--- | :--- |
-| 0:00 | Preparación | Lava el arroz integral y el arroz redondo. |
-| 0:05 | Robot y tabla | Mezcla de las albóndigas en el robot: cebolla, ajo, pan, leche, huevo y perejil 6 s/vel 6, y la carne con la sal 15–20 s/vel 5; a la nevera. Luego trocea, por tandas (4–5 s/vel 5) y guardando cada cosa aparte, la cebolla del potaje, la cebolla, la zanahoria y el pimiento de la salsa de las albóndigas y los pimientos y el tomate del arroz con pollo. A cuchillo: las acelgas en tiras, el pollo del arroz en dados, el solomillo de cerdo en medallones y los pimientos, la cebolla y el tomate del pisto, en dados. |
-| 0:15 | Robot | Salsa de piquillos del solomillo: trocea la cebolla y el ajo 4 s/vel 5 y sofríelos con la mitad del aceite 8 min/120 °C/vel 1; añade los piquillos y el caldo, 5 min/100 °C/vel 1, y tritura 30 s, subiendo de vel 5 a 10. Pásala a un bol y lava el vaso. |
-| 0:15 | Fuego 1 · olla | Potaje de garbanzos (2 raciones): sofríe la cebolla y el ajo con el aceite 5 minutos; añade la patata chascada, el caldo, el tomate concentrado, el pimentón y el laurel, 20 minutos; luego los garbanzos y las acelgas, 10 minutos más. |
+| 0:00 | Preparación | Limpia las carrilleras (360 g) de grasa y telillas, salpiméntalas y pásalas ligeramente por la harina; trocea en el robot su cebolla, su zanahoria y su puerro (5 s/vel 5) y guárdalos. Lava el arroz integral y el arroz redondo. |
+| 0:05 | Fuego 1 · Le Creuset | Carrilleras (2 raciones): dóralas con el aceite bien caliente por los dos lados y sácalas; en la misma olla, sofríe su verdura 10 minutos, hasta que coja color, y añade el pimentón y el tomate, 2–3 minutos. El balsámico y la miel, 1 minuto; vuelve a meter las carrilleras, cúbrelas justo con el caldo (unos 500 ml), pon el laurel, tapa y a fuego mínimo 2 h 30, dándoles la vuelta a mitad. |
+| 0:05 | Robot y tabla | Mezcla de las albóndigas en el robot: cebolla, ajo, pan, leche, huevo y perejil 6 s/vel 6, y la carne con la sal 15–20 s/vel 5; a la nevera. Luego trocea, por tandas (4–5 s/vel 5) y guardando cada cosa aparte, la cebolla, la zanahoria y el pimiento de la salsa de las albóndigas y los pimientos y el tomate del arroz con pollo. A cuchillo: las acelgas en tiras, el pollo del arroz en dados y los pimientos, la cebolla y el tomate del pisto, en dados. |
+| 0:15 | Robot | Potaje de garbanzos (2 raciones): pica la cebolla y el ajo 10 s/vel 5; añade la patata chascada, el aceite, el caldo, el tomate concentrado, el pimentón y el laurel, 20 min/100 °C/vel 1/giro inverso, y luego los garbanzos y las acelgas, 10 minutos más. |
 | 0:15 | Fuego 2 · olla | Arroz integral de las albóndigas: 120 g, el tiempo del paquete; escúrrelo y resérvalo. |
 | 0:15 | Fuego 3 · sartén | Salsa de las albóndigas: sofríe sus verduras con el aceite 8 minutos y añade el tomate y el laurel, 10 minutos; apártala del fuego. |
 | 0:20 | Airfryer | Haz las albóndigas (unas 12, del tamaño de una nuez) y ponlas a 190 °C 8–10 minutos, en dos tandas si no caben. |
-| 0:35 | Robot | Arroz con pollo (2 raciones), con la mariposa: el aceite, el pollo, los pimientos, el tomate, las judías y el caldo, a 120 °C y vel 1 hasta que hierva (10–15 minutos); luego el arroz redondo (140 g), 15 min/100 °C/vel 0, y 5 minutos de reposo. |
 | 0:40 | Fuego 3 · sartén | Quita el laurel de la salsa, mete las albóndigas y cuécelas 10 minutos a fuego suave. Repártelas con el arroz. |
+| 0:45 | Robot | Pasa el potaje a sus táperes y lava el vaso. |
 | 0:45 | Fuego 2 · olla | Cachelos del pulpo del martes: 500 g de patata con piel, en agua con sal, unos 20 minutos, hasta que se pinchen bien; pélalos en caliente y córtalos en 4. |
-| 0:50 | Fuego 1 · cazo | Aparta el potaje. Cuece 2 huevos 10 minutos para el potaje y guárdalos con cáscara. |
-| 0:50 | Fuego 3 · sartén | Pasa las albóndigas a sus táperes. Solomillo en salsa de piquillos (2 raciones): dora los medallones (340 g), salpimentados, 2 minutos por lado con el resto del aceite; echa la salsa del robot y cuécelos 4–5 minutos a fuego suave. |
-| 1:00 | Microondas | Patatas del solomillo: 600 g en rodajas, tapadas con un poco de agua y sal, 8–10 minutos. |
-| 1:00 | Fuego 3 · sartén | Pasa el solomillo a su táper. Pisto: pimiento verde 5 minutos, pimiento rojo y cebolla 10 y tomate 10 más. |
+| 0:50 | Robot | Arroz con pollo (2 raciones), con la mariposa: el aceite, el pollo, los pimientos, el tomate, las judías y el caldo, a 120 °C y vel 1 hasta que hierva (10–15 minutos); luego el arroz redondo (140 g), 15 min/100 °C/vel 0, y 5 minutos de reposo. |
+| 0:50 | Fuego 3 · sartén | Pasa las albóndigas a sus táperes. |
+| 1:00 | Microondas | Puré de las carrilleras: 360 g de patata en dados, tapados con un poco de agua y sal, 8–10 minutos; escúrrelos y aplástalos con la leche caliente (80 ml), sal y nuez moscada. |
+| 1:00 | Fuego 3 · sartén | Pisto: pimiento verde 5 minutos, pimiento rojo y cebolla 10 y tomate 10 más. |
+| 1:05 | Fuego 2 · cazo | Cuece 2 huevos 10 minutos para el potaje y guárdalos con cáscara. |
 | 1:10 | Horno | Precalienta a 200 °C para la lubina. |
 | 1:20 | Horno | Lubinas a la sal: mezcla la sal gruesa con las hierbas y las pimientas, humedécela, haz una cama en una bandeja, pon las lubinas sin escamar y cúbrelas bien; 18–20 minutos. La patata de la lubina, en dados, 6–7 minutos de microondas. |
-| 1:25 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. El arroz con pollo, antes, extendido en una fuente para que se enfríe rápido. Nevera: el solomillo de cerdo con sus patatas, los cachelos y el potaje con sus huevos. Congelador: las albóndigas con su arroz, el arroz con pollo y el secreto (crudo, en bolsa). |
+| 1:30 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. El arroz con pollo, antes, extendido en una fuente para que se enfríe rápido. Nevera: el puré de las carrilleras, los cachelos y el potaje con sus huevos. Congelador: las albóndigas con su arroz, el arroz con pollo y el secreto (crudo, en bolsa). Las carrilleras siguen solas, a fuego mínimo. |
 | 1:40 | Horno | Saca las lubinas, rompe la costra de sal y a comer, con el pisto y la patata. |
+| 3:00 | Fuego 1 · Le Creuset | Carrilleras: comprueba que se cortan con la cuchara (si no, 15 minutos más). Sácalas con el laurel, cuela la salsa y redúcela a fuego medio 10–15 minutos, hasta que quede brillante; vuelve a meter las carrilleras. |
+| 3:15 | Táperes | Deja templar las carrilleras con su salsa y repártelas (3 cazos para Guillermo y 2 para Indi), a la nevera con el puré: son la comida del lunes. |
 
 ### Cenas
 

@@ -151,7 +151,7 @@ def reglas():
             "El estofado de ternera (tu receta) es el guiso de carne habitual: dos veces en cada vuelta del ciclo (semanas 1 y 4), a fuego suave en la Le Creuset (nunca en la olla a presión).",
             "Una vez en cada vuelta, el arroz meloso con secreto ibérico en la Le Creuset.",
             "Pasta boloñesa con carne picada, dos veces en cada vuelta: cada 2 o 3 semanas (con 5 semanas no cuadra cada 2 exactas sin repetirla de la semana 5 a la 1).",
-            "Tu ternera al miso va en la Le Creuset a fuego mínimo, como el estofado: nunca la misma semana que él.",
+            "Tu ternera al miso y tus carrilleras van en la Le Creuset a fuego mínimo, como el estofado: como solo hay una olla, nunca dos de los tres la misma semana. Las carrilleras, de ternera y sin el Pedro Ximénez (el alcohol sale alto en tu test): balsámico y una cucharadita de miel.",
             "Nunca pollo en la comida y en la cena del mismo día. Solomillos de pollo, no contramuslos.",
         ]),
         ("Cenas", [

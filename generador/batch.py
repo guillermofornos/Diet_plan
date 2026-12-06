@@ -323,6 +323,16 @@ MISO_ARROZ = "Arroz de la ternera al miso: 150 g de basmati, el tiempo del paque
 SOPAV_ROBOT = ("Sopa casera de pollo y verduras (2 raciones), con la mariposa: las verduras en trozos, las pechugas enteras (300 g), el aceite, el ajo, "
                "las especias y el agua (900 ml), 30 min/100 °C/vel 1/giro inverso. Saca las pechugas, tritura 1 minuto subiendo de vel 5 a 10, "
                "desmiga el pollo y vuelve a echarlo, 2 min/90 °C/vel 1/giro inverso.")
+CARRI_PREP = ("Limpia las carrilleras (360 g) de grasa y telillas, salpiméntalas y pásalas ligeramente por la harina; trocea en el robot su cebolla, "
+              "su zanahoria y su puerro (5 s/vel 5) y guárdalos.")
+CARRI_INICIO = ("Carrilleras (2 raciones): dóralas con el aceite bien caliente por los dos lados y sácalas; en la misma olla, sofríe su verdura 10 minutos, "
+                "hasta que coja color, y añade el pimentón y el tomate, 2–3 minutos. El balsámico y la miel, 1 minuto; vuelve a meter las carrilleras, "
+                "cúbrelas justo con el caldo (unos 500 ml), pon el laurel, tapa y a fuego mínimo 2 h 30, dándoles la vuelta a mitad.")
+CARRI_PURE = ("Puré de las carrilleras: 360 g de patata en dados, tapados con un poco de agua y sal, 8–10 minutos; escúrrelos y aplástalos con la leche caliente "
+              "(80 ml), sal y nuez moscada.")
+CARRI_FINAL = ("Carrilleras: comprueba que se cortan con la cuchara (si no, 15 minutos más). Sácalas con el laurel, cuela la salsa y redúcela a fuego medio "
+               "10–15 minutos, hasta que quede brillante; vuelve a meter las carrilleras.")
+CARRI_TAPER = "Deja templar las carrilleras con su salsa y repártelas (3 cazos para Guillermo y 2 para Indi), a la nevera con el puré: son la comida del lunes."
 CRI_LECHE = "Crispy del martes: los solomillos (300 g), un poco aplastados, con la leche, el pimentón y la sal, en un táper a la nevera."
 CRI_MAYO = "Haz la mayonesa proteica del crispy de mañana: el huevo cocido del batch, el yogur, el aceite, sal y limón (batidora)."
 CRI_HOY = "Cena: crispy chicken burger: reboza los solomillos del batch (harina de avena, huevo y copos de maíz) y a la airfryer, 5–6 minutos por lado."
@@ -388,34 +398,38 @@ CICLO_BATCH = {
    ]),
  2: dict(nota_dia="Ese día comes la lubina a la sal con pisto (en la tanda de mediodía) y cenas la crema de verduras, hecha el sábado.",
    tandas=[
-    dict(nombre="Mediodía (táperes)", duracion="1 h 40 min, aproximadamente: a la 1 h 25 están los táperes y a la 1 h 40 coméis la lubina a la sal",
-     nevera=[[("SOLPIQ", "Solomillo de cerdo en salsa de piquillos, 2 raciones, y sus patatas (lunes)")], [("PULPO", "Cachelos del pulpo, cocidos y pelados (martes; el pulpo, en su envase)")],
+    dict(nombre="Mediodía (táperes)", duracion="3 h 15 min, aproximadamente, por las carrilleras: a la 1 h 30 están los demás táperes y a la 1 h 40 coméis la lubina a la sal; luego las carrilleras acaban solas, a fuego mínimo (en ese rato cabe la tanda de cenas)",
+     nevera=[[("CARRI", "Carrilleras de ternera con su salsa y su puré, 2 raciones (lunes)")], [("PULPO", "Cachelos del pulpo, cocidos y pelados (martes; el pulpo, en su envase)")],
              [("POTG", "Potaje de garbanzos con acelgas, 2 raciones, y 2 huevos duros con cáscara (miércoles)")]],
      congelador=[[("ALBON", "Albóndigas en salsa con su arroz, 2 raciones (jueves)")], [("ARRPOL", "Arroz con pollo y judías verdes, 2 raciones (viernes)")],
                  [("ARRSEC", "Secreto ibérico crudo del arroz del sábado, en bolsa")]],
      pasos=[
-      ("0:00", "Preparación", [L("Lava ", [("ALBON", "el arroz integral"), ("ARRPOL", "el arroz redondo")])]),
+      ("0:00", "Preparación", [("CARRI", CARRI_PREP), L("Lava ", [("ALBON", "el arroz integral"), ("ARRPOL", "el arroz redondo")])]),
+      ("0:05", "Fuego 1 · Le Creuset", [("CARRI", CARRI_INICIO)]),
       ("0:05", "Robot y tabla", [("ALBON", ALBON_ROBOT),
-                                 L("Luego trocea, por tandas (4–5 s/vel 5) y guardando cada cosa aparte, ", [("POTG", "la cebolla del potaje"), ("ALBON", "la cebolla, la zanahoria y el pimiento de la salsa de las albóndigas"), ("ARRPOL", "los pimientos y el tomate del arroz con pollo")]),
-                                 L("A cuchillo: ", [("POTG", "las acelgas en tiras"), ("ARRPOL", "el pollo del arroz en dados"), ("SOLPIQ", "el solomillo de cerdo en medallones"), ("LUBSAL", "los pimientos, la cebolla y el tomate del pisto, en dados")])]),
-      ("0:15", "Robot", [("SOLPIQ", SALSA_PIQUILLOS + " Pásala a un bol y lava el vaso.")]),
-      ("0:15", "Fuego 1 · olla", [("POTG", POTAJE)]),
+                                 L("Luego trocea, por tandas (4–5 s/vel 5) y guardando cada cosa aparte, ", [("ALBON", "la cebolla, la zanahoria y el pimiento de la salsa de las albóndigas"), ("ARRPOL", "los pimientos y el tomate del arroz con pollo")]),
+                                 L("A cuchillo: ", [("POTG", "las acelgas en tiras"), ("ARRPOL", "el pollo del arroz en dados"), ("LUBSAL", "los pimientos, la cebolla y el tomate del pisto, en dados")])]),
+      ("0:15", "Robot", [("POTG", POTAJE_ROBOT)]),
       ("0:15", "Fuego 2 · olla", [("ALBON", ARROZ_ALBON)]),
       ("0:15", "Fuego 3 · sartén", [("ALBON", ALBON_SALSA)]),
       ("0:20", "Airfryer", [("ALBON", ALBON_AIRFRYER)]),
-      ("0:35", "Robot", [("ARRPOL", ARRPOL_ROBOT)]),
       ("0:40", "Fuego 3 · sartén", [("ALBON", ALBON_COCER)]),
+      ("0:45", "Robot", [("POTG", "Pasa el potaje a sus táperes y lava el vaso.")]),
       ("0:45", "Fuego 2 · olla", [("PULPO", CACHELOS)]),
-      ("0:50", "Fuego 1 · cazo", [("POTG", "Aparta el potaje. " + HUEVOS_POTG)]),
-      ("0:50", "Fuego 3 · sartén", [("ALBON", "Pasa las albóndigas a sus táperes."), ("SOLPIQ", SOLOMILLO)]),
-      ("1:00", "Microondas", [("SOLPIQ", "Patatas del solomillo: 600 g en rodajas, tapadas con un poco de agua y sal, 8–10 minutos.")]),
-      ("1:00", "Fuego 3 · sartén", [("SOLPIQ", "Pasa el solomillo a su táper."), ("LUBSAL", "Pisto: pimiento verde 5 minutos, pimiento rojo y cebolla 10 y tomate 10 más.")]),
+      ("0:50", "Robot", [("ARRPOL", ARRPOL_ROBOT)]),
+      ("0:50", "Fuego 3 · sartén", [("ALBON", "Pasa las albóndigas a sus táperes.")]),
+      ("1:00", "Microondas", [("CARRI", CARRI_PURE)]),
+      ("1:00", "Fuego 3 · sartén", [("LUBSAL", "Pisto: pimiento verde 5 minutos, pimiento rojo y cebolla 10 y tomate 10 más.")]),
+      ("1:05", "Fuego 2 · cazo", [("POTG", HUEVOS_POTG)]),
       ("1:10", "Horno", [("LUBSAL", "Precalienta a 200 °C para la lubina.")]),
       ("1:20", "Horno", [("LUBSAL", "Lubinas a la sal: mezcla la sal gruesa con las hierbas y las pimientas, humedécela, haz una cama en una bandeja, pon las lubinas sin escamar y cúbrelas bien; 18–20 minutos. La patata de la lubina, en dados, 6–7 minutos de microondas.")]),
-      ("1:25", "Táperes", [(None, REPARTO), ("ARRPOL", "El arroz con pollo, antes, extendido en una fuente para que se enfríe rápido."),
-                           L("Nevera: ", [("SOLPIQ", "el solomillo de cerdo con sus patatas"), ("PULPO", "los cachelos"), ("POTG", "el potaje con sus huevos")]),
-                           L("Congelador: ", [("ALBON", "las albóndigas con su arroz"), ("ARRPOL", "el arroz con pollo"), ("ARRSEC", "el secreto (crudo, en bolsa)")])]),
+      ("1:30", "Táperes", [(None, REPARTO), ("ARRPOL", "El arroz con pollo, antes, extendido en una fuente para que se enfríe rápido."),
+                           L("Nevera: ", [("CARRI", "el puré de las carrilleras"), ("PULPO", "los cachelos"), ("POTG", "el potaje con sus huevos")]),
+                           L("Congelador: ", [("ALBON", "las albóndigas con su arroz"), ("ARRPOL", "el arroz con pollo"), ("ARRSEC", "el secreto (crudo, en bolsa)")]),
+                           ("CARRI", "Las carrilleras siguen solas, a fuego mínimo.")]),
       ("1:40", "Horno", [("LUBSAL", "Saca las lubinas, rompe la costra de sal y a comer, con el pisto y la patata.")]),
+      ("3:00", "Fuego 1 · Le Creuset", [("CARRI", CARRI_FINAL)]),
+      ("3:15", "Táperes", [("CARRI", CARRI_TAPER)]),
      ]),
     dict(nombre="Cenas", duracion="25 min, aproximadamente. Cabe después de comer",
      nevera=[[("ENSHUEVO", "6 huevos cocidos con cáscara para la ensalada (lunes)")], [("PZA", "Pimiento y cebolla en tiras para la pizza (martes)")]],

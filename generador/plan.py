@@ -51,7 +51,7 @@ ULTIMA_SEMANA = 13
 CICLO = [
  [("D4", "LENTJ", "ME_E", "TAC"), ("D1", "BOLO", "ME_E", "FIN"), ("D2", "ESTOF", "ME_D", "CREMCAL"), ("D1", "ARR3D", "ME_E", "ENSHUEVO"),
   ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "SALM2", "ME_D", FUERA), ("D4S", "LUBSAL", "ME_D", "CREMVER")],
- [("D1", "SOLPIQ", "ME_E", "ENSHUEVO"), ("D1", "PULPO", "ME_E", "PZA"), ("D4S", "POTG", "ME_D", "KEB"), ("D1", "ALBON", "ME_E", "TOR"),
+ [("D1", "CARRI", "ME_E", "ENSHUEVO"), ("D1", "PULPO", "ME_E", "PZA"), ("D4S", "POTG", "ME_D", "KEB"), ("D1", "ALBON", "ME_E", "TOR"),
   ("D4", "ARRPOL", "ME_E", FUERA), ("D4S", "ARRSEC", "ME_D", FUERA), ("D2", "RAPE", "ME_D", "CREMZAN2")],
  [("D1", "LENTJ", "ME_E", "FAJ"), ("D4", "PASTAF", "ME_E", "FF2"), ("D4S", "TERESC", "ME_D", "SOPA"), ("D1", "ARR3D", "ME_E", "CREMCAL"),
   ("D4", "PASTEL", "ME_E", FUERA), ("D4S", "SALM1", "ME_D", FUERA), ("D2", "SEPIA", "ME_D", "ENSHUEVO")],
@@ -199,7 +199,11 @@ PROPIAS = {"CRI", "FF2", "TAC", "FAJ", "FIN", "KEB",                        # v�
            "LENTJ", "ARRPOL", "TERESC", "RISOT", "JARD", "POTG", "ALBON",   # fotos del libro del robot, 25 de octubre
            "CREMCAL", "CREMZAN", "CREMZAN2",                                # enlaces de Cecotec, 26 de octubre
            "SOPA", "CASTA", "ARRSEC", "ESTOF", "ENSHUEVO",                  # 15 a 25 de noviembre
-           "SOPAV", "CENAC", "MISO"}                                        # 28 de noviembre: sopa casera, su cena por defecto y la ternera al miso
+           "SOPAV", "CENAC", "MISO",                                        # 28 de noviembre: sopa casera, su cena por defecto y la ternera al miso
+           "CARRI"}                                                         # 3 de diciembre: carrilleras al Pedro Ximénez (de ternera)
+# Guisos largos que van en la Le Creuset a fuego mínimo durante el batch: como solo hay una, nunca dos la misma semana.
+# No son de la misma familia (no cuentan para no repetir tipo de plato de una semana a otra): son platos distintos.
+LE_CREUSET = {"ESTOF", "MISO", "CARRI"}
 # Platos con frecuencia fija en cada vuelta del ciclo: el estofado, «cada dos semanas» (22 de noviembre), y la pasta
 # boloñesa con carne picada, «al menos cada par de semanas» (28 de noviembre). Con 5 semanas, dos veces: cada 2 o 3 semanas.
 FRECUENCIA_CICLO = {"ESTOF": 2, "BOLO": 2}
@@ -249,7 +253,8 @@ def comprobar_ciclo():
         hay = sum(f[1] == k or f[3] == k for s in sem for f in s["filas"])
         if hay != n: errores.append(f"Ciclo: {R[k]['nombre']} va {hay} veces en cada vuelta (tienen que ser {n})")
     for s in sem:
-        if {"ESTOF", "MISO"} <= platos_semana(s): errores.append(f"Ciclo, semana {s['num']}: estofado y ternera al miso la misma semana (los dos van en la Le Creuset)")
+        lc = sorted(LE_CREUSET & platos_semana(s))
+        if len(lc) > 1: errores.append(f"Ciclo, semana {s['num']}: {', '.join(R[c]['nombre'] for c in lc)} la misma semana (todos van en la Le Creuset)")
     ns = sum("salmón" in pescados_semana(s) for s in sem)
     if ns != 2: errores.append(f"Ciclo: salmón en {ns} semana(s); tienen que ser 2")
     for k in sorted(PROPIAS - platos - set(PROPIAS_FUERA)):
@@ -319,6 +324,7 @@ CAMBIOS = {
  "CERSAL": "Magro sin grasa en vez de cabeza de lomo, y 170 g por persona (la receta pone 1 kg para 3 o 4); caldo en vez del vino blanco, como ofrece la propia receta (alcohol 51 en tu test); medio diente de ajo por persona en vez de uno; el aceite, medido; con patata y pan para que sea un plato completo de táper.",
  "ARR3D": "Cantidades pesadas (el vídeo no las da): 60 g de arroz y 150 g de tofu por persona; con zanahoria, como el tres delicias del segundo vídeo; sin gambas.",
  "PASTEL": "Carne picada magra, 150 g por persona; mozzarella light en vez de queso rallado y tomate triturado natural en vez de frito; medio huevo en el puré, como hace Arguiñano en el suyo de patata, para que aguante el táper y el congelador; sin vino.",
+ "CARRI": "De ternera, como dijiste; sin Pedro Ximénez (alcohol 51 en tu test): dos cucharaditas de balsámico y una de miel por persona le dan el punto dulce, y la cocción es igual de lenta; 180 g de carne por persona (la receta pone 1 kg sin decir para cuántos); el aceite, medido; el pimentón y el tomate, que salen en los pasos pero no en los ingredientes, van en la lista; con puré de patata y pan para mojar, para que sea un plato completo de táper.",
  "PASTAF": "Con huevo duro (la original no lleva) y mahonesa proteica de huevo cocido y yogur en vez de la de huevo crudo, que no aguanta 3 días en el táper; 80 g de jamón por persona y algo menos de pasta; carne de choricero de bote en vez de cocer los pimientos.",
 }
 from batch import BATCH as _BATCH_FIJOS, CICLO_BATCH, NORMAS, instanciar
@@ -333,7 +339,7 @@ BATCH = {**{n: b for n, b in _BATCH_FIJOS.items() if n < CICLO_SEMANA}, **{s["nu
 # Notas de la compra: las de cada semana del ciclo y, delante, las de las semanas con festivos
 NOTA_CICLO = {
  1: "Las 2 lubinas de la comida del domingo se hacen a la sal: enteras y sin escamar. Mejor frescas: no las compréis hoy, sino el sábado que viene, con la compra de la semana siguiente. El salmón de la comida del sábado, fresco el viernes (o congelado, y a la nevera la noche antes).",
- 2: "El secreto ibérico del arroz del sábado va al congelador en el batch de mañana. El pulpo del martes viene cocido y envasado: mirad la fecha.",
+ 2: "Las carrilleras de ternera (carrillada de vacuno) son para el batch de mañana: si las compráis congeladas, a la nevera en cuanto lleguéis a casa. El secreto ibérico del arroz del sábado va al congelador en el batch de mañana. El pulpo del martes viene cocido y envasado: mirad la fecha.",
  3: "La carne picada de la Big Mac del martes va al congelador en el batch de mañana, y la del pastel se cocina ese día. El salmón de la comida del sábado, fresco el viernes (o congelado, y a la nevera la noche antes). La sepia del domingo, congelada.",
  4: "Las 2 doradas de la comida del sábado se hacen a la sal: enteras y sin escamar. Mejor frescas, compradas el viernes o el mismo sábado; si no, congeladas enteras, y a la nevera la noche antes. El pulpo del martes viene cocido y envasado: mirad la fecha. El calamar del domingo, congelado.",
  5: "La merluza del fish & chips del sábado y los gambones del arroz del domingo, congelados. La pechuga de la crema del domingo va al congelador en el batch de mañana.",

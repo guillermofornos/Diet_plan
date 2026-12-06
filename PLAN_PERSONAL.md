@@ -97,7 +97,7 @@
 
 | Día | Comida (60 %) | Cena (60 %) | Sin entreno | Con pádel | Con gimnasio |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Lunes 14 dic | Solomillo de cerdo en salsa de pimientos del piquillo con patatas (≈798 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.894 kcal · 180 g | ≈2.067 kcal · 191 g | ≈2.286 kcal · 174 g |
+| Lunes 14 dic | Carrilleras de ternera al estilo Pedro Ximénez con puré (≈793 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.890 kcal · 181 g | ≈2.063 kcal · 192 g | ≈2.281 kcal · 175 g |
 | Martes 15 dic | Pulpo a la gallega con cachelos (≈671 kcal) | Pizza de avena y yogur proteico con jamón cocido (≈660 kcal) | ≈1.891 kcal · 182 g | ≈2.064 kcal · 193 g | ≈2.282 kcal · 176 g |
 | Miércoles 16 dic | Potaje de garbanzos con acelgas y huevo (≈638 kcal) | Kebab de pollo con patatas y salsa blanca (≈695 kcal) | ≈1.846 kcal · 176 g | ≈2.019 kcal · 187 g | ≈1.978 kcal · 164 g |
 | Jueves 17 dic | Albóndigas caseras en salsa de tomate con arroz integral (≈795 kcal) | Tortilla de patata con claras (≈558 kcal) | ≈1.881 kcal · 168 g | ≈2.054 kcal · 179 g | ≈2.272 kcal · 162 g |
