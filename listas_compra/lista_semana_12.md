@@ -12,12 +12,12 @@
 - 2 Aguacates (unos 180 g de pulpa)
 - 100 g Pimientos rojos o de colores
 - 100 g Pimientos verdes italianos
-- 560 g Cebollas (incluye cebolleta y morada)
-- 610 g Zanahorias
+- 450 g Cebollas (incluye cebolleta y morada)
+- 220 g Zanahorias
 - 280 g Tomates (incluye cherrys)
-- 2,04 kg Patatas
+- 1,8 kg Patatas
 - 30 g Ajos frescos (ajetes) (un manojo pequeño)
-- 290 g Puerros
+- 120 g Puerros
 - 1 Apio (paquete de ramas o una mata pequeña; se usan 150 g)
 - 120 g Setas de cardo u ostra (no champiñón)
 - 1 bolsa Rúcula o canónigos (unos 70 g)
@@ -25,11 +25,11 @@
 - Perejil
 
 ## Carne, huevos y tofu
-- 2 docenas Huevos (se usan 20)
+- docena y media Huevos (se usan 16)
 - 200 ml Claras de huevo pasteurizadas
 - 280 g Pechuga de pollo
 - 300 g Solomillos de pollo
-- 120 g Taquitos de jamón serrano
+- 20 g Taquitos de jamón serrano
 - 340 g Ternera para guisar en tacos (jarrete (morcillo), aguja o llana, sin grasa visible)
 - 300 g Carne picada de ternera magra (carnicería: tapilla o babilla; cocínala o congélala en 24 horas)
 
@@ -41,22 +41,22 @@
 
 ## Lácteos
 - 9 Yogures naturales sin azúcar (de 125 g)
-- 3 Yogur +Proteínas natural (vasitos de 120 g, en packs de 4)
+- 1 Yogur +Proteínas natural (vasitos de 120 g, en packs de 4)
 - 10 Natillas +Proteínas (3 packs de 4)
 - 1 bola Mozzarella fresca (se usan 70 g)
-- 1 bola Mozzarella fresca light (se usan 100 g)
-- 910 ml Leche o bebida de soja sin azúcar
+- 2,06 L Leche o bebida de soja sin azúcar
 
 ## Pan y tortillas
-- 1,28 kg Pan integral (100% integral)
+- 1,1 kg Pan integral (100% integral)
 - 2 Panes de cristal (o de hamburguesa 100% integrales)
 
 ## Despensa
 - 120 g Arroz redondo
 - 160 g Pasta corta (macarrones, hélices o lacitos)
-- 200 g Copos de avena
+- 480 g Copos de avena
 - 40 g Copos de maíz sin azúcar (para los rebozados)
-- 170 g Pipas de calabaza sin sal
+- 150 g Pipas de calabaza sin sal
+- 1 bote Cacao puro en polvo, sin azúcar (si no os queda; se usan 30 g)
 - 120 g Proteína whey en polvo (para los batidos de la merienda; mira cuánta os queda)
 - 300 g Tomate triturado natural
 - 1 bote Carne de pimiento choricero (se usan 20 g)
@@ -64,17 +64,15 @@
 - 1 Mostaza (si no te queda)
 - 1 Vinagre balsámico (si no te queda; no crema de balsámico)
 - 1 brik de 1 L Caldo de pollo bajo en sal (se usan 600 ml)
-- 1 brik de 1 L Caldo de verduras bajo en sal (se usan 700 ml)
-- 150 ml Aceite de oliva virgen extra (se usan esta semana)
+- 130 ml Aceite de oliva virgen extra (se usan esta semana)
 - Mostaza en grano, a la antigua (si no os queda)
 - Sal gruesa (unos 2 kg para la costra; si no os queda)
 
 ## Congelados
 - 100 g Guisantes finos congelados
-- 120 g Judías verdes troceadas congeladas
 
 ## Especias y condimentos
-- Guindilla, Laurel, Nuez moscada, Orégano, Pimentón de la Vera, Pimentón dulce, Sésamo (revisa lo que tienes)
+- Guindilla, Laurel, Orégano, Pimentón de la Vera, Pimentón dulce (revisa lo que tienes)
 - Sal, pimienta, ajo en polvo y cebolla en polvo (básicos)
 
 ## Opcional: Big Mac en casa el sábado (x2)

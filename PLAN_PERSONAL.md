@@ -7,7 +7,7 @@
 
 | Proteína | Con gimnasio | Con pádel | Sin entreno |
 | :--- | :--- | :--- | :--- |
-| ≈170 g al día | ≈2.150 kcal | ≈2.000 kcal | ≈1.850 kcal |
+| ≈170 g al día | ≈2.100 kcal | ≈2.000 kcal | ≈1.800 kcal |
 
 ## Tu parte del menú
 
@@ -121,22 +121,22 @@
 
 | Día | Comida (60 %) | Cena (60 %) | Sin entreno | Con pádel | Con gimnasio |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Lunes 28 dic | Risotto ligero de pollo, puerro y setas (≈670 kcal) | Crema de verduras con jamón crujiente y huevo cocido (≈679 kcal) | ≈1.909 kcal · 174 g | ≈2.082 kcal · 185 g | ≈2.300 kcal · 168 g |
+| Lunes 28 dic | Risotto ligero de pollo, puerro y setas (≈670 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.742 kcal · 161 g | ≈1.915 kcal · 172 g | ≈2.133 kcal · 155 g |
 | Martes 29 dic | Pulpo a la gallega con cachelos (≈671 kcal) | Crispy chicken burger con mayonesa proteica (≈731 kcal) | ≈1.931 kcal · 178 g | ≈2.104 kcal · 189 g | ≈2.322 kcal · 172 g |
-| Miércoles 30 dic | Estofado de ternera con patatas y guisantes (≈705 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.756 kcal · 177 g | ≈1.929 kcal · 188 g | ≈1.887 kcal · 165 g |
+| Miércoles 30 dic | Estofado de ternera con patatas y guisantes (≈705 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.731 kcal · 158 g | ≈1.904 kcal · 169 g | ≈1.863 kcal · 147 g |
 | Jueves 31 dic | Macarrones a la boloñesa con carne picada (≈786 kcal) | Libre | ≈1.314 kcal · 120 g | ≈1.487 kcal · 131 g | ≈1.706 kcal · 114 g |
 | Viernes 1 ene | Libre | Libre | — | — | — |
 | Sábado 2 ene | Dorada a la sal con patatas y ensalada de tomate (≈673 kcal) | Fuera | ≈1.155 kcal · 117 g | ≈1.328 kcal · 128 g | ≈1.286 kcal · 105 g |
-| Domingo 3 ene | Guiso de calamares con patatas y ajos frescos (≈579 kcal) | Crema de zanahoria con tosta de jamón y mozzarella (≈604 kcal) | ≈1.696 kcal · 169 g | ≈1.869 kcal · 180 g | ≈1.934 kcal · 171 g |
+| Domingo 3 ene | Guiso de calamares con patatas y ajos frescos (≈579 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.630 kcal · 167 g | ≈1.803 kcal · 178 g | ≈1.867 kcal · 168 g |
 
 ### Semana 13 (4 – 10 ene)
 
 | Día | Comida (60 %) | Cena (60 %) | Sin entreno | Con pádel | Con gimnasio |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Lunes 4 ene | Ensaladilla de pasta y jamón con huevo duro (≈741 kcal) | Sopa casera de pollo y verduras (≈568 kcal) | ≈1.867 kcal · 179 g | ≈2.040 kcal · 190 g | ≈2.259 kcal · 173 g |
-| Martes 5 ene | Solomillo de cerdo en salsa de pimientos del piquillo con patatas (≈798 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.894 kcal · 180 g | ≈2.067 kcal · 191 g | ≈2.286 kcal · 174 g |
+| Martes 5 ene | Solomillo de cerdo en salsa de pimientos del piquillo con patatas (≈798 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.870 kcal · 162 g | ≈2.043 kcal · 173 g | ≈2.261 kcal · 156 g |
 | Miércoles 6 ene | Ternera melosa al miso y ajo con arroz (≈658 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.684 kcal · 157 g | ≈1.857 kcal · 168 g | ≈1.921 kcal · 158 g |
-| Jueves 7 ene | Albóndigas caseras en salsa de tomate con arroz integral (≈795 kcal) | Sándwich mixto fit (jamón cocido y mozzarella) con tomate (≈534 kcal) | ≈1.857 kcal · 168 g | ≈2.030 kcal · 179 g | ≈2.248 kcal · 162 g |
-| Viernes 8 ene | Potaje de garbanzos con acelgas y huevo (≈638 kcal) | Fuera | ≈1.166 kcal · 95 g | ≈1.339 kcal · 106 g | ≈1.434 kcal · 90 g |
+| Jueves 7 ene | Potaje de garbanzos con acelgas y huevo (≈638 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.765 kcal · 170 g | ≈1.938 kcal · 181 g | ≈2.157 kcal · 164 g |
+| Viernes 8 ene | Albóndigas caseras en salsa de tomate con arroz integral (≈795 kcal) | Fuera | ≈1.323 kcal · 120 g | ≈1.496 kcal · 131 g | ≈1.590 kcal · 114 g |
 | Sábado 9 ene | Fish & chips fit con tártara de yogur y guisantes a la hierbabuena (≈801 kcal) | Fuera | ≈1.283 kcal · 123 g | ≈1.456 kcal · 134 g | ≈1.415 kcal · 111 g |
 | Domingo 10 ene | Arroz meloso con gambones (≈609 kcal) | Crema de boniato y puerro con pollo y huevo pochado (≈633 kcal) | ≈1.724 kcal · 166 g | ≈1.897 kcal · 177 g | ≈1.961 kcal · 168 g |

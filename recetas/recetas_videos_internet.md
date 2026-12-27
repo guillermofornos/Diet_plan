@@ -1355,7 +1355,7 @@
 **Ingredientes:**
 - 600 ml de leche semidesnatada (o bebida de soja sin azúcar).
 - 140 g de copos de avena.
-- 2 cucharaditas colmadas de cacao puro en polvo, sin azúcar (unos 16 g).
+- 2 cucharadas rasas de cacao puro en polvo, sin azúcar (unos 16 g).
 
 **Instrucciones:**
 1. Pon la avena en un bol con la leche y el cacao y remueve bien.

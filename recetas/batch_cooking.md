@@ -593,12 +593,10 @@
 
 ### Cenas
 
-*Duración: 45 min, aproximadamente. Cabe después de comer, cuando el robot quede libre.*
+*Duración: 15 min, aproximadamente. Cabe después de comer.*
 
 **A la nevera:**
-- Crema de verduras, 2 raciones, y 4 huevos cocidos con cáscara (lunes)
 - Solomillos del crispy en la leche, y 1 huevo cocido para su mayonesa (martes)
-- 6 huevos cocidos con cáscara para la ensalada (miércoles)
 
 **Al congelador** (pásalo a la nevera la noche antes):
 - Nada
@@ -607,31 +605,30 @@
 
 | Hora | Dónde | Qué hacer |
 | :--- | :--- | :--- |
-| 0:00 | Fuego 2 · olla | Cuece 10 minutos (en dos tandas si no caben): 12 huevos para las dos ensaladas (los 6 de esta noche se enfrían y se pelan; los 6 del miércoles, a la nevera con cáscara), 4 huevos para la crema de verduras del lunes y 1 huevo para la mayonesa del crispy. |
+| 0:00 | Fuego 2 · olla | Cuece 10 minutos: 6 huevos para la ensalada de esta noche (se enfrían y se pelan) y 1 huevo para la mayonesa del crispy. |
 | 0:05 | Encimera | Crispy del martes: los solomillos (300 g), un poco aplastados, con la leche, el pimentón y la sal, en un táper a la nevera. |
-| 0:10 | Tabla | Trocea el puerro, la cebolla, la zanahoria, la patata y las judías verdes de la crema de verduras. |
-| 0:15 | Robot | Crema de verduras: puerro y cebolla 6 s/vel 6 y sofrito 3 min/120 °C/vel 1; la zanahoria, la patata, las judías verdes y el caldo, 20 min/110 °C/vel 0; tritura 30 s/vel 10, rectifica de sal y pásala a un táper. |
-| 0:45 | Táperes | Guarda en la nevera la crema de verduras con sus huevos, los solomillos del crispy y su huevo y los 6 huevos del miércoles. Para cenar, la ensalada de huevo y gambas: machaca los 6 huevos pelados con el yogur y las mostazas y añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado. |
+| 0:15 | Táperes | Guarda en la nevera los solomillos del crispy y su huevo. Para cenar, la ensalada de huevo y gambas: machaca los 6 huevos pelados con el yogur y las mostazas y añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado. |
 
 
 **Recordatorios de la semana:**
-- **Lunes 28:** Cena: calienta la crema de verduras; dora el jamón en taquitos en una sartén sin aceite y pela los huevos cocidos.
+- **Lunes 28:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Lunes 28 por la noche:** Haz la mayonesa proteica del crispy de mañana: el huevo cocido del batch, el yogur, el aceite, sal y limón (batidora).
 - **Martes 29:** Comida: abre el pulpo y témplalo con los cachelos (1–2 minutos de microondas, tapado); aceite, pimentón y sal gruesa al servir.
 - **Martes 29:** Cena: crispy chicken burger: reboza los solomillos del batch (harina de avena, huevo y copos de maíz) y a la airfryer, 5–6 minutos por lado.
-- **Martes 29 por la noche:** Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena de mañana).
-- **Miércoles 30:** Cena: ensalada de huevo y gambas, al momento (10 minutos): pela los huevos del batch y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
+- **Miércoles 30:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 30 por la noche:** Pasa los macarrones a la boloñesa del jueves a la nevera.
 - **Jueves 31:** Compra las 2 doradas frescas, enteras y sin escamar, para la comida del sábado (a la sal). Si son congeladas, a la nevera la noche antes (mañana cierran las tiendas).
 - **Jueves 31:** Nochevieja: cena libre.
 - **Viernes 1:** Año Nuevo: comida y cena libres.
 - **Sábado 2 por la noche:** Pasa el calamar del congelador a la nevera (guiso del domingo).
+- **Sábado 2 por la noche:** Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena del domingo).
+- **Domingo 3:** Cena: ensalada de huevo y gambas. Los 6 huevos se cuecen en la tanda de mediodía del batch de hoy: pélalos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
 
 ---
 
 ## Semana 13 (4 – 10 ene) · Domingo 3 de enero
 
-*Ese día comes el guiso de calamares y cenas la crema de zanahoria con su tosta (en la tanda de cenas).*
+*Ese día comes el guiso de calamares y cenas la ensalada de huevo y gambas (los huevos se cuecen en la tanda de mediodía).*
 
 ### Mediodía (táperes)
 
@@ -641,11 +638,11 @@
 - Ensaladilla de pasta y jamón, 2 raciones (lunes)
 - Solomillo de cerdo en salsa de piquillos, 2 raciones, y sus patatas (martes)
 - Ternera al miso con su arroz y sus judías, 2 raciones (miércoles)
-- 2 huevos duros con cáscara para el potaje (viernes)
+- 2 huevos duros con cáscara para el potaje (jueves)
 
 **Al congelador** (pásalo a la nevera la noche antes):
-- Albóndigas en salsa con su arroz, 2 raciones (jueves)
-- Potaje de garbanzos con acelgas, 2 raciones (viernes; congelado, la patata queda algo más harinosa)
+- Potaje de garbanzos con acelgas, 2 raciones (jueves; congelado, la patata queda algo más harinosa)
+- Albóndigas en salsa con su arroz, 2 raciones (viernes)
 
 **Paso a paso:**
 
@@ -660,14 +657,14 @@
 | 0:20 | Airfryer | Haz las albóndigas (unas 12, del tamaño de una nuez) y ponlas a 190 °C 8–10 minutos, en dos tandas si no caben. |
 | 0:35 | Robot | Potaje de garbanzos (2 raciones): pica la cebolla y el ajo 10 s/vel 5; añade la patata chascada, el aceite, el caldo, el tomate concentrado, el pimentón y el laurel, 20 min/100 °C/vel 1/giro inverso, y luego los garbanzos y las acelgas, 10 minutos más. |
 | 0:40 | Fuego 3 · sartén | Quita el laurel de la salsa, mete las albóndigas y cuécelas 10 minutos a fuego suave. Repártelas con el arroz. |
-| 0:45 | Fuego 2 · cazo | Cuece 10 minutos (en dos tandas si no caben): 2 huevos para el potaje (con cáscara), 4 para la ensaladilla (se enfrían y se pelan) y 6 para la ensalada del martes (con cáscara). |
+| 0:45 | Fuego 2 · cazo | Cuece 10 minutos (en dos tandas si no caben): 2 huevos para el potaje (con cáscara), 4 para la ensaladilla (se enfrían y se pelan) y 12 para las dos ensaladas (6 para la de esta noche, que se enfrían y se pelan, y 6 para la del jueves, con cáscara). |
 | 0:50 | Fuego 3 · sartén | Pasa las albóndigas a sus táperes. Solomillo en salsa de piquillos (2 raciones): dora los medallones (340 g), salpimentados, 2 minutos por lado con el resto del aceite; echa la salsa del robot y cuécelos 4–5 minutos a fuego suave. |
 | 0:55 | Fuego 2 · olla | Pasta de la ensaladilla: 140 g con una ramita de romero, 8–10 minutos; refréscala con agua fría y escúrrela bien. |
 | 1:00 | Microondas | Patatas del solomillo: 600 g en rodajas, tapadas con un poco de agua y sal, 8–10 minutos. |
 | 1:00 | Tabla | Ensaladilla: ralla la zanahoria en hilos, corta las aceitunas en cuartos y el jamón cocido (160 g) en dados. |
 | 1:05 | Robot | Pasa el potaje a sus táperes y lava el vaso. |
 | 1:10 | Encimera | Mahonesa proteica con la batidora: 2 de los huevos duros, el yogur (80 g), el aceite, la carne de choricero, unas gotas de vinagre y sal. Mezcla la pasta con la zanahoria, las aceitunas, el jamón, el maíz, los otros 2 huevos en trozos y la mahonesa; perejil por encima. |
-| 1:15 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. Nevera: la ensaladilla, el solomillo de cerdo con sus patatas, los 2 huevos del potaje y los 6 huevos de la ensalada. Congelador: las albóndigas con su arroz y el potaje. La ternera al miso sigue sola, a fuego mínimo. |
+| 1:15 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. Nevera: la ensaladilla, el solomillo de cerdo con sus patatas, los 2 huevos del potaje y los huevos de las dos ensaladas. Congelador: las albóndigas con su arroz y el potaje. La ternera al miso sigue sola, a fuego mínimo. |
 | 1:15 | Fuego 2 · olla a presión | Guiso de calamares para comer hoy (unos 35 minutos): rehoga el ajo, la cebolleta y el pimiento verde 8–10 minutos; añade el calamar, 2–3 minutos, el choricero y la guindilla; la patata chascada y agua hasta cubrir justo; cierra y cuece 5 minutos desde que suba la válvula. Deja que baje la presión sola. |
 | 1:50 | Fuego 3 · sartén | Dora los ajos frescos 3–4 minutos y a comer el guiso de calamares, con los ajos por encima. |
 | 2:20 | Fuego 2 · olla | Arroz de la ternera al miso: 150 g de basmati, el tiempo del paquete. Las judías verdes (160 g), 6–8 minutos en el microondas con un poco de agua. |
@@ -676,7 +673,7 @@
 
 ### Cenas
 
-*Duración: 1 h 15 min, aproximadamente, casi todo de robot (la sopa y la crema de zanahoria de la cena de hoy). Empiézala cuando el robot quede libre, hacia la 1 h 10 de la tanda de mediodía.*
+*Duración: 45 min, aproximadamente, casi todo de robot (la sopa). Empiézala cuando el robot quede libre, hacia la 1 h 10 de la tanda de mediodía.*
 
 **A la nevera:**
 - Sopa casera de pollo y verduras, 2 raciones (lunes)
@@ -688,20 +685,19 @@
 
 | Hora | Dónde | Qué hacer |
 | :--- | :--- | :--- |
-| 0:00 | Tabla | Lava, pela y corta en trozos grandes la zanahoria, la cebolla, el pimiento, el puerro, el tomate y la patata de la sopa. La pechuga de la crema de boniato del domingo (360 g), cruda, en una bolsa al congelador. Trocea la zanahoria, la patata, el puerro y la cebolla de la crema de zanahoria. |
+| 0:00 | Tabla | Lava, pela y corta en trozos grandes la zanahoria, la cebolla, el pimiento, el puerro, el tomate y la patata de la sopa. La pechuga de la crema de boniato del domingo (360 g), cruda, en una bolsa al congelador. |
 | 0:05 | Robot | Sopa casera de pollo y verduras (2 raciones), con la mariposa: las verduras en trozos, las pechugas enteras (300 g), el aceite, el ajo, las especias y el agua (900 ml), 30 min/100 °C/vel 1/giro inverso. Saca las pechugas, tritura 1 minuto subiendo de vel 5 a 10, desmiga el pollo y vuelve a echarlo, 2 min/90 °C/vel 1/giro inverso. |
-| 0:45 | Robot | Crema de zanahoria (cena de hoy): puerro y cebolla 6 s/vel 6 y sofrito 3 min/120 °C/vel 1; la patata chascada, la zanahoria, el caldo, la sal y la pimienta, 24 min/110 °C/vel 0, sin cubilete; añade la leche y tritura 1 min/vel 8. |
-| 1:15 | Táperes | Guarda en la nevera la sopa. Para cenar, la crema de zanahoria con la tosta de jamón y mozzarella. |
+| 0:45 | Táperes | Guarda en la nevera la sopa. Para cenar, la ensalada de huevo y gambas: machaca los 6 huevos pelados con el yogur y las mostazas y añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado. |
 
 
 **Recordatorios de la semana:**
 - **Lunes 4:** Cena: calienta la sopa casera de pollo y verduras; con el pan.
-- **Lunes 4 por la noche:** Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena de mañana).
-- **Martes 5:** Cena: ensalada de huevo y gambas, al momento (10 minutos): pela los huevos del batch y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
+- **Martes 5:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 6:** Cena: avena con leche y cacao, al momento (2–3 minutos).
-- **Miércoles 6 por la noche:** Pasa las albóndigas del jueves a la nevera.
-- **Jueves 7:** Cena: sándwich mixto, al momento (5–10 minutos).
-- **Jueves 7 por la noche:** Pasa el potaje del viernes a la nevera.
+- **Miércoles 6 por la noche:** Pasa el potaje del jueves a la nevera.
+- **Miércoles 6 por la noche:** Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena de mañana).
+- **Jueves 7:** Cena: ensalada de huevo y gambas, al momento (10 minutos): pela los huevos del batch y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
+- **Jueves 7 por la noche:** Pasa las albóndigas del viernes a la nevera.
 - **Viernes 8 por la noche:** Pasa la merluza a la nevera y haz la tártara (fish & chips del sábado).
 - **Sábado 9 por la noche:** Pasa los gambones del congelador a la nevera (arroz del domingo).
 - **Sábado 9 por la noche:** Pasa a la nevera la pechuga de la crema de boniato (cena del domingo).

@@ -47,19 +47,30 @@ def total_dia(fila):
 # sube ULTIMA_SEMANA: la 14 vuelve a ser la 1 del ciclo.
 CICLO_SEMANA, CICLO_LUNES = 9, date(2026, 12, 7)
 ULTIMA_SEMANA = 13
-# 5 semanas de 7 filas (desayuno, comida, merienda, cena), de lunes a domingo
+# 5 semanas de 7 filas (desayuno, comida, merienda, cena), de lunes a domingo. Desde el 27 de diciembre, el día que la
+# comida lleva pollo, ternera o cerdo, la cena es la avena con leche y cacao (comprobar_avena, más abajo).
 CICLO = [
- [("D4", "LENTJ", "ME_E", "TAC"), ("D1", "BOLO", "ME_E", "FIN"), ("D2", "ESTOF", "ME_D", "CREMCAL"), ("D1", "ARR3D", "ME_E", "ENSHUEVO"),
-  ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "SALM2", "ME_D", FUERA), ("D4S", "LUBSAL", "ME_D", "CREMVER")],
- [("D1", "CARRI", "ME_E", "ENSHUEVO"), ("D1", "PULPO", "ME_E", "PZA"), ("D4S", "POTG", "ME_D", "KEB"), ("D1", "ALBON", "ME_E", "TOR"),
+ [("D4", "LENTJ", "ME_E", "TAC"), ("D1", "BOLO", "ME_E", "CENAC"), ("D2", "ESTOF", "ME_D", "CENAC"), ("D1", "ARR3D", "ME_E", "ENSHUEVO"),
+  ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "SALM2", "ME_D", FUERA), ("D4S", "LUBSAL", "ME_D", "FIN")],
+ [("D1", "CARRI", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "ENSHUEVO"), ("D4S", "POTG", "ME_D", "KEB"), ("D1", "ALBON", "ME_E", "CENAC"),
   ("D4", "ARRPOL", "ME_E", FUERA), ("D4S", "ARRSEC", "ME_D", FUERA), ("D2", "RAPE", "ME_D", "CREMZAN2")],
- [("D1", "LENTJ", "ME_E", "FAJ"), ("D4", "PASTAF", "ME_E", "FF2"), ("D4S", "TERESC", "ME_D", "SOPA"), ("D1", "ARR3D", "ME_E", "CREMCAL"),
+ [("D1", "LENTJ", "ME_E", "FAJ"), ("D4", "PASTAF", "ME_E", "FF2"), ("D4S", "TERESC", "ME_D", "CENAC"), ("D1", "ARR3D", "ME_E", "CREMCAL"),
   ("D4", "PASTEL", "ME_E", FUERA), ("D4S", "SALM1", "ME_D", FUERA), ("D2", "SEPIA", "ME_D", "ENSHUEVO")],
- [("D1", "RISOT", "ME_E", "CREMVER"), ("D1", "PULPO", "ME_E", "CRI"), ("D4S", "ESTOF", "ME_D", "ENSHUEVO"), ("D1", "BOLO", "ME_E", "SANDTOR"),
-  ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "DORSAL", "ME_D", FUERA), ("D2", "GCAL", "ME_D", "CREMZAN2")],
- [("D1", "PASTAF", "ME_E", "SOPAV"), ("D1", "SOLPIQ", "ME_E", "ENSHUEVO"), ("D2", "MISO", "ME_D", "CENAC"), ("D1", "ALBON", "ME_E", "SANDMIX"),
-  ("D4", "POTG", "ME_E", FUERA), ("D4S", "FISHCHIPS", "ME_D", FUERA), ("D2", "ARRGAMB", "ME_D", "CASTA")],
+ [("D1", "RISOT", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "CRI"), ("D4S", "ESTOF", "ME_D", "CENAC"), ("D1", "BOLO", "ME_E", "CENAC"),
+  ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "DORSAL", "ME_D", FUERA), ("D2", "GCAL", "ME_D", "ENSHUEVO")],
+ [("D1", "PASTAF", "ME_E", "SOPAV"), ("D1", "SOLPIQ", "ME_E", "CENAC"), ("D2", "MISO", "ME_D", "CENAC"), ("D1", "POTG", "ME_E", "ENSHUEVO"),
+  ("D4", "ALBON", "ME_E", FUERA), ("D4S", "FISHCHIPS", "ME_D", FUERA), ("D2", "ARRGAMB", "ME_D", "CASTA")],
 ]
+# Las semanas 9 a 11 (7 a 27 de diciembre) ya pasaron cuando llegó la norma de la avena (27 de diciembre): se quedan con
+# las cenas que tuvieron, las del ciclo de entonces.
+CICLO_ANTES = {
+ 9: [("D4", "LENTJ", "ME_E", "TAC"), ("D1", "BOLO", "ME_E", "FIN"), ("D2", "ESTOF", "ME_D", "CREMCAL"), ("D1", "ARR3D", "ME_E", "ENSHUEVO"),
+      ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "SALM2", "ME_D", FUERA), ("D4S", "LUBSAL", "ME_D", "CREMVER")],
+ 10: [("D1", "CARRI", "ME_E", "ENSHUEVO"), ("D1", "PULPO", "ME_E", "PZA"), ("D4S", "POTG", "ME_D", "KEB"), ("D1", "ALBON", "ME_E", "TOR"),
+      ("D4", "ARRPOL", "ME_E", FUERA), ("D4S", "ARRSEC", "ME_D", FUERA), ("D2", "RAPE", "ME_D", "CREMZAN2")],
+ 11: [("D1", "LENTJ", "ME_E", "FAJ"), ("D4", "PASTAF", "ME_E", "FF2"), ("D4S", "TERESC", "ME_D", "SOPA"), ("D1", "ARR3D", "ME_E", "CREMCAL"),
+      ("D4", "PASTEL", "ME_E", FUERA), ("D4S", "SALM1", "ME_D", FUERA), ("D2", "SEPIA", "ME_D", "ENSHUEVO")],
+}
 # Festivos: comida o cena que quedan libres, aviso para ese día y si cierran las tiendas (las compras pasan a la víspera)
 FESTIVOS = {
  date(2026, 12, 24): dict(cena=LIBRE, aviso="Nochebuena: cena libre."),
@@ -84,7 +95,7 @@ def semana_ciclo(num):
     k = (num - CICLO_SEMANA) % len(CICLO); lunes = CICLO_LUNES + timedelta(weeks=num - CICLO_SEMANA); dom = lunes + timedelta(days=6)
     titulo = f"{lunes.day} – {dom.day} {MES_CORTO[dom.month]}" if lunes.month == dom.month else f"{lunes.day} {MES_CORTO[lunes.month]} – {dom.day} {MES_CORTO[dom.month]}"
     filas = []
-    for i, (d, c, m, ce) in enumerate(CICLO[k]):
+    for i, (d, c, m, ce) in enumerate(CICLO_ANTES.get(num, CICLO[k])):
         f = FESTIVOS.get(lunes + timedelta(days=i), {})
         filas.append(con_batido((d, f.get("comida", c), m, f.get("cena", ce))))
     return dict(num=num, ciclo=k + 1, titulo=titulo, fechas=[(lunes + timedelta(days=i)).isoformat() for i in range(7)], filas=filas)
@@ -98,6 +109,9 @@ PLATOS = ("comida", "cena")
 # Cenas fijas, una por semana (la ensalada de huevo y gambas, pedida el 25 de noviembre): no cuentan en la norma
 # de no repetir ni en la rotación de pescado
 SEMANALES = {"ENSHUEVO"}
+# Tampoco cuenta para no repetir la cena por defecto (la avena con leche y cacao): desde el 27 de diciembre va todos
+# los días de carne a mediodía, varias veces por semana
+REPETIBLES = SEMANALES | {CENA_POR_DEFECTO}
 def pescados_semana(s, sin=()):
     out = set()
     for fila in s["filas"]:
@@ -146,7 +160,7 @@ def comprobar_repeticiones(desde=6):
     for a, b in zip(SEMANAS, SEMANAS[1:]):
         if a["num"] < desde: continue
         clave = familia if a["num"] >= 7 else (lambda c: c)
-        rep = {clave(c) for c in platos_semana(a) - SEMANALES} & {clave(c) for c in platos_semana(b) - SEMANALES}
+        rep = {clave(c) for c in platos_semana(a) - REPETIBLES} & {clave(c) for c in platos_semana(b) - REPETIBLES}
         if rep: errores.append(f"Semanas {a['num']} y {b['num']}: se repite {', '.join(nombre_familia(f) for f in sorted(rep))}"
                                " (entre los dos, una semana de por medio)")
     # Desde la semana 8: cenas ligeras (cremas, sándwiches, tortilla...). Kebab, fajitas, tacos, pizza o hamburguesa,
@@ -166,7 +180,7 @@ def comprobar_repeticiones(desde=6):
     # día; 22 de noviembre)
     for s in SEMANAS:
         if s["num"] >= 7:
-            vistos = [familia(c) for f in s["filas"] for c in (f[1], f[3]) if c not in NO_PLATO]
+            vistos = [familia(c) for f in s["filas"] for c in (f[1], f[3]) if c not in NO_PLATO and c != CENA_POR_DEFECTO]
             rep = sorted({c for c in vistos if vistos.count(c) > 1})
             if rep: errores.append(f"Semana {s['num']}: se repite dentro de la semana: {', '.join(nombre_familia(c) for c in rep)}")
     # Desde la semana 8: cada cena fija semanal, una vez a la semana (si un festivo deja libre esa cena, ninguna)
@@ -211,6 +225,8 @@ FRECUENCIA_CICLO = {"ESTOF": 2, "BOLO": 2}
 PROPIAS_FUERA = {
  "JARD": "es el mismo guiso que su estofado, que es el que pidió como habitual (22 de noviembre)",
  "CREMZAN": "llevaba calamar y el pescado no va de cena: entra como CREMZAN2, con tosta de jamón y mozzarella",
+ "SOPA": "con la avena de cena los días de carne a mediodía (27 de diciembre) quedan 15 cenas por vuelta para 16: sus 11 cenas y la "
+         "ensalada de huevo de cada semana. Sale esta porque es de la misma familia que su sopa casera (SOPAV), que se queda",
 }
 POLLO = {"pechuga", "solomillo"}
 def lleva_pollo(c):
@@ -226,6 +242,22 @@ def comprobar_pollo(desde=CICLO_SEMANA):
         for i, f in enumerate(s["filas"]):
             if lleva_pollo(f[1]) and lleva_pollo(f[3]): errores.append(f"Semana {s['num']}, {DIAS[i].lower()}: pollo en la comida y en la cena")
     return errores
+# Norma del 27 de diciembre: el día que a mediodía hay pollo o algo con carne de ternera o de cerdo, la cena es la avena
+# con leche y una cucharada de cacao (CENA_POR_DEFECTO). Cuenta la carne como tal, entera o picada; el jamón que llevan
+# las lentejas, el arroz tres delicias o la ensaladilla de pasta no cuenta (si contara, casi todas las cenas serían avena).
+# Las cenas fuera o libres no se tocan. Vale desde la semana 12 (28 de diciembre).
+AVENA_SEMANA = 12
+CARNE = POLLO | {"ternera", "ternera_guiso", "ternera_pieza", "carrillera", "picada_mixta", "magro_cerdo", "solomillo_cerdo", "secreto"}
+def lleva_carne(c):
+    return c not in NO_PLATO and any(i in CARNE for _, ings in R[c]["grupos"] for i, _q, _t in ings)
+def comprobar_avena(desde=AVENA_SEMANA):
+    errores = []
+    semanas = [(f"Semana {s['num']}", s["filas"]) for s in SEMANAS if s["num"] >= desde] + [(f"Ciclo, semana {i + 1}", f) for i, f in enumerate(CICLO)]
+    for nombre, filas in semanas:
+        for i, f in enumerate(filas):
+            if lleva_carne(f[1]) and f[3] not in NO_PLATO and f[3] != CENA_POR_DEFECTO:
+                errores.append(f"{nombre}, {DIAS[i].lower()}: {R[f[1]]['nombre']} a mediodía y {R[f[3]]['nombre']} de cena (con carne a mediodía, la cena es la avena con leche y cacao)")
+    return errores
 def comprobar_ciclo():
     """La vuelta del ciclo: de la semana 5 a la 1 no se repite ningún plato (ni otro de su familia) ni ningún pescado, y
        merluza y bacalao guardan su semana de por medio. En cada vuelta entran el arroz con secreto, la dorada y la lubina a
@@ -235,7 +267,7 @@ def comprobar_ciclo():
     sem = [dict(num=i + 1, filas=f) for i, f in enumerate(CICLO)]
     for i, a in enumerate(sem):
         b = sem[(i + 1) % len(sem)]
-        rep = {familia(c) for c in platos_semana(a) - SEMANALES} & {familia(c) for c in platos_semana(b) - SEMANALES}
+        rep = {familia(c) for c in platos_semana(a) - REPETIBLES} & {familia(c) for c in platos_semana(b) - REPETIBLES}
         if rep: errores.append(f"Ciclo, semanas {a['num']} y {b['num']}: se repite {', '.join(nombre_familia(f) for f in sorted(rep))}")
         pa, pb = pescados_semana(a, SEMANALES), pescados_semana(b, SEMANALES)
         if pa & pb: errores.append(f"Ciclo, semanas {a['num']} y {b['num']}: {', '.join(sorted(pa & pb))} dos semanas seguidas")
@@ -262,7 +294,7 @@ def comprobar_ciclo():
     return errores
 def comprobar_todo():
     from batch import comprobar_fuegos
-    return comprobar_pescados() + comprobar_repeticiones() + comprobar_pollo() + comprobar_ciclo() + comprobar_fuegos(BATCH)
+    return comprobar_pescados() + comprobar_repeticiones() + comprobar_pollo() + comprobar_avena() + comprobar_ciclo() + comprobar_fuegos(BATCH)
 CAMBIOS = {
  "LENT1": "Solomillos en vez de contramuslo, mucho menos aceite y sin chorizo; pimiento rojo en vez de calabacín; la patata es el extra para días de entreno.",
  "LENT2": "Huevo cocido añadido para la proteína (la original es vegana) y 80 g de lentejas en vez de 150; el arroz es el extra para días de entreno.",
@@ -327,14 +359,17 @@ CAMBIOS = {
  "CARRI": "De ternera, como dijiste; sin Pedro Ximénez (alcohol 51 en tu test): dos cucharaditas de balsámico y una de miel por persona le dan el punto dulce, y la cocción es igual de lenta; 180 g de carne por persona (la receta pone 1 kg sin decir para cuántos); el aceite, medido; el pimentón y el tomate, que salen en los pasos pero no en los ingredientes, van en la lista; con puré de patata y pan para mojar, para que sea un plato completo de táper.",
  "PASTAF": "Con huevo duro (la original no lleva) y mahonesa proteica de huevo cocido y yogur en vez de la de huevo crudo, que no aguanta 3 días en el táper; 80 g de jamón por persona y algo menos de pasta; carne de choricero de bote en vez de cocer los pimientos.",
 }
-from batch import BATCH as _BATCH_FIJOS, CICLO_BATCH, NORMAS, instanciar
+from batch import BATCH as _BATCH_FIJOS, CICLO_BATCH, NORMAS, instanciar, AVENA_HOY
+from batch_antes import CICLO_BATCH_ANTES   # las semanas 9 a 11, como fueron
 def _batch_ciclo(s):
     """El batch de una semana del ciclo: la plantilla de su semana, con fechas, sin lo que un festivo deja libre."""
     ant = SEMANAS[SEMANAS.index(s) - 1]; lunes = date.fromisoformat(s["fechas"][0])
     presentes = {c for f in s["filas"] for c in (f[1], f[3])} | {ant["filas"][6][1], ant["filas"][6][3]}
     dias = [lunes + timedelta(days=i) for i in range(-1, 7)]
     avisos = [(d, FESTIVOS[d]["aviso"]) for d in dias if d in FESTIVOS]
-    return instanciar(CICLO_BATCH[s["ciclo"]], lunes, presentes, avisos, {d for d in dias if FESTIVOS.get(d, {}).get("cerrado")})
+    avisos += [(lunes + timedelta(days=i), AVENA_HOY) for i, f in enumerate(s["filas"]) if f[3] == CENA_POR_DEFECTO]
+    tpl = (CICLO_BATCH_ANTES if s["num"] in CICLO_ANTES else CICLO_BATCH)[s["ciclo"]]
+    return instanciar(tpl, lunes, presentes, avisos, {d for d in dias if FESTIVOS.get(d, {}).get("cerrado")})
 BATCH = {**{n: b for n, b in _BATCH_FIJOS.items() if n < CICLO_SEMANA}, **{s["num"]: _batch_ciclo(s) for s in SEMANAS if "ciclo" in s}}
 # Notas de la compra: las de cada semana del ciclo y, delante, las de las semanas con festivos
 NOTA_CICLO = {
@@ -343,6 +378,10 @@ NOTA_CICLO = {
  3: "La carne picada de la Big Mac del martes va al congelador en el batch de mañana, y la del pastel se cocina ese día. El salmón de la comida del sábado, fresco el viernes (o congelado, y a la nevera la noche antes). La sepia del domingo, congelada.",
  4: "Las 2 doradas de la comida del sábado se hacen a la sal: enteras y sin escamar. Mejor frescas, compradas el viernes o el mismo sábado; si no, congeladas enteras, y a la nevera la noche antes. El pulpo del martes viene cocido y envasado: mirad la fecha. El calamar del domingo, congelado.",
  5: "La merluza del fish & chips del sábado y los gambones del arroz del domingo, congelados. La pechuga de la crema del domingo va al congelador en el batch de mañana.",
+}
+# Lo que añade a esas notas el ciclo del 27 de diciembre (las semanas de antes no lo llevan)
+NOTA_AVENA = {
+ 1: "Los solomillos de pollo de los fingers son para la cena del domingo: van al congelador en el batch de mañana.",
 }
 NOTA_FESTIVOS = {
  11: "Semana de Navidad: la cena del jueves 24 (Nochebuena) y la comida y la cena del viernes 25 quedan libres y no están en la lista. El salmón de la comida del sábado 26, compradlo el jueves 24 (el 25 cierran las tiendas), o congelado y a la nevera la noche antes.",
@@ -358,7 +397,7 @@ NOTA_COMPRA = {
 }
 for _s in SEMANAS:
     if "ciclo" in _s:
-        NOTA_COMPRA[_s["num"]] = " ".join(x for x in (NOTA_FESTIVOS.get(_s["num"]), NOTA_CICLO[_s["ciclo"]]) if x)
+        NOTA_COMPRA[_s["num"]] = " ".join(x for x in (NOTA_FESTIVOS.get(_s["num"]), NOTA_CICLO[_s["ciclo"]], NOTA_AVENA.get(_s["ciclo"]) if _s["num"] >= AVENA_SEMANA else None) if x)
 PREP = {n: b['recordatorios'] for n, b in BATCH.items()}
 if __name__ == "__main__":
     for s in SEMANAS: print(f"Semana {s['num']}: {', '.join(sorted(pescados_semana(s))) or '—'}")

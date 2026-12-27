@@ -14,6 +14,7 @@ NORMAS = [
  "Robot: los programas son los del libro de la Mambo o parecidos (trocear 4–5 s/vel 5; sofreír a 120 °C, vel 1). Para 4 raciones de legumbre no cabe: va en la olla a presión.",
 ]
 # Pasos que se repiten en varias semanas (desde la 8)
+AVENA_HOY = "Cena: avena con leche y cacao, al momento (2–3 minutos)."   # lo pone plan._batch_ciclo cada día que la cena es la avena
 GAMBAS_NOCHE = "Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena de mañana)."
 ENSALADA_HOY = ("Cena: ensalada de huevo y gambas, al momento (10 minutos): pela los huevos del batch y machácalos con el yogur y las mostazas; "
                 "añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.")
@@ -290,13 +291,8 @@ POTAJE_ROBOT = ("Potaje de garbanzos (2 raciones): pica la cebolla y el ajo 10 s
 CREMCAL_ROBOT = "Crema de calabaza: puerro y cebolla 6 s/vel 6, sofrito 4 min/120 °C/vel 1 y la calabaza, la patata y el agua, 20 min/110 °C/vel 0; tritura 1 min/vel 7, rectifica de sal y pásala a un táper."
 CREMZAN_ROBOT = ("Crema de zanahoria (cena de hoy): puerro y cebolla 6 s/vel 6 y sofrito 3 min/120 °C/vel 1; la patata chascada, la zanahoria, el caldo, la sal y la pimienta, "
                  "24 min/110 °C/vel 0, sin cubilete; añade la leche y tritura 1 min/vel 8.")
-CREMVER_ROBOT = ("Crema de verduras: puerro y cebolla 6 s/vel 6 y sofrito 3 min/120 °C/vel 1; la zanahoria, la patata, las judías verdes y el caldo, 20 min/110 °C/vel 0; "
-                 "tritura 30 s/vel 10, rectifica de sal y pásala a un táper.")
 CASTA_ROBOT = ("Crema de boniato con pollo (cena de hoy): cebolla y puerro 5 s/vel 5 y 8 min/120 °C/vel 1; el boniato, 3 min; con la mariposa, las pechugas, la sal, "
                "la pimienta y el agua, 20–25 min/100 °C/vel 1/giro inverso; saca las pechugas y tritura.")
-SOPA_ROBOT1 = "Sopa cremosa de pollo (2 raciones), con la mariposa: las verduras, las pechugas enteras (360 g), el agua (700 ml), la sal, la pimienta, la cúrcuma y el laurel, 30 min/100 °C/vel 1/giro inverso."
-SOPA_ROBOT2 = ("Sopa: saca las pechugas y el laurel y tritura las verduras con el caldo 1 minuto, subiendo de vel 5 a 10; desmiga la pechuga, vuelve a echarla y calienta "
-               "2 min/90 °C/vel 1/giro inverso. Rectifica de sal y pásala a un táper.")
 ARRGAMB_FUMET = ("Arroz meloso con gambones para comer hoy (unos 50 minutos): pela las colas y guárdalas; fumet con las cabezas y las cáscaras, el puerro, el tomate y el agua, "
                  "20 minutos; cuélalo y mantenlo caliente.")
 ARRGAMB_SOFRITO = "Marca las colas 1 minuto y resérvalas; con el resto del aceite, pocha el ajo y la cebolla 5 minutos, los pimientos y el laurel 10 y el tomate 10 más."
@@ -304,7 +300,6 @@ ARRGAMB_ARROZ = "El pimentón, el arroz (140 g) 1 minuto, el fumet caliente y el
 RAPE_HOY = ("Marmitako de rape para comer hoy (unos 55 minutos): calienta el caldo con el puerro y el perejil (5 minutos de microondas) y cuélalo; en la cazuela, el sofrito de "
             "cebolleta y pimientos 15 minutos, el tomate 5 y el choricero; las patatas chascadas, cubiertas con el caldo, 30–35 minutos, y el rape, un par de minutos al final.")
 CREMCAL_HOY = "Cena: calienta la crema de calabaza y haz la tortilla de claras con jamón al momento."
-PZA_HOY = "Cena: pizza de avena y yogur, al momento (la masa y 10–12 minutos de horno), con el pimiento y la cebolla del batch."
 SALMON_COMPRA = "Compra el salmón para la comida del sábado: fresco, o congelado y a la nevera la noche antes."
 ARRPOL_PREP = "Lava el arroz redondo; trocea en el robot los pimientos y el tomate del arroz con pollo (4–5 s/vel 5) y guárdalos; el pollo, en dados."
 ALBON_ROBOT = "Mezcla de las albóndigas en el robot: cebolla, ajo, pan, leche, huevo y perejil 6 s/vel 6, y la carne con la sal 15–20 s/vel 5; a la nevera."
@@ -367,36 +362,33 @@ CICLO_BATCH = {
       ("2:00", "Fuego 1 · Le Creuset", [("ESTOF", ESTOF_FINAL)]),
       ("2:35", "Táperes", [("ESTOF", ESTOF_TAPER)]),
      ]),
-    dict(nombre="Cenas", duracion="1 h, aproximadamente, con la crema de boniato de la cena de hoy. Empiézala cuando el robot quede libre, hacia la 1 h 10 de la tanda de mediodía",
-     nevera=[[("TAC", "Pechuga asada y desmenuzada y zanahoria rallada para los tacos (lunes)")], [("FIN", "Solomillos de los fingers, crudos (martes; se marinan el lunes por la noche)")],
-             [("CREMCAL", "Crema de calabaza, 2 raciones (miércoles; la tortilla, al momento)")], [("ENSHUEVO", "6 huevos cocidos con cáscara para la ensalada (jueves)")]],
-     congelador=[],
+    dict(nombre="Cenas", duracion="55 min, aproximadamente, con la crema de boniato de la cena de hoy. Empiézala cuando el robot quede libre, hacia la 1 h 10 de la tanda de mediodía",
+     nevera=[[("TAC", "Pechuga asada y desmenuzada y zanahoria rallada para los tacos (lunes)")], [("ENSHUEVO", "6 huevos cocidos con cáscara para la ensalada (jueves)")]],
+     congelador=[[("FIN", "Solomillos de los fingers del domingo (400 g), crudos, en bolsa")]],
      pasos=[
       ("0:00", "Horno", [("TAC", "Precalienta a 200 °C. Pechuga de los tacos (300 g) untada con aceite y especias, 25 minutos.")]),
       ("0:05", "Robot y tabla", [("TAC", "Ralla en el robot la zanahoria de los tacos (500 g, por tandas de 5–6 s/vel 5) y guárdala."),
-                                 L("A cuchillo: ", [("CREMCAL", "la calabaza, el puerro, la cebolla y la patata de la crema de calabaza"), ("CASTA", "la cebolla, el puerro y el boniato de la crema de boniato")])]),
-      ("0:10", "Encimera", [("FIN", "Fingers del martes: guarda los solomillos (400 g) en un táper, a la nevera; se marinan el lunes por la noche.")]),
-      ("0:15", "Robot", [("CREMCAL", CREMCAL_ROBOT)]),
+                                 L("A cuchillo: ", [("CASTA", "la cebolla, el puerro y el boniato de la crema de boniato")])]),
+      ("0:10", "Encimera", [("FIN", "Fingers del domingo: los solomillos (400 g), crudos, en una bolsa al congelador.")]),
+      ("0:15", "Robot", [("CASTA", CASTA_ROBOT)]),
       ("0:20", "Fuego 2 · cazo", [("ENSHUEVO", "Cuece 6 huevos 10 minutos para la ensalada del jueves y guárdalos con cáscara.")]),
       ("0:25", "Horno", [("TAC", "Saca la pechuga de los tacos y desmenúzala. Apaga el horno.")]),
-      ("0:45", "Robot", [("CASTA", CASTA_ROBOT)]),
-      ("1:00", "Táperes", [L("Deja templar y guarda en la nevera ", [("CREMCAL", "la crema de calabaza"), ("TAC", "lo de los tacos"), ("FIN", "los solomillos de los fingers"), ("ENSHUEVO", "los huevos")]),
+      ("0:55", "Táperes", [L("Deja templar y guarda en la nevera ", [("TAC", "lo de los tacos"), ("ENSHUEVO", "los huevos")]),
                            ("CASTA", "Para cenar, la crema de boniato con pollo.")]),
      ]),
    ],
    recordatorios=[
-    (0, "noche", "FIN", "Marina los solomillos de los fingers de mañana en el huevo batido con el pimentón, la cebolla y el ajo en polvo y la sal; tapados, a la nevera."),
-    (1, "", "FIN", FIN_HOY),
-    (2, "", "CREMCAL", CREMCAL_HOY),
     (2, "noche", "ARR3D", "Pasa a la nevera el arroz tres delicias (comida del jueves)."),
     (2, "noche", "ENSHUEVO", GAMBAS_NOCHE),
     (3, "", "ENSHUEVO", ENSALADA_HOY),
     (3, "noche", "CERSAL", CERSAL_JUEVES),
     (4, "", "SALM2", SALMON_COMPRA, "compra"),
+    (4, "noche", "FIN", "Pasa los solomillos de los fingers del congelador a la nevera (cena del domingo)."),
     (5, "", "LUBSAL", "Con la compra de la semana siguiente, coge las 2 lubinas frescas, enteras y sin escamar, para la comida del domingo.", "compra"),
-    (5, "", "CREMVER", "Haz la crema de verduras en el robot (unos 25 minutos) para la cena del domingo y guárdala en la nevera."),
+    (5, "noche", "FIN", "Marina los solomillos de los fingers de mañana en el huevo batido con el pimentón, la cebolla y el ajo en polvo y la sal; tapados, a la nevera."),
+    (6, "", "FIN", FIN_HOY),
    ]),
- 2: dict(nota_dia="Ese día comes la lubina a la sal con pisto (en la tanda de mediodía) y cenas la crema de verduras, hecha el sábado.",
+ 2: dict(nota_dia="Ese día comes la lubina a la sal con pisto (en la tanda de mediodía) y cenas los fingers de pollo, marinados desde anoche.",
    tandas=[
     dict(nombre="Mediodía (táperes)", duracion="3 h 15 min, aproximadamente, por las carrilleras: a la 1 h 30 están los demás táperes y a la 1 h 40 coméis la lubina a la sal; luego las carrilleras acaban solas, a fuego mínimo (en ese rato cabe la tanda de cenas)",
      nevera=[[("CARRI", "Carrilleras de ternera con su salsa y su puré, 2 raciones (lunes)")], [("PULPO", "Cachelos del pulpo, cocidos y pelados (martes; el pulpo, en su envase)")],
@@ -431,26 +423,23 @@ CICLO_BATCH = {
       ("3:00", "Fuego 1 · Le Creuset", [("CARRI", CARRI_FINAL)]),
       ("3:15", "Táperes", [("CARRI", CARRI_TAPER)]),
      ]),
-    dict(nombre="Cenas", duracion="25 min, aproximadamente. Cabe después de comer",
-     nevera=[[("ENSHUEVO", "6 huevos cocidos con cáscara para la ensalada (lunes)")], [("PZA", "Pimiento y cebolla en tiras para la pizza (martes)")]],
+    dict(nombre="Cenas", duracion="20 min, aproximadamente. Cabe después de comer",
+     nevera=[[("ENSHUEVO", "6 huevos cocidos con cáscara para la ensalada (martes)")]],
      congelador=[[("KEB", "Pollo del kebab marinado, en bolsa (miércoles; la salsa blanca, el mismo miércoles)")]],
      pasos=[
-      ("0:00", "Tabla", [("PZA", "Corta en tiras el pimiento y la cebolla de la pizza del martes (a un táper).")]),
-      ("0:05", "Encimera", [("KEB", "Kebab del miércoles: marina los solomillos (360 g) con las especias y el yogur en una bolsa de congelación, al congelador.")]),
-      ("0:10", "Fuego 2 · olla", [L("Cuece 10 minutos: ", [("CREMVER", "4 huevos para la crema de verduras de esta noche"), ("ENSHUEVO", "6 huevos para la ensalada de mañana, que se guardan con cáscara")])]),
-      ("0:25", "Táperes", [L("Guarda en la nevera ", [("PZA", "lo de la pizza"), ("ENSHUEVO", "los 6 huevos")]),
-                           ("CREMVER", "Para cenar, la crema de verduras (hecha ayer) con los huevos y el jamón crujiente."),
-                           ("ENSHUEVO", "Antes de acostarte, pasa las gambas cocidas del congelador a la nevera: la ensalada es mañana.")]),
+      ("0:00", "Encimera", [("KEB", "Kebab del miércoles: marina los solomillos (360 g) con las especias y el yogur en una bolsa de congelación, al congelador.")]),
+      ("0:05", "Fuego 2 · olla", [("ENSHUEVO", "Cuece 6 huevos 10 minutos para la ensalada del martes y guárdalos con cáscara.")]),
+      ("0:20", "Táperes", [L("Guarda en la nevera ", [("ENSHUEVO", "los 6 huevos")]),
+                           ("FIN", "Para cenar, los fingers de pollo: reboza los solomillos marinados en los copos de maíz triturados y a la airfryer (180 °C, 7 minutos por lado); con la ensalada.")]),
      ]),
    ],
    recordatorios=[
-    (0, "", "ENSHUEVO", ENSALADA_HOY),
+    (0, "noche", "ENSHUEVO", GAMBAS_NOCHE),
     (1, "", "PULPO", PULPO_HOY),
-    (1, "", "PZA", PZA_HOY),
+    (1, "", "ENSHUEVO", ENSALADA_HOY),
     (1, "noche", "KEB", "Pasa el pollo del kebab del congelador a la nevera (cena de mañana)."),
     (2, "", "KEB", "Kebab: pon las patatas en remojo al llegar a casa y haz la salsa blanca (yogur, especias y limón)."),
     (2, "noche", "ALBON", "Pasa las albóndigas del jueves a la nevera."),
-    (3, "", "TOR", "Cena: tortilla de patata con claras, al momento (unos 25 minutos)."),
     (3, "noche", "ARRPOL", "Pasa el arroz con pollo del viernes a la nevera."),
     (4, "noche", "ARRSEC", "Pasa el secreto ibérico a la nevera (arroz meloso del sábado, en la Le Creuset)."),
     (5, "noche", "RAPE", "Pasa el rape del congelador a la nevera (marmitako del domingo)."),
@@ -483,20 +472,17 @@ CICLO_BATCH = {
       ("1:45", "Táperes", [(None, REPARTO), L("Nevera: ", [("LENTJ", "las lentejas con sus huevos"), ("PASTAF", "la ensaladilla"), ("TERESC", "la ternera en su salsa con las patatas")]),
                            L("Congelador, en cuanto temple: ", [("ARR3D", "el arroz tres delicias con su tofu"), ("PASTEL", "el pastel de carne, en raciones")])]),
      ]),
-    dict(nombre="Cenas", duracion=[L("Hasta 1 h 40 min, casi todo de robot: ", [("SOPA", "la sopa"), ("CREMCAL", "la crema de calabaza"), ("CREMZAN2", "la crema de zanahoria de la cena de hoy")], ". Puede ir a la vez que la tanda de mediodía, que solo usa el robot para trocear")],
-     nevera=[[("FAJ", "Pechuga asada y desmenuzada y juliana para las fajitas (lunes)")], [("SOPA", "Sopa cremosa de pollo, 2 raciones (miércoles; el huevo pochado, al momento)")]],
+    dict(nombre="Cenas", duracion=[L("Hasta 1 h 10 min, casi todo de robot: ", [("CREMCAL", "la crema de calabaza"), ("CREMZAN2", "la crema de zanahoria de la cena de hoy")], ". Puede ir a la vez que la tanda de mediodía, que solo usa el robot para trocear")],
+     nevera=[[("FAJ", "Pechuga asada y desmenuzada y juliana para las fajitas (lunes)")]],
      congelador=[[("FF2", "Carne de la Big Mac, en 4 bolitas de 75 g (martes)")], [("CREMCAL", "Crema de calabaza, 2 raciones (jueves; la tortilla, al momento)")]],
      pasos=[
       ("0:00", "Horno", [("FAJ", "A 200 °C: pechuga de las fajitas (300 g) con la soja, la mostaza y las especias, 25–30 minutos.")]),
-      ("0:05", "Tabla", [L("Corta ", [("FAJ", "la juliana de pimientos y cebolla de las fajitas (a un táper)"), ("SOPA", "la patata, la cebolla y la zanahoria de la sopa"),
-                                      ("CREMCAL", "la calabaza, el puerro, la cebolla y la patata de la crema de calabaza"), ("CREMZAN2", "la zanahoria, la patata, el puerro y la cebolla de la crema de zanahoria")])]),
-      ("0:10", "Robot", [("SOPA", SOPA_ROBOT1)]),
+      ("0:05", "Tabla", [L("Corta ", [("FAJ", "la juliana de pimientos y cebolla de las fajitas (a un táper)"), ("CREMCAL", "la calabaza, el puerro, la cebolla y la patata de la crema de calabaza"), ("CREMZAN2", "la zanahoria, la patata, el puerro y la cebolla de la crema de zanahoria")])]),
+      ("0:10", "Robot", [("CREMCAL", CREMCAL_ROBOT)]),
       ("0:15", "Encimera", [("FF2", "Big Mac del martes: forma 4 bolitas de 75 g con la carne picada (300 g), envuélvelas y al congelador.")]),
       ("0:30", "Horno", [("FAJ", "Saca la pechuga, desmenúzala y guárdala con la juliana. Apaga el horno.")]),
-      ("0:40", "Robot", [("SOPA", SOPA_ROBOT2)]),
-      ("0:45", "Robot", [("CREMCAL", CREMCAL_ROBOT)]),
-      ("1:10", "Robot", [("CREMZAN2", CREMZAN_ROBOT)]),
-      ("1:40", "Táperes", [L("Deja templar y guarda en la nevera ", [("SOPA", "la sopa"), ("FAJ", "lo de las fajitas")]),
+      ("0:40", "Robot", [("CREMZAN2", CREMZAN_ROBOT)]),
+      ("1:10", "Táperes", [L("Deja templar y guarda en la nevera ", [("FAJ", "lo de las fajitas")]),
                            L("Al congelador: ", [("FF2", "la carne de la Big Mac"), ("CREMCAL", "la crema de calabaza")]),
                            ("CREMZAN2", "Para cenar, la crema de zanahoria con la tosta de jamón y mozzarella.")]),
      ]),
@@ -504,7 +490,6 @@ CICLO_BATCH = {
    recordatorios=[
     (0, "noche", "FF2", "Pasa la carne de la Big Mac del congelador a la nevera."),
     (1, "", "FF2", "Cena: Big Mac Fit: las patatas al horno (220 °C, 15–25 minutos) y la carne, aplastada en la sartén muy caliente; la salsa, al momento."),
-    (2, "", "SOPA", "Cena: calienta la sopa y haz los huevos pochados al momento (3 minutos)."),
     (2, "noche", "ARR3D", "Pasa a la nevera el arroz tres delicias (comida del jueves)."),
     (2, "noche", "CREMCAL", "Pasa a la nevera la crema de calabaza (cena del jueves)."),
     (3, "", "CREMCAL", CREMCAL_HOY),
@@ -540,38 +525,33 @@ CICLO_BATCH = {
       ("2:00", "Fuego 1 · Le Creuset", [("ESTOF", ESTOF_FINAL)]),
       ("2:35", "Táperes", [("ESTOF", ESTOF_TAPER)]),
      ]),
-    dict(nombre="Cenas", duracion="45 min, aproximadamente. Cabe después de comer, cuando el robot quede libre",
-     nevera=[[("CREMVER", "Crema de verduras, 2 raciones, y 4 huevos cocidos con cáscara (lunes)")], [("CRI", "Solomillos del crispy en la leche, y 1 huevo cocido para su mayonesa (martes)")],
-             [("ENSHUEVO", "6 huevos cocidos con cáscara para la ensalada (miércoles)")]],
+    dict(nombre="Cenas", duracion="15 min, aproximadamente. Cabe después de comer",
+     nevera=[[("CRI", "Solomillos del crispy en la leche, y 1 huevo cocido para su mayonesa (martes)")]],
      congelador=[],
      pasos=[
-      ("0:00", "Fuego 2 · olla", [L("Cuece 10 minutos (en dos tandas si no caben): ", [("ENSHUEVO", "12 huevos para las dos ensaladas (los 6 de esta noche se enfrían y se pelan; los 6 del miércoles, a la nevera con cáscara)"), ("CREMVER", "4 huevos para la crema de verduras del lunes"), ("CRI", "1 huevo para la mayonesa del crispy")])]),
+      ("0:00", "Fuego 2 · olla", [L("Cuece 10 minutos: ", [("ENSHUEVO", "6 huevos para la ensalada de esta noche (se enfrían y se pelan)"), ("CRI", "1 huevo para la mayonesa del crispy")])]),
       ("0:05", "Encimera", [("CRI", CRI_LECHE)]),
-      ("0:10", "Tabla", [("CREMVER", "Trocea el puerro, la cebolla, la zanahoria, la patata y las judías verdes de la crema de verduras.")]),
-      ("0:15", "Robot", [("CREMVER", CREMVER_ROBOT)]),
-      ("0:45", "Táperes", [L("Guarda en la nevera ", [("CREMVER", "la crema de verduras con sus huevos"), ("CRI", "los solomillos del crispy y su huevo"), ("ENSHUEVO", "los 6 huevos del miércoles")]),
+      ("0:15", "Táperes", [L("Guarda en la nevera ", [("CRI", "los solomillos del crispy y su huevo")]),
                            ("ENSHUEVO", "Para cenar, la ensalada de huevo y gambas: machaca los 6 huevos pelados con el yogur y las mostazas y añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.")]),
      ]),
    ],
    recordatorios=[
-    (0, "", "CREMVER", "Cena: calienta la crema de verduras; dora el jamón en taquitos en una sartén sin aceite y pela los huevos cocidos."),
     (0, "noche", "CRI", CRI_MAYO),
     (1, "", "PULPO", PULPO_HOY),
     (1, "", "CRI", CRI_HOY),
-    (1, "noche", "ENSHUEVO", GAMBAS_NOCHE),
-    (2, "", "ENSHUEVO", ENSALADA_HOY),
     (2, "noche", "BOLO", "Pasa los macarrones a la boloñesa del jueves a la nevera."),
-    (3, "", "SANDTOR", "Cena: sándwich de tortilla francesa con jamón serrano, al momento (10 minutos)."),
     (3, "noche", "CERSAL", CERSAL_JUEVES),
     (4, "", "DORSAL", "Compra las 2 doradas frescas, enteras y sin escamar, para la comida del sábado (a la sal). Si son congeladas, a la nevera la noche antes.", "compra"),
     (5, "noche", "GCAL", "Pasa el calamar del congelador a la nevera (guiso del domingo)."),
+    (5, "noche", "ENSHUEVO", "Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena del domingo)."),
+    (6, "", "ENSHUEVO", "Cena: ensalada de huevo y gambas. Los 6 huevos se cuecen en la tanda de mediodía del batch de hoy: pélalos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado."),
    ]),
- 5: dict(nota_dia="Ese día comes el guiso de calamares y cenas la crema de zanahoria con su tosta (en la tanda de cenas).",
+ 5: dict(nota_dia="Ese día comes el guiso de calamares y cenas la ensalada de huevo y gambas (los huevos se cuecen en la tanda de mediodía).",
    tandas=[
     dict(nombre="Mediodía (táperes)", duracion="2 h 45 min, aproximadamente, por la ternera al miso: a la 1 h 15 están los táperes y hacia las 2 horas coméis el guiso de calamares; luego la ternera acaba sola, a fuego mínimo (en ese rato cabe la tanda de cenas)",
      nevera=[[("PASTAF", "Ensaladilla de pasta y jamón, 2 raciones (lunes)")], [("SOLPIQ", "Solomillo de cerdo en salsa de piquillos, 2 raciones, y sus patatas (martes)")],
-             [("MISO", "Ternera al miso con su arroz y sus judías, 2 raciones (miércoles)")], [("POTG", "2 huevos duros con cáscara para el potaje (viernes)")]],
-     congelador=[[("ALBON", "Albóndigas en salsa con su arroz, 2 raciones (jueves)")], [("POTG", "Potaje de garbanzos con acelgas, 2 raciones (viernes; congelado, la patata queda algo más harinosa)")]],
+             [("MISO", "Ternera al miso con su arroz y sus judías, 2 raciones (miércoles)")], [("POTG", "2 huevos duros con cáscara para el potaje (jueves)")]],
+     congelador=[[("POTG", "Potaje de garbanzos con acelgas, 2 raciones (jueves; congelado, la patata queda algo más harinosa)")], [("ALBON", "Albóndigas en salsa con su arroz, 2 raciones (viernes)")]],
      pasos=[
       ("0:00", "Preparación", [("MISO", MISO_SALSA), ("ALBON", "Lava el arroz integral."), ("SOLPIQ", "Corta el solomillo de cerdo en medallones.")]),
       ("0:05", "Fuego 1 · Le Creuset", [("MISO", MISO_INICIO)]),
@@ -584,14 +564,14 @@ CICLO_BATCH = {
       ("0:20", "Airfryer", [("ALBON", ALBON_AIRFRYER)]),
       ("0:35", "Robot", [("POTG", POTAJE_ROBOT)]),
       ("0:40", "Fuego 3 · sartén", [("ALBON", ALBON_COCER)]),
-      ("0:45", "Fuego 2 · cazo", [L("Cuece 10 minutos (en dos tandas si no caben): ", [("POTG", "2 huevos para el potaje (con cáscara)"), ("PASTAF", "4 para la ensaladilla (se enfrían y se pelan)"), ("ENSHUEVO", "6 para la ensalada del martes (con cáscara)")])]),
+      ("0:45", "Fuego 2 · cazo", [L("Cuece 10 minutos (en dos tandas si no caben): ", [("POTG", "2 huevos para el potaje (con cáscara)"), ("PASTAF", "4 para la ensaladilla (se enfrían y se pelan)"), ("ENSHUEVO", "12 para las dos ensaladas (6 para la de esta noche, que se enfrían y se pelan, y 6 para la del jueves, con cáscara)")])]),
       ("0:50", "Fuego 3 · sartén", [("ALBON", "Pasa las albóndigas a sus táperes."), ("SOLPIQ", SOLOMILLO)]),
       ("0:55", "Fuego 2 · olla", [("PASTAF", PASTAF_PASTA)]),
       ("1:00", "Microondas", [("SOLPIQ", "Patatas del solomillo: 600 g en rodajas, tapadas con un poco de agua y sal, 8–10 minutos.")]),
       ("1:00", "Tabla", [("PASTAF", PASTAF_TABLA)]),
       ("1:05", "Robot", [("POTG", "Pasa el potaje a sus táperes y lava el vaso.")]),
       ("1:10", "Encimera", [("PASTAF", PASTAF_MEZCLA)]),
-      ("1:15", "Táperes", [(None, REPARTO), L("Nevera: ", [("PASTAF", "la ensaladilla"), ("SOLPIQ", "el solomillo de cerdo con sus patatas"), ("POTG", "los 2 huevos del potaje"), ("ENSHUEVO", "los 6 huevos de la ensalada")]),
+      ("1:15", "Táperes", [(None, REPARTO), L("Nevera: ", [("PASTAF", "la ensaladilla"), ("SOLPIQ", "el solomillo de cerdo con sus patatas"), ("POTG", "los 2 huevos del potaje"), ("ENSHUEVO", "los huevos de las dos ensaladas")]),
                            L("Congelador: ", [("ALBON", "las albóndigas con su arroz"), ("POTG", "el potaje")]), ("MISO", "La ternera al miso sigue sola, a fuego mínimo.")]),
       ("1:15", "Fuego 2 · olla a presión", [("GCAL", "Guiso de calamares para comer hoy (unos 35 minutos): rehoga el ajo, la cebolleta y el pimiento verde 8–10 minutos; añade el calamar, 2–3 minutos, el choricero y la guindilla; la patata chascada y agua hasta cubrir justo; cierra y cuece 5 minutos desde que suba la válvula. Deja que baje la presión sola.")]),
       ("1:50", "Fuego 3 · sartén", [("GCAL", "Dora los ajos frescos 3–4 minutos y a comer el guiso de calamares, con los ajos por encima.")]),
@@ -599,26 +579,22 @@ CICLO_BATCH = {
       ("2:35", "Fuego 1 · Le Creuset", [("MISO", MISO_FINAL)]),
       ("2:45", "Táperes", [("MISO", "Deja templar la ternera al miso con su arroz y sus judías y a la nevera: es la comida del miércoles.")]),
      ]),
-    dict(nombre="Cenas", duracion="1 h 15 min, aproximadamente, casi todo de robot (la sopa y la crema de zanahoria de la cena de hoy). Empiézala cuando el robot quede libre, hacia la 1 h 10 de la tanda de mediodía",
+    dict(nombre="Cenas", duracion="45 min, aproximadamente, casi todo de robot (la sopa). Empiézala cuando el robot quede libre, hacia la 1 h 10 de la tanda de mediodía",
      nevera=[[("SOPAV", "Sopa casera de pollo y verduras, 2 raciones (lunes)")]],
      congelador=[[("CASTA", "Pechuga cruda de la crema de boniato del domingo (360 g), en bolsa")]],
      pasos=[
       ("0:00", "Tabla", [("SOPAV", "Lava, pela y corta en trozos grandes la zanahoria, la cebolla, el pimiento, el puerro, el tomate y la patata de la sopa."),
-                         ("CASTA", "La pechuga de la crema de boniato del domingo (360 g), cruda, en una bolsa al congelador."),
-                         ("CREMZAN2", "Trocea la zanahoria, la patata, el puerro y la cebolla de la crema de zanahoria.")]),
+                         ("CASTA", "La pechuga de la crema de boniato del domingo (360 g), cruda, en una bolsa al congelador.")]),
       ("0:05", "Robot", [("SOPAV", SOPAV_ROBOT)]),
-      ("0:45", "Robot", [("CREMZAN2", CREMZAN_ROBOT)]),
-      ("1:15", "Táperes", [L("Guarda en la nevera ", [("SOPAV", "la sopa")]), ("CREMZAN2", "Para cenar, la crema de zanahoria con la tosta de jamón y mozzarella.")]),
+      ("0:45", "Táperes", [L("Guarda en la nevera ", [("SOPAV", "la sopa")]), ("ENSHUEVO", "Para cenar, la ensalada de huevo y gambas: machaca los 6 huevos pelados con el yogur y las mostazas y añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.")]),
      ]),
    ],
    recordatorios=[
     (0, "", "SOPAV", "Cena: calienta la sopa casera de pollo y verduras; con el pan."),
-    (0, "noche", "ENSHUEVO", GAMBAS_NOCHE),
-    (1, "", "ENSHUEVO", ENSALADA_HOY),
-    (2, "", "CENAC", "Cena: avena con leche y cacao, al momento (2–3 minutos)."),
-    (2, "noche", "ALBON", "Pasa las albóndigas del jueves a la nevera."),
-    (3, "", "SANDMIX", "Cena: sándwich mixto, al momento (5–10 minutos)."),
-    (3, "noche", "POTG", "Pasa el potaje del viernes a la nevera."),
+    (2, "noche", "POTG", "Pasa el potaje del jueves a la nevera."),
+    (2, "noche", "ENSHUEVO", GAMBAS_NOCHE),
+    (3, "", "ENSHUEVO", ENSALADA_HOY),
+    (3, "noche", "ALBON", "Pasa las albóndigas del viernes a la nevera."),
     (4, "noche", "FISHCHIPS", "Pasa la merluza a la nevera y haz la tártara (fish & chips del sábado)."),
     (5, "noche", "ARRGAMB", "Pasa los gambones del congelador a la nevera (arroz del domingo)."),
     (5, "noche", "CASTA", "Pasa a la nevera la pechuga de la crema de boniato (cena del domingo)."),

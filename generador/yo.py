@@ -133,7 +133,10 @@ def reglas():
     return [
         ("Normas por defecto", [
             "Cuando al día le falta proteína (no llega a 120 g por persona, lo que pone cada día del menú), la merienda de los dos es un batido de proteínas con leche y fruta en vez de las natillas.",
-            "Cuando falta una receta de cena, la cena es avena con leche y un poco de cacao.",
+            "El día que a mediodía hay pollo o carne de ternera o de cerdo, la cena es avena con leche y una cucharada de cacao (desde el 28 de diciembre). Cuenta la carne como tal, también la picada; el jamón de las lentejas, del arroz tres delicias o de la ensaladilla de pasta, no. Las cenas fuera no cambian.",
+            "Esos días la merienda es casi siempre el batido, y aun así quedan algo por debajo de los demás: unos 160 g de proteína para ti y unos 100–110 g para Indi.",
+            "Con eso quedan 15 cenas en casa por vuelta para tus 11 recetas de cena y la ensalada de huevo de cada semana: sale la sopa cremosa de pollo y se queda tu sopa casera, que es del mismo tipo.",
+            "Cuando falta una receta de cena, la cena es también la avena con leche y cacao.",
             "Si me pasas una receta que ya está, te lo digo y la trato como favorita: entra tan a menudo como dejan las normas (la ensalada de huevo y gambas ya va cada semana).",
         ]),
         ("El ciclo", [

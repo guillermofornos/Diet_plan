@@ -7,30 +7,30 @@
 | Día | Desayuno | Comida | Merienda | Cena | Total del día |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Lunes 4 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Ensaladilla de pasta y jamón con huevo duro | Batido de proteínas con leche y plátano | 🤖 Sopa casera de pollo y verduras | ≈1921 kcal · 132 g prot. |
-| **Martes 5 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Solomillo de cerdo en salsa de pimientos del piquillo con patatas | Natillas +Proteínas con plátano y pipas | Ensalada cremosa de huevo y gambas | ≈1938 kcal · 131 g prot. |
+| **Martes 5 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Solomillo de cerdo en salsa de pimientos del piquillo con patatas | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1923 kcal · 118 g prot. |
 | **Miércoles 6 ene (D)** | Tortilla de claras con cebolla y pimiento + tostada | Ternera melosa al miso y ajo con arroz | Batido de proteínas con leche y kiwi | Avena con leche y cacao | ≈1606 kcal · 122 g prot. |
-| **Jueves 7 ene (E)** | Batido proteico + tostada integral y kiwi | 🤖 Albóndigas caseras en salsa de tomate con arroz integral | Natillas +Proteínas con plátano y pipas | Sándwich mixto fit (jamón cocido y mozzarella) con tomate | ≈1907 kcal · 120 g prot. |
-| **Viernes 8 ene (E)** | Tostada integral con aguacate y huevo + batido de yogur y kiwi | 🤖 Potaje de garbanzos con acelgas y huevo | Natillas +Proteínas con plátano y pipas | **Cena fuera** + *cervezas* | ≈1207 kcal · 61 g prot. + cena fuera |
+| **Jueves 7 ene (E)** | Batido proteico + tostada integral y kiwi | 🤖 Potaje de garbanzos con acelgas y huevo | Batido de proteínas con leche y plátano | Ensalada cremosa de huevo y gambas | ≈1836 kcal · 125 g prot. |
+| **Viernes 8 ene (E)** | Tostada integral con aguacate y huevo + batido de yogur y kiwi | 🤖 Albóndigas caseras en salsa de tomate con arroz integral | Natillas +Proteínas con plátano y pipas | **Cena fuera** + *cervezas* | ≈1338 kcal · 81 g prot. + cena fuera |
 | **Sábado 9 ene (D)** | Tostada integral con aguacate y huevo | 🎬 Fish & chips fit con tártara de yogur y guisantes a la hierbabuena | Natillas +Proteínas con kiwi y pipas | **Cena fuera** + *cervezas* — o en casa: 🎬 Big Mac Fit | ≈1161 kcal · 77 g prot. + cena fuera |
 | **Domingo 10 ene (D)** | Tortilla de claras con cebolla y pimiento + tostada | 🎬 Arroz meloso con gambones | Natillas +Proteínas con kiwi y pipas | 🤖 Crema de boniato y puerro con pollo y huevo pochado | ≈1634 kcal · 127 g prot. |
 
 **Batch cooking del domingo 3 de enero** (paso a paso en `recetas/batch_cooking.md`):
-- Ese día comes el guiso de calamares y cenas la crema de zanahoria con su tosta (en la tanda de cenas).
+- Ese día comes el guiso de calamares y cenas la ensalada de huevo y gambas (los huevos se cuecen en la tanda de mediodía).
 - **Mediodía (táperes):** 2 h 45 min, aproximadamente, por la ternera al miso: a la 1 h 15 están los táperes y hacia las 2 horas coméis el guiso de calamares; luego la ternera acaba sola, a fuego mínimo (en ese rato cabe la tanda de cenas).
-  - A la nevera: Ensaladilla de pasta y jamón, 2 raciones (lunes); Solomillo de cerdo en salsa de piquillos, 2 raciones, y sus patatas (martes); Ternera al miso con su arroz y sus judías, 2 raciones (miércoles); 2 huevos duros con cáscara para el potaje (viernes).
-  - Al congelador (pásalo a la nevera la noche antes): Albóndigas en salsa con su arroz, 2 raciones (jueves); Potaje de garbanzos con acelgas, 2 raciones (viernes; congelado, la patata queda algo más harinosa).
-- **Cenas:** 1 h 15 min, aproximadamente, casi todo de robot (la sopa y la crema de zanahoria de la cena de hoy). Empiézala cuando el robot quede libre, hacia la 1 h 10 de la tanda de mediodía.
+  - A la nevera: Ensaladilla de pasta y jamón, 2 raciones (lunes); Solomillo de cerdo en salsa de piquillos, 2 raciones, y sus patatas (martes); Ternera al miso con su arroz y sus judías, 2 raciones (miércoles); 2 huevos duros con cáscara para el potaje (jueves).
+  - Al congelador (pásalo a la nevera la noche antes): Potaje de garbanzos con acelgas, 2 raciones (jueves; congelado, la patata queda algo más harinosa); Albóndigas en salsa con su arroz, 2 raciones (viernes).
+- **Cenas:** 45 min, aproximadamente, casi todo de robot (la sopa). Empiézala cuando el robot quede libre, hacia la 1 h 10 de la tanda de mediodía.
   - A la nevera: Sopa casera de pollo y verduras, 2 raciones (lunes).
   - Al congelador (pásalo a la nevera la noche antes): Pechuga cruda de la crema de boniato del domingo (360 g), en bolsa.
 
 **Recordatorios de la semana:**
 - **Lunes 4:** Cena: calienta la sopa casera de pollo y verduras; con el pan.
-- **Lunes 4 por la noche:** Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena de mañana).
-- **Martes 5:** Cena: ensalada de huevo y gambas, al momento (10 minutos): pela los huevos del batch y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
+- **Martes 5:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 6:** Cena: avena con leche y cacao, al momento (2–3 minutos).
-- **Miércoles 6 por la noche:** Pasa las albóndigas del jueves a la nevera.
-- **Jueves 7:** Cena: sándwich mixto, al momento (5–10 minutos).
-- **Jueves 7 por la noche:** Pasa el potaje del viernes a la nevera.
+- **Miércoles 6 por la noche:** Pasa el potaje del jueves a la nevera.
+- **Miércoles 6 por la noche:** Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena de mañana).
+- **Jueves 7:** Cena: ensalada de huevo y gambas, al momento (10 minutos): pela los huevos del batch y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
+- **Jueves 7 por la noche:** Pasa las albóndigas del viernes a la nevera.
 - **Viernes 8 por la noche:** Pasa la merluza a la nevera y haz la tártara (fish & chips del sábado).
 - **Sábado 9 por la noche:** Pasa los gambones del congelador a la nevera (arroz del domingo).
 - **Sábado 9 por la noche:** Pasa a la nevera la pechuga de la crema de boniato (cena del domingo).

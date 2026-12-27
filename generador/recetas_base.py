@@ -187,7 +187,7 @@ R["TERI"]["batch"] = "En el batch, en la sartén grande (unos 20 minutos, con el
 R["CENAC"] = dict(tipo="cena", nombre="Avena con leche y cacao", fuente="Tu cena por defecto, para cuando falte una receta de cena (28 de noviembre)",
    tupper="Al momento (2–3 minutos)",
    grupos=[("Ingredientes", [("leche", 300, "{300} ml de leche semidesnatada (o bebida de soja sin azúcar)"), ("avena", 70, "{70} g de copos de avena"),
-       ("cacao", 8, "{1|cucharadita colmada|cucharaditas colmadas} de cacao puro en polvo, sin azúcar (unos {8} g)")])],
+       ("cacao", 8, "{1|cucharada rasa|cucharadas rasas} de cacao puro en polvo, sin azúcar (unos {8} g)")])],
    pasos=["Pon la avena en un bol con la leche y el cacao y remueve bien.",
           "Caliente: 2 minutos de microondas, removiendo a mitad. Fría: déjala reposar unos minutos para que la avena se ablande."])
 R["CENAV"] = dict(tipo="cena", nombre="Bol de avena con leche, cereal y plátano", fuente="Cena sencilla, sin receta de internet",
