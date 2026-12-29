@@ -18,7 +18,7 @@
 
 ## Días de gimnasio (lunes, martes, jueves y viernes)
 
-- El desayuno del menú, al volver del gimnasio (hacia las 10:15).
+- El desayuno del menú, a las 7:30, antes de entrenar: después de los cursos y el Duolingo y 80 minutos antes de la sesión.
 - Con él, 1 cazo de proteína (con agua, con leche o dentro del batido del desayuno).
 - Si ese día hay también clase de pádel, la merienda del menú antes de jugar; el segundo cazo no hace falta.
 

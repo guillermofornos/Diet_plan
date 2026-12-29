@@ -490,7 +490,7 @@ main{padding-block:16px 40px}
     if (r.url) dish2.append(el("span", { class: "pill pill-video", text: "Vídeo" }));
     else if (r.robot) dish2.append(el("span", { class: "pill pill-video", text: "Robot" }));
     else if (r.url2) dish2.append(el("span", { class: "pill pill-video", text: "Web" }));
-    if (yo && slot === "Desayuno") dish2.append(el("small", { class: "yo", text: act === "gym" ? "Hoy desayunas (día de gimnasio). Al terminar de entrenar, + 1 cazo de proteína." : act ? "Hoy no desayunas: solo los días de gimnasio." : "Tú, solo los días de gimnasio." }));
+    if (yo && slot === "Desayuno") dish2.append(el("small", { class: "yo", text: act === "gym" ? "Hoy desayunas (día de gimnasio): a las 7:30, antes de entrenar, con 1 cazo de proteína." : act ? "Hoy no desayunas: solo los días de gimnasio." : "Tú, solo los días de gimnasio." }));
     if (!off) {
       dish2.append(el("small", { class: "qline" }, el("b", { text: MODES[mode].label + " ≈" + miles(r.kcal * k) + " kcal" }), " · " + Math.round(r.prot * k) + " g prot."));
       if (r.corto.length) dish2.append(el("small", { class: "qlist", text: r.corto.map(function (t) { return scale(t, k); }).join(" · ") }));
@@ -788,6 +788,20 @@ main{padding-block:16px 40px}
     });
     host.append(wl);
     host.append(el("p", { class: "ru-note", text: r.semana_nota }));
+
+    if (r.manana) {
+      var m = r.manana, hoyLibre = m.libres.some(function (x) { return x.fecha === today; });
+      h(m.h);
+      if (hoyLibre) host.append(el("p", { class: "ru-p" }, el("b", { text: m.hoy })));
+      var ml = el("ul", { class: "reminders supps" });
+      m.items.forEach(function (t) { ml.append(el("li", null, el("span", { text: t }))); });
+      host.append(ml);
+      host.append(el("p", { class: "ru-p" }, el("b", { text: m.libre_h + ". " }), m.libre));
+      var fl0 = el("ul", { class: "reminders supps" });
+      m.libres.forEach(function (x) { fl0.append(el("li", null, el("strong", { text: x.dia.charAt(0).toUpperCase() + x.dia.slice(1) }), el("span", { text: x.partido + "." }))); });
+      host.append(fl0);
+      host.append(el("p", { class: "ru-note", text: m.libre_nota }));
+    }
 
     h("Un día de trabajo, hora a hora");
     var hl = el("ol", { class: "hours" });

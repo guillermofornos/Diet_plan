@@ -1,10 +1,11 @@
 # Hábitos
 
-*Puesto al día el 29 de diciembre de 2026 con los 61 vídeos del endocrino. El detalle, con horario y fuentes, está en [`RUTINA_SEMANAL.md`](RUTINA_SEMANAL.md); aquí queda el resumen.*
+*Puesto al día el 29 de diciembre de 2026 con los 61 vídeos del endocrino, y el 30 con las mañanas de cursos y Duolingo. El detalle, con horario y fuentes, está en [`RUTINA_SEMANAL.md`](RUTINA_SEMANAL.md); aquí queda el resumen.*
 
 ## 1. Sueño: lo primero
-- En la cama a las 22:45 y arriba a las 7:00: 7 horas y media dormido. El fin de semana, como mucho una hora más tarde.
-- Trabajo cerrado a las 19:00, pantallas fuera a las 22:00 y libro en papel.
+- En la cama a las 22:15 y arriba a las 6:30: 7 horas y media dormido. El fin de semana, como mucho una hora más tarde.
+- Trabajo cerrado a las 19:00, pantallas fuera a las 21:30 y libro en papel.
+- Cada mañana, nada más levantarte: 30 minutos de cursos y 20 de Duolingo. Todos los días, menos los que el Real Madrid juega la Champions fuera de casa (el próximo, el miércoles 27 de enero).
 - Ducha caliente de 15 minutos a las 21:00, habitación fresca (18–19 °C) y a oscuras.
 - Con 2 horas menos de sueño se sigue perdiendo peso, pero casi todo es músculo.
 
@@ -15,7 +16,8 @@
 
 ## 3. Comer
 - Sentado, sin móvil y en no menos de 20 minutos.
-- Nada después de la cena: 12 horas o más sin comer.
+- Los días de gimnasio, desayuno a las 7:30, antes de entrenar.
+- Nada después de la cena: 11 horas hasta el desayuno los días de gimnasio; el resto, hasta la comida.
 - Cero azúcar líquido.
 
 ## 4. Agua

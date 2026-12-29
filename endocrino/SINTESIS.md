@@ -56,7 +56,7 @@ Su tesis, repetida en seis vídeos: lo único que hace perder grasa es el défic
 | Caprichos: no más del 10–20 % de las calorías | [composición corporal · 31:15](https://www.youtube.com/watch?v=jC5NM4e1Tqg&t=1875s) | **Adapto** | Me quedo con el 10 %: unas 1.400 kcal a la semana, con las cervezas dentro. |
 | Sustituciones de una en una (cerveza por agua con gas, aceite en spray) | [déficit invisible · 3:30](https://www.youtube.com/watch?v=SnBzC_kcT60&t=210s) | **Adapto** | La cerveza se queda: lo decidiste tú. El aceite, medido con cuchara. |
 | Alejar de casa los alimentos gatillo | [déficit invisible · 10:20](https://www.youtube.com/watch?v=SnBzC_kcT60&t=620s) | **Adopto** | No entran en la compra. |
-| Acostarse 30 minutos antes | [déficit invisible · 11:50](https://www.youtube.com/watch?v=SnBzC_kcT60&t=710s) | **Adopto** | En la cama a las 22:45. |
+| Acostarse 30 minutos antes | [déficit invisible · 11:50](https://www.youtube.com/watch?v=SnBzC_kcT60&t=710s) | **Adopto** | En la cama a las 22:15, para levantarte a las 6:30. |
 | Masticar despacio: hasta un 10 % menos de energía al día | [déficit invisible · 15:55](https://www.youtube.com/watch?v=SnBzC_kcT60&t=955s) | **Adopto** | Ninguna comida en menos de 20 minutos. |
 | Moderar los hidratos si la grasa pasa del 25 % en hombres | [déficit invisible · 7:35](https://www.youtube.com/watch?v=SnBzC_kcT60&t=455s) | No te toca | Estás en el 23 %. Tus hidratos son avena, legumbre y arroz, pasta y patata cocidos y enfriados. |
 | Subir la saciedad de la dieta en vez de contar calorías | [7 expertos en obesidad · 10:00](https://www.youtube.com/watch?v=DNps3U9TiW4&t=600s)<br>[sus 5 errores · 5:25](https://www.youtube.com/watch?v=ClUrWefSs6c&t=325s) | **Ya lo haces** | El menú está hecho con lo que más sacia. Es la regla para cuando comes fuera. |
@@ -78,7 +78,7 @@ La grasa de dentro del abdomen es la que más pesa en el riesgo del corazón, la
 | Qué dice | Dónde | Qué hago | Cómo queda en tu plan |
 | :--- | :--- | :--- | :--- |
 | Azúcares simples por debajo del 20–25 % de las calorías; proteína, 1,3 g por kilo o más | [grasa visceral · 5:05](https://www.youtube.com/watch?v=sQWhdpdV5YQ&t=305s) | **Adopto** | Cero azúcar líquido y nada de bollería. La proteína ya está. |
-| Comer dentro de una ventana de 12 horas | [grasa visceral · 6:40](https://www.youtube.com/watch?v=sQWhdpdV5YQ&t=400s) | **Ya lo haces** | 10 horas y media los días de gimnasio; 7–8 los demás. |
+| Comer dentro de una ventana de 12 horas | [grasa visceral · 6:40](https://www.youtube.com/watch?v=sQWhdpdV5YQ&t=400s) | **Adapto** | 13 horas los días de gimnasio, desde que desayunas antes de entrenar (30 dic); 7–8 los demás. |
 | Grasa saturada al mínimo; aceite de oliva, aguacate, pescado azul y semillas | [grasa visceral · 7:10](https://www.youtube.com/watch?v=sQWhdpdV5YQ&t=430s) | **Ya lo haces** | Tus recetas no llevan mantequilla, nata ni quesos curados. Quedan las cenas fuera. |
 | 20 g de fibra soluble al día: fruta entera, lino, chía, psyllium | [grasa visceral · 8:05](https://www.youtube.com/watch?v=sQWhdpdV5YQ&t=485s) | **Adopto** | Avena, lino molido, legumbre y fruta. El psyllium, como propuesta para tu médico. |
 | Alta intensidad 3 días por semana: 5 veces 1 minuto fuerte y 2 suaves | [grasa visceral · 9:20](https://www.youtube.com/watch?v=sQWhdpdV5YQ&t=560s) | **Adapto** | Tus dos clases y tu partido de pádel. Ese esquema, solo las semanas sin pádel. |
@@ -119,7 +119,7 @@ El otro vídeo que marcaste. Para gases y heces sueltas sin un diagnóstico detr
 | Retirar un mes edulcorantes y emulsionantes de ultraprocesados | [gases y heces sueltas](https://www.youtube.com/watch?v=3yznvI3c7jI) | **Adopto** | Plan de 4 semanas: proteína sin edulcorar ni lecitina de soja, nada «zero», y fuera natillas +Proteínas y salsas «sin azúcar» ese mes. |
 | Polifenoles a diario: 150 g de arándanos, 2 manzanas con piel, 3 cucharadas de aceite de oliva, 30 g de chocolate del 85 % y 30 g de nueces | [gases y heces sueltas · 7:20](https://www.youtube.com/watch?v=3yznvI3c7jI&t=440s) | **Adapto** | Arándanos, manzana y aceite, sí. El chocolate y las nueces, fuera: tu cacao es el de la avena y tus frutos secos, pistachos. |
 | Fibra hasta 40 g al día, subiendo 5 g por semana | [gases y heces sueltas · 10:35](https://www.youtube.com/watch?v=3yznvI3c7jI&t=635s) | **Adopto** | Semana 2, fruta y lino; semana 3, legumbre y psyllium; semana 4, pistachos y almidón resistente. |
-| 12 horas de reposo digestivo | [gases y heces sueltas · 13:25](https://www.youtube.com/watch?v=3yznvI3c7jI&t=805s)<br>[intestino y ansiedad · 17:40](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1060s) | **Ya lo haces** | De la cena al desayuno pasan 13 horas o más. |
+| 12 horas de reposo digestivo | [gases y heces sueltas · 13:25](https://www.youtube.com/watch?v=3yznvI3c7jI&t=805s)<br>[intestino y ansiedad · 17:40](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1060s) | **Adapto** | 11 horas los días de gimnasio, desde que desayunas a las 7:30 (30 dic); 16 o más el resto. |
 | Fermentados: 200 g diarios de kéfir o chucrut | [gases y heces sueltas · 15:50](https://www.youtube.com/watch?v=3yznvI3c7jI&t=950s) | **Adapto** | Kéfir o yogur natural. Chucrut no: la col te sale 42. |
 | Comer sentado, despacio y sin móvil | [gases y heces sueltas · 6:00](https://www.youtube.com/watch?v=3yznvI3c7jI&t=360s)<br>[daño digestivo · 13:30](https://www.youtube.com/watch?v=IU47_6mH41E&t=810s) | **Adopto** | En el horario: 20 minutos por comida. |
 | Más de 30 plantas distintas a la semana; legumbre 4 veces; verdura en cada comida | [intestino y ansiedad · 15:10](https://www.youtube.com/watch?v=SR0BMLd87QI&t=910s) | **Adopto** | Lista semanal. Las dos legumbres que faltan van como media ración de guarnición. |
@@ -142,7 +142,7 @@ Ha cambiado de opinión sobre el ayuno: ya no lo ve especial, solo otra forma de
 | Ventanas de 8 horas, solo con proteína suficiente y 3–4 estímulos de fuerza | [ayuno · 14:10](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=850s)<br>[ayuno · 11:10](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=670s) | **Ya lo haces** | 4 días de fuerza y 1,9 g por kilo: tu esquema vale como está. |
 | Mejor ventana temprana: las calorías en las primeras 8–10 horas del día | [ayuno · 14:20](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=860s) | **Adapto** | Cenas a las 20:00 con Indi, y eso no se mueve. Lo que sí: comida fuerte a mediodía y cena ligera. |
 | Vigilar masa magra y LDL si se ayuna | [ayuno · 10:10](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=610s) | **Adopto** | Báscula de composición y analítica. |
-| Desayunar siempre a la misma hora | [desayuno · 9:20](https://www.youtube.com/watch?v=rIlxckCluXc&t=560s) | **Adapto** | Los días de gimnasio, a las 10:15. |
+| Desayunar siempre a la misma hora | [desayuno · 9:20](https://www.youtube.com/watch?v=rIlxckCluXc&t=560s) | **Adopto** | Los días de gimnasio, a las 7:30, antes de entrenar (30 dic). |
 | 25–30 g de proteína en el desayuno; 35 g contra el hambre de la noche | [desayuno · 11:40](https://www.youtube.com/watch?v=rIlxckCluXc&t=700s)<br>[desayuno · 12:20](https://www.youtube.com/watch?v=rIlxckCluXc&t=740s) | **Ya lo haces** | Desayuno del menú con el cazo. |
 | Plantilla: 25–40 g de proteína, 8–12 g de fibra, menos de 5 g de azúcar añadido | [desayuno · 14:40](https://www.youtube.com/watch?v=rIlxckCluXc&t=880s) | **Ya lo haces** | Tus desayunos la cumplen. Su ejemplo lleva nueces: en el tuyo, pipas de calabaza. |
 | Tres comidas al día sin saltarse ninguna | [hábitos antiestrés · 1:24:00](https://www.youtube.com/watch?v=gQ687j1SB_8&t=5040s) | **Tú decides** | Es experiencia de consulta de la nutricionista invitada, sin estudios. Va en la dirección de la propuesta del cazo de las 10:30. |
@@ -154,7 +154,7 @@ Ha cambiado de opinión sobre el ayuno: ya no lo ve especial, solo otra forma de
 | Reducir la proteína 1–2 días a la semana para activar la autofagia | [autofagia · 6:00](https://www.youtube.com/watch?v=y7_qy76qVms&t=360s) | **Fuera** | Choca con conservar músculo en déficit. Para cuando estés en mantenimiento. |
 | Aeróbico, suave o en series, como activador de la autofagia | [autofagia · 3:30](https://www.youtube.com/watch?v=y7_qy76qVms&t=210s) | **Adopto** | Pádel, cinta con cuesta y paseos. |
 | Legumbres, setas y germen de trigo; granada, nueces y frambuesas | [autofagia · 7:30](https://www.youtube.com/watch?v=y7_qy76qVms&t=450s) | **Adapto** | Legumbres, granada y frambuesas. Setas (champiñón 43) y nueces, fuera. |
-| Acostarse y levantarse a la misma hora: predice más que la duración | [autofagia · 10:10](https://www.youtube.com/watch?v=y7_qy76qVms&t=610s) | **Adopto** | 23:00–07:00; el fin de semana, una hora de margen. |
+| Acostarse y levantarse a la misma hora: predice más que la duración | [autofagia · 10:10](https://www.youtube.com/watch?v=y7_qy76qVms&t=610s) | **Adopto** | 22:30–06:30; el fin de semana, una hora de margen. |
 | Sauna a 80–100 °C, 15–20 minutos, 3–5 veces por semana | [autofagia · 11:50](https://www.youtube.com/watch?v=y7_qy76qVms&t=710s) | **Fuera** | No tienes. Para el sueño hace el papel la ducha caliente. |
 | N-acetilcisteína (NAC) | [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y)<br>[déficit invisible](https://www.youtube.com/watch?v=SnBzC_kcT60) | **Fuera** | Sin dosis, y en un vídeo la da como hipótesis con datos de ratones. |
 
@@ -209,7 +209,7 @@ Es donde más margen tienes y lo que él pone primero en casi todo: para perder 
 | No variar la hora de levantarse más de una hora el fin de semana | [dormir mal · 9:10](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=550s) | **Adopto** | Tope: las 8:00. |
 | Ducha o baño caliente de 15 minutos, 2–3 horas antes de dormir | [dormir 2 horas menos · 15:10](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=910s) | **Adopto** | A las 21:00, solo con agua. |
 | Dejar de beber 2–3 horas antes de acostarse | [dormir 2 horas menos · 16:50](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=1010s) | **Adopto** | Último vaso antes de las 21:00. |
-| Leer en papel cada noche; tapones | [dormir 2 horas menos · 13:20](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=800s) | **Adopto** | A las 22:00. |
+| Leer en papel cada noche; tapones | [dormir 2 horas menos · 13:20](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=800s) | **Adopto** | A las 21:30. |
 | Acabar el entreno intenso 4 horas antes de dormir | [dormir mal · 2:00](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=120s) | **Adapto** | El gimnasio de las 8:50 lo cumple de sobra. Las clases de pádel de tarde se quedan cortas: ducha caliente larga después. |
 | Vitaminas B y D por la mañana o a mediodía | [dormir mal · 10:40](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=640s) | **Adopto** | Vitamina D con la comida. |
 | Revisar el colchón | [dormir mal · 6:20](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=380s) | **Tú decides** | Vídeo patrocinado por una marca de colchones. Si el tuyo pasa de 8–10 años, míralo. |
@@ -235,7 +235,7 @@ Puntúa las terapias contra el estrés crónico y las tres mejores no se compran
 | Un grupo con el que verse en persona; tener un propósito | [biohacker estresado · 1:00](https://www.youtube.com/watch?v=k2kqQztfZpQ&t=60s)<br>[biohacker estresado · 3:50](https://www.youtube.com/watch?v=k2kqQztfZpQ&t=230s) | **Adopto** | El pádel cuenta. Un plan más con gente cada semana. |
 | Luz fuerte y movimiento a primera hora | [estrés y envejecimiento · 11:30](https://www.youtube.com/watch?v=gJbuSRykwmk&t=690s)<br>[hormonas después de los 35 · 21:50](https://www.youtube.com/watch?v=wMIlL824Ses&t=1310s)<br>[7 hábitos cognitivos · 4:00](https://www.youtube.com/watch?v=R0ScFPgLf8U&t=240s)<br>[cansancio · 22:00](https://www.youtube.com/watch?v=1kJdJtgsaSQ&t=1320s) | **Adopto** | Paseo de las 7:15 y gimnasio. |
 | Al despertar, sin móvil: agua fría en la cara, luz y movimiento | [hábitos antiestrés · 1:37:00](https://www.youtube.com/watch?v=gQ687j1SB_8&t=5820s) | **Adopto** | En el horario. El agua con limón no hace falta. |
-| Evitar pantallas y luz fuerte por la noche | [estrés y envejecimiento · 4:40](https://www.youtube.com/watch?v=gJbuSRykwmk&t=280s) | **Adopto** | Pantallas fuera a las 22:00. |
+| Evitar pantallas y luz fuerte por la noche | [estrés y envejecimiento · 4:40](https://www.youtube.com/watch?v=gJbuSRykwmk&t=280s) | **Adopto** | Pantallas fuera a las 21:30. |
 | Respiración lenta: 5 segundos al coger aire y 5 al soltarlo; suspiro largo | [7 hábitos cognitivos · 15:40](https://www.youtube.com/watch?v=R0ScFPgLf8U&t=940s)<br>[hábitos antiestrés · 1:00:30](https://www.youtube.com/watch?v=gQ687j1SB_8&t=3630s) | **Adopto** | Antes de una reunión difícil o para cortar un pico de tensión. |
 | No bajar de 1,5 litros de líquido; orina amarillo pálido; botella a la vista | [hidratación y cortisol · 4:20](https://www.youtube.com/watch?v=LtIIEj2nYC4&t=260s)<br>[hidratación y cortisol · 4:40](https://www.youtube.com/watch?v=LtIIEj2nYC4&t=280s)<br>[hidratación y cortisol · 5:20](https://www.youtube.com/watch?v=LtIIEj2nYC4&t=320s) | **Adopto** | 2–2,5 litros. El documento de hábitos decía 2,5–3: lo bajo, porque beber de más no aporta. |
 | Regla 70/30: 70 % bien y 30 % de flexibilidad | [cansancio · 17:20](https://www.youtube.com/watch?v=1kJdJtgsaSQ&t=1040s) | **Adapto** | Con tu fecha, 85 puntos de lunes a jueves y 70 viernes y sábado. |
@@ -346,7 +346,7 @@ Cinco vídeos de prevención, tres con especialistas invitados. Coinciden en lo 
 
 ## 15. Donde los vídeos se contradicen
 
-- **Ventana de comida.** En el vídeo del ayuno da 8–10 horas como mejor ventana en un momento y 11–12 en otro; en el de la grasa visceral, 12 como máximo; en el del «escudo antiedad», ayuno nocturno de 12–14. Me quedo con lo común: 12 horas o más sin comer por la noche.
+- **Ventana de comida.** En el vídeo del ayuno da 8–10 horas como mejor ventana en un momento y 11–12 en otro; en el de la grasa visceral, 12 como máximo; en el del «escudo antiedad», ayuno nocturno de 12–14. Me quedo con lo común: 12 horas o más sin comer por la noche. Desde el 30 de diciembre, los días de gimnasio son 11, porque decidiste desayunar antes de entrenar.
 - **Ritmo de pérdida.** Su invitado da 1–2 kg de grasa al mes y él pide no comer muy por debajo del gasto. Tu fecha pide más. Está dicho en el objetivo.
 - **Intensidad.** Un vídeo pide alta intensidad 3 días por semana y otro cuenta como su peor error haber abusado de ella. Con pádel 3 días, no se añade más.
 - **Agua caliente.** Para dormir, 15 minutos de ducha caliente; para la piel, agua templada. Gana el sueño, sin jabón.
@@ -394,4 +394,5 @@ Para que no se confunda con lo que dice el endocrino:
 - Los topes de jamón (60 g) y de caprichos (10 %), y el de huevos (2 al día de media; él habla de reducir a partir de 3–4 con el LDL alto).
 - Cuándo ir al médico por el intestino y la visita anual al dentista.
 - Dejar fuera las nueces pecanas por parentesco con las nueces.
-- Que la hora de levantarte es las 7:00, que el lunes entrenas a la misma hora y qué días caen las clases de pádel: son supuestos, se cambian en un momento.
+- Que el lunes entrenas a la misma hora y qué días caen las clases de pádel: son supuestos, se cambian en un momento.
+- Las mañanas (30 de diciembre): levantarte a las 6:30, 30 minutos de cursos, 20 de Duolingo y el desayuno antes de entrenar son decisión tuya, no del endocrino. Mío es el orden, adelantar la noche media hora para no quitar sueño y aplicar el desayuno de las 7:30 también al lunes.
