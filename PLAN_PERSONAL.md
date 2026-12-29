@@ -2,8 +2,8 @@
 
 *Lo genera `generador/gen_md.py` a partir de `generador/yo.py`. Lo mismo, en la pestaña «Tú» de la página del mes.*
 
-> Objetivo: bajar al 15 % de grasa (unos 80–82 kg) ganando algo de músculo. Punto de partida, el 23 de noviembre: 88,7 kg y 23,1 % de grasa.
-> Con estas cantidades y tus entrenos, el déficit es de unas 400–500 kcal al día: unos 0,4 kg a la semana. Llegarías al 15 % hacia abril. Más deprisa, perderías músculo.
+> Objetivo: 14 % de grasa a finales de marzo (unos 79–80 kg) sin perder músculo. Punto de partida, el 23 de noviembre: 88,7 kg y 23,1 % de grasa.
+> Hace falta perder unos 0,75 kg por semana: es el tope de lo que se puede sin perder músculo. Las cantidades de comida no cambian; lo que falta sale del fin de semana, de moverte más y de dormir. El detalle, semana a semana, en la pestaña Rutina.
 
 | Proteína | Con gimnasio | Con pádel | Sin entreno |
 | :--- | :--- | :--- | :--- |
@@ -16,22 +16,18 @@
 - Merienda: la del menú, todos los días.
 - En cada día del menú tienes tus kcal y lo que cambian según entrenes.
 
-## Días de gimnasio (3 a la semana)
+## Días de gimnasio (lunes, martes, jueves y viernes)
 
-- El desayuno del menú: si entrenas a primera hora, al volver; si entrenas más tarde, 1–2 horas antes.
-- Al terminar, 1 cazo de proteína (con agua, con leche o dentro del batido del desayuno).
+- El desayuno del menú, al volver del gimnasio (hacia las 10:15).
+- Con él, 1 cazo de proteína (con agua, con leche o dentro del batido del desayuno).
+- Si ese día hay también clase de pádel, la merienda del menú antes de jugar; el segundo cazo no hace falta.
 
-## Días de pádel (2–3 a la semana)
+## Días de pádel sin gimnasio (clase o partido)
 
 - Sin desayuno.
 - 1–2 horas antes de jugar, la merienda del menú con 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano (o un plátano más).
 - Al terminar, el segundo cazo, o la cena (tu 60 %) si cenas en menos de una hora.
 - Agua: medio litro antes y otro medio por cada hora de partido.
-
-## Día de carrera (1 a la semana)
-
-- Sin desayuno. Si el rodaje pasa de 45 minutos, un plátano antes.
-- 2 cazos de proteína: en la merienda y al terminar.
 
 ## Días sin entreno
 
@@ -42,9 +38,9 @@
 | Qué | Cuánto | Cuándo |
 | :--- | :--- | :--- |
 | **Proteína whey** | 1 cazo (30 g: 24 g de proteína y 120 kcal). 2 al día los días sin gimnasio. Los días que toca batido de merienda (los que van cortos de proteína), ese batido va aparte. | Después de entrenar; los días sin gimnasio, en la merienda y al terminar el pádel o de postre en la cena. Tú solo gastas un bote de 1 kg en unas 3 semanas; con los batidos de merienda de Indi, algo menos: la que hace falta para esos batidos sale en la lista de la compra. |
-| **Creatina monohidrato** | 5 g al día, también los días que no entrenas. | Cuando quieras: en el batido o con la comida. Sin fase de carga. |
+| **Creatina monohidrato** | 5 g al día, también los días que no entrenas. | Con la comida de mediodía, todos los días a la misma hora, disuelta en un vaso grande de agua (300–375 ml) y recién hecha: con poca agua da gases y molestias. Sin fase de carga. |
 | **Omega 3 (MyProtein)** | 2 cápsulas al día; 1 las semanas con salmón (la 1 y la 3 del ciclo). | Con la comida, que lleva algo de grasa. |
-| **Vitamina D3** | 1.000–2.000 UI al día, de octubre a marzo. | Con la comida. Lo ideal es pedir en la próxima analítica la vitamina D (25-OH) y ajustar. |
+| **Vitamina D3** | 1.000–2.000 UI al día, de octubre a marzo. | Con la comida, nunca por la noche. Pide en la próxima analítica la vitamina D (25-OH) y el calcio, y ajusta la dosis con tu médico. |
 | **Magnesio (bisglicinato), opcional** | 200–300 mg. | 30 minutos antes de dormir, si duermes mal o te dan calambres después del pádel. |
 | **Nada de** | Cafeína ni pre-entrenos (la cafeína sale 50 en tu test), quemagrasas ni BCAA. | Con 170 g de proteína al día, los BCAA no aportan nada. |
 
@@ -57,13 +53,14 @@
 
 - Pésate cada mañana en ayunas y mira la media de la semana, no el dato de un día.
 - La báscula de composición, una vez por semana, siempre igual (en ayunas y tras ir al baño). Con la creatina marcará algo más de agua y de peso: es normal.
-- Si la media semanal no baja en 2–3 semanas, quita unas 150 kcal (por ejemplo, el pan de la cena). Si bajas más de 0,8 kg por semana o rindes peor en el pádel, añade la tostada de antes del pádel también los días de gimnasio.
+- El ritmo que buscas es 0,7–0,8 kg por semana. Si en 2 semanas la media baja menos de 0,5, quita unas 150 kcal (el pan de la cena y la tostada de antes de las clases de pádel). Si bajas más de 1 kg por semana o pierdes fuerza en el gimnasio, una semana con 200 kcal más.
+- La cintura, los lunes: es más fiable que el porcentaje de grasa de la báscula.
 
 ## Para ganar músculo
 
-- Fuerza 3 días con cargas progresivas: cuando completes todas las repeticiones, sube el peso o una repetición.
-- Unas 10–20 series por grupo muscular a la semana, acabando cada serie a 1–3 repeticiones del fallo.
-- Duerme 7–8 horas: el músculo se construye descansando.
+- Fuerza 4 días con cargas progresivas: cuando completes todas las repeticiones, sube el peso o una repetición.
+- Al menos 10 series por grupo muscular a la semana, acabando cada serie a 2–3 repeticiones del fallo. Las sesiones, en la pestaña Rutina.
+- Duerme 7 horas y media: con menos sueño, lo que se pierde en déficit es músculo.
 
 ## Tus kcal cada día
 

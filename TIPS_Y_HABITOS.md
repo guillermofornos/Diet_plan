@@ -1,29 +1,32 @@
-# Hábitos y Longevidad
+# Hábitos
 
-Basado en tus notas y en la guía de longevidad, la dieta y el deporte son solo una parte del puzzle. Estos hábitos potenciarán tu pérdida de peso y mejorarán tu salud a largo plazo.
+*Puesto al día el 29 de diciembre de 2026 con los 61 vídeos del endocrino. El detalle, con horario y fuentes, está en [`RUTINA_SEMANAL.md`](RUTINA_SEMANAL.md); aquí queda el resumen.*
 
-## 1. El Sueño (Fundamental para perder peso)
-Si no duermes bien, tu cuerpo produce más cortisol (hormona del estrés) y grelina (hormona del hambre), haciendo que sea mucho más difícil perder grasa y retengas líquidos.
-*   **Objetivo:** 7-8 horas reales de sueño.
-*   **Regla de oro:** Intenta que tu última comida sea unas 2-3 horas antes de irte a la cama para que tu cuerpo no esté haciendo la digestión mientras intentas dormir.
-*   **Temperatura:** Duerme en una habitación fresca.
+## 1. Sueño: lo primero
+- En la cama a las 22:45 y arriba a las 7:00: 7 horas y media dormido. El fin de semana, como mucho una hora más tarde.
+- Trabajo cerrado a las 19:00, pantallas fuera a las 22:00 y libro en papel.
+- Ducha caliente de 15 minutos a las 21:00, habitación fresca (18–19 °C) y a oscuras.
+- Con 2 horas menos de sueño se sigue perdiendo peso, pero casi todo es músculo.
 
-## 2. Termogénesis por Frío (Ducha Fría)
-Según tus notas de longevidad:
-*   **Qué hacer:** Termina tu ducha normal con 1-3 minutos de agua tan fría como puedas tolerar de forma segura.
-*   **Objetivo semanal:** Acumular un total de 11 minutos por semana de exposición al frío.
-*   **Beneficios:** Aumenta la norepinefrina y dopamina, mejora el estado de ánimo y quema una pequeña cantidad extra de calorías al obligar a tu cuerpo a calentarse.
+## 2. Moverte durante el día
+- 10.000 pasos, en tres ratos: al levantarte, después de comer y después de cenar.
+- Alarma cada 45 minutos: 2–3 minutos de pie, con 15–20 sentadillas o un tramo de escaleras.
+- Escaleras siempre, de subida y de bajada.
 
-## 3. "Snacks" de Movimiento en el Trabajo
-Si trabajas sentado de 09:00 a 18:00, tu gasto calórico (NEAT) cae en picado.
-*   **Qué hacer:** Pon una alarma cada 45-60 minutos.
-*   **La acción:** Levántate y haz algo físico durante 1-2 minutos: 20 sentadillas, subir/bajar unas escaleras, o simplemente caminar por la oficina.
-*   **Beneficio:** Mejora el flujo sanguíneo, combate el sedentarismo y mantiene tu metabolismo activo todo el día.
+## 3. Comer
+- Sentado, sin móvil y en no menos de 20 minutos.
+- Nada después de la cena: 12 horas o más sin comer.
+- Cero azúcar líquido.
 
-## 4. Hidratación Constante
-Muchas veces confundimos la sed con hambre, especialmente en un déficit calórico.
-*   **Objetivo:** Entre 2.5 y 3 litros de agua al día (más los días que entrenes).
-*   Si te aburre el agua sola, puedes tomar infusiones sin teína o echarle unas rodajas de limón al agua. El té verde, con moderación: la teína te sale 44 en el test.
+## 4. Agua
+- 2–2,5 litros entre bebida y comida, más lo del pádel; nunca menos de 1,5. La orina, amarillo pálido.
+- Antes ponía 2,5–3 litros: beber de más no aporta nada.
+- Infusiones sin teína o agua con limón si aburre el agua sola. Té verde no: la teína te sale 44.
 
-## 5. Bloques de Trabajo Enfocado
-Técnica Pomodoro o bloques de 90 minutos sin distracciones. Menos estrés mental significa menos cortisol, lo que facilita el proceso de pérdida de grasa.
+## 5. Trabajo y cabeza
+- Dos bloques de 90 minutos sin correo ni mensajes, con solo las pestañas que tocan.
+- Antes de una reunión difícil, 5 minutos respirando 5 segundos al coger aire y 5 al soltarlo.
+- Un plan con gente a la semana además del pádel, y un paseo largo por un sitio verde.
+
+## Lo que ya no está
+- **La ducha fría** (antes: 11 minutos a la semana). El propio endocrino dice que no hace perder grasa y que, pegada a la sesión de fuerza, puede frenar el músculo. Si te gusta, por la mañana y lejos del gimnasio.

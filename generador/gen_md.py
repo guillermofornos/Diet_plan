@@ -143,11 +143,11 @@ def plan_personal_md():
     out += [f"> {t}" for t in y["intro"]] + [""]
     out += ["| " + " | ".join(c[0] for c in y["cifras"]) + " |", "| " + " | ".join(":---" for _ in y["cifras"]) + " |",
             "| " + " | ".join(c[1] for c in y["cifras"]) + " |", ""]
-    for h, items in y["secciones"][:5]:
+    for h, items in y["secciones"][:4]:
         out += [f"## {h}", ""] + [f"- {t}" for t in items] + [""]
     out += ["## Suplementos", "", "| Qué | Cuánto | Cuándo |", "| :--- | :--- | :--- |"]
     out += [f"| **{a}** | {b} | {c} |" for a, b, c in y["suplementos"]] + [""]
-    for h, items in y["secciones"][5:]:
+    for h, items in y["secciones"][4:]:
         out += [f"## {h}", ""] + [f"- {t}" for t in items] + [""]
     out += ["## Tus kcal cada día", "", "*Comida y cena, tu 60 %. «Sin entreno» y «Con pádel» llevan 2 cazos de proteína (con pádel, también la tostada de antes de jugar); «Con gimnasio», el desayuno del menú y 1 cazo.*", ""]
     for s in mes:
@@ -164,6 +164,8 @@ def plan_personal_md():
 
 if __name__ == "__main__":
     (REPO / "PLAN_PERSONAL.md").write_text(plan_personal_md())
+    from rutina import rutina_md
+    (REPO / "RUTINA_SEMANAL.md").write_text(rutina_md() + "\n")
     (REPO / "recetas" / "batch_cooking.md").write_text(batch_md())
     (REPO / "recetas" / "recetas_videos_internet.md").write_text(recetas_file())
     (REPO / "recetas" / "recetas_robot_cecotec.md").write_text(robot_file())

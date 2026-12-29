@@ -1,5 +1,5 @@
 <title>Menú del mes</title>
-<meta name="claude:search" content="Menú semanal de comidas y cenas, con el batch cooking del domingo paso a paso y la lista de la compra. Se elige la semana y se cambia entre las pestañas de menú, batch, compra y normas; los pasos y los productos se marcan con casillas. Página de una sola columna pensada para el móvil. También: planificador de menús, meal prep, plan de comidas.">
+<meta name="claude:search" content="Menú semanal de comidas y cenas, con el batch cooking del domingo paso a paso y la lista de la compra. Se elige la semana y se cambia entre las pestañas de menú, batch, compra, plan personal y rutina semanal de deporte y sueño; los pasos y los productos se marcan con casillas. Página de una sola columna pensada para el móvil. También: planificador de menús, meal prep, plan de comidas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@500;600;700&display=swap">
@@ -113,6 +113,28 @@ main{padding-block:16px 40px}
 .yo-secs{display:grid;gap:12px;margin-bottom:18px}
 .supps>li span{display:block;margin-top:2px}
 .supps>li span.cuando{color:var(--muted);font-size:.9rem}
+.hours{list-style:none;margin:0 0 18px;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.hours>li{display:grid;grid-template-columns:3.3rem minmax(0,1fr);gap:10px;align-items:start;padding:11px 14px}
+.hours>li+li{border-top:1px solid var(--line)}
+.hours .txt{display:block;font-size:.95rem}
+.hours.pts>li{grid-template-columns:2.4rem minmax(0,1fr)}
+.hours.pts .when{color:var(--accent);text-align:right}
+.hours.miles>li{padding-block:8px}
+.week>li.is-today{box-shadow:inset 4px 0 0 var(--accent)}
+.week>li strong b{color:var(--accent);font-weight:600}
+.ru-src{margin:8px 0 0;font-size:.85rem;color:var(--muted)}
+.ru-src a{color:var(--accent);text-underline-offset:2px}
+.ru-p{margin:0 0 10px;font-size:.95rem}
+.ru-note{margin:-2px 0 18px;font-size:.9rem;color:var(--muted)}
+.ru-gap{margin-bottom:18px}
+.ru-det{margin:0 0 10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ru-det>summary{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto 14px;gap:10px;align-items:center;padding:12px 14px;cursor:pointer;font-family:var(--font-display);font-weight:700;font-size:1rem;letter-spacing:.05em;text-transform:uppercase}
+.ru-det>summary::-webkit-details-marker{display:none}
+.ru-det>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.ru-det[open]>summary .chev{transform:translateY(1px) rotate(225deg)}
+.ru-det>.hours{margin:0;border:0;border-top:1px solid var(--line);border-radius:0}
+.hours.tope>li{grid-template-columns:3.6rem minmax(0,1fr)}
+.hours.tope .when{color:var(--accent);text-align:right;font-size:1rem}
 .pill-video{display:inline-block;margin-left:8px;vertical-align:2px;background:none;border:1px solid var(--accent);color:var(--accent);font-size:.72rem;padding:1px 7px 0}
 .chev{justify-self:end;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-3px) rotate(45deg);transition:transform .15s ease}
 .meal[open]>summary .chev{transform:translateY(1px) rotate(225deg)}
@@ -197,7 +219,9 @@ main{padding-block:16px 40px}
 .foot p{margin:0}
 
 @media (max-width:420px){
-  .tab{font-size:1.05rem;padding-inline:4px;gap:5px}
+  .tabs{gap:0}
+  .tab{font-size:.95rem;letter-spacing:.02em;padding-inline:2px;gap:4px}
+  .count{font-size:.7rem}
   .count{padding:1px 6px}
 }
 @media (min-width:560px){
@@ -224,6 +248,7 @@ main{padding-block:16px 40px}
       <button class="tab" type="button" role="tab" id="tab-batch" aria-controls="panel-batch" aria-selected="false" tabindex="-1">Batch</button>
       <button class="tab" type="button" role="tab" id="tab-compra" aria-controls="panel-compra" aria-selected="false" tabindex="-1">Compra <span class="count" id="count">0/0</span></button>
       <button class="tab" type="button" role="tab" id="tab-yo" aria-controls="panel-yo" aria-selected="false" tabindex="-1">Tú</button>
+      <button class="tab" type="button" role="tab" id="tab-rutina" aria-controls="panel-rutina" aria-selected="false" tabindex="-1">Rutina</button>
     </div>
   </div>
 </div>
@@ -231,7 +256,7 @@ main{padding-block:16px 40px}
 <main class="wrap">
   <section id="panel-menu" role="tabpanel" aria-labelledby="tab-menu">
     <div class="toolbar">
-      <p class="legend">Debajo de cada plato, sus cantidades; tócalo para ver la receta con su enlace. Marca qué entrenas cada día y verás lo que te toca.</p>
+      <p class="legend">Debajo de cada plato, sus cantidades; tócalo para ver la receta con su enlace. Cada día viene con tu entreno de la semana tipo; cámbialo si ese día haces otra cosa.</p>
       <div class="seg" role="group" aria-label="De quién son las cantidades">
         <span>Cantidades</span>
         <span class="seg-btns">
@@ -273,8 +298,12 @@ main{padding-block:16px 40px}
     <div id="yo"></div>
   </section>
 
+  <section id="panel-rutina" role="tabpanel" aria-labelledby="tab-rutina" hidden>
+    <div id="rutina"></div>
+  </section>
+
   <footer class="foot">
-    <p>Guillermo come el 60 % de la comida y la cena, e Indi el 40 %: elige arriba de quién son las cantidades. El plan de Guillermo y todo lo acordado, en la pestaña Tú.</p>
+    <p>Guillermo come el 60 % de la comida y la cena, e Indi el 40 %: elige arriba de quién son las cantidades. El plan de Guillermo y todo lo acordado, en la pestaña Tú; su semana de deporte y sueño, en la pestaña Rutina.</p>
     <p>Las kcal son aproximadas y no cuentan la cena fuera.</p>
     <p>Noches de cervezas: un vaso de agua por cada cerveza, y nunca justo después de entrenar.</p>
     <p>El pescado se cocina siempre el día que se come: en el batch solo se deja hecha la base o la salsa.</p>
@@ -393,7 +422,12 @@ main{padding-block:16px 40px}
   // Lo que entrena Guillermo cada día cambia lo que come: desayuno solo con gimnasio, la tostada antes del pádel
   // y 1 o 2 cazos de proteína. Se guarda en este navegador.
   var ACTS = [["gym", "Gimnasio"], ["padel", "Pádel"], ["carrera", "Carrera"], ["descanso", "Descanso"]];
-  function actOf(f) { var v = store.get(P + "act:" + f); return ACTS.some(function (a) { return a[0] === v; }) ? v : ""; }
+  // Su semana tipo (29 de diciembre): gimnasio lunes, martes, jueves y viernes; pádel miércoles y sábado. De domingo a sábado.
+  var ACT_DEF = ["descanso", "gym", "gym", "padel", "gym", "gym", "padel"];
+  function actOf(f) {
+    var v = store.get(P + "act:" + f);
+    return ACTS.some(function (a) { return a[0] === v; }) ? v : ACT_DEF[new Date(f + "T00:00:00").getDay()];
+  }
   function totals(y, act) {
     var B = DATA.yo.batido, Q = DATA.yo.pre;
     if (act === "gym") return [y.base + y.des + B[0], y.base_p + y.des_p + B[1]];
@@ -670,17 +704,136 @@ main{padding-block:16px 40px}
       });
       host.append(box);
     }
-    secs(y.secciones.slice(0, 5));
+    secs(y.secciones.slice(0, 4));
     host.append(el("h3", { class: "sec-h", text: "Suplementos" }));
     var sl = el("ul", { class: "reminders supps" });
     y.suplementos.forEach(function (s) { sl.append(el("li", null, el("strong", { text: s[0] }), el("span", { text: s[1] }), el("span", { class: "cuando", text: s[2] }))); });
     host.append(sl);
     host.append(el("div", { style: "height:14px" }));
-    secs(y.secciones.slice(5));
+    secs(y.secciones.slice(4));
     if (DATA.reglas) {
       host.append(el("h3", { class: "sec-h", text: "Lo que hemos acordado" }));
       secs(DATA.reglas);
     }
+  }
+
+  // ---------- Rutina ----------
+  function renderRutina() {
+    var r = DATA.rutina, host = document.getElementById("rutina"); host.textContent = "";
+    if (!r) return;
+    function h(t) { host.append(el("h3", { class: "sec-h", text: t })); }
+    function src(fs) {
+      var p = el("p", { class: "ru-src" }, "Vídeos: ");
+      fs.forEach(function (f, i) { if (i) p.append(" · "); p.append(el("a", { href: f[1], target: "_blank", rel: "noopener", text: f[0] })); });
+      return p;
+    }
+    function box(title, items, fs) {
+      var bx = el("section", { class: "store-box" }, el("h3", { class: "sec-h", text: title })), ul = el("ul");
+      items.forEach(function (t) { ul.append(el("li", { text: t })); });
+      bx.append(ul); if (fs && fs.length) bx.append(src(fs));
+      return bx;
+    }
+    function boxes(list) {
+      var g = el("div", { class: "yo-secs" });
+      list.forEach(function (s) { g.append(box(s.h, s.items, s.fuentes)); });
+      host.append(g);
+    }
+    host.append(el("div", { class: "batch-head" }, el("p", { class: "eyebrow", text: r.eyebrow }), el("h2", { class: "batch-title", text: r.titulo })));
+    var tips = el("div", { class: "tips" });
+    r.intro.forEach(function (t) { tips.append(el("p", { text: t })); });
+    host.append(tips);
+
+    var o = r.objetivo;
+    if (o) {
+      h("El objetivo");
+      var nums = el("div", { class: "nums" });
+      o.cifras.forEach(function (c) { nums.append(el("div", { class: "num-box" }, el("span", { text: c[0] }), el("b", { text: c[1] }))); });
+      host.append(nums);
+      o.texto.forEach(function (t) { host.append(el("p", { class: "ru-p", text: t })); });
+      var ml = el("ol", { class: "hours miles" });
+      o.hitos.forEach(function (x) { ml.append(el("li", null, el("span", { class: "when", text: x[0] }), el("span", null, el("span", { class: "txt" }, el("b", { text: x[1] }), " · ≈" + x[2] + " de grasa")))); });
+      host.append(ml);
+      var og = el("div", { class: "yo-secs" });
+      og.append(box(o.palancas_h, o.palancas)); og.append(box(o.freno_h, o.freno)); og.append(box("Qué medir", o.medir));
+      host.append(og);
+    }
+    if (r.puntos) {
+      h("Tu día en 100 puntos");
+      host.append(el("p", { class: "ru-p", text: r.puntos.intro }));
+      var pl0 = el("ol", { class: "hours pts" });
+      r.puntos.items.forEach(function (x) { pl0.append(el("li", null, el("span", { class: "when", text: String(x[0]) }), el("span", null, el("span", { class: "where", text: x[1] }), el("span", { class: "txt", text: x[2] })))); });
+      host.append(pl0);
+    }
+    if (r.listas) {
+      h("Sí, no y con tope");
+      host.append(el("p", { class: "ru-p", text: r.listas.intro }));
+      var pesos = function (title, items, cls, open) {
+        var ol = el("ol", { class: "hours " + cls });
+        items.forEach(function (x) { ol.append(el("li", null, el("span", { class: "when", text: x[0] }), el("span", { class: "txt", text: x[1] }))); });
+        var sum = el("summary", null, el("span", { text: title }), el("span", { class: "count", text: String(items.length) }), el("span", { class: "chev", "aria-hidden": "true" }));
+        var d = el("details", { class: "ru-det" }, sum, ol);
+        if (open) d.open = true;
+        host.append(d);
+      };
+      r.listas.grupos.forEach(function (g, i) { pesos(g.h, g.items, "pts", i === 0); });
+      pesos("Con tope", r.listas.topes, "tope", false);
+      var ls = src(r.listas.fuentes); ls.classList.add("ru-gap"); host.append(ls);
+    }
+
+    h("Tu semana");
+    var wd = (t0.getDay() + 6) % 7, wl = el("ul", { class: "reminders supps week" });
+    r.semana.forEach(function (d, i) {
+      var li = el("li", i === wd ? { class: "is-today" } : null, el("strong", null, d[0] + " · ", el("b", { text: d[1] })), el("span", { text: d[2] }), el("span", { class: "cuando", text: d[3] }));
+      wl.append(li);
+    });
+    host.append(wl);
+    host.append(el("p", { class: "ru-note", text: r.semana_nota }));
+
+    h("Un día de trabajo, hora a hora");
+    var hl = el("ol", { class: "hours" });
+    r.horario.forEach(function (x) {
+      hl.append(el("li", null, el("span", { class: "when", text: x[0] }), el("span", null, el("span", { class: "where", text: x[1] }), el("span", { class: "txt", text: x[2] }))));
+    });
+    host.append(hl);
+
+    h("El gimnasio: cuatro sesiones");
+    host.append(el("p", { class: "ru-p", text: r.fuerza.intro }));
+    var fg = el("div", { class: "yo-secs" });
+    r.fuerza.bloques.forEach(function (b) { fg.append(box(b[0], b[1])); });
+    fg.append(src(r.fuerza.fuentes));
+    host.append(fg);
+
+    boxes(r.secciones.slice(0, 4));
+
+    r.planes.forEach(function (p) {
+      h(p.h);
+      host.append(el("p", { class: "ru-p", text: p.intro }));
+      var pl = el("ul", { class: "reminders supps" });
+      p.pasos.forEach(function (x) { pl.append(el("li", null, el("strong", { text: x[0] }), el("span", { text: x[1] }))); });
+      host.append(pl);
+      var s = src(p.fuentes); s.classList.add("ru-gap"); host.append(s);
+    });
+
+    boxes(r.secciones.slice(4));
+
+    h("Suplementos: qué cambia");
+    var sl = el("ul", { class: "reminders supps ru-gap" });
+    r.suplementos.forEach(function (x) { sl.append(el("li", null, el("strong", { text: x[0] }), el("span", { text: x[1] }), el("span", { class: "cuando", text: x[2] }))); });
+    host.append(sl);
+
+    h("Analíticas y medidas");
+    var ag = el("div", { class: "yo-secs" });
+    r.analiticas.forEach(function (a) { ag.append(box(a[0], a[1])); });
+    host.append(ag);
+
+    h("Lo que dejo fuera y por qué");
+    var fl = el("ul", { class: "reminders supps ru-gap" });
+    r.fuera.forEach(function (x) { fl.append(el("li", null, el("strong", { text: x[0] }), el("span", { text: x[1] }))); });
+    host.append(fl);
+
+    var dp = el("p", { class: "ru-src" }, "De dónde sale cada cosa: ");
+    r.doc.forEach(function (d, i) { if (i) dp.append(" · "); dp.append(el("a", { href: d[1], target: "_blank", rel: "noopener", text: d[0] })); });
+    host.append(dp);
   }
 
   // ---------- Estado ----------
@@ -705,10 +858,10 @@ main{padding-block:16px 40px}
   }
 
   // ---------- Pestañas ----------
-  var tabMenu = document.getElementById("tab-menu"), tabBatch = document.getElementById("tab-batch"), tabCompra = document.getElementById("tab-compra"), tabYo = document.getElementById("tab-yo");
+  var tabMenu = document.getElementById("tab-menu"), tabBatch = document.getElementById("tab-batch"), tabCompra = document.getElementById("tab-compra"), tabYo = document.getElementById("tab-yo"), tabRutina = document.getElementById("tab-rutina");
   var panels = { menu: [tabMenu, document.getElementById("panel-menu")], batch: [tabBatch, document.getElementById("panel-batch")],
-                 compra: [tabCompra, document.getElementById("panel-compra")], yo: [tabYo, document.getElementById("panel-yo")] };
-  var order = [tabMenu, tabBatch, tabCompra, tabYo];
+                 compra: [tabCompra, document.getElementById("panel-compra")], yo: [tabYo, document.getElementById("panel-yo")], rutina: [tabRutina, document.getElementById("panel-rutina")] };
+  var order = [tabMenu, tabBatch, tabCompra, tabYo, tabRutina];
   function show(name) {
     Object.keys(panels).forEach(function (k) {
       var on = k === name;
@@ -720,6 +873,7 @@ main{padding-block:16px 40px}
   tabBatch.addEventListener("click", function () { show("batch"); });
   tabCompra.addEventListener("click", function () { show("compra"); });
   tabYo.addEventListener("click", function () { show("yo"); });
+  tabRutina.addEventListener("click", function () { show("rutina"); });
   document.getElementById("tablist").addEventListener("keydown", function (e) {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
     var i = order.indexOf(document.activeElement); if (i < 0) return;
@@ -729,8 +883,9 @@ main{padding-block:16px 40px}
   function renderAll() { renderWeeks(); renderDays(); renderBatch(); renderShop(); updateProgress(); }
   renderAll();
   renderYo();
+  renderRutina();
   updateStatus();
-  var saved = store.get(P + "tab"), TABS = ["compra", "batch", "yo"];
+  var saved = store.get(P + "tab"), TABS = ["compra", "batch", "yo", "rutina"];
   show(TABS.indexOf(hash) >= 0 ? hash : (TABS.indexOf(saved) >= 0 ? saved : "menu"));
   Object.keys(MODES).forEach(function (k) {
     var b = document.getElementById("srv-" + k);

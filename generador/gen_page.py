@@ -5,6 +5,7 @@ from plan import R, SEMANAS, DIAS, TIPO, FUERA, LIBRE, NO_PLATO, CAMBIOS, PREP, 
 from shop import lista, opcional_bigmac
 from lib import macros_receta
 from yo import dia_yo, plan_yo, miles, reglas, BATIDO, PREPADEL
+from rutina import rutina
 from plan import pescados_semana, UMBRAL_PROTEINA
 
 MESES = {"01": "ene", "02": "feb", "03": "mar", "04": "abr", "05": "may", "06": "jun", "07": "jul", "08": "ago", "09": "sep", "10": "oct", "11": "nov", "12": "dic"}
@@ -53,13 +54,13 @@ for s in SEMANAS:
     semanas.append(dict(num=s["num"], ciclo=s.get("ciclo"), bigmac=bigmac, titulo=s["titulo"], corto=f"{dias[0]['n']} {dias[0]['mes']}", inicio=s["fechas"][0], fin=s["fechas"][-1],
                         antes=antes, dias=dias, compra=compra, salmon="salmón" in pescados_semana(s), opcional=opcional_bigmac(), batch=BATCH[s["num"]], nota_compra=NOTA_COMPRA.get(s["num"])))
 yo_plan = plan_yo([s for s in SEMANAS if s["num"] >= 8]); yo_plan.update(batido=list(BATIDO), pre=list(PREPADEL), umbral=UMBRAL_PROTEINA)
-data = dict(recetas=recetas, semanas=semanas, normas=NORMAS, yo=yo_plan, reglas=reglas())
+data = dict(recetas=recetas, semanas=semanas, normas=NORMAS, yo=yo_plan, reglas=reglas(), rutina=rutina())
 AQUI = Path(__file__).resolve().parent
 plantilla = (AQUI / "plantilla.html").read_text()
 def largo(f): _, m, d = f.split("-"); return f"{int(d)} de {MES_LARGO[m]}"
 ini, fin = SEMANAS[0]["fechas"][0], SEMANAS[-1]["fechas"][-1]
 html = (plantilla.replace("/*__DATA__*/null", json.dumps(data, ensure_ascii=False))
-        .replace("__EYEBROW__", "Ciclo de 5 semanas, que se repite · Objetivo: 15 % de grasa")
+        .replace("__EYEBROW__", "Ciclo de 5 semanas, que se repite · Objetivo: 14 % de grasa en marzo")
         .replace("__TITULO__", f"Del {largo(ini)} al {largo(fin)}")
         .replace("__INICIO__", str(int(ini.split("-")[2]))))
 SALIDA = AQUI / "salida"; SALIDA.mkdir(exist_ok=True)

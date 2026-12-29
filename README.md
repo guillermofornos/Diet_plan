@@ -1,12 +1,14 @@
-# Plan de Dieta y Entrenamiento (91kg -> 81kg)
+# Plan de dieta y entrenamiento
 
-Bienvenido a tu repositorio personal de dieta y entrenamiento. El objetivo de este plan es bajar de 91 kg a 81 kg en un plazo de 2 meses (8 semanas), manteniendo la masa muscular y respetando tus intolerancias alimentarias.
+Repositorio personal de dieta, deporte y sueño de Guillermo. Es público: aquí no van datos de salud más allá de los que ya están en `PERFIL.md`.
 
-## Objetivo Principal
-- **Peso inicial:** 91 kg
-- **Peso objetivo:** 81 kg
-- **Plazo:** 2 meses (~8.5 semanas)
-- **Pérdida semanal esperada:** ~1.18 kg/semana
+## Objetivo (desde el 29 de diciembre de 2026)
+- **14 % de grasa a finales de marzo de 2027** (unos 79–80 kg), sin perder músculo.
+- **Ritmo:** unos 0,75 kg por semana durante 12 semanas, del 4 de enero al 29 de marzo.
+- **Entreno:** gimnasio lunes (pecho), martes, jueves y viernes (8:50, con Indi); pádel, 2 clases y 1 partido.
+- El plan, con sus hitos y sus señales de freno: **[`RUTINA_SEMANAL.md`](RUTINA_SEMANAL.md)**.
+
+*El plan original (octubre de 2026) era bajar de 91 a 81 kg en 8 semanas; de ahí vienen `MACROS_Y_CALORIAS.md` y las primeras semanas de menús.*
 
 ## Estructura del Repositorio
 
@@ -20,17 +22,19 @@ Bienvenido a tu repositorio personal de dieta y entrenamiento. El objetivo de es
   - **`recetas/recetas_robot_cecotec.md`**: recetas del robot Cecotec: 7 de su libro (lentejas con jamón, potaje de garbanzos, ternera a la jardinera, arroz con pollo, ternera escalfada, risotto con pollo y albóndigas) 2 cremas de su web (calabaza y zanahoria) y la sopa cremosa de pollo con huevo pochado, adaptadas a tus intolerancias y con los programas del robot. Entran en los menús desde la semana 4.
   - **`recetas/batch_cooking.md`**: el batch cooking de cada domingo (semanas 3 a 11), paso a paso con hora y fuego (desde la semana 8, en dos tandas, mediodía y cenas, y con como mucho 2 ollas y 1 sartén a la vez; el horno, la airfryer y la Mambo, en paralelo): qué va a la nevera, qué al congelador y los recordatorios de cada noche. El pescado se cocina siempre el día que se come.
 - **`generador/`**: el programa que genera los menús, las listas, las recetas y el batch cooking de las semanas 3 a 11, la página del mes y los Google Docs para Indi. Cómo se usa, en `generador/README.md`.
-- **`SEGUIMIENTO.md`**: Tabla para que anotes tu progreso semanal.
+- **`RUTINA_SEMANAL.md`**: tu rutina de comida, deporte y sueño para el 14 % de marzo: objetivo e hitos, el día en 100 puntos, las listas de «sí, no y con tope», la semana, el día hora a hora, las cuatro sesiones de gimnasio, los planes de colesterol e intestino, suplementos y analíticas. La genera `generador/gen_md.py` desde `generador/rutina.py`; es la pestaña «Rutina» de la página del mes.
+- **`endocrino/`**: los 61 vídeos del endocrino (Dr. Borja Bandera) que pasaste el 29 de diciembre de 2026: una ficha por vídeo (`VIDEOS.md`) y la síntesis por temas con lo que se adopta, se adapta o se deja fuera (`SINTESIS.md`).
+- **`PLAN_PERSONAL.md`**: tu parte del menú (el 60 %), los cazos de proteína y los suplementos de cada día. Es la pestaña «Tú».
+- **`SEGUIMIENTO.md`**: la tabla de las 12 semanas, con el peso objetivo de cada lunes.
 - **`SUPLEMENTACION.md`**: Recomendaciones opcionales para complementar tu dieta.
 - **`GUIA_CERVEZA.md`**: Cómo integrar tus 3 cervezas semanales sin arruinar el progreso.
 - **`TIPS_Y_HABITOS.md`**: Consejos sobre sueño, hidratación y longevidad.
 - **`Consejo.md`**: Archivo original con tus notas base.
 
-## Reglas de Oro
+## Reglas de oro
 
-1. **Adherencia:** Es mejor un plan imperfecto que sigas al 80%, que un plan perfecto que abandones a los 3 días.
-2. **Entrenamiento:** Mantén tus 4 días a la semana de 50 minutos. Es crucial para no perder músculo.
-3. **Cervezas:** Disfruta de tus 3 cervezas semanales, preferiblemente viernes o sábado, ajustando las calorías del resto del día como se indica en la guía.
-4. **Descanso:** Duerme 7-8 horas. El músculo se repara y la grasa se quema mejor cuando descansas bien.
-
-¡A por esos 81 kg!
+1. **Dormir 7 horas y media.** Es donde más margen hay, y con poco sueño lo que se pierde es músculo.
+2. **Cuatro días de fuerza.** Nunca se cambia una sesión por más pádel.
+3. **Lo del plan y nada más,** también el fin de semana: es donde se decide el 14 %.
+4. **Las 3 cervezas,** con comida y repartidas entre viernes y sábado (`GUIA_CERVEZA.md`).
+5. **Si saltan las señales de freno, una semana más suelta** y se sigue. Mejor llegar dos semanas tarde que llegar sin músculo.

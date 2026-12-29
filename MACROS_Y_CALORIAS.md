@@ -1,5 +1,7 @@
 # Calorías y Macronutrientes
 
+> **Nota (29/12/2026):** este es el cálculo del plan original (91 → 81 kg en 8 semanas). El objetivo actual es el 14 % de grasa a finales de marzo de 2027; sus cifras están en `PLAN_PERSONAL.md` y `RUTINA_SEMANAL.md`.
+
 Para bajar de 91 kg a 81 kg en 2 meses (8.5 semanas), necesitamos perder unos **10 kg**. 
 Esto supone una pérdida de unos **1.15 - 1.2 kg por semana**, lo cual es un ritmo agresivo pero posible si se hace bien, combinando pérdida de grasa real con algo de pérdida de líquidos inicial.
 
