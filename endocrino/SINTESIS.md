@@ -154,7 +154,7 @@ Ha cambiado de opinión sobre el ayuno: ya no lo ve especial, solo otra forma de
 | Reducir la proteína 1–2 días a la semana para activar la autofagia | [autofagia · 6:00](https://www.youtube.com/watch?v=y7_qy76qVms&t=360s) | **Fuera** | Choca con conservar músculo en déficit. Para cuando estés en mantenimiento. |
 | Aeróbico, suave o en series, como activador de la autofagia | [autofagia · 3:30](https://www.youtube.com/watch?v=y7_qy76qVms&t=210s) | **Adopto** | Pádel, cinta con cuesta y paseos. |
 | Legumbres, setas y germen de trigo; granada, nueces y frambuesas | [autofagia · 7:30](https://www.youtube.com/watch?v=y7_qy76qVms&t=450s) | **Adapto** | Legumbres, granada y frambuesas. Setas (champiñón 43) y nueces, fuera. |
-| Acostarse y levantarse a la misma hora: predice más que la duración | [autofagia · 10:10](https://www.youtube.com/watch?v=y7_qy76qVms&t=610s) | **Adopto** | 22:30–06:30; el fin de semana, una hora de margen. |
+| Acostarse y levantarse a la misma hora: predice más que la duración | [autofagia · 10:10](https://www.youtube.com/watch?v=y7_qy76qVms&t=610s) | **Adapto** | 22:30–06:30; el fin de semana y el miércoles (fútbol del martes), una hora de margen. |
 | Sauna a 80–100 °C, 15–20 minutos, 3–5 veces por semana | [autofagia · 11:50](https://www.youtube.com/watch?v=y7_qy76qVms&t=710s) | **Fuera** | No tienes. Para el sueño hace el papel la ducha caliente. |
 | N-acetilcisteína (NAC) | [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y)<br>[déficit invisible](https://www.youtube.com/watch?v=SnBzC_kcT60) | **Fuera** | Sin dosis, y en un vídeo la da como hipótesis con datos de ratones. |
 

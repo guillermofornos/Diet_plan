@@ -790,17 +790,15 @@ main{padding-block:16px 40px}
     host.append(el("p", { class: "ru-note", text: r.semana_nota }));
 
     if (r.manana) {
-      var m = r.manana, hoyLibre = m.libres.some(function (x) { return x.fecha === today; });
+      var m = r.manana;
       h(m.h);
-      if (hoyLibre) host.append(el("p", { class: "ru-p" }, el("b", { text: m.hoy })));
       var ml = el("ul", { class: "reminders supps" });
       m.items.forEach(function (t) { ml.append(el("li", null, el("span", { text: t }))); });
       host.append(ml);
-      host.append(el("p", { class: "ru-p" }, el("b", { text: m.libre_h + ". " }), m.libre));
-      var fl0 = el("ul", { class: "reminders supps" });
-      m.libres.forEach(function (x) { fl0.append(el("li", null, el("strong", { text: x.dia.charAt(0).toUpperCase() + x.dia.slice(1) }), el("span", { text: x.partido + "." }))); });
+      host.append(el("p", { class: "ru-p" }, el("b", { text: m.libre_h })));
+      var fl0 = el("ul", { class: "reminders supps ru-gap" });
+      m.libres.forEach(function (x) { fl0.append(el("li", null, el("strong", { text: x[0] }), el("span", { text: x[1] }))); });
       host.append(fl0);
-      host.append(el("p", { class: "ru-note", text: m.libre_nota }));
     }
 
     h("Un día de trabajo, hora a hora");

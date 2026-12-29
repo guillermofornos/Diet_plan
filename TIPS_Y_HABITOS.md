@@ -5,7 +5,7 @@
 ## 1. Sueño: lo primero
 - En la cama a las 22:15 y arriba a las 6:30: 7 horas y media dormido. El fin de semana, como mucho una hora más tarde.
 - Trabajo cerrado a las 19:00, pantallas fuera a las 21:30 y libro en papel.
-- Cada mañana, nada más levantarte: 30 minutos de cursos y 20 de Duolingo. Todos los días, menos los que el Real Madrid juega la Champions fuera de casa (el próximo, el miércoles 27 de enero).
+- Cada mañana, nada más levantarte: 30 minutos de cursos y 20 de Duolingo. Se madruga (6:30) todos los días menos el miércoles, para poder ver el fútbol el martes: ese día, arriba a las 7:30 y el bloque de 7:40 a 8:30.
 - Ducha caliente de 15 minutos a las 21:00, habitación fresca (18–19 °C) y a oscuras.
 - Con 2 horas menos de sueño se sigue perdiendo peso, pero casi todo es músculo.
 
