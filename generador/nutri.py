@@ -19,6 +19,7 @@ T = {
  "rodaballo":    dict(n=(43, 7.2, 1.6, 0.0)),    # entero, limpio (≈45 % comestible; BEDCA: 95 kcal, 16 g prot. por 100 g de filete)
  "salmon":       dict(n=(208, 20.4, 13.4, 0.0)), # lomo de salmón atlántico, crudo (USDA)
  "lubina":       dict(n=(55, 9.2, 1.9, 0.0)),    # entera de ración, sin limpiar (≈50 % comestible)
+ "lenguado":     dict(n=(36, 7.4, 0.6, 0.0)),    # lenguado o gallo de ración, entero y limpio (≈45 % comestible; BEDCA: unas 80 kcal y 16–17 g prot. por 100 g de filete)
  "dorada_sal":   dict(n=(47, 8.7, 1.4, 0.0)),    # como "dorada", pero entera y sin escamar (para hacerla a la sal)
  "caldo_pesc":   dict(n=(5, 0.5, 0.1, 0.3)),
  "caldo_carne":  dict(n=(5, 0.5, 0.1, 0.3)),

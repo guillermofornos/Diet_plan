@@ -635,7 +635,7 @@
 *Duración: 2 h 45 min, aproximadamente, por la ternera al miso: a la 1 h 15 están los táperes y hacia las 2 horas coméis el guiso de calamares; luego la ternera acaba sola, a fuego mínimo (en ese rato cabe la tanda de cenas).*
 
 **A la nevera:**
-- Ensaladilla de pasta y jamón, 2 raciones (lunes)
+- Gratinado de patata y pollo al curry, 2 raciones (lunes; la ensalada, al momento)
 - Solomillo de cerdo en salsa de piquillos, 2 raciones, y sus patatas (martes)
 - Ternera al miso con su arroz y sus judías, 2 raciones (miércoles)
 - 2 huevos duros con cáscara para el potaje (jueves)
@@ -648,23 +648,23 @@
 
 | Hora | Dónde | Qué hacer |
 | :--- | :--- | :--- |
-| 0:00 | Preparación | Mezcla la salsa de la ternera al miso: la soja, el miso, la miel, el ajo picado, el jengibre rallado y la guindilla. Lava el arroz integral. Corta el solomillo de cerdo en medallones. |
+| 0:00 | Preparación | Mezcla la salsa de la ternera al miso: la soja, el miso, la miel, el ajo picado, el jengibre rallado y la guindilla. Lava el arroz integral. Corta el solomillo de cerdo en medallones. Precalienta el horno a 200 °C; corta en rodajas finas la patata del gratinado (500 g) y en tiras los solomillos de pollo (360 g). |
 | 0:05 | Fuego 1 · Le Creuset | Ternera al miso (2 raciones): la pieza (340 g) en la Le Creuset, con la salsa por encima y el caldo (120 ml); cuando hierva, tapa y a fuego mínimo 2 h 30, dándole la vuelta cada hora. |
 | 0:05 | Robot y tabla | Mezcla de las albóndigas en el robot: cebolla, ajo, pan, leche, huevo y perejil 6 s/vel 6, y la carne con la sal 15–20 s/vel 5; a la nevera. Luego trocea, por tandas (4–5 s/vel 5) y guardando cada cosa aparte, la cebolla, la zanahoria y el pimiento de la salsa de las albóndigas. A cuchillo: las acelgas en tiras. |
+| 0:10 | Horno | Gratinado al curry: la patata en una fuente, con spray y sal, 20 minutos. |
 | 0:15 | Robot | Salsa de piquillos del solomillo: trocea la cebolla y el ajo 4 s/vel 5 y sofríelos con la mitad del aceite 8 min/120 °C/vel 1; añade los piquillos y el caldo, 5 min/100 °C/vel 1, y tritura 30 s, subiendo de vel 5 a 10. Pásala a un bol y lava el vaso. |
 | 0:15 | Fuego 2 · olla | Arroz integral de las albóndigas: 120 g, el tiempo del paquete; escúrrelo y resérvalo. |
 | 0:15 | Fuego 3 · sartén | Salsa de las albóndigas: sofríe sus verduras con el aceite 8 minutos y añade el tomate y el laurel, 10 minutos; apártala del fuego. |
 | 0:20 | Airfryer | Haz las albóndigas (unas 12, del tamaño de una nuez) y ponlas a 190 °C 8–10 minutos, en dos tandas si no caben. |
+| 0:30 | Horno | Echa sobre la patata el pollo del curry mezclado con los 2 huevos, la leche (80 ml), el curry, sal y pimienta, 12–15 minutos; luego la mozzarella (80 g), 3–4 minutos más. |
 | 0:35 | Robot | Potaje de garbanzos (2 raciones): pica la cebolla y el ajo 10 s/vel 5; añade la patata chascada, el aceite, el caldo, el tomate concentrado, el pimentón y el laurel, 20 min/100 °C/vel 1/giro inverso, y luego los garbanzos y las acelgas, 10 minutos más. |
 | 0:40 | Fuego 3 · sartén | Quita el laurel de la salsa, mete las albóndigas y cuécelas 10 minutos a fuego suave. Repártelas con el arroz. |
-| 0:45 | Fuego 2 · cazo | Cuece 10 minutos (en dos tandas si no caben): 2 huevos para el potaje (con cáscara), 4 para la ensaladilla (se enfrían y se pelan) y 12 para las dos ensaladas (6 para la de esta noche, que se enfrían y se pelan, y 6 para la del jueves, con cáscara). |
+| 0:45 | Fuego 2 · cazo | Cuece 10 minutos (en dos tandas si no caben): 2 huevos para el potaje (con cáscara) y 12 para las dos ensaladas (6 para la de esta noche, que se enfrían y se pelan, y 6 para la del jueves, con cáscara). |
+| 0:50 | Horno | Saca el gratinado y deja que temple. Apaga el horno. |
 | 0:50 | Fuego 3 · sartén | Pasa las albóndigas a sus táperes. Solomillo en salsa de piquillos (2 raciones): dora los medallones (340 g), salpimentados, 2 minutos por lado con el resto del aceite; echa la salsa del robot y cuécelos 4–5 minutos a fuego suave. |
-| 0:55 | Fuego 2 · olla | Pasta de la ensaladilla: 140 g con una ramita de romero, 8–10 minutos; refréscala con agua fría y escúrrela bien. |
 | 1:00 | Microondas | Patatas del solomillo: 600 g en rodajas, tapadas con un poco de agua y sal, 8–10 minutos. |
-| 1:00 | Tabla | Ensaladilla: ralla la zanahoria en hilos, corta las aceitunas en cuartos y el jamón cocido (160 g) en dados. |
 | 1:05 | Robot | Pasa el potaje a sus táperes y lava el vaso. |
-| 1:10 | Encimera | Mahonesa proteica con la batidora: 2 de los huevos duros, el yogur (80 g), el aceite, la carne de choricero, unas gotas de vinagre y sal. Mezcla la pasta con la zanahoria, las aceitunas, el jamón, el maíz, los otros 2 huevos en trozos y la mahonesa; perejil por encima. |
-| 1:15 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. Nevera: la ensaladilla, el solomillo de cerdo con sus patatas, los 2 huevos del potaje y los huevos de las dos ensaladas. Congelador: las albóndigas con su arroz y el potaje. La ternera al miso sigue sola, a fuego mínimo. |
+| 1:15 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. Nevera: el gratinado al curry, el solomillo de cerdo con sus patatas, los 2 huevos del potaje y los huevos de las dos ensaladas. Congelador: las albóndigas con su arroz y el potaje. La ternera al miso sigue sola, a fuego mínimo. |
 | 1:15 | Fuego 2 · olla a presión | Guiso de calamares para comer hoy (unos 35 minutos): rehoga el ajo, la cebolleta y el pimiento verde 8–10 minutos; añade el calamar, 2–3 minutos, el choricero y la guindilla; la patata chascada y agua hasta cubrir justo; cierra y cuece 5 minutos desde que suba la válvula. Deja que baje la presión sola. |
 | 1:50 | Fuego 3 · sartén | Dora los ajos frescos 3–4 minutos y a comer el guiso de calamares, con los ajos por encima. |
 | 2:20 | Fuego 2 · olla | Arroz de la ternera al miso: 150 g de basmati, el tiempo del paquete. Las judías verdes (160 g), 6–8 minutos en el microondas con un poco de agua. |
@@ -673,10 +673,10 @@
 
 ### Cenas
 
-*Duración: 45 min, aproximadamente, casi todo de robot (la sopa). Empiézala cuando el robot quede libre, hacia la 1 h 10 de la tanda de mediodía.*
+*Duración: 10 min: esta semana casi todas las cenas son la avena, que se hace al momento. Solo queda congelar la pechuga del domingo y montar la ensalada de esta noche.*
 
 **A la nevera:**
-- Sopa casera de pollo y verduras, 2 raciones (lunes)
+- Nada
 
 **Al congelador** (pásalo a la nevera la noche antes):
 - Pechuga cruda de la crema de boniato del domingo (360 g), en bolsa
@@ -685,19 +685,19 @@
 
 | Hora | Dónde | Qué hacer |
 | :--- | :--- | :--- |
-| 0:00 | Tabla | Lava, pela y corta en trozos grandes la zanahoria, la cebolla, el pimiento, el puerro, el tomate y la patata de la sopa. La pechuga de la crema de boniato del domingo (360 g), cruda, en una bolsa al congelador. |
-| 0:05 | Robot | Sopa casera de pollo y verduras (2 raciones), con la mariposa: las verduras en trozos, las pechugas enteras (300 g), el aceite, el ajo, las especias y el agua (900 ml), 30 min/100 °C/vel 1/giro inverso. Saca las pechugas, tritura 1 minuto subiendo de vel 5 a 10, desmiga el pollo y vuelve a echarlo, 2 min/90 °C/vel 1/giro inverso. |
-| 0:45 | Táperes | Guarda en la nevera la sopa. Para cenar, la ensalada de huevo y gambas: machaca los 6 huevos pelados con el yogur y las mostazas y añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado. |
+| 0:00 | Tabla | La pechuga de la crema de boniato del domingo (360 g), cruda, en una bolsa al congelador. |
+| 0:05 | Encimera | Para cenar, la ensalada de huevo y gambas: machaca los 6 huevos pelados con el yogur y las mostazas y añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado. |
 
 
 **Recordatorios de la semana:**
-- **Lunes 4:** Cena: calienta la sopa casera de pollo y verduras; con el pan.
+- **Lunes 4:** Comida: la ensalada del gratinado (canónigos y tomate), al momento.
+- **Lunes 4:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Martes 5:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 6:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 6 por la noche:** Pasa el potaje del jueves a la nevera.
 - **Miércoles 6 por la noche:** Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena de mañana).
 - **Jueves 7:** Cena: ensalada de huevo y gambas, al momento (10 minutos): pela los huevos del batch y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
 - **Jueves 7 por la noche:** Pasa las albóndigas del viernes a la nevera.
-- **Viernes 8 por la noche:** Pasa la merluza a la nevera y haz la tártara (fish & chips del sábado).
+- **Viernes 8:** Compra los lenguados o los gallos para la comida del sábado: frescos, hoy o mañana mismo (el que haya).
 - **Sábado 9 por la noche:** Pasa los gambones del congelador a la nevera (arroz del domingo).
 - **Sábado 9 por la noche:** Pasa a la nevera la pechuga de la crema de boniato (cena del domingo).

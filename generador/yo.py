@@ -133,9 +133,9 @@ def reglas():
     return [
         ("Normas por defecto", [
             "Cuando al día le falta proteína (no llega a 120 g por persona, lo que pone cada día del menú), la merienda de los dos es un batido de proteínas con leche y fruta en vez de las natillas.",
-            "El día que a mediodía hay pollo o carne de ternera o de cerdo, la cena es avena con leche y una cucharada de cacao (desde el 28 de diciembre). Cuenta la carne como tal, también la picada; el jamón de las lentejas, del arroz tres delicias o de la ensaladilla de pasta, no. Las cenas fuera no cambian.",
+            "El día que a mediodía hay pollo o carne de ternera o de cerdo, la cena es avena con leche y una cucharada de cacao (desde el 28 de diciembre). Cuenta la carne como tal, también la picada; el jamón de las lentejas o del arroz tres delicias, no. Las cenas fuera no cambian.",
             "Esos días la merienda es casi siempre el batido, y aun así quedan algo por debajo de los demás: unos 160 g de proteína para ti y unos 100–110 g para Indi.",
-            "Con eso quedan 15 cenas en casa por vuelta para tus 11 recetas de cena y la ensalada de huevo de cada semana: sale la sopa cremosa de pollo y se queda tu sopa casera, que es del mismo tipo.",
+            "Con eso, y con los dos platos de pollo que entraron el 29 de diciembre en el sitio de la ensaladilla de pasta (lo elegiste tú), quedan 13 cenas en casa por vuelta: 8 de tus recetas de cena y la ensalada de huevo de cada semana. Salen las dos sopas de pollo (la cremosa y la casera) y la Big Mac Fit, que sigue como opción para los sábados que cenéis en casa.",
             "Cuando falta una receta de cena, la cena es también la avena con leche y cacao.",
             "Si me pasas una receta que ya está, te lo digo y la trato como favorita: entra tan a menudo como dejan las normas (la ensalada de huevo y gambas ya va cada semana).",
         ]),
@@ -146,8 +146,9 @@ def reglas():
         ]),
         ("Tus recetas", [
             "Las que pasas tú (enlace, foto, captura o texto) quedan apuntadas como tuyas y tienen prioridad sobre las demás: entran todas en el ciclo, y si hay que hacer sitio o elegir, se quedan las tuyas.",
-            "Fuera del ciclo solo queda la ternera a la jardinera, porque es el mismo guiso que tu estofado. La crema de zanahoria entra con una tosta de jamón y mozzarella en vez del calamar, porque el pescado no va de cena.",
-            "Las 4 comidas sin pollo que ha buscado Claude (magro en salsa, arroz tres delicias, pastel de carne y ensaladilla de pasta) no son tuyas: cualquier receta que pases les quita el sitio.",
+            "Fuera del ciclo quedan la ternera a la jardinera, porque es el mismo guiso que tu estofado, y las tres cenas que cedieron su día a la avena: la sopa cremosa, la sopa casera y la Big Mac Fit. La crema de zanahoria entra con una tosta de jamón y mozzarella en vez del calamar, porque el pescado no va de cena.",
+            "Las comidas de táper que ha buscado Claude (magro en salsa, arroz tres delicias, pastel de carne, solomillos a la barbacoa y gratinado de pollo al curry) no son tuyas: cualquier receta que pases les quita el sitio.",
+            "El 29 de diciembre salieron la ensaladilla de pasta y el fish & chips, que no te convencían: en su sitio van los solomillos a la barbacoa (semana 3), el gratinado de pollo al curry (semana 5) y, el sábado de la semana 5, lenguado o gallos al horno (el que haya en la pescadería).",
         ]),
         ("Comidas", [
             "Ningún plato se repite dentro de la semana ni de una semana a la siguiente, y tampoco el mismo tipo de plato aunque sea otra receta: entre unas lentejas y las siguientes, una semana sin lentejas; igual con los garbanzos y con los guisos de ternera. Lentejas, como mucho un día por semana.",

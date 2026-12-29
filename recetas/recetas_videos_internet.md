@@ -280,6 +280,33 @@
 
 ---
 
+### Lenguado o gallos al horno con patata panadera y refrito de ajo y limón
+*Fuente: La Caupona (gallos al horno) y Cocinatis (lenguado al horno con patatas) · ≈ 467 kcal · 36 g proteína · 44 g HC · 14 g grasa · por persona*
+
+▶ **Vídeo:** <https://www.youtube.com/watch?v=NIsoQKNqjyQ>  
+▶ **Otro vídeo:** <https://www.youtube.com/watch?v=yUV6w2sboHY>
+
+**Ingredientes:**
+- 2 lenguados o gallos (rapantes) de ración de unos 350–400 g cada uno, limpios: sin cabeza, aletas ni tripas.
+- 500 g de patata.
+- 120 g de cebolla.
+- 80 g de pimiento verde.
+- 24 ml de AOVE (la mitad, para el refrito).
+- 1 limón, 1 diente de ajo, perejil fresco, pimienta y sal.
+
+**Instrucciones:**
+1. Horno a 200 °C. Pela la patata y córtala en rodajas finas; la cebolla y el pimiento verde, en juliana. Mézclalo todo en una fuente con la mitad del aceite y sal, tápalo con papel de aluminio y hornéalo 25 minutos, hasta que la patata esté casi hecha.
+2. Seca el pescado con papel, hazle un corte a lo largo de la espina central por el lado oscuro (para que le entre el aliño) y salpimiéntalo.
+3. Destapa la fuente, pon el pescado sobre las patatas con unas rodajas de limón debajo y baja el horno a 180–190 °C: los gallos, más finos, están en unos 15 minutos; un lenguado grueso, en 20. Está cuando la carne se separa de la espina sin esfuerzo.
+4. Refrito: en una sartén, el resto del aceite con el ajo en láminas; cuando empiece a dorarse, añade la ralladura del limón y el perejil picado, un minuto, y aparta.
+5. Reparte el refrito por encima del pescado y sirve enseguida, con unas gotas de limón.
+
+*Tupper:* Se hace y se come el mismo día.
+*Batch cooking:* Pescado: se hace el mismo día (unos 50 minutos, casi todo de horno). Compradlo fresco el viernes o el mismo sábado: lenguado o gallos, el que haya.
+*Cambios respecto a la fuente:* Con cama de patata, cebolla y pimiento verde para que sea un plato completo; el aceite, medido (12 ml por persona: el vídeo de los gallos pone 100 ml para tres) y medio diente de ajo por persona (ajo 43 en tu test). Ni el lenguado ni el gallo salen en tu test. La misma receta vale para los dos: comprad el que haya ese día.
+
+---
+
 ### Dorada al horno con patatas y cebolla
 *Fuente: Recetas de Cocina Casera · ≈ 486 kcal · 40 g proteína · 43 g HC · 15 g grasa · por persona*
 

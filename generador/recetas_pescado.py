@@ -281,4 +281,18 @@ R["RODA"] = dict(tipo="comida", nombre="Rodaballo al horno con patatas y refrito
           "Sala el rodaballo por los dos lados, ponlo sobre las patatas con la piel oscura hacia arriba, riega con el caldo y hornea 20–25 minutos (hasta que la espina central se separe con facilidad).",
           "Refrito: en una sartén, el resto del aceite con el ajo en láminas y la cayena; cuando el ajo empiece a dorarse, aparta del fuego y añade el vinagre (con cuidado, salpica).",
           "Saca la fuente, vierte el jugo de la bandeja en la sartén del refrito, remueve y riega el rodaballo. Espolvorea perejil y sirve enseguida."])
+R["LENG"] = dict(tipo="comida", nombre="Lenguado o gallos al horno con patata panadera y refrito de ajo y limón",
+   fuente="La Caupona (gallos al horno) y Cocinatis (lenguado al horno con patatas)", url=YT + "NIsoQKNqjyQ", url2=YT + "yUV6w2sboHY",
+   tupper="Se hace y se come el mismo día",
+   grupos=[("Ingredientes", [("lenguado", 400, "{1|lenguado o gallo (rapante) de ración|lenguados o gallos (rapantes) de ración} de unos 350–400 g cada uno, limpios: sin cabeza, aletas ni tripas"),
+       ("patata", 250, "{250} g de patata"), ("cebolla", 60, "{60} g de cebolla"), ("pim_verde", 40, "{40} g de pimiento verde"),
+       ("aove", 12, "{12} ml de AOVE (la mitad, para el refrito)"),
+       ("x:Limones", 0, "{1/2|limón|limones}, {1/2|diente|dientes} de ajo, perejil fresco, pimienta y sal")])],
+   pasos=["Horno a 200 °C. Pela la patata y córtala en rodajas finas; la cebolla y el pimiento verde, en juliana. Mézclalo todo en una fuente con la mitad del aceite y sal, tápalo con papel de aluminio y hornéalo 25 minutos, hasta que la patata esté casi hecha.",
+          "Seca el pescado con papel, hazle un corte a lo largo de la espina central por el lado oscuro (para que le entre el aliño) y salpimiéntalo.",
+          "Destapa la fuente, pon el pescado sobre las patatas con unas rodajas de limón debajo y baja el horno a 180–190 °C: los gallos, más finos, están en unos 15 minutos; un lenguado grueso, en 20. Está cuando la carne se separa de la espina sin esfuerzo.",
+          "Refrito: en una sartén, el resto del aceite con el ajo en láminas; cuando empiece a dorarse, añade la ralladura del limón y el perejil picado, un minuto, y aparta.",
+          "Reparte el refrito por encima del pescado y sirve enseguida, con unas gotas de limón."])
+R["LENG"]["batch"] = "Pescado: se hace el mismo día (unos 50 minutos, casi todo de horno). Compradlo fresco el viernes o el mismo sábado: lenguado o gallos, el que haya."
+
 R["RODA"]["batch"] = "Pescado: se hace el mismo día (unos 50 minutos, casi todo de horno). Cómpralo fresco el viernes o el mismo sábado."

@@ -133,10 +133,10 @@
 
 | Día | Comida (60 %) | Cena (60 %) | Sin entreno | Con pádel | Con gimnasio |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Lunes 4 ene | Ensaladilla de pasta y jamón con huevo duro (≈741 kcal) | Sopa casera de pollo y verduras (≈568 kcal) | ≈1.867 kcal · 179 g | ≈2.040 kcal · 190 g | ≈2.259 kcal · 173 g |
+| Lunes 4 ene | Gratinado de patata y pollo al curry (≈780 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.851 kcal · 182 g | ≈2.024 kcal · 193 g | ≈2.243 kcal · 176 g |
 | Martes 5 ene | Solomillo de cerdo en salsa de pimientos del piquillo con patatas (≈798 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.870 kcal · 162 g | ≈2.043 kcal · 173 g | ≈2.261 kcal · 156 g |
 | Miércoles 6 ene | Ternera melosa al miso y ajo con arroz (≈658 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.684 kcal · 157 g | ≈1.857 kcal · 168 g | ≈1.921 kcal · 158 g |
 | Jueves 7 ene | Potaje de garbanzos con acelgas y huevo (≈638 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.765 kcal · 170 g | ≈1.938 kcal · 181 g | ≈2.157 kcal · 164 g |
 | Viernes 8 ene | Albóndigas caseras en salsa de tomate con arroz integral (≈795 kcal) | Fuera | ≈1.323 kcal · 120 g | ≈1.496 kcal · 131 g | ≈1.590 kcal · 114 g |
-| Sábado 9 ene | Fish & chips fit con tártara de yogur y guisantes a la hierbabuena (≈801 kcal) | Fuera | ≈1.283 kcal · 123 g | ≈1.456 kcal · 134 g | ≈1.415 kcal · 111 g |
+| Sábado 9 ene | Lenguado o gallos al horno con patata panadera y refrito de ajo y limón (≈560 kcal) | Fuera | ≈1.042 kcal · 106 g | ≈1.215 kcal · 117 g | ≈1.174 kcal · 95 g |
 | Domingo 10 ene | Arroz meloso con gambones (≈609 kcal) | Crema de boniato y puerro con pollo y huevo pochado (≈633 kcal) | ≈1.724 kcal · 166 g | ≈1.897 kcal · 177 g | ≈1.961 kcal · 168 g |

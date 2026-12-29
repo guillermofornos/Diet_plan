@@ -66,6 +66,7 @@ M = {
  "rape": ("Pescado", "Rape limpio congelado (cola o medallones, sin espina)", lambda v: (g(v), "")),
  "salmon": ("Pescado", "Lomos de salmón (frescos o congelados)", lambda v: (g(v), "")),
  "rodaballo": ("Pescado", "Rodaballo entero, fresco", lambda v: (f"{ud(v, 1100)}", "de 1–1,2 kg; que os lo limpien: vaciado y sin aletas")),
+ "lenguado": ("Pescado", "Lenguados o gallos (rapantes) de ración, frescos", lambda v: (f"{ud(v, 400)}", "de unos 350–400 g cada uno; el que haya ese día. Que os los limpien: sin cabeza, aletas ni tripas")),
  "lubina": ("Pescado", "Lubinas de ración, enteras y sin escamar", lambda v: (f"{ud(v, 350)}", "de unos 350–400 g cada una; que te las vacíen, pero con escamas")),
  "dorada_sal": ("Pescado", "Doradas de ración, enteras y sin escamar", lambda v: (f"{ud(v, 400)}", "de unos 400 g cada una; que te las vacíen, pero con escamas")),
  "bacalao": ("Pescado", "Lomos de bacalao congelados", lambda v: (g(v), "mira si son desalados")),

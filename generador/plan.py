@@ -54,12 +54,12 @@ CICLO = [
   ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "SALM2", "ME_D", FUERA), ("D4S", "LUBSAL", "ME_D", "FIN")],
  [("D1", "CARRI", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "ENSHUEVO"), ("D4S", "POTG", "ME_D", "KEB"), ("D1", "ALBON", "ME_E", "CENAC"),
   ("D4", "ARRPOL", "ME_E", FUERA), ("D4S", "ARRSEC", "ME_D", FUERA), ("D2", "RAPE", "ME_D", "CREMZAN2")],
- [("D1", "LENTJ", "ME_E", "FAJ"), ("D4", "PASTAF", "ME_E", "FF2"), ("D4S", "TERESC", "ME_D", "CENAC"), ("D1", "ARR3D", "ME_E", "CREMCAL"),
+ [("D1", "LENTJ", "ME_E", "FAJ"), ("D4", "BBQ", "ME_E", "CENAC"), ("D4S", "TERESC", "ME_D", "CENAC"), ("D1", "ARR3D", "ME_E", "CREMCAL"),
   ("D4", "PASTEL", "ME_E", FUERA), ("D4S", "SALM1", "ME_D", FUERA), ("D2", "SEPIA", "ME_D", "ENSHUEVO")],
  [("D1", "RISOT", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "CRI"), ("D4S", "ESTOF", "ME_D", "CENAC"), ("D1", "BOLO", "ME_E", "CENAC"),
   ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "DORSAL", "ME_D", FUERA), ("D2", "GCAL", "ME_D", "ENSHUEVO")],
- [("D1", "PASTAF", "ME_E", "SOPAV"), ("D1", "SOLPIQ", "ME_E", "CENAC"), ("D2", "MISO", "ME_D", "CENAC"), ("D1", "POTG", "ME_E", "ENSHUEVO"),
-  ("D4", "ALBON", "ME_E", FUERA), ("D4S", "FISHCHIPS", "ME_D", FUERA), ("D2", "ARRGAMB", "ME_D", "CASTA")],
+ [("D1", "CURRY", "ME_E", "CENAC"), ("D1", "SOLPIQ", "ME_E", "CENAC"), ("D2", "MISO", "ME_D", "CENAC"), ("D1", "POTG", "ME_E", "ENSHUEVO"),
+  ("D4", "ALBON", "ME_E", FUERA), ("D4S", "LENG", "ME_D", FUERA), ("D2", "ARRGAMB", "ME_D", "CASTA")],
 ]
 # Las semanas 9 a 11 (7 a 27 de diciembre) ya pasaron cuando llegó la norma de la avena (27 de diciembre): se quedan con
 # las cenas que tuvieron, las del ciclo de entonces.
@@ -104,7 +104,7 @@ def montar_ciclo():
     SEMANAS[:] = [s for s in SEMANAS if s["num"] < CICLO_SEMANA] + ([semana_ciclo(n) for n in range(CICLO_SEMANA, ULTIMA_SEMANA + 1)] if CICLO else [])
 montar_ciclo()
 PESCADOS = {"merluza": "merluza", "bacalao": "bacalao", "gambas": "gambas", "gambas_coc": "gambas", "gambones": "gambas", "calamar": "calamar",
-            "sepia": "sepia", "pulpo": "pulpo", "dorada": "dorada", "rape": "rape", "rodaballo": "rodaballo", "salmon": "salmón", "lubina": "lubina", "dorada_sal": "dorada", "atun": "atún", "atun_fresco": "atún"}
+            "sepia": "sepia", "pulpo": "pulpo", "dorada": "dorada", "rape": "rape", "rodaballo": "rodaballo", "lenguado": "lenguado o gallo", "salmon": "salmón", "lubina": "lubina", "dorada_sal": "dorada", "atun": "atún", "atun_fresco": "atún"}
 PLATOS = ("comida", "cena")
 # Cenas fijas, una por semana (la ensalada de huevo y gambas, pedida el 25 de noviembre): no cuentan en la norma
 # de no repetir ni en la rotación de pescado
@@ -225,8 +225,14 @@ FRECUENCIA_CICLO = {"ESTOF": 2, "BOLO": 2}
 PROPIAS_FUERA = {
  "JARD": "es el mismo guiso que su estofado, que es el que pidió como habitual (22 de noviembre)",
  "CREMZAN": "llevaba calamar y el pescado no va de cena: entra como CREMZAN2, con tosta de jamón y mozzarella",
- "SOPA": "con la avena de cena los días de carne a mediodía (27 de diciembre) quedan 15 cenas por vuelta para 16: sus 11 cenas y la "
-         "ensalada de huevo de cada semana. Sale esta porque es de la misma familia que su sopa casera (SOPAV), que se queda",
+ "SOPA": "con la avena de cena los días de carne a mediodía (27 de diciembre) quedaban 15 cenas por vuelta para 16: sus 11 cenas y la "
+         "ensalada de huevo de cada semana. Salió esta por ser de la misma familia que su sopa casera (SOPAV)",
+ # 29 de diciembre: no quiso la ensaladilla de pasta (PASTAF) y, al preguntarle, eligió platos con carne en su sitio (BBQ y CURRY)
+ # sabiendo que esos dos días la cena pasaba a ser la avena y que salían del ciclo estas dos cenas suyas
+ "FF2": "el martes de la semana 3 hay solomillos a la barbacoa en vez de la ensaladilla de pasta, y con carne a mediodía la cena es "
+        "la avena (lo eligió él el 29 de diciembre). Sigue como opción para los sábados que cenen en casa",
+ "SOPAV": "el lunes de la semana 5 hay gratinado de pollo al curry en vez de la ensaladilla de pasta, y con carne a mediodía la cena "
+          "es la avena (lo eligió él el 29 de diciembre)",
 }
 POLLO = {"pechuga", "solomillo"}
 def lleva_pollo(c):
@@ -244,7 +250,7 @@ def comprobar_pollo(desde=CICLO_SEMANA):
     return errores
 # Norma del 27 de diciembre: el día que a mediodía hay pollo o algo con carne de ternera o de cerdo, la cena es la avena
 # con leche y una cucharada de cacao (CENA_POR_DEFECTO). Cuenta la carne como tal, entera o picada; el jamón que llevan
-# las lentejas, el arroz tres delicias o la ensaladilla de pasta no cuenta (si contara, casi todas las cenas serían avena).
+# las lentejas o el arroz tres delicias no cuenta (si contara, casi todas las cenas serían avena).
 # Las cenas fuera o libres no se tocan. Vale desde la semana 12 (28 de diciembre).
 AVENA_SEMANA = 12
 CARNE = POLLO | {"ternera", "ternera_guiso", "ternera_pieza", "carrillera", "picada_mixta", "magro_cerdo", "solomillo_cerdo", "secreto"}
@@ -345,6 +351,7 @@ CAMBIOS = {
  "SOLPIQ": "La salsa, solo con cebolla, piquillos y caldo (sin nata ni vino); el aceite, medido; con patata y pan para que sea un plato completo de táper.",
  "CARNEG": "Sin vino (alcohol 51 en tu test): caldo de carne; el aceite, medido; ternera de guisar magra. Cantidades para 2.",
  "CREMVER": "Judías verdes y zanahoria en vez del calabacín (te sienta mal); caldo de verduras; jamón crujiente como en la receta y huevos cocidos de segundo para que sea una cena completa. La receta es para 4: cantidades pasadas a 2.",
+ "LENG": "Con cama de patata, cebolla y pimiento verde para que sea un plato completo; el aceite, medido (12 ml por persona: el vídeo de los gallos pone 100 ml para tres) y medio diente de ajo por persona (ajo 43 en tu test). Ni el lenguado ni el gallo salen en tu test. La misma receta vale para los dos: comprad el que haya ese día.",
  "RODA": "Sin vino blanco (alcohol 51 en tu test): caldo de pescado; el aceite, medido (la receta pone un buen chorro); un solo diente de ajo para los dos (ajo 43). Rodaballo: verde en tu test.",
  "ARRSEC": "Secreto ibérico en vez de carrilleras (en tiras y dorado al principio, así no necesita 1 hora); sin Pedro Ximénez ni vino tinto (alcohol 51 en tu test): caldo y un poco de balsámico; 70 g de arroz por persona en vez de 90 y el aceite medido; la mitad de ajos tiernos (ajo 43).",
  "ENSHUEVO": "Apio en vez de pepino (45 en tu test), yogur +Proteínas en vez de griego ligero y 40 g de pan integral tostado para que la cena no se quede corta. Cantidades de la receta, por persona. La receta dice 390 kcal y 46 g de proteína por ración; con el pan, ≈473 kcal y 49 g.",
@@ -375,9 +382,13 @@ BATCH = {**{n: b for n, b in _BATCH_FIJOS.items() if n < CICLO_SEMANA}, **{s["nu
 NOTA_CICLO = {
  1: "Las 2 lubinas de la comida del domingo se hacen a la sal: enteras y sin escamar. Mejor frescas: no las compréis hoy, sino el sábado que viene, con la compra de la semana siguiente. El salmón de la comida del sábado, fresco el viernes (o congelado, y a la nevera la noche antes).",
  2: "Las carrilleras de ternera (carrillada de vacuno) son para el batch de mañana: si las compráis congeladas, a la nevera en cuanto lleguéis a casa. El secreto ibérico del arroz del sábado va al congelador en el batch de mañana. El pulpo del martes viene cocido y envasado: mirad la fecha.",
- 3: "La carne picada de la Big Mac del martes va al congelador en el batch de mañana, y la del pastel se cocina ese día. El salmón de la comida del sábado, fresco el viernes (o congelado, y a la nevera la noche antes). La sepia del domingo, congelada.",
+ 3: "La carne picada del pastel se cocina en el batch de mañana. La granada de la ensalada del martes, entera (se desgrana al momento). El salmón de la comida del sábado, fresco el viernes (o congelado, y a la nevera la noche antes). La sepia del domingo, congelada.",
  4: "Las 2 doradas de la comida del sábado se hacen a la sal: enteras y sin escamar. Mejor frescas, compradas el viernes o el mismo sábado; si no, congeladas enteras, y a la nevera la noche antes. El pulpo del martes viene cocido y envasado: mirad la fecha. El calamar del domingo, congelado.",
- 5: "La merluza del fish & chips del sábado y los gambones del arroz del domingo, congelados. La pechuga de la crema del domingo va al congelador en el batch de mañana.",
+ 5: "Los lenguados o gallos de la comida del sábado no los compréis hoy: frescos, el viernes o el mismo sábado (están en la lista para que no se olviden). Los gambones del arroz del domingo, congelados. La pechuga de la crema del domingo va al congelador en el batch de mañana.",
+}
+# Las notas de las semanas 9 a 11 (ya pasadas), donde eran distintas de las de ahora
+NOTA_CICLO_ANTES = {
+ 3: "La carne picada de la Big Mac del martes va al congelador en el batch de mañana, y la del pastel se cocina ese día. El salmón de la comida del sábado, fresco el viernes (o congelado, y a la nevera la noche antes). La sepia del domingo, congelada.",
 }
 # Lo que añade a esas notas el ciclo del 27 de diciembre (las semanas de antes no lo llevan)
 NOTA_AVENA = {
@@ -397,7 +408,7 @@ NOTA_COMPRA = {
 }
 for _s in SEMANAS:
     if "ciclo" in _s:
-        NOTA_COMPRA[_s["num"]] = " ".join(x for x in (NOTA_FESTIVOS.get(_s["num"]), NOTA_CICLO[_s["ciclo"]], NOTA_AVENA.get(_s["ciclo"]) if _s["num"] >= AVENA_SEMANA else None) if x)
+        NOTA_COMPRA[_s["num"]] = " ".join(x for x in (NOTA_FESTIVOS.get(_s["num"]), (NOTA_CICLO_ANTES if _s["num"] in CICLO_ANTES else {}).get(_s["ciclo"], NOTA_CICLO[_s["ciclo"]]), NOTA_AVENA.get(_s["ciclo"]) if _s["num"] >= AVENA_SEMANA else None) if x)
 PREP = {n: b['recordatorios'] for n, b in BATCH.items()}
 if __name__ == "__main__":
     for s in SEMANAS: print(f"Semana {s['num']}: {', '.join(sorted(pescados_semana(s))) or '—'}")

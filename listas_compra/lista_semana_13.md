@@ -4,48 +4,49 @@
 
 *Truco: compra el pescado congelado. Casi todo el pollo se cocina o se marina en el batch del domingo; el del fin de semana va crudo al congelador y se pasa a la nevera la noche antes (ver «Recordatorios de la semana» en el menú).*
 
-> **Ojo:** La merluza del fish & chips del sábado y los gambones del arroz del domingo, congelados. La pechuga de la crema del domingo va al congelador en el batch de mañana.
+> **Ojo:** Los lenguados o gallos de la comida del sábado no los compréis hoy: frescos, el viernes o el mismo sábado (están en la lista para que no se olviden). Los gambones del arroz del domingo, congelados. La pechuga de la crema del domingo va al congelador en el batch de mañana.
 
 ## Fruta y verdura
 - 14 Plátanos (desayunos y meriendas)
 - 14 Kiwis (desayunos y meriendas)
 - 1 Aguacates (unos 120 g de pulpa)
-- 460 g Pimientos rojos o de colores
-- 60 g Pimientos verdes italianos
-- 930 g Cebollas (incluye cebolleta y morada)
-- 240 g Zanahorias
-- 180 g Tomates (incluye cherrys)
-- 1,5 kg Patatas
+- 340 g Pimientos rojos o de colores
+- 140 g Pimientos verdes italianos
+- 880 g Cebollas (incluye cebolleta y morada)
+- 80 g Zanahorias
+- 220 g Tomates (incluye cherrys)
+- 1,8 kg Patatas
 - 300 g Boniatos
-- 330 g Puerros
+- 280 g Puerros
 - 1 Apio (paquete de ramas o una mata pequeña; se usan 150 g)
 - 200 g Acelgas
-- Hierbabuena
+- 1 bolsa Rúcula o canónigos (unos 60 g)
 - Limones
 - Perejil
 
 ## Carne, huevos y tofu
-- 2 docenas y media Huevos (se usan 24)
+- 2 docenas Huevos (se usan 21)
 - 400 ml Claras de huevo pasteurizadas
-- 660 g Pechuga de pollo
-- 160 g Jamón cocido extra
+- 360 g Pechuga de pollo
+- 360 g Solomillos de pollo
 - 320 g Carne picada magra, mitad ternera y mitad cerdo (pídela en la carnicería y cocínala en 24 horas)
 - 340 g Solomillo de cerdo (una pieza grande o dos pequeñas)
 - 340 g Ternera para guisar en tacos (jarrete (morcillo), aguja o llana, sin grasa visible)
 
 ## Pescado
 - 200 g Gambas o langostinos cocidos y pelados (congelados) (para la ensalada de huevo; a la nevera la noche antes)
-- 360 g Merluza congelada (lomos o filetes)
 - 500 g Gambones crudos congelados, enteros (unos 12)
+- 2 Lenguados o gallos (rapantes) de ración, frescos (de unos 350–400 g cada uno; el que haya ese día. Que os los limpien: sin cabeza, aletas ni tripas)
 
 ## Lácteos
-- 10 Yogures naturales sin azúcar (de 125 g)
+- 8 Yogures naturales sin azúcar (de 125 g)
 - 1 Yogur +Proteínas natural (vasitos de 120 g, en packs de 4)
 - 6 Natillas +Proteínas (2 packs de 4)
-- 2,82 L Leche o bebida de soja sin azúcar
+- 1 bola Mozzarella fresca (se usan 80 g)
+- 3,5 L Leche o bebida de soja sin azúcar
 
 ## Pan y tortillas
-- 1,15 kg Pan integral (100% integral)
+- 1,09 kg Pan integral (100% integral)
 
 ## Despensa
 - 1 bote Pimientos del piquillo (bote o lata) (se usan 160 g)
@@ -54,33 +55,26 @@
 - 140 g Arroz redondo
 - 150 g Arroz basmati
 - 1 bote Miel (si no te queda; se usan 10 g)
-- 140 g Pasta corta (macarrones, hélices o lacitos)
 - 1 tarro Pasta de miso (se usan 10 g; en la sección de cocina asiática)
-- 1 lata pequeña Maíz dulce en conserva (se usan 50 g)
-- 460 g Copos de avena
-- 50 g Copos de maíz sin azúcar (para los rebozados)
+- 600 g Copos de avena
 - 90 g Pipas de calabaza sin sal
-- 1 bote Cacao puro en polvo, sin azúcar (si no os queda; se usan 30 g)
+- 1 bote Cacao puro en polvo, sin azúcar (si no os queda; se usan 50 g)
 - 240 g Proteína whey en polvo (para los batidos de la merienda; mira cuánta os queda)
 - 420 g Tomate triturado natural
 - 1 Tomate concentrado (tubo o lata pequeña; si no te queda)
-- 1 bote Carne de pimiento choricero (se usan 10 g)
-- 1 bote Alcaparras (se usan 15 g)
-- 1 lata Aceitunas sin hueso (se usan 30 g)
 - 1 brik de 1 L Caldo de carne bajo en sal (se usan 120 ml)
 - 1 Salsa de soja baja en sodio (si no te queda)
 - 1 Mostaza (si no te queda)
 - 1 brik de 1 L Caldo de pollo bajo en sal (se usan 200 ml)
 - 1 brik de 1 L Caldo de verduras bajo en sal (se usan 500 ml)
-- 140 ml Aceite de oliva virgen extra (se usan esta semana)
+- 130 ml Aceite de oliva virgen extra (se usan esta semana)
 - Mostaza en grano, a la antigua (si no os queda)
 
 ## Congelados
-- 200 g Guisantes finos congelados
 - 160 g Judías verdes troceadas congeladas
 
 ## Especias y condimentos
-- Ajo, Azafrán, Comino, Jengibre, Laurel, Romero o tomillo, Sésamo, Vinagre (revisa lo que tienes)
+- Ajo, Azafrán, Curry en polvo, Jengibre, Laurel, Sésamo, Vinagre (revisa lo que tienes)
 - Sal, pimienta, ajo en polvo y cebolla en polvo (básicos)
 
 ## Opcional: Big Mac en casa el sábado (x2)
