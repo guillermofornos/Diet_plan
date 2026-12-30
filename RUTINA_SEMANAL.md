@@ -4,7 +4,7 @@
 
 > Sale de los 61 vídeos del Dr. Borja Bandera que me pasaste (49 y 12 más), cruzados con tu test de intolerancias, tu plan de comidas y lo que marca tu Google Health de cada semana. El 30 de diciembre los he vuelto a contrastar con las transcripciones completas: 45 puntos faltaban o estaban mal resumidos, y ya están dentro. Lo que es tuyo no cambia: el menú, el 60 %, las 3 cervezas y el desayuno solo los días de gimnasio.
 >
-> Gimnasio: lunes, pecho por tu cuenta; martes, jueves y viernes a las 8:40 con Indi, sin pecho. Pádel: clase el viernes a las 13:30 y el sábado a las 10:00 con Indi, y el partido, el domingo. Te levantas a las 7:00 (el miércoles, a las 8:30) y la mañana va siempre igual: estudio, desayuno, Duolingo y gimnasio. A las 17:30 acabas de trabajar: 25 minutos de casa y 45 de lectura. Antes de acostarte, 15 minutos para dejar listo el día siguiente. He supuesto que el lunes entrenas a la misma hora que los demás días. Si no es así, dímelo y lo muevo.
+> Gimnasio: lunes, pecho por tu cuenta; martes, jueves y viernes a las 8:40 con Indi, sin pecho. Pádel: clase el viernes a las 13:30 y el sábado a las 10:00 con Indi, y el partido, el domingo. Te levantas a las 7:00 (el miércoles, a las 8:30) y la mañana va siempre igual: estudio, desayuno, Duolingo y gimnasio. La comida, de 13:00 a 14:00. De 16:45 a 17:30, el segundo bloque de estudio, y ahí se acaba la jornada: 25 minutos de casa y 45 de lectura. Por la noche, 15 minutos para dejar listo el día siguiente y una serie de 22:00 a 23:00. He supuesto que el lunes entrenas a la misma hora que los demás días. Si no es así, dímelo y lo muevo.
 >
 > Los suplementos nuevos y cualquier cambio de dosis son propuestas para hablar con tu médico. Los vídeos son divulgación, no una consulta.
 
@@ -73,7 +73,7 @@ Lo que más pesa para llegar al 14 %, ordenado y puntuado según lo que dice el 
 | **10** | Moverte | 10.000 pasos y 8 de las 9 horas de trabajo con 250 pasos. |
 | **8** | Fibra y fermentados | Avena o legumbre, 2–3 piezas de fruta, verdura en comida y cena, y kéfir o yogur. |
 | **5** | Nada después de la cena | Hasta la primera toma del día siguiente: el desayuno de las 7:45 con gimnasio (11 horas), el cazo de las 10:30 el miércoles (14) y lo de antes del pádel el fin de semana. |
-| **4** | Luz y pantallas | Luz de día por la mañana y pantallas fuera a las 22:00. |
+| **4** | Luz y pantallas | Luz de día por la mañana; móvil y ordenador fuera a las 22:00 y la serie apagada a las 23:00. |
 | **3** | Suplementos | Creatina, vitamina D y omega 3 con la comida. |
 
 ## Sí, no y con tope
@@ -96,9 +96,9 @@ Lo que sale de los 61 vídeos, pasado por tu test y ordenado por peso. A: decide
 | **B** | Luz de día antes de las 9:00 y 15 minutos andando después de comer y de cenar. |
 | **B** | Agua: 2–2,5 litros, y el último vaso, con la cena. |
 | **B** | Comer sentado, sin móvil, masticando bien y en 20 minutos o más. Antes de empezar, un minuto respirando despacio. |
-| **B** | Leer 45 minutos a las 18:00, de lunes a viernes, y en papel antes de dormir, de 22:15 a 23:00. |
+| **B** | Leer 45 minutos en papel a las 18:00, de lunes a viernes. |
 | **B** | Tapones para dormir todas las noches, haya ruido o no: de silicona y cómodos de lado. |
-| **C** | 25 minutos de casa al acabar de trabajar (17:30) y 15 para dejar listo el día siguiente (22:00). |
+| **C** | 25 minutos de casa al acabar de trabajar (17:30) y 15 para dejar listo el día siguiente (21:45). |
 | **C** | Escaleras: 3–6 pisos (50–100 escalones), de subida y de bajada. Más de 150 escalones al día se asocian a un 13 % más de artrosis de rodilla; es un estudio de observación. |
 | **C** | En el trabajo, una cosa cada vez: dos bloques de 90 minutos sin correo ni mensajes. |
 | **C** | Aceite de oliva virgen extra como única grasa de cocina; orégano, romero, cebolla y cúrcuma con pimienta, sin medida. |
@@ -134,7 +134,7 @@ Lo que sale de los 61 vídeos, pasado por tu test y ordenado por peso. A: decide
 | **A** | Picar entre horas y cualquier cosa después de la cena. |
 | **A** | Repetir o comer de la fuente: se sirve el plato y lo demás se guarda. |
 | **A** | Compensar: si un día te pasas, al siguiente ni ayuno ni doble sesión. Se vuelve al plan en la comida que toque y sin reñirte: castigarse hace abandonar antes. |
-| **A** | Pantallas en la cama y series después de las 22:00 entre semana. El fútbol del martes es la excepción. |
+| **A** | Pantallas en la cama, y series más allá de las 23:00 entre semana. El fútbol del martes es la excepción. |
 | **A** | Cambiar una sesión de fuerza por más pádel. |
 | **B** | Entrenar al fallo, y añadir más alta intensidad a los tres días de pádel. |
 | **B** | Entrenar a tope o pesado tras una noche de menos de 6 horas: ese día, técnica, poco peso o andar. El límite de 6 horas es mío. |
@@ -179,9 +179,9 @@ Lo que sale de los 61 vídeos, pasado por tu test y ordenado por peso. A: decide
 | **8 g** | Cacao al día: el de la avena. |
 | **20 min** | De siesta, y antes de las 16:00. |
 | **1 h** | De diferencia en la hora de levantarte entre el diario y el fin de semana. El miércoles es hora y media: lo elegiste tú, por el fútbol. |
-| **17:30** | Fin del trabajo. |
+| **17:30** | Fin del trabajo y del estudio. |
 | **20:30** | Para sentarte a cenar fuera viernes y sábado: cenar a las 23:00 un día y a las 20:00 el siguiente es, para el intestino, un pequeño cambio de hora. |
-| **22:00** | Fin de las pantallas. El martes de fútbol, al acabar el partido. |
+| **23:00** | Fin de la serie, aunque el capítulo no haya acabado; el móvil y el ordenador, a las 22:00. El martes de fútbol, al acabar el partido. |
 | **1** | Producto con edulcorante al día, pasado el mes del intestino, y mejor no todos los días: lo que preocupa son años de consumo diario. |
 | **0** | Quemaduras de sol. |
 
@@ -197,9 +197,9 @@ Lo que sale de los 61 vídeos, pasado por tu test y ordenado por peso. A: decide
 | **Jueves** | Gimnasio con Indi · Espalda y hombro | Estudio a las 7:15, desayuno a las 7:45 y Duolingo a las 8:15. 08:40, dominadas, remos, press militar y brazos, y 25 minutos de cinta con cuesta. | Cena ligera: mañana tocan pierna y pádel. |
 | **Viernes** | Gimnasio con Indi y clase de pádel | Estudio a las 7:15, desayuno a las 7:45 y Duolingo a las 8:15. 08:40, peso muerto rumano, hip thrust y core, sin cinta. 13:30, clase de pádel de una hora. | A las 12:30, la fruta de la merienda; la comida, a las 15:00. Cena fuera, en la mesa a las 20:30 como tarde: proteína con verdura. A dormir, como mucho una hora más tarde. |
 | **Sábado** | Clase de pádel con Indi | Arriba a las 8:00 como tarde, sin estudio, y Duolingo. A las 8:30, la tostada con el cazo de proteína; a las 10:00, la clase. | Compra en Mercadona al salir de la clase. Cena fuera, a la misma hora que el viernes. |
-| **Domingo** | Partido de pádel o descanso activo | El partido, si sale. Si no, paseo largo de 45–60 minutos por un sitio verde, mejor acompañado. Batch cooking en dos tandas. | Pescado a mediodía y cena ligera. A las 22:00, 15 minutos para dejar lista la semana: bolsa del gimnasio, bolsa de pádel, táperes. |
+| **Domingo** | Partido de pádel o descanso activo | El partido, si sale. Si no, paseo largo de 45–60 minutos por un sitio verde, mejor acompañado. Batch cooking en dos tandas. | Pescado a mediodía y cena ligera. A las 21:45, 15 minutos para dejar lista la semana: bolsa del gimnasio, bolsa de pádel, táperes. |
 
-De lunes a viernes, además, 25 minutos de casa a las 17:30 y 45 de lectura a las 18:00. Los días con Indi nunca llevan pecho: todo el pecho de la semana va el lunes. La cinta va martes y jueves: el viernes ya hay pierna por la mañana y pádel a mediodía. El estudio, de lunes a viernes; el Duolingo y la lectura de la noche, los siete días.
+De lunes a viernes, además: la comida, de 13:00 a 14:00 (el viernes, de 15:00 a 16:00); estudio de 16:45 a 17:30; 25 minutos de casa, y 45 de lectura a las 18:00. Los días con Indi nunca llevan pecho: todo el pecho de la semana va el lunes. La cinta va martes y jueves: el viernes ya hay pierna por la mañana y pádel a mediodía. El estudio, de lunes a viernes; el Duolingo, los siete días.
 
 ## Tus mañanas y tus tardes
 
@@ -209,8 +209,10 @@ De lunes a viernes, además, 25 minutos de casa a las 17:30 y 45 de lectura a la
 - El estudio va primero porque es lo que más cabeza pide: en la mesa, con temporizador, un solo curso y solo su pestaña abierta. Ni correo ni mensajes hasta acabar.
 - El desayuno, con el cazo de proteína, sentado y sin pantalla, siempre a la misma hora. Termina unos 25 minutos antes de entrenar: si te pesa en la sesión, deja la tostada para la vuelta y tómate antes el batido.
 - Lo que cuesta desayunar antes de entrenar: de la cena al desayuno pasan 11 horas, no las 12 que pide el endocrino, y esos cuatro días comes en una ventana de 13 horas, no de 12. Es poca diferencia y la decisión es tuya.
-- A las 17:30 se acaba el trabajo: 25 minutos de ordenar y tareas de casa y, de 18:00 a 18:45, lectura. El viernes, igual.
-- Por la noche, de domingo a jueves: a las 22:00, pantallas fuera y 15 minutos para dejar listo lo de mañana; a las 22:15, lectura en papel; a las 23:00, luz apagada. Hasta las 7:00 son 8 horas en la cama.
+- De 16:45 a 17:30, el segundo bloque de estudio: 45 minutos con la misma lista, por donde la dejaste por la mañana. Con los 30 de las 7:15 suman 1 hora y cuarto al día.
+- A las 17:30 se acaba la jornada: 25 minutos de ordenar y tareas de casa y, de 18:00 a 18:45, lectura. El viernes, igual.
+- Por la noche: a las 21:45, 15 minutos para dejar listo lo de mañana (de domingo a jueves); de 22:00 a 23:00, una serie, y a las 23:00, luz apagada. Hasta las 7:00 son 8 horas en la cama.
+- La serie es decisión tuya: el endocrino pide lo contrario, papel y nada de pantallas antes de dormir. Para que cueste menos sueño: en la tele del salón y no en la cama, con luz baja, sin que salte sola al capítulo siguiente y sin móvil en la mano. Mira en Google Health dos semanas: si tardas más en dormirte o bajas de 7 horas, los últimos 15 minutos vuelven a ser de papel.
 
 ### Noches de fútbol
 
@@ -238,17 +240,18 @@ De lunes a viernes, además, 25 minutos de casa a las 17:30 y 45 de lectura a la
 | 08:40 | **Gimnasio** | Lunes, pecho; martes, jueves y viernes, con Indi. Sesión de 50–55 minutos, y 25 de cinta martes y jueves. Los días sin gimnasio, 20 minutos andando a paso vivo, con luz de día. |
 | 10:15 | **Trabajo** | Alarma cada 45 minutos: 2–3 minutos de pie, con 15–20 sentadillas, un tramo de escaleras o un paseo por casa. Son los 250 pasos por hora que mide Google Health. Botella de agua a la vista. |
 | 10:30 | **Cazo del miércoles** | Solo el miércoles, que no hay desayuno: uno de tus dos cazos de proteína con el kiwi de la merienda. El otro cazo, de postre en la cena. |
-| 13:15 | **Comida** | Tu 60 %, sentado, sin móvil y en no menos de 20 minutos. Con ella: la creatina (5 g en un vaso grande de agua, 300–375 ml), la vitamina D y el omega 3. El viernes, a las 15:00, después de la clase de pádel. |
-| 13:45 | **Paseo** | 15 minutos andando nada más comer: unos 2.000 pasos y la glucosa de la comida mucho más plana. |
+| 13:00 | **Comida** | Una hora. Tu 60 %, sentado, sin móvil y en no menos de 20 minutos. Con ella: la creatina (5 g en un vaso grande de agua, 300–375 ml), la vitamina D y el omega 3. El viernes, de 15:00 a 16:00, después de la clase de pádel. |
+| 13:45 | **Paseo** | 15 minutos andando nada más comer, dentro de esa hora: unos 2.000 pasos y la glucosa de la comida mucho más plana. |
 | 16:30 | **Merienda** | La del menú. El miércoles, sin su kiwi, que ya va a las 10:30. El viernes, su fruta a las 12:30, una hora antes de la clase de pádel, y el resto a media tarde. |
-| 17:30 | **Fin del trabajo y casa** | Ni correo ni mensajes de trabajo a partir de ahí. 25 minutos de ordenar y tareas de casa, de lunes a viernes: también suman pasos. |
-| 18:00 | **Lectura** | 45 minutos, de lunes a viernes. Aquí van los libros que hacen pensar (negocios, técnica); por la noche, los que no. |
+| 16:45 | **Estudio** | Segundo bloque, de lunes a viernes: 45 minutos con temporizador, sin correo ni mensajes. La misma lista, por donde la dejaste por la mañana. |
+| 17:30 | **Fin de la jornada y casa** | Ni correo ni mensajes de trabajo a partir de ahí. 25 minutos de ordenar y tareas de casa, de lunes a viernes: también suman pasos. |
+| 18:00 | **Lectura** | 45 minutos, de lunes a viernes, en papel y con el móvil en otra habitación. Es tu único rato de lectura del día: que no se lo coma nada. |
 | 18:45 | **Tarde libre** | Recados andando, los pasos que falten hasta 10.000 y vida social. El pádel no va por la tarde: viernes a las 13:30, sábado a las 10:00 y el partido, el domingo. |
 | 20:00 | **Cena** | Ligera y a la misma hora. Un minuto de respiración lenta antes de empezar. De postre, los 2 kiwis de la prueba de sueño. Con ella, el último vaso de agua. Es lo último del día: nada de picar después. |
 | 20:45 | **Paseo** | 15 minutos después de cenar. |
-| 21:00 | **Ducha caliente** | 15 minutos, dos horas antes de apagar la luz: al salir baja la temperatura del cuerpo, y esa bajada es la señal de sueño. Solo agua: el jabón, en la ducha de después de entrenar. |
-| 22:00 | **Pantallas fuera y preparar mañana** | 15 minutos, de domingo a jueves: apuntar en papel lo pendiente, ropa, bolsa del gimnasio o de pádel, táper y el curso que toca. Luz baja. El magnesio, si lo tomas. |
-| 22:15 | **Lectura en papel** | Novela o biografía, hasta apagar la luz: 45 minutos, los últimos ya en la cama. Las noches que acaban tarde (el fútbol del martes, las cenas fuera), 15 minutos antes de dormir. |
+| 21:00 | **Ducha caliente** | 15 minutos, unas dos horas antes de apagar la luz: al salir baja la temperatura del cuerpo, y esa bajada es la señal de sueño. Solo agua: el jabón, en la ducha de después de entrenar. |
+| 21:45 | **Preparar lo de mañana** | 15 minutos, de domingo a jueves: apuntar en papel lo pendiente, ropa, bolsa del gimnasio o de pádel, táper y el curso que toca. El móvil, a cargar fuera del dormitorio. El magnesio, si lo tomas. El martes de fútbol, en el descanso. |
+| 22:00 | **Ver una serie** | Una hora, en la tele del salón, con luz baja y sin móvil. A las 23:00 se apaga, aunque el capítulo no haya acabado. El martes, si hay fútbol, el partido en su lugar. |
 | 23:00 | **Luz apagada** | Habitación fresca (18–19 °C) y a oscuras, y tapones todas las noches. Ocho horas en la cama para dormir siete y media. |
 
 ## El gimnasio: cuatro sesiones
@@ -350,7 +353,7 @@ Cuatro sesiones de 50–55 minutos, siempre en este orden: lo rápido primero, l
 - Si un día no hay manera de dormir, levántate, haz algo tranquilo y aguanta al día siguiente sin siesta larga: esa noche duermes.
 - Prueba de 4 semanas: 2 kiwis de postre en la cena. Son tu fruta del día, no fruta de más, y el kiwi es de tus prioritarios. En el estudio que comenta, 15 deportistas durmieron casi una hora más, pero es un estudio flojo, sin grupo de control: mídelo tú en Google Health y, si no cambia nada, vuelve a tu fruta de siempre.
 - La avena de cena juega a favor: los hidratos de la cena ayudan a dormirse antes, y la avena es de los alimentos con melatonina.
-- El móvil duerme fuera del dormitorio. A las 22:00, 15 minutos para dejar listo lo de mañana: con lo pendiente apuntado en papel, la cabeza no lo repasa en la cama.
+- El móvil duerme fuera del dormitorio. A las 21:45, 15 minutos para dejar listo lo de mañana: con lo pendiente apuntado en papel, la cabeza no lo repasa en la cama.
 - Si roncas con pausas (te lo dirá quien duerme contigo), al médico: la apnea roba el sueño profundo, que es el que limpia el cerebro.
 - Si haciendo todo esto 3–4 semanas sigues durmiendo mal, al médico: el tratamiento de primera línea del insomnio es la terapia cognitivo-conductual, no una pastilla. Y las pastillas para dormir que ya se toman no se dejan de golpe.
 
@@ -463,8 +466,8 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 - Naturaleza: 20 minutos andando entre árboles bajan el cortisol más que los mismos 20 minutos por una avenida. Es el paseo del domingo.
 - Antes de una conversación difícil: 30 minutos de ejercicio suave ese día amortiguan el pico de cortisol, y justo antes, 5 minutos respirando 5 segundos al coger aire y 5 al soltarlo. Esa respiración, un rato cada día, no solo cuando hace falta.
 - Beber poco alarga la respuesta de cortisol: no bajes de 1,5 litros; lo normal para ti son 2–2,5 entre bebida y comida, más lo del pádel. La orina, amarillo pálido.
-- Leer en papel cada noche, de 22:15 a 23:00, es a la vez tu gimnasio de concentración y tu señal de sueño. Novela o biografía: los de negocios o autoayuda activan, mejor a las 18:00.
-- El cortisol no hay que bajarlo, hay que ordenarlo: alto al despertar (luz, agua fría en la cara, moverte) y bajo de noche (luz baja, papel, ducha caliente).
+- Leer en papel, los 45 minutos de las 18:00, es tu gimnasio de concentración. Él lee además por la noche, como señal de sueño; tú ves una serie.
+- El cortisol no hay que bajarlo, hay que ordenarlo: alto al despertar (luz, agua fría en la cara, moverte) y bajo de noche (luz baja, ducha caliente, móvil fuera).
 - Para cortar un pico de tensión: coge aire rápido por la nariz y suéltalo muy despacio por la boca, cinco veces.
 - Una cosa cada vez. Sin atención no se graba el recuerdo: cierra las pestañas que no toquen y deja el móvil fuera de la mesa en los bloques de trabajo.
 - Usa la inteligencia artificial y el GPS, pero no para todo: lo que nunca haces de memoria se desentrena. El estudio que cita sobre la IA es preliminar; la idea, razonable.

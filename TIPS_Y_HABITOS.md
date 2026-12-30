@@ -4,11 +4,12 @@
 
 ## 1. Sueño: lo primero
 - Luz apagada a las 23:00 y arriba a las 7:00: 7 horas y media dormido. El fin de semana, como mucho una hora más tarde.
-- Trabajo cerrado a las 17:30: 25 minutos de ordenar y tareas de casa y 45 de lectura (18:00).
-- Pantallas fuera a las 22:00 y 15 minutos para dejar listo el día siguiente, de domingo a jueves.
+- Comida de 13:00 a 14:00. Segundo bloque de estudio, de 16:45 a 17:30.
+- Jornada cerrada a las 17:30: 25 minutos de ordenar y tareas de casa y 45 de lectura en papel (18:00).
+- A las 21:45, 15 minutos para dejar listo el día siguiente, de domingo a jueves.
 - Lunes, martes, jueves y viernes: estudio a las 7:15, desayuno a las 7:45, Duolingo a las 8:15 y gimnasio a las 8:40. El miércoles, para poder ver el fútbol el martes, arriba a las 8:30, estudio a las 8:45 y Duolingo a las 9:15. Sábado y domingo, sin estudio: solo el Duolingo.
 - Pádel: clase el viernes a las 13:30 (la comida, a las 15:00) y el sábado a las 10:00 con Indi; el partido, el domingo.
-- Cada noche, novela o biografía en papel de 22:15 a 23:00, hasta apagar la luz.
+- De 22:00 a 23:00, una serie: en la tele del salón, con luz baja y sin móvil. El endocrino pide papel; si en dos semanas duermes peor, los últimos 15 minutos vuelven a ser de papel.
 - Tapones todas las noches, haya ruido o no. El último vaso de agua, con la cena.
 - Tras una noche de menos de 6 horas, nada a tope ni pesado.
 - Si duermes mal 3–4 semanas seguidas haciendo todo esto, al médico: antes que pastillas, terapia cognitivo-conductual.
