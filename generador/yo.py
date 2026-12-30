@@ -83,12 +83,12 @@ def plan_yo(semanas):
             ("Días de gimnasio (lunes, martes, jueves y viernes)", [
                 "El desayuno del menú, a las 7:30, antes de entrenar: después de los cursos y el Duolingo y 80 minutos antes de la sesión.",
                 "Con él, 1 cazo de proteína (con agua, con leche o dentro del batido del desayuno).",
-                "Si ese día hay también clase de pádel, la merienda del menú antes de jugar; el segundo cazo no hace falta.",
+                "El viernes hay, además, clase de pádel a las 13:30: a las 12:30, la fruta de la merienda; la comida, al acabar (15:00), y el resto de la merienda, a media tarde. El segundo cazo no hace falta.",
             ]),
-            ("Días de pádel sin gimnasio (clase o partido)", [
+            ("Días de pádel sin gimnasio (la clase del sábado y el partido del domingo)", [
                 "Sin desayuno.",
-                "1–2 horas antes de jugar, la merienda del menú con 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano (o un plátano más).",
-                "Al terminar, el segundo cazo, o la cena (tu 60 %) si cenas en menos de una hora.",
+                "Antes de jugar (el sábado, a las 8:30, para la clase de las 10:00; el domingo, 1–2 horas antes del partido), 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano (o un plátano).",
+                "La merienda del menú, a su hora, con el segundo cazo.",
                 "Agua: medio litro antes y otro medio por cada hora de partido.",
             ]),
             ("Días sin entreno", [

@@ -46,7 +46,7 @@ def total_dia(fila):
 # repiten. Las normas de no repetir valen también de la semana 5 a la 1 (comprobar_ciclo). Para generar más semanas,
 # sube ULTIMA_SEMANA: la 14 vuelve a ser la 1 del ciclo.
 CICLO_SEMANA, CICLO_LUNES = 9, date(2026, 12, 7)
-ULTIMA_SEMANA = 13
+ULTIMA_SEMANA = 16
 # 5 semanas de 7 filas (desayuno, comida, merienda, cena), de lunes a domingo. Desde el 27 de diciembre, el día que la
 # comida lleva pollo, ternera o cerdo, la cena es la avena con leche y cacao (comprobar_avena, más abajo).
 CICLO = [
@@ -77,6 +77,24 @@ FESTIVOS = {
  date(2026, 12, 25): dict(comida=LIBRE, cena=LIBRE, aviso="Navidad: comida y cena libres.", cerrado=True),
  date(2026, 12, 31): dict(cena=LIBRE, aviso="Nochevieja: cena libre."),
  date(2027, 1, 1): dict(comida=LIBRE, cena=LIBRE, aviso="Año Nuevo: comida y cena libres.", cerrado=True),
+ # Cumpleaños (30 de diciembre): la cena de ese día es libre. Son de todos los años: al generar esas semanas, añadir la fecha.
+ date(2027, 1, 11): dict(cena=LIBRE, aviso="Cumpleaños de la madre de Guillermo: cena libre."),
+ date(2027, 5, 19): dict(cena=LIBRE, aviso="Cumpleaños de Indi: cena libre."),
+}
+# Semanas partidas (30 de diciembre): el batch del domingo solo puede llevar los primeros días y el resto se cocina entre
+# semana. `filas` cambia días enteros (0 = lunes); `fuera_batch` son los platos que no entran en las tandas del domingo;
+# `sin_aviso`, los que pierden los recordatorios de su plantilla porque van otro día; `avisos`, los que los sustituyen.
+PARTIDAS = {
+ 14: dict(filas={2: ("D2", "ARR3D", "ME_D", "ENSHUEVO"), 3: ("D1", "ESTOF", "ME_E", "CENAC")},
+          fuera_batch={"ESTOF", "ARR3D", "CERSAL", "ENSHUEVO", "FIN"}, sin_aviso={"ARR3D", "ENSHUEVO", "CERSAL"},
+          duracion=["1 h 20 min, aproximadamente, para los dos táperes; después, el arroz meloso con gambones de la comida (unos 50 minutos)", None],
+          avisos=[
+   (2, "mañana", "Compra a las 9:00: todo lo que queda de la lista (de hoy al domingo). Los solomillos de los fingers del domingo, al congelador al llegar; las gambas cocidas, a la nevera."),
+   (2, "", "Comida: arroz tres delicias con tofu, al momento (35 minutos): cuece el arroz con la zanahoria y los guisantes, tuesta el tofu y saltéalo todo. Los pasos, en su receta."),
+   (2, "", "Por la tarde, cocina para jueves y viernes: el estofado en la Le Creuset (2 h 30 min, casi solo) y el magro en salsa en el robot (1 hora). Los dos, a la nevera. De paso, cuece los 6 huevos de la ensalada de esta noche."),
+   (2, "", "Cena: ensalada de huevo y gambas (10 minutos): pela los huevos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado."),
+   (3, "noche", "Haz las patatas del magro de mañana (500 g en dados, tapadas con un poco de agua y sal, 8–10 minutos de microondas)."),
+  ]),
 }
 MES_CORTO = ["", "ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 # Norma del 28 de noviembre: cuando a un día le falta proteína, la merienda por defecto es un batido de proteínas. Cuenta
@@ -95,7 +113,9 @@ def semana_ciclo(num):
     k = (num - CICLO_SEMANA) % len(CICLO); lunes = CICLO_LUNES + timedelta(weeks=num - CICLO_SEMANA); dom = lunes + timedelta(days=6)
     titulo = f"{lunes.day} – {dom.day} {MES_CORTO[dom.month]}" if lunes.month == dom.month else f"{lunes.day} {MES_CORTO[lunes.month]} – {dom.day} {MES_CORTO[dom.month]}"
     filas = []
-    for i, (d, c, m, ce) in enumerate(CICLO_ANTES.get(num, CICLO[k])):
+    base = list(CICLO_ANTES.get(num, CICLO[k]))
+    for i, fila in PARTIDAS.get(num, {}).get("filas", {}).items(): base[i] = fila
+    for i, (d, c, m, ce) in enumerate(base):
         f = FESTIVOS.get(lunes + timedelta(days=i), {})
         filas.append(con_batido((d, f.get("comida", c), m, f.get("cena", ce))))
     return dict(num=num, ciclo=k + 1, titulo=titulo, fechas=[(lunes + timedelta(days=i)).isoformat() for i in range(7)], filas=filas)
@@ -376,7 +396,16 @@ def _batch_ciclo(s):
     avisos = [(d, FESTIVOS[d]["aviso"]) for d in dias if d in FESTIVOS]
     avisos += [(lunes + timedelta(days=i), AVENA_HOY) for i, f in enumerate(s["filas"]) if f[3] == CENA_POR_DEFECTO]
     tpl = (CICLO_BATCH_ANTES if s["num"] in CICLO_ANTES else CICLO_BATCH)[s["ciclo"]]
-    return instanciar(tpl, lunes, presentes, avisos, {d for d in dias if FESTIVOS.get(d, {}).get("cerrado")})
+    cerrado = {d for d in dias if FESTIVOS.get(d, {}).get("cerrado")}
+    partida = PARTIDAS.get(s["num"])
+    if not partida: return instanciar(tpl, lunes, presentes, avisos, cerrado)
+    # Semana partida: las tandas, sin lo que se cocina entre semana; los recordatorios, sin los de los platos movidos y con los suyos
+    b = instanciar(tpl, lunes, presentes - partida["fuera_batch"], (), cerrado)
+    rec = instanciar(tpl, lunes, presentes - partida["sin_aviso"], avisos, cerrado, extra=[(lunes + timedelta(days=i), m, t) for i, m, t in partida["avisos"]])
+    b["recordatorios"] = rec["recordatorios"]
+    for t, d in zip(b["tandas"], partida.get("duracion", ())):
+        if d: t["duracion"] = d
+    return b
 BATCH = {**{n: b for n, b in _BATCH_FIJOS.items() if n < CICLO_SEMANA}, **{s["num"]: _batch_ciclo(s) for s in SEMANAS if "ciclo" in s}}
 # Notas de la compra: las de cada semana del ciclo y, delante, las de las semanas con festivos
 NOTA_CICLO = {
@@ -396,6 +425,7 @@ NOTA_AVENA = {
 }
 NOTA_FESTIVOS = {
  11: "Semana de Navidad: la cena del jueves 24 (Nochebuena) y la comida y la cena del viernes 25 quedan libres y no están en la lista. El salmón de la comida del sábado 26, compradlo el jueves 24 (el 25 cierran las tiendas), o congelado y a la nevera la noche antes.",
+ 14: "Semana partida: el sábado 9 comprad solo lo de las lentejas y la boloñesa (comidas del lunes y del martes) y, en el batch del domingo 10, cocinad solo esos dos platos. El resto de la lista, el miércoles 13 a las 9:00; ese día se cocina lo de jueves y viernes. La cena del lunes 11 es libre y no está en la lista.",
  12: "Semana de Año Nuevo: la cena del jueves 31 (Nochevieja) y la comida y la cena del viernes 1 quedan libres y no están en la lista. Las doradas de la comida del sábado 2, compradlas el jueves 31 (el 1 cierran las tiendas), o congeladas y a la nevera la noche antes.",
 }
 NOTA_COMPRA = {
@@ -408,7 +438,7 @@ NOTA_COMPRA = {
 }
 for _s in SEMANAS:
     if "ciclo" in _s:
-        NOTA_COMPRA[_s["num"]] = " ".join(x for x in (NOTA_FESTIVOS.get(_s["num"]), (NOTA_CICLO_ANTES if _s["num"] in CICLO_ANTES else {}).get(_s["ciclo"], NOTA_CICLO[_s["ciclo"]]), NOTA_AVENA.get(_s["ciclo"]) if _s["num"] >= AVENA_SEMANA else None) if x)
+        NOTA_COMPRA[_s["num"]] = " ".join(x for x in (NOTA_FESTIVOS.get(_s["num"]), (NOTA_CICLO_ANTES if _s["num"] in CICLO_ANTES else {}).get(_s["ciclo"], NOTA_CICLO[_s["ciclo"]]), NOTA_AVENA.get(_s["ciclo"]) if _s["num"] >= AVENA_SEMANA and _s["num"] not in PARTIDAS else None) if x)
 PREP = {n: b['recordatorios'] for n, b in BATCH.items()}
 if __name__ == "__main__":
     for s in SEMANAS: print(f"Semana {s['num']}: {', '.join(sorted(pescados_semana(s))) or '—'}")

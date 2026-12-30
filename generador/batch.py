@@ -627,7 +627,7 @@ def _trozos(x, presentes):
     return " ".join(out)
 
 
-def instanciar(tpl, lunes, presentes, avisos=(), cerrado=()):
+def instanciar(tpl, lunes, presentes, avisos=(), cerrado=(), extra=()):
     """Batch de una semana del ciclo con sus fechas. `lunes` es el lunes del menú; `presentes`, los platos que se cocinan
        (los de la semana y los del domingo del batch): si un festivo deja libre una comida o una cena, los trozos de ese
        plato se caen solos. `avisos` son recordatorios de festivos [(fecha, texto)] y `cerrado`, los días sin tiendas:
@@ -651,6 +651,7 @@ def instanciar(tpl, lunes, presentes, avisos=(), cerrado=()):
             f -= timedelta(days=1); txt = txt.rstrip(".") + " (mañana cierran las tiendas)."
         rec.append((f, momento, txt))
     rec += [(f, "", txt) for f, txt in avisos]
+    rec += list(extra)   # recordatorios propios de una semana partida: (fecha, momento, texto)
     orden = {"mañana": 0, "": 1, "noche": 2}
     rec.sort(key=lambda r: (r[0], orden[r[1]]))
     etiqueta = lambda f, m: f"{DIAS_SEM[f.weekday()]} {f.day}" + (" por la noche" if m == "noche" else " por la mañana" if m == "mañana" else "")

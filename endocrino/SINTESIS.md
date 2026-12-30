@@ -209,8 +209,8 @@ Es donde más margen tienes y lo que él pone primero en casi todo: para perder 
 | No variar la hora de levantarse más de una hora el fin de semana | [dormir mal · 9:10](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=550s) | **Adopto** | Tope: las 8:00. |
 | Ducha o baño caliente de 15 minutos, 2–3 horas antes de dormir | [dormir 2 horas menos · 15:10](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=910s) | **Adopto** | A las 21:00, solo con agua. |
 | Dejar de beber 2–3 horas antes de acostarse | [dormir 2 horas menos · 16:50](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=1010s) | **Adopto** | Último vaso antes de las 21:00. |
-| Leer en papel cada noche; tapones | [dormir 2 horas menos · 13:20](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=800s) | **Adopto** | A las 21:30. |
-| Acabar el entreno intenso 4 horas antes de dormir | [dormir mal · 2:00](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=120s) | **Adapto** | El gimnasio de las 8:50 lo cumple de sobra. Las clases de pádel de tarde se quedan cortas: ducha caliente larga después. |
+| Leer en papel cada noche; tapones | [dormir 2 horas menos · 13:20](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=800s) | **Adopto** | De 21:45 a 22:30, hasta apagar la luz: lo pediste tú el 30 de diciembre. |
+| Acabar el entreno intenso 4 horas antes de dormir | [dormir mal · 2:00](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=120s) | **Adapto** | El gimnasio de las 8:50 lo cumple de sobra, y las clases de pádel también: viernes a las 13:30 y sábado a las 10:00. |
 | Vitaminas B y D por la mañana o a mediodía | [dormir mal · 10:40](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=640s) | **Adopto** | Vitamina D con la comida. |
 | Revisar el colchón | [dormir mal · 6:20](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=380s) | **Tú decides** | Vídeo patrocinado por una marca de colchones. Si el tuyo pasa de 8–10 años, míralo. |
 | No usar antihistamínicos para dormir | [dormir mal · 12:50](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=770s) | **Adopto** |  |
@@ -394,5 +394,5 @@ Para que no se confunda con lo que dice el endocrino:
 - Los topes de jamón (60 g) y de caprichos (10 %), y el de huevos (2 al día de media; él habla de reducir a partir de 3–4 con el LDL alto).
 - Cuándo ir al médico por el intestino y la visita anual al dentista.
 - Dejar fuera las nueces pecanas por parentesco con las nueces.
-- Que el lunes entrenas a la misma hora y qué días caen las clases de pádel: son supuestos, se cambian en un momento.
-- Las mañanas (30 de diciembre): levantarte a las 6:30, 30 minutos de cursos, 20 de Duolingo y el desayuno antes de entrenar son decisión tuya, no del endocrino. Mío es el orden, adelantar la noche media hora para no quitar sueño y aplicar el desayuno de las 7:30 también al lunes.
+- Que el lunes entrenas a la misma hora que los días con Indi: es un supuesto, se cambia en un momento. El pádel ya no lo es (30 de diciembre): clase el viernes a las 13:30 y el sábado a las 10:00 con Indi, y el partido, el domingo. Por eso la cinta del viernes pasó al jueves; eso es mío.
+- Las mañanas (30 de diciembre): levantarte a las 6:30, 30 minutos de cursos, 20 de Duolingo y el desayuno antes de entrenar son decisión tuya, no del endocrino. Mío es el orden, adelantar la noche media hora para no quitar sueño y aplicar el desayuno de las 7:30 también al lunes. Los cursos son solo de lunes a viernes; el Duolingo lo he dejado los siete días. En Vigo, calistenia a las 12:00 y sin trabajo: lo demás no cambia; los intervalos de lunes, miércoles y sábado en lugar del pádel son míos.

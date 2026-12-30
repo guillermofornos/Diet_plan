@@ -11,7 +11,7 @@ from plan import pescados_semana, UMBRAL_PROTEINA
 MESES = {"01": "ene", "02": "feb", "03": "mar", "04": "abr", "05": "may", "06": "jun", "07": "jul", "08": "ago", "09": "sep", "10": "oct", "11": "nov", "12": "dic"}
 MES_LARGO = {"01": "enero", "02": "febrero", "03": "marzo", "04": "abril", "05": "mayo", "06": "junio", "07": "julio", "08": "agosto", "09": "septiembre", "10": "octubre", "11": "noviembre", "12": "diciembre"}
 # La página lleva la semana en curso y la primera vuelta del ciclo de 5 semanas: así el enlace de Indi sirve siempre (se publica en la misma URL).
-PAGINA = [8, 9, 10, 11, 12, 13]
+PAGINA = [12, 13, 14, 15, 16]
 SEMANAS = [s for s in SEMANAS if s["num"] in PAGINA]
 usadas = set()
 for s in SEMANAS:

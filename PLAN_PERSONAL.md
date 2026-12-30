@@ -20,13 +20,13 @@
 
 - El desayuno del menú, a las 7:30, antes de entrenar: después de los cursos y el Duolingo y 80 minutos antes de la sesión.
 - Con él, 1 cazo de proteína (con agua, con leche o dentro del batido del desayuno).
-- Si ese día hay también clase de pádel, la merienda del menú antes de jugar; el segundo cazo no hace falta.
+- El viernes hay, además, clase de pádel a las 13:30: a las 12:30, la fruta de la merienda; la comida, al acabar (15:00), y el resto de la merienda, a media tarde. El segundo cazo no hace falta.
 
-## Días de pádel sin gimnasio (clase o partido)
+## Días de pádel sin gimnasio (la clase del sábado y el partido del domingo)
 
 - Sin desayuno.
-- 1–2 horas antes de jugar, la merienda del menú con 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano (o un plátano más).
-- Al terminar, el segundo cazo, o la cena (tu 60 %) si cenas en menos de una hora.
+- Antes de jugar (el sábado, a las 8:30, para la clase de las 10:00; el domingo, 1–2 horas antes del partido), 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano (o un plátano).
+- La merienda del menú, a su hora, con el segundo cazo.
 - Agua: medio litro antes y otro medio por cada hora de partido.
 
 ## Días sin entreno
@@ -137,3 +137,39 @@
 | Viernes 8 ene | Albóndigas caseras en salsa de tomate con arroz integral (≈795 kcal) | Fuera | ≈1.323 kcal · 120 g | ≈1.496 kcal · 131 g | ≈1.590 kcal · 114 g |
 | Sábado 9 ene | Lenguado o gallos al horno con patata panadera y refrito de ajo y limón (≈560 kcal) | Fuera | ≈1.042 kcal · 106 g | ≈1.215 kcal · 117 g | ≈1.174 kcal · 95 g |
 | Domingo 10 ene | Arroz meloso con gambones (≈609 kcal) | Crema de boniato y puerro con pollo y huevo pochado (≈633 kcal) | ≈1.724 kcal · 166 g | ≈1.897 kcal · 177 g | ≈1.961 kcal · 168 g |
+
+### Semana 14 (11 – 17 ene)
+
+| Día | Comida (60 %) | Cena (60 %) | Sin entreno | Con pádel | Con gimnasio |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Lunes 11 ene | Lentejas con jamón y huevo duro (≈818 kcal) | Libre | ≈1.346 kcal · 118 g | ≈1.519 kcal · 129 g | ≈1.614 kcal · 112 g |
+| Martes 12 ene | Macarrones a la boloñesa con carne picada (≈786 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.858 kcal · 161 g | ≈2.031 kcal · 172 g | ≈2.249 kcal · 155 g |
+| Miércoles 13 ene | Arroz tres delicias con tofu sabroso (≈768 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.818 kcal · 172 g | ≈1.991 kcal · 183 g | ≈2.055 kcal · 173 g |
+| Jueves 14 ene | Estofado de ternera con patatas y guisantes (≈705 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.777 kcal · 159 g | ≈1.950 kcal · 170 g | ≈2.168 kcal · 153 g |
+| Viernes 15 ene | Magro de cerdo en salsa con patatas (≈752 kcal) | Fuera | ≈1.280 kcal · 119 g | ≈1.453 kcal · 130 g | ≈1.548 kcal · 113 g |
+| Sábado 16 ene | Salmón en papillote con verduras y patata (≈672 kcal) | Fuera | ≈1.154 kcal · 106 g | ≈1.327 kcal · 117 g | ≈1.285 kcal · 95 g |
+| Domingo 17 ene | Lubina a la sal con pisto y patata (≈596 kcal) | Fingers de pollo crujientes con ensalada (≈544 kcal) | ≈1.622 kcal · 176 g | ≈1.795 kcal · 187 g | ≈1.753 kcal · 165 g |
+
+### Semana 15 (18 – 24 ene)
+
+| Día | Comida (60 %) | Cena (60 %) | Sin entreno | Con pádel | Con gimnasio |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Lunes 18 ene | Carrilleras de ternera al estilo Pedro Ximénez con puré (≈793 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.865 kcal · 162 g | ≈2.038 kcal · 173 g | ≈2.256 kcal · 156 g |
+| Martes 19 ene | Pulpo a la gallega con cachelos (≈671 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.768 kcal · 173 g | ≈1.941 kcal · 184 g | ≈2.159 kcal · 167 g |
+| Miércoles 20 ene | Potaje de garbanzos con acelgas y huevo (≈638 kcal) | Kebab de pollo con patatas y salsa blanca (≈695 kcal) | ≈1.846 kcal · 176 g | ≈2.019 kcal · 187 g | ≈1.978 kcal · 164 g |
+| Jueves 21 ene | Albóndigas caseras en salsa de tomate con arroz integral (≈795 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.866 kcal · 161 g | ≈2.039 kcal · 172 g | ≈2.258 kcal · 155 g |
+| Viernes 22 ene | Arroz caldoso con pollo y judías verdes (≈684 kcal) | Fuera | ≈1.212 kcal · 118 g | ≈1.385 kcal · 129 g | ≈1.480 kcal · 112 g |
+| Sábado 23 ene | Arroz meloso con secreto ibérico (≈826 kcal) | Fuera | ≈1.309 kcal · 93 g | ≈1.482 kcal · 104 g | ≈1.440 kcal · 81 g |
+| Domingo 24 ene | Marmitako de rape (guiso de rape y patata) (≈538 kcal) | Crema de zanahoria con tosta de jamón y mozzarella (≈604 kcal) | ≈1.655 kcal · 166 g | ≈1.828 kcal · 177 g | ≈1.892 kcal · 168 g |
+
+### Semana 16 (25 – 31 ene)
+
+| Día | Comida (60 %) | Cena (60 %) | Sin entreno | Con pádel | Con gimnasio |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Lunes 25 ene | Lentejas con jamón y huevo duro (≈818 kcal) | Fajitas de pollo con pan nube (≈558 kcal) | ≈1.904 kcal · 181 g | ≈2.077 kcal · 192 g | ≈2.296 kcal · 175 g |
+| Martes 26 ene | Solomillos al adobo barbacoa con patatas y ensalada de granada (≈767 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.838 kcal · 173 g | ≈2.011 kcal · 184 g | ≈2.106 kcal · 167 g |
+| Miércoles 27 ene | Ternera escalfada con salsa de sus verduras y patata (≈607 kcal) | Avena con leche y cacao (≈513 kcal) | ≈1.632 kcal · 157 g | ≈1.805 kcal · 168 g | ≈1.764 kcal · 146 g |
+| Jueves 28 ene | Arroz tres delicias con tofu sabroso (≈768 kcal) | Crema de calabaza con pipas y tortilla de claras con jamón (≈508 kcal) | ≈1.835 kcal · 173 g | ≈2.008 kcal · 184 g | ≈2.226 kcal · 167 g |
+| Viernes 29 ene | Pastel de carne con puré de boniato (≈715 kcal) | Fuera | ≈1.243 kcal · 119 g | ≈1.416 kcal · 130 g | ≈1.511 kcal · 114 g |
+| Sábado 30 ene | Salmón a la plancha con patatas al ajo y limón (≈667 kcal) | Fuera | ≈1.150 kcal · 105 g | ≈1.323 kcal · 116 g | ≈1.281 kcal · 94 g |
+| Domingo 31 ene | Guiso de sepia con patatas y guisantes (≈549 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.599 kcal · 171 g | ≈1.772 kcal · 182 g | ≈1.836 kcal · 173 g |

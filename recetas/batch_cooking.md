@@ -701,3 +701,223 @@
 - **Viernes 8:** Compra los lenguados o los gallos para la comida del sábado: frescos, hoy o mañana mismo (el que haya).
 - **Sábado 9 por la noche:** Pasa los gambones del congelador a la nevera (arroz del domingo).
 - **Sábado 9 por la noche:** Pasa a la nevera la pechuga de la crema de boniato (cena del domingo).
+
+---
+
+## Semana 14 (11 – 17 ene) · Domingo 10 de enero
+
+*Ese día comes el arroz meloso con gambones y cenas la crema de boniato con pollo (en la tanda de cenas).*
+
+### Mediodía (táperes)
+
+*Duración: 1 h 20 min, aproximadamente, para los dos táperes; después, el arroz meloso con gambones de la comida (unos 50 minutos).*
+
+**A la nevera:**
+- Lentejas con jamón, 2 raciones, y 2 huevos duros con cáscara (lunes)
+- Macarrones a la boloñesa, 2 raciones (martes)
+
+**Al congelador** (pásalo a la nevera la noche antes):
+- Nada
+
+**Paso a paso:**
+
+| Hora | Dónde | Qué hacer |
+| :--- | :--- | :--- |
+| 0:00 | Preparación | Lava las lentejas (en la olla a presión no hace falta remojarlas) y trocea en el robot su verdura (ajo, tomate, zanahoria, pimiento verde y cebolla; 5 s/vel 5). Trocea en el robot el ajo, la cebolleta y la zanahoria de la boloñesa (5 s/vel 5). |
+| 0:12 | Fuego 3 · sartén honda | Salsa boloñesa (2 raciones): rehoga la verdura troceada con el aceite a fuego suave 15 minutos; añade la carne picada (300 g), salpimentada, y suéltala 5 minutos; luego el orégano, la albahaca, el caldo (100 ml) y el tomate (300 g), 30 minutos a fuego suave. |
+| 0:20 | Fuego 2 · olla a presión | Lentejas con jamón (2 raciones): sofríe su verdura troceada con el aceite 8–10 minutos; añade las lentejas, el jamón, la patata chascada, el caldo, el pimentón y el laurel, cierra y cuece 12–15 minutos desde que suba la válvula. Apártala y deja que baje la presión sola. |
+| 0:45 | Fuego 2 · cazo | Cuece 2 huevos 10 minutos para las lentejas y guárdalos con cáscara. |
+| 0:55 | Fuego 2 · olla | Macarrones de la boloñesa: 160 g, 1–2 minutos menos de lo que diga el paquete; escúrrelos y mézclalos con la salsa, ya fuera del fuego. |
+| 1:00 | Fuego 3 · sartén | Aparta la salsa de la boloñesa. |
+| 1:20 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. Nevera: las lentejas con sus huevos y los macarrones a la boloñesa. |
+| 1:20 | Fuego 2 · cazo | Arroz meloso con gambones para comer hoy (unos 50 minutos): pela las colas y guárdalas; fumet con las cabezas y las cáscaras, el puerro, el tomate y el agua, 20 minutos; cuélalo y mantenlo caliente. |
+| 1:20 | Fuego 3 · sartén grande | Marca las colas 1 minuto y resérvalas; con el resto del aceite, pocha el ajo y la cebolla 5 minutos, los pimientos y el laurel 10 y el tomate 10 más. |
+| 1:45 | Fuego 3 · sartén grande | El pimentón, el arroz (140 g) 1 minuto, el fumet caliente y el azafrán: 17–18 minutos a fuego medio, removiendo de vez en cuando, y las colas encima los últimos 2. A comer, meloso. |
+
+### Cenas
+
+*Duración: 55 min, aproximadamente, con la crema de boniato de la cena de hoy. Empiézala cuando el robot quede libre, hacia la 1 h 10 de la tanda de mediodía.*
+
+**A la nevera:**
+- Nada
+
+**Al congelador** (pásalo a la nevera la noche antes):
+- Nada
+
+**Paso a paso:**
+
+| Hora | Dónde | Qué hacer |
+| :--- | :--- | :--- |
+| 0:05 | Robot y tabla | A cuchillo: la cebolla, el puerro y el boniato de la crema de boniato. |
+| 0:15 | Robot | Crema de boniato con pollo (cena de hoy): cebolla y puerro 5 s/vel 5 y 8 min/120 °C/vel 1; el boniato, 3 min; con la mariposa, las pechugas, la sal, la pimienta y el agua, 20–25 min/100 °C/vel 1/giro inverso; saca las pechugas y tritura. |
+| 0:55 | Táperes | Para cenar, la crema de boniato con pollo. |
+
+
+**Recordatorios de la semana:**
+- **Lunes 11:** Cumpleaños de la madre de Guillermo: cena libre.
+- **Martes 12:** Cena: avena con leche y cacao, al momento (2–3 minutos).
+- **Miércoles 13 por la mañana:** Compra a las 9:00: todo lo que queda de la lista (de hoy al domingo). Los solomillos de los fingers del domingo, al congelador al llegar; las gambas cocidas, a la nevera.
+- **Miércoles 13:** Comida: arroz tres delicias con tofu, al momento (35 minutos): cuece el arroz con la zanahoria y los guisantes, tuesta el tofu y saltéalo todo. Los pasos, en su receta.
+- **Miércoles 13:** Por la tarde, cocina para jueves y viernes: el estofado en la Le Creuset (2 h 30 min, casi solo) y el magro en salsa en el robot (1 hora). Los dos, a la nevera. De paso, cuece los 6 huevos de la ensalada de esta noche.
+- **Miércoles 13:** Cena: ensalada de huevo y gambas (10 minutos): pela los huevos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
+- **Jueves 14:** Cena: avena con leche y cacao, al momento (2–3 minutos).
+- **Jueves 14 por la noche:** Haz las patatas del magro de mañana (500 g en dados, tapadas con un poco de agua y sal, 8–10 minutos de microondas).
+- **Viernes 15:** Compra el salmón para la comida del sábado: fresco, o congelado y a la nevera la noche antes.
+- **Viernes 15 por la noche:** Pasa los solomillos de los fingers del congelador a la nevera (cena del domingo).
+- **Sábado 16:** Con la compra de la semana siguiente, coge las 2 lubinas frescas, enteras y sin escamar, para la comida del domingo.
+- **Sábado 16 por la noche:** Marina los solomillos de los fingers de mañana en el huevo batido con el pimentón, la cebolla y el ajo en polvo y la sal; tapados, a la nevera.
+- **Domingo 17:** Cena: fingers de pollo: reboza los solomillos en los copos de maíz triturados y a la airfryer (180 °C, 7 minutos por lado); con la ensalada.
+
+---
+
+## Semana 15 (18 – 24 ene) · Domingo 17 de enero
+
+*Ese día comes la lubina a la sal con pisto (en la tanda de mediodía) y cenas los fingers de pollo, marinados desde anoche.*
+
+### Mediodía (táperes)
+
+*Duración: 3 h 15 min, aproximadamente, por las carrilleras: a la 1 h 30 están los demás táperes y a la 1 h 40 coméis la lubina a la sal; luego las carrilleras acaban solas, a fuego mínimo (en ese rato cabe la tanda de cenas).*
+
+**A la nevera:**
+- Carrilleras de ternera con su salsa y su puré, 2 raciones (lunes)
+- Cachelos del pulpo, cocidos y pelados (martes; el pulpo, en su envase)
+- Potaje de garbanzos con acelgas, 2 raciones, y 2 huevos duros con cáscara (miércoles)
+
+**Al congelador** (pásalo a la nevera la noche antes):
+- Albóndigas en salsa con su arroz, 2 raciones (jueves)
+- Arroz con pollo y judías verdes, 2 raciones (viernes)
+- Secreto ibérico crudo del arroz del sábado, en bolsa
+
+**Paso a paso:**
+
+| Hora | Dónde | Qué hacer |
+| :--- | :--- | :--- |
+| 0:00 | Preparación | Limpia las carrilleras (360 g) de grasa y telillas, salpiméntalas y pásalas ligeramente por la harina; trocea en el robot su cebolla, su zanahoria y su puerro (5 s/vel 5) y guárdalos. Lava el arroz integral y el arroz redondo. |
+| 0:05 | Fuego 1 · Le Creuset | Carrilleras (2 raciones): dóralas con el aceite bien caliente por los dos lados y sácalas; en la misma olla, sofríe su verdura 10 minutos, hasta que coja color, y añade el pimentón y el tomate, 2–3 minutos. El balsámico y la miel, 1 minuto; vuelve a meter las carrilleras, cúbrelas justo con el caldo (unos 500 ml), pon el laurel, tapa y a fuego mínimo 2 h 30, dándoles la vuelta a mitad. |
+| 0:05 | Robot y tabla | Mezcla de las albóndigas en el robot: cebolla, ajo, pan, leche, huevo y perejil 6 s/vel 6, y la carne con la sal 15–20 s/vel 5; a la nevera. Luego trocea, por tandas (4–5 s/vel 5) y guardando cada cosa aparte, la cebolla, la zanahoria y el pimiento de la salsa de las albóndigas y los pimientos y el tomate del arroz con pollo. A cuchillo: las acelgas en tiras, el pollo del arroz en dados y los pimientos, la cebolla y el tomate del pisto, en dados. |
+| 0:15 | Robot | Potaje de garbanzos (2 raciones): pica la cebolla y el ajo 10 s/vel 5; añade la patata chascada, el aceite, el caldo, el tomate concentrado, el pimentón y el laurel, 20 min/100 °C/vel 1/giro inverso, y luego los garbanzos y las acelgas, 10 minutos más. |
+| 0:15 | Fuego 2 · olla | Arroz integral de las albóndigas: 120 g, el tiempo del paquete; escúrrelo y resérvalo. |
+| 0:15 | Fuego 3 · sartén | Salsa de las albóndigas: sofríe sus verduras con el aceite 8 minutos y añade el tomate y el laurel, 10 minutos; apártala del fuego. |
+| 0:20 | Airfryer | Haz las albóndigas (unas 12, del tamaño de una nuez) y ponlas a 190 °C 8–10 minutos, en dos tandas si no caben. |
+| 0:40 | Fuego 3 · sartén | Quita el laurel de la salsa, mete las albóndigas y cuécelas 10 minutos a fuego suave. Repártelas con el arroz. |
+| 0:45 | Robot | Pasa el potaje a sus táperes y lava el vaso. |
+| 0:45 | Fuego 2 · olla | Cachelos del pulpo del martes: 500 g de patata con piel, en agua con sal, unos 20 minutos, hasta que se pinchen bien; pélalos en caliente y córtalos en 4. |
+| 0:50 | Robot | Arroz con pollo (2 raciones), con la mariposa: el aceite, el pollo, los pimientos, el tomate, las judías y el caldo, a 120 °C y vel 1 hasta que hierva (10–15 minutos); luego el arroz redondo (140 g), 15 min/100 °C/vel 0, y 5 minutos de reposo. |
+| 0:50 | Fuego 3 · sartén | Pasa las albóndigas a sus táperes. |
+| 1:00 | Microondas | Puré de las carrilleras: 360 g de patata en dados, tapados con un poco de agua y sal, 8–10 minutos; escúrrelos y aplástalos con la leche caliente (80 ml), sal y nuez moscada. |
+| 1:00 | Fuego 3 · sartén | Pisto: pimiento verde 5 minutos, pimiento rojo y cebolla 10 y tomate 10 más. |
+| 1:05 | Fuego 2 · cazo | Cuece 2 huevos 10 minutos para el potaje y guárdalos con cáscara. |
+| 1:10 | Horno | Precalienta a 200 °C para la lubina. |
+| 1:20 | Horno | Lubinas a la sal: mezcla la sal gruesa con las hierbas y las pimientas, humedécela, haz una cama en una bandeja, pon las lubinas sin escamar y cúbrelas bien; 18–20 minutos. La patata de la lubina, en dados, 6–7 minutos de microondas. |
+| 1:30 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. El arroz con pollo, antes, extendido en una fuente para que se enfríe rápido. Nevera: el puré de las carrilleras, los cachelos y el potaje con sus huevos. Congelador: las albóndigas con su arroz, el arroz con pollo y el secreto (crudo, en bolsa). Las carrilleras siguen solas, a fuego mínimo. |
+| 1:40 | Horno | Saca las lubinas, rompe la costra de sal y a comer, con el pisto y la patata. |
+| 3:00 | Fuego 1 · Le Creuset | Carrilleras: comprueba que se cortan con la cuchara (si no, 15 minutos más). Sácalas con el laurel, cuela la salsa y redúcela a fuego medio 10–15 minutos, hasta que quede brillante; vuelve a meter las carrilleras. |
+| 3:15 | Táperes | Deja templar las carrilleras con su salsa y repártelas (3 cazos para Guillermo y 2 para Indi), a la nevera con el puré: son la comida del lunes. |
+
+### Cenas
+
+*Duración: 20 min, aproximadamente. Cabe después de comer.*
+
+**A la nevera:**
+- 6 huevos cocidos con cáscara para la ensalada (martes)
+
+**Al congelador** (pásalo a la nevera la noche antes):
+- Pollo del kebab marinado, en bolsa (miércoles; la salsa blanca, el mismo miércoles)
+
+**Paso a paso:**
+
+| Hora | Dónde | Qué hacer |
+| :--- | :--- | :--- |
+| 0:00 | Encimera | Kebab del miércoles: marina los solomillos (360 g) con las especias y el yogur en una bolsa de congelación, al congelador. |
+| 0:05 | Fuego 2 · olla | Cuece 6 huevos 10 minutos para la ensalada del martes y guárdalos con cáscara. |
+| 0:20 | Táperes | Guarda en la nevera los 6 huevos. Para cenar, los fingers de pollo: reboza los solomillos marinados en los copos de maíz triturados y a la airfryer (180 °C, 7 minutos por lado); con la ensalada. |
+
+
+**Recordatorios de la semana:**
+- **Lunes 18:** Cena: avena con leche y cacao, al momento (2–3 minutos).
+- **Lunes 18 por la noche:** Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena de mañana).
+- **Martes 19:** Comida: abre el pulpo y témplalo con los cachelos (1–2 minutos de microondas, tapado); aceite, pimentón y sal gruesa al servir.
+- **Martes 19:** Cena: ensalada de huevo y gambas, al momento (10 minutos): pela los huevos del batch y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
+- **Martes 19 por la noche:** Pasa el pollo del kebab del congelador a la nevera (cena de mañana).
+- **Miércoles 20:** Kebab: pon las patatas en remojo al llegar a casa y haz la salsa blanca (yogur, especias y limón).
+- **Miércoles 20 por la noche:** Pasa las albóndigas del jueves a la nevera.
+- **Jueves 21:** Cena: avena con leche y cacao, al momento (2–3 minutos).
+- **Jueves 21 por la noche:** Pasa el arroz con pollo del viernes a la nevera.
+- **Viernes 22 por la noche:** Pasa el secreto ibérico a la nevera (arroz meloso del sábado, en la Le Creuset).
+- **Sábado 23 por la noche:** Pasa el rape del congelador a la nevera (marmitako del domingo).
+
+---
+
+## Semana 16 (25 – 31 ene) · Domingo 24 de enero
+
+*Ese día comes el marmitako de rape y cenas la crema de zanahoria con su tosta (en la tanda de cenas).*
+
+### Mediodía (táperes)
+
+*Duración: 1 h 45 min, aproximadamente. Para comer hoy, el marmitako de rape (unos 55 minutos, a partir de la 1 h 25).*
+
+**A la nevera:**
+- Lentejas con jamón, 2 raciones, y 2 huevos duros con cáscara (lunes)
+- Solomillos a la barbacoa con sus patatas, 2 raciones (martes; la ensalada, al momento)
+- Ternera escalfada en filetes, con su salsa y sus patatas, 2 raciones (miércoles)
+
+**Al congelador** (pásalo a la nevera la noche antes):
+- Arroz tres delicias con tofu, 2 raciones (jueves)
+- Pastel de carne con puré de boniato, 2 raciones (viernes)
+
+**Paso a paso:**
+
+| Hora | Dónde | Qué hacer |
+| :--- | :--- | :--- |
+| 0:00 | Preparación | Lava las lentejas (en la olla a presión no hace falta remojarlas) y trocea en el robot su verdura (ajo, tomate, zanahoria, pimiento verde y cebolla; 5 s/vel 5). Trocea también la cebolla, el ajo y la zanahoria del pastel de carne; pela y trocea el boniato (500 g) y precalienta el horno a 200 °C. Lava el basmati; quítale el agua al tofu apretándolo entre papel de cocina con un peso encima. Salpimienta la pieza de ternera (340 g). Mezcla el adobo de la barbacoa, unta los solomillos (360 g) y déjalos marinando en la nevera. |
+| 0:05 | Fuego 1 · olla | Ternera escalfada: la pieza con la zanahoria y la cebolla en cuartos, el ajo, el laurel, el caldo (300 ml) y el balsámico; cuando rompa a hervir, tapa y baja al mínimo, 1 hora, dándole la vuelta a la media hora (en el libro va en el robot: 95 °C, 1 hora, sin velocidad). |
+| 0:05 | Fuego 2 · olla | Boniato del pastel: cuécelo en agua con sal 10–15 minutos, hasta que esté tierno; escúrrelo y aplástalo con la leche, el huevo batido, sal y pimienta. |
+| 0:10 | Fuego 3 · sartén | Carne del pastel: pocha la cebolla, el ajo y la zanahoria con el aceite 10 minutos; añade la carne picada (300 g), salpimienta y suéltala 4–5 minutos; el tomate y el orégano, 5–6 minutos más, hasta que quede seca. |
+| 0:20 | Fuego 2 · olla a presión | Lentejas con jamón (2 raciones): sofríe su verdura troceada con el aceite 8–10 minutos; añade las lentejas, el jamón, la patata chascada, el caldo, el pimentón y el laurel, cierra y cuece 12–15 minutos desde que suba la válvula. Apártala y deja que baje la presión sola. |
+| 0:35 | Horno | Monta el pastel en una fuente (una capa fina de puré, la carne, el resto del puré y la mozzarella) y hornéalo 20 minutos a 200 °C. |
+| 0:35 | Tabla | Corta el tofu del tres delicias (300 g) en filetes y úntalos con el aceite, la cebolla en polvo, el pimentón, la pimienta y la sal. |
+| 0:45 | Fuego 2 · cazo | Cuece 2 huevos 10 minutos para las lentejas y guárdalos con cáscara. |
+| 0:50 | Airfryer | Solomillos de la barbacoa a 180 °C 5 minutos; dales la vuelta, píntalos con la salsa barbacoa y 4–5 minutos más. |
+| 0:55 | Microondas | Patatas de los solomillos de la barbacoa: 440 g en rodajas de 3–4 mm, con spray y sal, 10–12 minutos. |
+| 0:55 | Horno | Saca el pastel y deja que temple antes de cortarlo en 2 raciones. |
+| 1:05 | Encimera | Saca la ternera y el laurel y tritura las verduras con su jugo (batidora): es la salsa. Corta la carne en filetes finos y cúbrelos con la salsa. |
+| 1:10 | Fuego 2 · olla | Arroz del tres delicias: 120 g de basmati, 10–12 minutos; los últimos 2, añade la zanahoria en daditos (80 g) y los guisantes (120 g). Escúrrelo todo y extiéndelo en una fuente para que se enfríe. |
+| 1:10 | Microondas | Patatas de la ternera: 500 g en rodajas, tapadas con un poco de agua y sal, 8–10 minutos. |
+| 1:25 | Fuego 1 · cazuela | Marmitako de rape para comer hoy (unos 55 minutos): calienta el caldo con el puerro y el perejil (5 minutos de microondas) y cuélalo; en la cazuela, el sofrito de cebolleta y pimientos 15 minutos, el tomate 5 y el choricero; las patatas chascadas, cubiertas con el caldo, 30–35 minutos, y el rape, un par de minutos al final. |
+| 1:35 | Fuego 3 · sartén | Arroz tres delicias: tuesta los filetes de tofu por los dos lados y sácalos; tuesta el jamón 1 minuto, añade el arroz frío con la zanahoria y los guisantes, 2 minutos; haz un hueco, cuaja los 2 huevos removiendo y mézclalo todo. |
+| 1:45 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. Nevera: las lentejas con sus huevos, los solomillos de la barbacoa con sus patatas y la ternera en su salsa con las patatas. Congelador, en cuanto temple: el arroz tres delicias con su tofu y el pastel de carne, en raciones. |
+
+### Cenas
+
+*Duración: Hasta 1 h 10 min, casi todo de robot: la crema de calabaza y la crema de zanahoria de la cena de hoy. Puede ir a la vez que la tanda de mediodía, que solo usa el robot para trocear.*
+
+**A la nevera:**
+- Pechuga asada y desmenuzada y juliana para las fajitas (lunes)
+
+**Al congelador** (pásalo a la nevera la noche antes):
+- Crema de calabaza, 2 raciones (jueves; la tortilla, al momento)
+
+**Paso a paso:**
+
+| Hora | Dónde | Qué hacer |
+| :--- | :--- | :--- |
+| 0:00 | Horno | A 200 °C: pechuga de las fajitas (300 g) con la soja, la mostaza y las especias, 25–30 minutos. |
+| 0:05 | Tabla | Corta la juliana de pimientos y cebolla de las fajitas (a un táper), la calabaza, el puerro, la cebolla y la patata de la crema de calabaza y la zanahoria, la patata, el puerro y la cebolla de la crema de zanahoria. |
+| 0:10 | Robot | Crema de calabaza: puerro y cebolla 6 s/vel 6, sofrito 4 min/120 °C/vel 1 y la calabaza, la patata y el agua, 20 min/110 °C/vel 0; tritura 1 min/vel 7, rectifica de sal y pásala a un táper. |
+| 0:30 | Horno | Saca la pechuga, desmenúzala y guárdala con la juliana. Apaga el horno. |
+| 0:40 | Robot | Crema de zanahoria (cena de hoy): puerro y cebolla 6 s/vel 6 y sofrito 3 min/120 °C/vel 1; la patata chascada, la zanahoria, el caldo, la sal y la pimienta, 24 min/110 °C/vel 0, sin cubilete; añade la leche y tritura 1 min/vel 8. |
+| 1:10 | Táperes | Deja templar y guarda en la nevera lo de las fajitas. Al congelador: la crema de calabaza. Para cenar, la crema de zanahoria con la tosta de jamón y mozzarella. |
+
+
+**Recordatorios de la semana:**
+- **Martes 26:** Comida: la ensalada de los solomillos (canónigos, cherrys, cebolla morada, granada y mozzarella), al momento, y el aliño al servir.
+- **Martes 26:** Cena: avena con leche y cacao, al momento (2–3 minutos).
+- **Miércoles 27:** Cena: avena con leche y cacao, al momento (2–3 minutos).
+- **Miércoles 27 por la noche:** Pasa a la nevera el arroz tres delicias (comida del jueves).
+- **Miércoles 27 por la noche:** Pasa a la nevera la crema de calabaza (cena del jueves).
+- **Jueves 28:** Cena: calienta la crema de calabaza y haz la tortilla de claras con jamón al momento.
+- **Jueves 28 por la noche:** Pasa el pastel de carne del viernes a la nevera.
+- **Viernes 29:** Compra el salmón para la comida del sábado: fresco, o congelado y a la nevera la noche antes.
+- **Sábado 30 por la noche:** Pasa la sepia del congelador a la nevera (guiso del domingo).
+- **Sábado 30 por la noche:** Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena del domingo).
+- **Domingo 31:** Cena: ensalada de huevo y gambas. Los 6 huevos se cuecen en la tanda de cenas del batch de hoy: pélalos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.

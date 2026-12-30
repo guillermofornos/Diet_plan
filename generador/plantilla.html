@@ -422,8 +422,9 @@ main{padding-block:16px 40px}
   // Lo que entrena Guillermo cada día cambia lo que come: desayuno solo con gimnasio, la tostada antes del pádel
   // y 1 o 2 cazos de proteína. Se guarda en este navegador.
   var ACTS = [["gym", "Gimnasio"], ["padel", "Pádel"], ["carrera", "Carrera"], ["descanso", "Descanso"]];
-  // Su semana tipo (29 de diciembre): gimnasio lunes, martes, jueves y viernes; pádel miércoles y sábado. De domingo a sábado.
-  var ACT_DEF = ["descanso", "gym", "gym", "padel", "gym", "gym", "padel"];
+  // Su semana tipo (30 de diciembre): gimnasio lunes, martes, jueves y viernes (el viernes, además, clase de pádel a las
+  // 13:30); clase de pádel el sábado y partido el domingo. De domingo a sábado.
+  var ACT_DEF = ["padel", "gym", "gym", "descanso", "gym", "gym", "padel"];
   function actOf(f) {
     var v = store.get(P + "act:" + f);
     return ACTS.some(function (a) { return a[0] === v; }) ? v : ACT_DEF[new Date(f + "T00:00:00").getDay()];
@@ -437,14 +438,14 @@ main{padding-block:16px 40px}
   }
   var MERIENDA = {
     gym: "Tú: la merienda tal cual. El cazo de proteína va después del gimnasio.",
-    padel: "Tú, 1–2 horas antes de jugar: + 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano. Al terminar, otro cazo.",
+    padel: "Tú: antes de jugar (el sábado, a las 8:30), 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano. Con la merienda, el otro cazo.",
     carrera: "Tú: + 1 cazo de proteína (y un plátano antes si corres más de 45 minutos). Al terminar, otro cazo.",
     descanso: "Tú: + 1 cazo de proteína. Otro de postre en la cena.",
     "": "Tú: + 1 cazo de proteína (2 los días sin gimnasio). Antes del pádel, + 1 tostada integral con jamón."
   };
   var MERIENDA_B = {
     gym: "Tú: el batido tal cual. Después del gimnasio, tu cazo de siempre.",
-    padel: "Tú, 1–2 horas antes de jugar: el batido, tu cazo de siempre y 1 tostada integral con 20 g de jamón serrano. Al terminar, otro cazo.",
+    padel: "Tú: antes de jugar (el sábado, a las 8:30), 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano. A la hora de la merienda, el batido y el otro cazo.",
     carrera: "Tú: el batido y tu cazo de siempre (y un plátano antes si corres más de 45 minutos). Al terminar, otro cazo.",
     descanso: "Tú: el batido y, aparte, tus 2 cazos de siempre (uno con la merienda y otro de postre en la cena).",
     "": "Tú: el batido y, aparte, tus cazos de siempre (1 con gimnasio; 2 sin gimnasio). Antes del pádel, + 1 tostada integral con jamón."
@@ -799,6 +800,13 @@ main{padding-block:16px 40px}
       var fl0 = el("ul", { class: "reminders supps ru-gap" });
       m.libres.forEach(function (x) { fl0.append(el("li", null, el("strong", { text: x[0] }), el("span", { text: x[1] }))); });
       host.append(fl0);
+    }
+
+    if (r.vigo) {
+      h(r.vigo.h);
+      var vl = el("ul", { class: "reminders supps ru-gap" });
+      r.vigo.items.forEach(function (t) { vl.append(el("li", null, el("span", { text: t }))); });
+      host.append(vl);
     }
 
     h("Un día de trabajo, hora a hora");
