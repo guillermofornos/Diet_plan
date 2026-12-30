@@ -12,13 +12,13 @@
 ## Tu parte del menú
 
 - Comida y cena: el 60 % de lo que se cocina para los dos, también el pan y la patata. Indi, el 40 %. De cada 5 cazos, 3 son tuyos.
-- Desayuno: solo los días de gimnasio.
+- Desayuno: solo los días de gimnasio. El miércoles, lo primero es a las 10:30: 1 cazo de proteína con el kiwi de la merienda.
 - Merienda: la del menú, todos los días.
 - En cada día del menú tienes tus kcal y lo que cambian según entrenes.
 
 ## Días de gimnasio (lunes, martes, jueves y viernes)
 
-- El desayuno del menú, a las 7:30, antes de entrenar: después de los cursos y el Duolingo y 80 minutos antes de la sesión.
+- El desayuno del menú, a las 7:45: después del estudio y antes del Duolingo y del gimnasio (8:40). Si te pesa al entrenar, deja la tostada para la vuelta.
 - Con él, 1 cazo de proteína (con agua, con leche o dentro del batido del desayuno).
 - El viernes hay, además, clase de pádel a las 13:30: a las 12:30, la fruta de la merienda; la comida, al acabar (15:00), y el resto de la merienda, a media tarde. El segundo cazo no hace falta.
 
@@ -31,29 +31,31 @@
 
 ## Días sin entreno
 
-- Sin desayuno. 2 cazos de proteína: en la merienda y de postre en la cena (o con un vaso de leche).
+- El miércoles, sin desayuno. A las 10:30, 1 cazo de proteína con el kiwi de la merienda; por la tarde, el resto de la merienda; y el segundo cazo, de postre en la cena (o con un vaso de leche).
+- Las calorías son las mismas: solo cambia la hora. Entre la cena del martes y la primera toma pasan unas 14 horas, y no 16 y media.
+- Si descansas otro día, los 2 cazos van en la merienda y de postre en la cena.
 
 ## Suplementos
 
 | Qué | Cuánto | Cuándo |
 | :--- | :--- | :--- |
-| **Proteína whey** | 1 cazo (30 g: 24 g de proteína y 120 kcal). 2 al día los días sin gimnasio. Los días que toca batido de merienda (los que van cortos de proteína), ese batido va aparte. | Con gimnasio, en el desayuno. Con pádel y sin gimnasio, antes de jugar y en la merienda. Los días de descanso, en la merienda y de postre en la cena. Tú solo gastas un bote de 1 kg en unas 3 semanas; con los batidos de merienda de Indi, algo menos: la que hace falta para esos batidos sale en la lista de la compra. |
-| **Creatina monohidrato** | 5 g al día, también los días que no entrenas. | Con la comida de mediodía, todos los días a la misma hora, disuelta en un vaso grande de agua (300–375 ml) y recién hecha: con poca agua da gases y molestias. Sin fase de carga. |
+| **Proteína whey** | 1 cazo (30 g: 24 g de proteína y 120 kcal). 2 al día los días sin gimnasio. Los días que toca batido de merienda (los que van cortos de proteína), ese batido va aparte. | Con gimnasio, en el desayuno. Con pádel y sin gimnasio, antes de jugar y en la merienda. El miércoles, a las 10:30 y de postre en la cena. Si descansas otro día, en la merienda y de postre en la cena. Tú solo gastas un bote de 1 kg en unas 3 semanas; con los batidos de merienda de Indi, algo menos: la que hace falta para esos batidos sale en la lista de la compra. |
+| **Creatina monohidrato** | 5 g al día, también los días que no entrenas. | Con la comida de mediodía, todos los días a la misma hora, disuelta en un vaso grande de agua (300–375 ml) y recién hecha: con poca agua da gases y molestias. En agua templada (50–60 °C) bastan 150–200 ml. Sin fase de carga. |
 | **Omega 3 (MyProtein)** | 2 cápsulas al día; 1 las semanas con salmón (la 1 y la 3 del ciclo). | Con la comida, que lleva algo de grasa. |
-| **Vitamina D3** | 1.000–2.000 UI al día, de octubre a marzo. | Con la comida, nunca por la noche. Pide en la próxima analítica la vitamina D (25-OH) y el calcio, y ajusta la dosis con tu médico. |
+| **Vitamina D3** | 1.000–2.000 UI al día, desde octubre y hasta la analítica de finales de marzo. | Con la comida, nunca por la noche. Pide en la próxima analítica la vitamina D (25-OH) y el calcio, y ajusta la dosis con tu médico: por encima de 80 ng/mL hay más riesgo y ningún beneficio. |
 | **Magnesio (bisglicinato), opcional** | 200–300 mg. | 30 minutos antes de dormir, si duermes mal o te dan calambres después del pádel. |
 | **Nada de** | Cafeína ni pre-entrenos (la cafeína sale 50 en tu test), quemagrasas ni BCAA. | Con 170 g de proteína al día, los BCAA no aportan nada. |
 
 ## Fin de semana
 
-- Viernes y sábado, cena fuera: un plato de proteína con verdura, sin pan ni fritos, y las 3 cervezas de la semana, con un vaso de agua entre una y otra.
+- Viernes y sábado, cena fuera: en la mesa a las 20:30 como tarde, un plato de proteína con verdura, sin pan ni fritos, y las 3 cervezas de la semana, con un vaso de agua entre una y otra.
 - Domingo, vuelta al plan: pescado a mediodía y cena ligera.
 
 ## Cómo saber si funciona
 
 - Pésate cada mañana en ayunas y mira la media de la semana, no el dato de un día.
 - La báscula de composición, una vez por semana, siempre igual (en ayunas y tras ir al baño). Con la creatina marcará algo más de agua y de peso: es normal.
-- El ritmo que buscas es 0,7–0,8 kg por semana. Si en 2 semanas la media baja menos de 0,5, quita unas 150 kcal (el pan de la cena y la tostada de antes de las clases de pádel). Si bajas más de 1 kg por semana o pierdes fuerza en el gimnasio, una semana con 200 kcal más.
+- El ritmo que buscas es 0,7–0,8 kg por semana. Las dos primeras semanas no cuentan. Si después la media baja menos de 0,5, una de las dos cenas fuera se hace como en casa, y si no basta, las dos; el pan de la cena y la tostada de antes del pádel se quedan. Si bajas más de 1 kg por semana, pierdes fuerza en el gimnasio o te molesta un tendón más de una semana, semana de freno.
 - La cintura, los lunes: es más fiable que el porcentaje de grasa de la báscula.
 
 ## Para ganar músculo

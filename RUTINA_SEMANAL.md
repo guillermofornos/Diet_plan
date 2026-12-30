@@ -2,9 +2,9 @@
 
 *Lo genera `generador/gen_md.py` a partir de `generador/rutina.py`. Lo mismo, en la pestaña «Rutina» de la página del mes. De dónde sale cada cosa: [`endocrino/SINTESIS.md`](endocrino/SINTESIS.md) y [`endocrino/VIDEOS.md`](endocrino/VIDEOS.md).*
 
-> Sale de los 61 vídeos del Dr. Borja Bandera que me pasaste (49 y 12 más), cruzados con tu test de intolerancias, tu plan de comidas y lo que marca tu Google Health de cada semana. Lo que es tuyo no cambia: el menú, el 60 %, las 3 cervezas y el desayuno solo los días de gimnasio.
+> Sale de los 61 vídeos del Dr. Borja Bandera que me pasaste (49 y 12 más), cruzados con tu test de intolerancias, tu plan de comidas y lo que marca tu Google Health de cada semana. El 30 de diciembre los he vuelto a contrastar con las transcripciones completas: 45 puntos faltaban o estaban mal resumidos, y ya están dentro. Lo que es tuyo no cambia: el menú, el 60 %, las 3 cervezas y el desayuno solo los días de gimnasio.
 >
-> Gimnasio: lunes, pecho por tu cuenta; martes, jueves y viernes a las 8:50 con Indi, sin pecho. Pádel: clase el viernes a las 13:30 y el sábado a las 10:00 con Indi, y el partido, el domingo. De lunes a viernes te levantas a las 6:30 para los cursos y el Duolingo (el miércoles, a las 7:30) y desayunas antes de entrenar; cada noche, lectura antes de dormir. He supuesto que el lunes entrenas a la misma hora que los demás días. Si no es así, dímelo y lo muevo.
+> Gimnasio: lunes, pecho por tu cuenta; martes, jueves y viernes a las 8:40 con Indi, sin pecho. Pádel: clase el viernes a las 13:30 y el sábado a las 10:00 con Indi, y el partido, el domingo. Te levantas a las 7:00 (el miércoles, a las 8:30) y la mañana va siempre igual: estudio, desayuno, Duolingo y gimnasio. A las 17:30 acabas de trabajar: 25 minutos de casa y 45 de lectura. Antes de acostarte, 15 minutos para dejar listo el día siguiente. He supuesto que el lunes entrenas a la misma hora que los demás días. Si no es así, dímelo y lo muevo.
 >
 > Los suplementos nuevos y cualquier cambio de dosis son propuestas para hablar con tu médico. Los vídeos son divulgación, no una consulta.
 
@@ -20,6 +20,10 @@ El invitado de composición corporal del propio canal da 1–2 kg de grasa al me
 
 Los pesos de la tabla salen de tu último dato (88,7 kg el 23 de noviembre). Pésate el lunes 4 en ayunas: si sales con otro peso, suma o resta la diferencia a toda la columna.
 
+El déficit se encoge solo: el cuerpo compensa de media un 28 % de lo que gastas entrenando (de 300 kcal quedan unas 216) y, cuanto menos pesas, menos gastas. Si acabas marzo cerca de 80 kg, vas bien: no es motivo para añadir cinta.
+
+Después del 29 de marzo, la comida se sube poco a poco (esto es mío). Un invitado suyo lo resume así: hacer las cosas bien el 80 % del tiempo es para una temporada con un objetivo grande, como esta; el resto del año basta con el 70 %.
+
 | Lunes | Peso (media de la semana) | Grasa |
 | :--- | :--- | :--- |
 | 4 ene | 88,7 kg | ≈23 % |
@@ -34,9 +38,9 @@ Los pesos de la tabla salen de tu último dato (88,7 kg el 23 de noviembre). Pé
 
 1. Fin de semana dentro del plan: en las cenas fuera, proteína con verdura, sin pan, sin fritos y sin postre, y 3 cervezas en total. Es la fuga más grande: vale unas 150–200 kcal al día de media.
 2. Pasos: de tu media de diciembre a 10.000 al día, con movimiento en 8 de las 9 horas de trabajo. Unas 100 kcal al día.
-3. El cuarto día de fuerza (el pecho del lunes) y 20 minutos de cinta inclinada al acabar el gimnasio martes y jueves. Unas 75 kcal al día de media.
+3. El cuarto día de fuerza (el pecho del lunes) y 25 minutos de cinta con cuesta al acabar el gimnasio martes y jueves. Unas 75 kcal al día de media. Con los pasos suman 175 sobre el papel y unas 125 de verdad, por esa compensación del 28 %.
 4. Dormir 7 horas y media: no quema más, pero con 2 horas menos de sueño lo que se pierde es sobre todo músculo, y al día siguiente se come más.
-5. De comida no recorto nada de entrada: ya vas justo. Si en las dos primeras semanas la media no baja 0,7 kg por semana, fuera el pan de la cena y la tostada de antes de las clases de pádel (unas 150 kcal).
+5. De comida no recorto nada de entrada: ya vas justo. Las dos primeras semanas no cuentan, porque parte de lo que baja es agua: se decide el lunes 1 de febrero, con la media de las semanas 3 y 4 y la cintura. Si baja menos de 0,5 kg por semana, una de las dos cenas fuera se hace como en casa; si no basta, las dos (unas 135 kcal al día). El pan de la cena se queda: son entre 17 y 65 kcal al día, no las 150 que puse. La tostada de antes del pádel, también: es lo que te deja jugar fuerte y recuperar.
 
 ### Señales para frenar una semana
 
@@ -44,13 +48,17 @@ Los pesos de la tabla salen de tu último dato (88,7 kg el 23 de noviembre). Pé
 - Bajan tus pesos o tus repeticiones en el gimnasio dos sesiones seguidas.
 - Tu pulso en reposo sube 5 pulsaciones sobre tu media, duermes peor o estás irritable y con hambre todo el día.
 - Notas menos deseo sexual o menos erecciones al despertar durante un par de semanas: el endocrino lo trata como un marcador de salud, y en déficit es de lo primero que avisa.
-- Entonces, una semana con 200 kcal más (una tostada y una fruta) y una serie menos por ejercicio, y se sigue. A mitad de camino, la semana del 15 de febrero, te propongo una semana así aunque no haya señales. Esto último es mío, no del endocrino.
+- Un tendón o una articulación que molesta más de una semana, un resfriado detrás de otro, o frío y cansancio con la báscula parada.
+- Una semana de mucho estrés o de dormir mal: para el cuerpo, una dieta también es estrés, y se suman. Si tu reloj da la variabilidad del pulso y baja varios días, cuenta igual.
+- Báscula parada y alguna de estas señales a la vez: se frena, no se recorta más (la regla es mía). Con una lesión, el déficit se para hasta que cure: comer muy poco retrasa la reparación del tendón.
+- La semana de freno: 200 kcal más los días de pádel, viernes incluido (una tostada y una fruta); el partido se cambia por 45 minutos andando a un ritmo al que puedas hablar y dos ratos de 10 minutos de movilidad; en el gimnasio, los mismos pesos con una serie menos por ejercicio. Y se sigue.
+- La semana del 15 de febrero te propongo una así aunque no haya señales. Las cantidades y esta semana son mías, no del endocrino.
 
 ### Qué medir
 
 - Peso: cada mañana en ayunas; cuenta la media de la semana.
 - Cintura: los lunes, a la altura del ombligo. Es más fiable que el porcentaje de la báscula, que puede bailar 2–3 puntos de un día a otro.
-- Google Health, cada semana: sueño medio (objetivo, 7 h 30), pasos al día (10.000), horas con 250 pasos (8 de 9) y minutos en zona activa (300 o más).
+- Google Health, cada semana: sueño medio (objetivo, 7 h 30), pasos al día (10.000), horas con 250 pasos (8 de 9) y minutos en zona activa: 300 es la meta, no el mínimo. Con 150 a la semana ya baja el cortisol, y lo mejor está entre 3 y 5 horas.
 
 ## Tu día en 100 puntos
 
@@ -58,14 +66,14 @@ Lo que más pesa para llegar al 14 %, ordenado y puntuado según lo que dice el 
 
 | Puntos | Qué | Cómo se gana |
 | ---: | :--- | :--- |
-| **20** | Dormir | En la cama a las 22:15 y 7 horas y media de sueño. Es donde más margen tienes. |
+| **20** | Dormir | Luz apagada a las 23:00 y 7 horas y media de sueño. Es donde más margen tienes. |
 | **20** | Comer lo del plan | Tu 60 %, la merienda y los cazos. Nada líquido con azúcar y nada fuera del plato. |
-| **15** | Proteína | 170 g, repartidos en 3 o 4 tomas de 30 g o más. Ningún día por debajo de 160. |
+| **15** | Proteína | 170 g, repartidos en 3 o 4 tomas de 30 g o más. Ningún día por debajo de 155: el miércoles se queda en 157–158. |
 | **15** | El entreno del día | La sesión de fuerza o el pádel. Los días sin entreno, 45 minutos andando. |
 | **10** | Moverte | 10.000 pasos y 8 de las 9 horas de trabajo con 250 pasos. |
 | **8** | Fibra y fermentados | Avena o legumbre, 2–3 piezas de fruta, verdura en comida y cena, y kéfir o yogur. |
-| **5** | Nada después de la cena | Hasta el desayuno de las 7:30 los días de gimnasio (11 horas) o hasta la comida el resto. |
-| **4** | Luz y pantallas | Luz de día por la mañana y pantallas fuera a las 21:30. |
+| **5** | Nada después de la cena | Hasta la primera toma del día siguiente: el desayuno de las 7:45 con gimnasio (11 horas), el cazo de las 10:30 el miércoles (14) y lo de antes del pádel el fin de semana. |
+| **4** | Luz y pantallas | Luz de día por la mañana y pantallas fuera a las 22:00. |
 | **3** | Suplementos | Creatina, vitamina D y omega 3 con la comida. |
 
 ## Sí, no y con tope
@@ -76,32 +84,34 @@ Lo que sale de los 61 vídeos, pasado por tu test y ordenado por peso. A: decide
 
 | Peso | Regla |
 | :---: | :--- |
-| **A** | Dormir 7 horas y media: en la cama a las 22:15 y arriba a las 6:30. La noche de fútbol del martes, hasta las 23:30, y el miércoles, arriba a las 7:30. |
+| **A** | Dormir 7 horas y media: luz apagada a las 23:00 y arriba a las 7:00. La noche de fútbol del martes, a las 00:30 como tarde, y el miércoles, arriba a las 8:30. |
 | **A** | 170 g de proteína, en 3 o 4 tomas de 30 g o más. |
 | **A** | Lo del plan y nada más: tu 60 %, la merienda y los cazos. |
 | **A** | 10.000 pasos y ningún rato de más de 45 minutos sentado. |
-| **A** | Nada desde la cena: 11 horas hasta el desayuno de los días de gimnasio; el resto de días, hasta la comida. |
+| **A** | Nada desde la cena: 11 horas hasta el desayuno de los días de gimnasio; el miércoles, unas 14, hasta el cazo de las 10:30. |
 | **B** | Fibra soluble: avena, legumbre o las dos. El día sin ninguna, el psyllium, cuando lo hayas hablado con tu médico. |
 | **B** | Un fermentado: 200 g de kéfir o de yogur natural. |
 | **B** | Fruta entera, 2–3 piezas contando las del menú; una de ellas, kiwi o naranja. |
 | **B** | Verdura en la comida y en la cena. |
 | **B** | Luz de día antes de las 9:00 y 15 minutos andando después de comer y de cenar. |
-| **B** | Agua: 2–2,5 litros, y el último vaso a las 21:00. |
-| **B** | Comer sentado, sin móvil y en 20 minutos o más. |
-| **B** | Leer en papel antes de dormir: de 21:45 a 22:30, hasta apagar la luz. |
-| **C** | Escaleras: 3–6 pisos, de subida y de bajada. |
+| **B** | Agua: 2–2,5 litros, y el último vaso, con la cena. |
+| **B** | Comer sentado, sin móvil, masticando bien y en 20 minutos o más. Antes de empezar, un minuto respirando despacio. |
+| **B** | Leer 45 minutos a las 18:00, de lunes a viernes, y en papel antes de dormir, de 22:15 a 23:00. |
+| **B** | Tapones para dormir todas las noches, haya ruido o no: de silicona y cómodos de lado. |
+| **C** | 25 minutos de casa al acabar de trabajar (17:30) y 15 para dejar listo el día siguiente (22:00). |
+| **C** | Escaleras: 3–6 pisos (50–100 escalones), de subida y de bajada. Más de 150 escalones al día se asocian a un 13 % más de artrosis de rodilla; es un estudio de observación. |
 | **C** | En el trabajo, una cosa cada vez: dos bloques de 90 minutos sin correo ni mensajes. |
 | **C** | Aceite de oliva virgen extra como única grasa de cocina; orégano, romero, cebolla y cúrcuma con pimienta, sin medida. |
 | **C** | Los táperes, calentados en plato o en vidrio, no en plástico. |
-| **C** | Crema solar si vas a estar más de media hora al sol (el pádel de mediodía): dos dedos de crema para cara, cuello y orejas. |
+| **C** | Crema solar si vas a estar más de media hora al sol (el pádel de mediodía): dos dedos de crema para cara, cuello y orejas, más el dorso de las manos; gorra y gafas. Se repite cada 2 horas. |
 
 ### Cada semana, sí o sí
 
 | Peso | Regla |
 | :---: | :--- |
 | **A** | 4 sesiones de fuerza, con 10 series o más por grupo muscular. |
-| **A** | Pádel: 2 clases y 1 partido. La semana sin pádel (Vigo, viajes), 3 ratos de 5 repeticiones de 1 minuto fuerte y 2 suaves, en cuesta o en escaleras. |
-| **A** | 2 ratos de 20 minutos de cinta con cuesta y 300 minutos o más en zona activa. |
+| **A** | Pádel: 2 clases y 1 partido. La semana sin pádel (Vigo, viajes), 3 ratos de 5 repeticiones de 1 minuto fuerte y 2 suaves, en cuesta (no en escaleras). |
+| **A** | 2 ratos de 25 minutos de cinta con cuesta, a un ritmo al que puedas hablar. En total, hasta 300 minutos en zona activa. |
 | **A** | Peso cada mañana y cintura el lunes. |
 | **B** | Legumbre 4 días y avena 4 días o más. |
 | **B** | Pescado 3 veces. Las semanas sin salmón, 2 cápsulas de omega 3 al día. |
@@ -123,12 +133,16 @@ Lo que sale de los 61 vídeos, pasado por tu test y ordenado por peso. A: decide
 | **A** | Fritos de bar, pizza industrial y hamburguesa con patatas fritas: grasa saturada con harina, la mezcla que más grasa visceral hace. |
 | **A** | Picar entre horas y cualquier cosa después de la cena. |
 | **A** | Repetir o comer de la fuente: se sirve el plato y lo demás se guarda. |
-| **A** | Pantallas en la cama y series después de las 21:30 entre semana. El fútbol del martes es la excepción. |
+| **A** | Compensar: si un día te pasas, al siguiente ni ayuno ni doble sesión. Se vuelve al plan en la comida que toque y sin reñirte: castigarse hace abandonar antes. |
+| **A** | Pantallas en la cama y series después de las 22:00 entre semana. El fútbol del martes es la excepción. |
 | **A** | Cambiar una sesión de fuerza por más pádel. |
 | **B** | Entrenar al fallo, y añadir más alta intensidad a los tres días de pádel. |
+| **B** | Entrenar a tope o pesado tras una noche de menos de 6 horas: ese día, técnica, poco peso o andar. El límite de 6 horas es mío. |
 | **B** | Agua fría (ducha o baño) en las 4–6 horas siguientes a la fuerza. |
 | **B** | Ibuprofeno «por si acaso», antes o después de jugar. |
-| **B** | Trabajar después de las 19:00 y mirar el correo en la cama. |
+| **B** | Trabajar después de las 17:30 y mirar el correo en la cama. |
+| **B** | Reels, TikTok y Shorts, salvo lo que sea trabajo: compiten por la misma recompensa que el estudio y la lectura. |
+| **B** | Pastillas para dormir sin receta (doxilamina, difenhidramina): en cuatro días dejan de hacer efecto y por la mañana queda niebla mental. Los antihistamínicos antiguos, también los de la alergia, estorban a la memoria: pregunta en la farmacia por uno moderno. |
 | **B** | Embutidos, salchichas y beicon, y la carne quemada en la plancha. |
 | **B** | Mantequilla, nata y aceite de coco. |
 | **B** | Edulcorantes y emulsionantes durante el mes del intestino: refrescos zero, salsas «sin azúcar», natillas +Proteínas y proteína con sucralosa. |
@@ -158,82 +172,84 @@ Lo que sale de los 61 vídeos, pasado por tu test y ordenado por peso. A: decide
 | ---: | :--- |
 | **3** | Cervezas a la semana, con comida y repartidas en dos días. El endocrino diría cero; tú decidiste tres. |
 | **10 %** | De las calorías, en caprichos: unas 1.400 kcal a la semana, y dentro van las 3 cervezas (unas 450). Lo demás son las dos cenas fuera. |
-| **500 g** | Carne roja a la semana. Si coinciden guiso de ternera, boloñesa y hamburguesa, la cena fuera, de pescado. |
-| **60 g** | Jamón serrano a la semana: cuenta como carne procesada. La tostada de antes del partido puede ir con huevo cocido. |
-| **5 g** | Sal al día: una cucharadita rasa, contando la de cocinar, la soja y el miso. |
-| **2** | Huevos al día de media. Si el LDL sale alto, se bajan 6 semanas y se repite la analítica. |
+| **500 g** | Carne roja a la semana, y el cerdo cuenta. Con tu 60 %, en crudo, las semanas del ciclo salen a 588, 528, 384, 384 y 600 g: en la 1, la 2 y la 5, las cenas fuera, de pescado. Él no aclara si son en crudo o ya cocinados; cocinados, entras. |
+| **60 g** | Jamón serrano a la semana: es carne procesada y, para él, lo mejor es acercarse a cero. Hoy el menú se pasa tres semanas de cinco (124, 76, 172, 52 y 40 g): hay una propuesta en «Para que decidas tú». |
+| **5 g** | Sal al día, contando la que ya trae la comida, que es el 70–80 % (el pan, el primero; luego embutido, queso, conservas, encurtidos y caldos). Para cocinar queda, como mucho, media cucharadita, con la soja y el miso dentro. |
+| **1** | Huevo al día de media: con uno, casi nadie cambia la analítica. Los 2 que puse antes eran cosa mía. El menú lleva entre 6 y 11 por semana; si el LDL sale alto, se bajan 6 semanas y se repite la analítica. |
 | **8 g** | Cacao al día: el de la avena. |
 | **20 min** | De siesta, y antes de las 16:00. |
-| **1 h** | De diferencia en la hora de levantarte entre el diario y el fin de semana. |
-| **19:00** | Fin del trabajo. |
-| **21:30** | Fin de las pantallas. El martes de fútbol, al acabar el partido. |
-| **1** | Producto con edulcorante al día, pasado el mes del intestino. |
+| **1 h** | De diferencia en la hora de levantarte entre el diario y el fin de semana. El miércoles es hora y media: lo elegiste tú, por el fútbol. |
+| **17:30** | Fin del trabajo. |
+| **20:30** | Para sentarte a cenar fuera viernes y sábado: cenar a las 23:00 un día y a las 20:00 el siguiente es, para el intestino, un pequeño cambio de hora. |
+| **22:00** | Fin de las pantallas. El martes de fútbol, al acabar el partido. |
+| **1** | Producto con edulcorante al día, pasado el mes del intestino, y mejor no todos los días: lo que preocupa son años de consumo diario. |
 | **0** | Quemaduras de sol. |
 
-*Vídeos: [grasa visceral](https://www.youtube.com/watch?v=sQWhdpdV5YQ) · [alimentos y cáncer](https://www.youtube.com/watch?v=8ESeboDxslc) · [hígado graso](https://www.youtube.com/watch?v=DJ0wgkmRISQ) · [colesterol](https://www.youtube.com/watch?v=6vy9dPQYcFY) · [gases y heces sueltas](https://www.youtube.com/watch?v=3yznvI3c7jI) · [intestino y ansiedad](https://www.youtube.com/watch?v=SR0BMLd87QI) · [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y) · [prevenir el ictus](https://www.youtube.com/watch?v=5ZT418KIGcA) · [10 mitos de la grasa](https://www.youtube.com/watch?v=ok7-K5p1TDQ) · [dormir 2 horas menos](https://www.youtube.com/watch?v=P72Vxlxyzqw) · [riñón](https://www.youtube.com/watch?v=JIbl3pQpHgI) · [daño digestivo](https://www.youtube.com/watch?v=IU47_6mH41E) · [salud testicular](https://www.youtube.com/watch?v=dhnYDJ4Vz8g) · [erección](https://www.youtube.com/watch?v=o-pKuh8To8Q) · [lavar la piel](https://www.youtube.com/watch?v=d76BQs2VT9w) · [memoria](https://www.youtube.com/watch?v=e_hP7lkrag8).*
+*Vídeos: [grasa visceral](https://www.youtube.com/watch?v=sQWhdpdV5YQ) · [alimentos y cáncer](https://www.youtube.com/watch?v=8ESeboDxslc) · [hígado graso](https://www.youtube.com/watch?v=DJ0wgkmRISQ) · [colesterol](https://www.youtube.com/watch?v=6vy9dPQYcFY) · [gases y heces sueltas](https://www.youtube.com/watch?v=3yznvI3c7jI) · [intestino y ansiedad](https://www.youtube.com/watch?v=SR0BMLd87QI) · [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y) · [prevenir el ictus](https://www.youtube.com/watch?v=5ZT418KIGcA) · [10 mitos de la grasa](https://www.youtube.com/watch?v=ok7-K5p1TDQ) · [dormir 2 horas menos](https://www.youtube.com/watch?v=P72Vxlxyzqw) · [riñón](https://www.youtube.com/watch?v=JIbl3pQpHgI) · [daño digestivo](https://www.youtube.com/watch?v=IU47_6mH41E) · [salud testicular](https://www.youtube.com/watch?v=dhnYDJ4Vz8g) · [erección](https://www.youtube.com/watch?v=o-pKuh8To8Q) · [lavar la piel](https://www.youtube.com/watch?v=d76BQs2VT9w) · [memoria](https://www.youtube.com/watch?v=e_hP7lkrag8) · [escaleras](https://www.youtube.com/watch?v=74Sl_6IlrZ4) · [dormir mal](https://www.youtube.com/watch?v=OPQvgJTS_Ik) · [cansancio](https://www.youtube.com/watch?v=1kJdJtgsaSQ) · [7 expertos en obesidad](https://www.youtube.com/watch?v=DNps3U9TiW4) · [verano y piel](https://www.youtube.com/watch?v=oHdxRoq3lws) · [hábitos antiestrés](https://www.youtube.com/watch?v=gQ687j1SB_8) · [12 terapias contra el estrés](https://www.youtube.com/watch?v=Jnuc7E_xCvU).*
 
 ## Tu semana
 
 | Día | Toca | Qué | Además |
 | :--- | :--- | :--- | :--- |
-| **Lunes** | Pecho (tú solo) | Cursos a las 6:40 y desayuno a las 7:30. A la hora de siempre, potencia, press pesado y volumen de pecho y tríceps. | Paseo de 15 minutos después de comer y otro después de cenar. |
-| **Martes** | Gimnasio con Indi · Pierna | Cursos a las 6:40 y desayuno a las 7:30. 08:50, cuádriceps y core, y 20 minutos de cinta inclinada. | Noche de fútbol: a la cama al acabar, como tarde a las 23:30. |
-| **Miércoles** | Sin gimnasio | Sin madrugar: arriba a las 7:30, cursos y Duolingo de 7:40 a 8:30 y 20 minutos andando a paso vivo. | Sin desayuno. Por la tarde, los pasos que falten hasta 10.000. |
-| **Jueves** | Gimnasio con Indi · Espalda y hombro | Cursos a las 6:40 y desayuno a las 7:30. 08:50, dominadas, remos, press militar y brazos, y 20 minutos de cinta inclinada. | Cena ligera: mañana tocan pierna y pádel. |
-| **Viernes** | Gimnasio con Indi y clase de pádel | Cursos a las 6:40 y desayuno a las 7:30. 08:50, peso muerto rumano, hip thrust y core, sin cinta. 13:30, clase de pádel de una hora. | A las 12:30, la fruta de la merienda; la comida, a las 15:00. Cena fuera: proteína con verdura. A dormir, como mucho una hora más tarde. |
-| **Sábado** | Clase de pádel con Indi | Arriba a las 7:30 como tarde, sin cursos. A las 8:30, la tostada con el cazo de proteína; a las 10:00, la clase. | Compra en Mercadona al salir de la clase. Cena fuera. |
-| **Domingo** | Partido de pádel o descanso activo | El partido, si sale. Si no, paseo largo de 45–60 minutos por un sitio verde, mejor acompañado. Batch cooking en dos tandas. | Pescado a mediodía y cena ligera. Deja preparada la semana: bolsa del gimnasio, bolsa de pádel, táperes. |
+| **Lunes** | Pecho (tú solo) | Estudio a las 7:15, desayuno a las 7:45 y Duolingo a las 8:15. 08:40, potencia, press pesado y volumen de pecho y tríceps. | Paseo de 15 minutos después de comer y otro después de cenar. |
+| **Martes** | Gimnasio con Indi · Pierna | Estudio a las 7:15, desayuno a las 7:45 y Duolingo a las 8:15. 08:40, cuádriceps y core, y 25 minutos de cinta con cuesta. | Noche de fútbol: a la cama al acabar, como tarde a las 00:30. |
+| **Miércoles** | Sin gimnasio | Sin madrugar: arriba a las 8:30, estudio a las 8:45, Duolingo a las 9:15 y 20 minutos andando a paso vivo. | Sin desayuno: lo primero, a las 10:30, un cazo de proteína con el kiwi de la merienda. Por la tarde, los pasos que falten hasta 10.000. |
+| **Jueves** | Gimnasio con Indi · Espalda y hombro | Estudio a las 7:15, desayuno a las 7:45 y Duolingo a las 8:15. 08:40, dominadas, remos, press militar y brazos, y 25 minutos de cinta con cuesta. | Cena ligera: mañana tocan pierna y pádel. |
+| **Viernes** | Gimnasio con Indi y clase de pádel | Estudio a las 7:15, desayuno a las 7:45 y Duolingo a las 8:15. 08:40, peso muerto rumano, hip thrust y core, sin cinta. 13:30, clase de pádel de una hora. | A las 12:30, la fruta de la merienda; la comida, a las 15:00. Cena fuera, en la mesa a las 20:30 como tarde: proteína con verdura. A dormir, como mucho una hora más tarde. |
+| **Sábado** | Clase de pádel con Indi | Arriba a las 8:00 como tarde, sin estudio, y Duolingo. A las 8:30, la tostada con el cazo de proteína; a las 10:00, la clase. | Compra en Mercadona al salir de la clase. Cena fuera, a la misma hora que el viernes. |
+| **Domingo** | Partido de pádel o descanso activo | El partido, si sale. Si no, paseo largo de 45–60 minutos por un sitio verde, mejor acompañado. Batch cooking en dos tandas. | Pescado a mediodía y cena ligera. A las 22:00, 15 minutos para dejar lista la semana: bolsa del gimnasio, bolsa de pádel, táperes. |
 
-Los días con Indi nunca llevan pecho: todo el pecho de la semana va el lunes. La cinta va martes y jueves: el viernes ya hay pierna por la mañana y pádel a mediodía. Los cursos, de lunes a viernes; el Duolingo y la lectura de la noche, los siete días.
+De lunes a viernes, además, 25 minutos de casa a las 17:30 y 45 de lectura a las 18:00. Los días con Indi nunca llevan pecho: todo el pecho de la semana va el lunes. La cinta va martes y jueves: el viernes ya hay pierna por la mañana y pádel a mediodía. El estudio, de lunes a viernes; el Duolingo y la lectura de la noche, los siete días.
 
-## Tus mañanas: cursos, Duolingo y desayuno
+## Tus mañanas y tus tardes
 
-- De lunes a viernes: 30 minutos de cursos y 20 de Duolingo antes de cualquier otra cosa. Los cursos son los bloques de estudio de tu calendario, en 30 minutos: 2 horas y media a la semana. Se madruga de lunes a viernes menos el miércoles.
-- Sábado y domingo no hay cursos. El Duolingo sí, 20 minutos al levantarte: lo he dejado los siete días para no cortar la racha; si lo quieres solo entre semana, se quita.
-- Primero los cursos, que es lo que más cabeza pide: en la mesa, con temporizador, un solo curso y solo su pestaña abierta. Ni correo ni mensajes hasta acabar.
-- Después, Duolingo: es lo único que se hace con el móvil antes de salir de casa, y con el «no molestar» puesto.
-- Los días de gimnasio (lunes, martes, jueves y viernes), el desayuno del menú con el cazo de proteína a las 7:30, sentado y sin pantalla: 80 minutos antes de entrenar, lo justo para que no pese en la sesión. Siempre a la misma hora.
-- Para que madrugar no salga del sueño, la noche se adelanta media hora: pantallas fuera a las 21:30, en la cama a las 22:15 y luz apagada a las 22:30.
-- Sábado y domingo puedes levantarte hasta las 7:30.
-- Lo que cuesta: con el desayuno a las 7:30, de la cena al desayuno pasan 11 horas, no las 12 que pide el endocrino, y esos cuatro días comes en una ventana de 13 horas, no de 12. Es poca diferencia y la decisión es tuya.
+- Lunes, martes, jueves y viernes, siempre en este orden: arriba a las 7:00, estudio de 7:15 a 7:45, desayuno de 7:45 a 8:15, Duolingo de 8:15 a 8:35 y gimnasio a las 8:40. Es así todo el año.
+- El miércoles, arriba a las 8:30: estudio de 8:45 a 9:15 y Duolingo hasta las 9:35. No hay gimnasio ni desayuno; a las 10:30, el cazo con el kiwi.
+- Sábado y domingo no hay estudio. El Duolingo sí, 20 minutos al levantarte: lo he dejado los siete días para no cortar la racha; si lo quieres solo entre semana, se quita.
+- El estudio va primero porque es lo que más cabeza pide: en la mesa, con temporizador, un solo curso y solo su pestaña abierta. Ni correo ni mensajes hasta acabar.
+- El desayuno, con el cazo de proteína, sentado y sin pantalla, siempre a la misma hora. Termina unos 25 minutos antes de entrenar: si te pesa en la sesión, deja la tostada para la vuelta y tómate antes el batido.
+- Lo que cuesta desayunar antes de entrenar: de la cena al desayuno pasan 11 horas, no las 12 que pide el endocrino, y esos cuatro días comes en una ventana de 13 horas, no de 12. Es poca diferencia y la decisión es tuya.
+- A las 17:30 se acaba el trabajo: 25 minutos de ordenar y tareas de casa y, de 18:00 a 18:45, lectura. El viernes, igual.
+- Por la noche, de domingo a jueves: a las 22:00, pantallas fuera y 15 minutos para dejar listo lo de mañana; a las 22:15, lectura en papel; a las 23:00, luz apagada. Hasta las 7:00 son 8 horas en la cama.
 
 ### Noches de fútbol
 
-- **Miércoles, sin madrugar.** El martes puedes ver el partido: a la cama al acabar, como tarde a las 23:30. El miércoles te levantas a las 7:30 y los cursos y el Duolingo van de 7:40 a 8:30; como no hay gimnasio, caben igual antes del trabajo.
-- **Si el partido cae otra noche.** Te acuestas al acabar y al día siguiente te levantas a las 7:15. Si toca gimnasio: desayuno a las 7:30, Duolingo de 7:50 a 8:10 y los cursos de ese día se saltan. Si no toca: como un miércoles.
+- **Miércoles, sin madrugar.** El martes puedes ver el partido: a la cama al acabar, como tarde a las 00:30. El miércoles te levantas a las 8:30 y son las mismas 8 horas en la cama.
+- **Si el partido cae otra noche.** Te acuestas al acabar y al día siguiente te levantas a las 7:40. Si toca gimnasio: desayuno a las 7:45, Duolingo a las 8:15 y el estudio de ese día se salta. Si no toca: como un miércoles.
 - **Mejor una noche por semana.** Con dos noches cortas la misma semana ya se nota en el gimnasio y en el hambre del día siguiente. La semana que haya dos partidos, siesta de 20 minutos antes de las 16:00 el día después del segundo.
 
 ## En Vigo: lo mismo, con calistenia a las 12:00
 
-- Allí no trabajas y no hay gimnasio ni pádel. Lo demás no cambia: las horas de levantarte y de acostarte, los cursos, el Duolingo, el menú, los pasos y la lectura.
+- Allí no trabajas y no hay gimnasio ni pádel. Lo demás no cambia: las horas de levantarte y de acostarte, el estudio, el Duolingo, el menú, los pasos y la lectura.
 - Fuerza: los mismos cuatro días, a las 12:00 y con el orden de siempre (potencia, fuerza y volumen), 50–55 minutos. Lunes, empuje: flexiones explosivas, flexiones con mochila y fondos. Martes, pierna: sentadilla con salto y búlgaras con mochila. Jueves, tirón y hombro: dominadas, remo invertido y flexiones en pica. Viernes, glúteo, femoral y core: puente a una pierna, peso muerto a una pierna con mochila y elevaciones de piernas.
-- En lugar del pádel, intervalos tres tardes (lunes, miércoles y sábado): 5 veces 1 minuto fuerte y 2 suaves, en cuesta o en escaleras.
-- En lugar de la cinta, 20 minutos de cuesta andando al acabar la calistenia del martes y del viernes.
-- Desayuno: a las 7:30, como en casa. Con la sesión a las 12:00 también vale a las 10:00, y la noche pasa de 11 a 14 horas sin comer: tú eliges.
+- En lugar del pádel, intervalos tres tardes (lunes, miércoles y sábado): 5 veces 1 minuto fuerte y 2 suaves, en cuesta. No en escaleras: ahí manda el tope de escalones.
+- En lugar de la cinta, 25 minutos de cuesta andando al acabar la calistenia del martes y del viernes.
+- Desayuno: a las 7:45, como en casa. Con la sesión a las 12:00 también vale a las 10:00, y la noche pasa de 11 a 13 horas sin comer: tú eliges.
 - El paseo con luz, cuando amanezca: en enero, hacia las 9:00.
 
 ## Un día de trabajo, hora a hora
 
 | Hora | Qué | Cómo |
 | :--- | :--- | :--- |
-| 06:30 | **Arriba** | De lunes a viernes; el miércoles y el fin de semana, a las 7:30 como tarde. Luz fuerte encendida, agua fría en la cara y un vaso grande de agua. El móvil, que duerme fuera del dormitorio, todavía no se mira. |
-| 06:40 | **Cursos** | De lunes a viernes, 30 minutos con temporizador: un solo curso, en la mesa, sin correo ni mensajes. |
-| 07:10 | **Duolingo** | 20 minutos, los siete días. Es lo único del móvil antes de salir de casa, con el «no molestar» puesto. |
-| 07:30 | **Desayuno** | Solo los días de gimnasio: el del menú con el cazo de proteína, sentado y sin pantalla. Han pasado 11 horas desde la cena y faltan 80 minutos para entrenar. Los días sin gimnasio, agua. |
-| 07:50 | **Luz y paseo** | 10–20 minutos andando en la calle en cuanto haya luz; los días de gimnasio, es el camino de ida. Los días sin gimnasio, 20 minutos a paso vivo o subiendo escaleras. |
-| 08:50 | **Gimnasio** | Lunes, pecho; martes, jueves y viernes, con Indi. Sesión de 50–55 minutos. |
+| 07:00 | **Arriba** | Lunes, martes, jueves y viernes; el miércoles, a las 8:30, y el fin de semana, a las 8:00 como tarde. Luz fuerte encendida, agua fría en la cara, un vaso grande de agua y unas sentadillas. El móvil, que duerme fuera del dormitorio, todavía no se mira. |
+| 07:15 | **Estudio** | De lunes a viernes, 30 minutos con temporizador: un solo curso, en la mesa, sin correo ni mensajes. El miércoles, a las 8:45. |
+| 07:45 | **Desayuno** | Solo los días de gimnasio: el del menú con el cazo de proteína, sentado y sin pantalla. Han pasado 11 horas desde la cena. Los días sin gimnasio, agua; el miércoles, hasta las 10:30. |
+| 08:15 | **Duolingo** | 20 minutos, los siete días. Es lo único del móvil antes de salir de casa, con el «no molestar» puesto. El miércoles, a las 9:15. |
+| 08:40 | **Gimnasio** | Lunes, pecho; martes, jueves y viernes, con Indi. Sesión de 50–55 minutos, y 25 de cinta martes y jueves. Los días sin gimnasio, 20 minutos andando a paso vivo, con luz de día. |
 | 10:15 | **Trabajo** | Alarma cada 45 minutos: 2–3 minutos de pie, con 15–20 sentadillas, un tramo de escaleras o un paseo por casa. Son los 250 pasos por hora que mide Google Health. Botella de agua a la vista. |
+| 10:30 | **Cazo del miércoles** | Solo el miércoles, que no hay desayuno: uno de tus dos cazos de proteína con el kiwi de la merienda. El otro cazo, de postre en la cena. |
 | 13:15 | **Comida** | Tu 60 %, sentado, sin móvil y en no menos de 20 minutos. Con ella: la creatina (5 g en un vaso grande de agua, 300–375 ml), la vitamina D y el omega 3. El viernes, a las 15:00, después de la clase de pádel. |
 | 13:45 | **Paseo** | 15 minutos andando nada más comer: unos 2.000 pasos y la glucosa de la comida mucho más plana. |
-| 16:30 | **Merienda** | La del menú. El viernes, su fruta a las 12:30, una hora antes de la clase de pádel, y el resto a media tarde. |
-| 18:00 | **Cierre** | Fin del trabajo, o a las 19:00 como muy tarde: ni correo ni mensajes de trabajo a partir de ahí. |
-| 18:30 | **Tarde libre** | Recados andando, los pasos que falten hasta 10.000 y vida social. El pádel no va por la tarde: viernes a las 13:30, sábado a las 10:00 y el partido, el domingo. |
-| 20:00 | **Cena** | Ligera y a la misma hora. De postre, los 2 kiwis de la prueba de sueño. Es lo último del día: nada de picar después. |
-| 20:30 | **Paseo** | 15 minutos después de cenar. Último vaso de agua antes de las 21:00, para no levantarte de noche. |
-| 21:00 | **Ducha caliente** | 15 minutos de agua caliente (o baño): al salir baja la temperatura del cuerpo, y esa bajada es la señal de sueño. Solo agua: el jabón, en la ducha de después de entrenar. |
-| 21:30 | **Pantallas fuera** | Antes, 5 minutos apuntando en papel lo pendiente de mañana y dejando listo el curso que toca. Luz baja. El magnesio, si lo tomas. |
-| 21:45 | **Lectura** | Libro en papel, mejor novela, hasta apagar la luz: 45 minutos, los últimos ya en la cama. Las noches que acaban tarde (el fútbol del martes, las cenas fuera), 15 minutos antes de dormir. |
-| 22:15 | **A la cama** | Habitación fresca (18–19 °C) y a oscuras; tapones si hay ruido. Luz apagada a las 22:30: ocho horas en la cama para dormir siete y media. |
+| 16:30 | **Merienda** | La del menú. El miércoles, sin su kiwi, que ya va a las 10:30. El viernes, su fruta a las 12:30, una hora antes de la clase de pádel, y el resto a media tarde. |
+| 17:30 | **Fin del trabajo y casa** | Ni correo ni mensajes de trabajo a partir de ahí. 25 minutos de ordenar y tareas de casa, de lunes a viernes: también suman pasos. |
+| 18:00 | **Lectura** | 45 minutos, de lunes a viernes. Aquí van los libros que hacen pensar (negocios, técnica); por la noche, los que no. |
+| 18:45 | **Tarde libre** | Recados andando, los pasos que falten hasta 10.000 y vida social. El pádel no va por la tarde: viernes a las 13:30, sábado a las 10:00 y el partido, el domingo. |
+| 20:00 | **Cena** | Ligera y a la misma hora. Un minuto de respiración lenta antes de empezar. De postre, los 2 kiwis de la prueba de sueño. Con ella, el último vaso de agua. Es lo último del día: nada de picar después. |
+| 20:45 | **Paseo** | 15 minutos después de cenar. |
+| 21:00 | **Ducha caliente** | 15 minutos, dos horas antes de apagar la luz: al salir baja la temperatura del cuerpo, y esa bajada es la señal de sueño. Solo agua: el jabón, en la ducha de después de entrenar. |
+| 22:00 | **Pantallas fuera y preparar mañana** | 15 minutos, de domingo a jueves: apuntar en papel lo pendiente, ropa, bolsa del gimnasio o de pádel, táper y el curso que toca. Luz baja. El magnesio, si lo tomas. |
+| 22:15 | **Lectura en papel** | Novela o biografía, hasta apagar la luz: 45 minutos, los últimos ya en la cama. Las noches que acaban tarde (el fútbol del martes, las cenas fuera), 15 minutos antes de dormir. |
+| 23:00 | **Luz apagada** | Habitación fresca (18–19 °C) y a oscuras, y tapones todas las noches. Ocho horas en la cama para dormir siete y media. |
 
 ## El gimnasio: cuatro sesiones
 
@@ -241,16 +257,23 @@ Cuatro sesiones de 50–55 minutos, siempre en este orden: lo rápido primero, l
 
 ### Cómo es cada sesión
 
-- Calentamiento, 5 minutos: remo o bici suave y dos series ligeras del primer ejercicio.
+- Calentamiento, 5–7 minutos: remo o bici suave y 2–3 series de aproximación del primer ejercicio, cada una con más peso y con todo el recorrido.
 - Potencia, 5–7 minutos: un ejercicio, 3 series de 5 repeticiones con poco peso (30–50 % de tu máximo) y a la máxima velocidad al subir. 90 segundos de descanso. Si la repetición sale lenta, la serie se acaba.
 - Fuerza, 15 minutos: uno o dos ejercicios grandes, 3 series de 4–6 repeticiones con un peso con el que no saldrían más de 8. Descanso de 2–3 minutos.
 - Volumen, 20 minutos: 3–4 ejercicios, 2–3 series de 8–15 repeticiones, parando 2–3 antes del fallo y bajando en 2–3 segundos. Descanso de 60–90 segundos.
+- Todo el recorrido en cada repetición: lo que no recorres no gana fuerza ni protege el tendón.
+
+### Las dos primeras semanas de vuelta al gimnasio
+
+- Mismo orden y mismos ejercicios, con 2 series en vez de 3, y el ejercicio pesado con 6–8 repeticiones dejando 3–4 en reserva.
+- Por qué: el músculo se pone al día antes que el tendón, y con déficit el riesgo de lesión sube. La progresión la pide él; los números son míos.
+- Para los tendones, al acabar: 2–3 aguantes de 30–45 segundos (sentadilla en la pared, plancha o colgarte de la barra).
 
 ### Lunes · Pecho y tríceps (tú solo)
 
 - Potencia: flexiones explosivas o press de banca al 40 %, 3 × 5.
 - Fuerza: press de banca, 3 × 4–6.
-- Volumen: press inclinado con mancuernas 3 × 8–12; fondos en paralelas o flexiones con lastre 3 × 8–12; cruces en polea o aperturas 3 × 12–15; extensión de tríceps en polea 2 × 10–15.
+- Volumen: press inclinado con mancuernas 3 × 8–12; fondos en paralelas o flexiones con lastre 3 × 8–12; cruces en polea o aperturas 3 × 12–15; extensión de tríceps en polea 2 × 10–15, alternada con elevaciones laterales 2 × 12–15.
 - Son 12 series de pecho: las de toda la semana, porque no vuelves a tocarlo.
 
 ### Martes · Pierna (cuádriceps) y core
@@ -258,14 +281,14 @@ Cuatro sesiones de 50–55 minutos, siempre en este orden: lo rápido primero, l
 - Potencia: salto al cajón bajo o sentadilla con salto, 3 × 5.
 - Fuerza: sentadilla o prensa, 3 × 4–6.
 - Volumen: sentadilla búlgara 3 × 8–10 por pierna; extensión de cuádriceps 2 × 12–15; gemelo 3 × 10–15; press Pallof 3 × 10 por lado y plancha lateral 2 × 30–40 segundos.
-- Al acabar: 20 minutos de cinta con cuesta (10–12 % a 5 km/h), sin agarrarte.
+- Al acabar: 25 minutos de cinta con cuesta (6–8 % a 5 km/h), sin agarrarte y a un ritmo al que puedas hablar.
 
 ### Jueves · Espalda, hombro y bíceps
 
 - Potencia: lanzamiento de balón medicinal contra el suelo o remo explosivo con poco peso, 3 × 5.
 - Fuerza: dominadas con lastre (o jalón pesado) 3 × 4–6 y press militar 3 × 5–6.
 - Volumen: remo con barra o con mancuerna 3 × 8–10; remo en polea baja 3 × 10–12; elevaciones laterales 3 × 12–15; face pull 2 × 15; curl de bíceps 2 × 10–12.
-- Al acabar: 20 minutos de cinta con cuesta.
+- Al acabar: 25 minutos de cinta con cuesta, como el martes.
 
 ### Viernes · Glúteo, femoral y core
 
@@ -276,7 +299,7 @@ Cuatro sesiones de 50–55 minutos, siempre en este orden: lo rápido primero, l
 
 ### Cómo progresar
 
-- A la semana salen 12 series de pecho, 11 de espalda, 8 de hombro y más de 16 de pierna: por encima de las 10 que pide la guía para ganar músculo.
+- A la semana salen 12 series de pecho, 11 de espalda, 10 de hombro (con las 2 de elevaciones laterales del lunes) y más de 16 de pierna: las 10 que pide la guía para ganar músculo, o más. Pasadas las 18–20 ya casi no se gana.
 - Apunta peso y repeticiones. Cuando llegues al tope de repeticiones en todas las series y te sobren 2, sube el peso.
 - Nunca al fallo: no da más músculo ni más fuerza y te quita la sesión siguiente.
 - En déficit, el objetivo es mantener o subir los pesos. Si bajan dos sesiones seguidas, es la señal de freno.
@@ -284,13 +307,13 @@ Cuatro sesiones de 50–55 minutos, siempre en este orden: lo rápido primero, l
 
 *Vídeos: [entrenar después de los 40](https://www.youtube.com/watch?v=r_qn1LmtffY) · [engordar después de los 40](https://www.youtube.com/watch?v=tNwmrucgCVI) · [colágeno](https://www.youtube.com/watch?v=HuqlaRRQgGs) · [grasa abdominal](https://www.youtube.com/watch?v=P04Ilq92aDw) · [hormonas después de los 35](https://www.youtube.com/watch?v=wMIlL824Ses) · [10.000 pasos](https://www.youtube.com/watch?v=i24pOqZbVUw).*
 
-## Cardio suave: lo que quema la grasa que mueve el pádel
+## Cardio suave: la base de todo lo demás
 
-- Martes y jueves, 20 minutos de cinta con cuesta al acabar el gimnasio. Con más del 11 % de pendiente se gasta en unos 38 minutos lo mismo que con 10.000 pasos.
+- Martes y jueves, 25 minutos de cinta con cuesta al acabar el gimnasio: 6–8 % a 5 km/h, a un ritmo al que puedas hablar. Con el 11–12 % que usa él se gasta más por minuto, pero ya no es suave, y la intensidad te la pone el pádel.
 - Domingo sin partido: el paseo largo, o 40–50 minutos de carrera suave, a un ritmo al que puedas hablar.
-- El pádel hace de trabajo de intensidad. Lo suave de después (el paseo de vuelta o 15 minutos andando) es lo que gasta la grasa que moviliza el esfuerzo fuerte.
+- El pádel hace de trabajo de intensidad. Andar en cuesta usa más grasa como combustible, pero eso no es perder más grasa al cabo del mes: lo decide lo que comes y gastas en todo el día.
 - Si llueve: 30 minutos andando, alternando 3 minutos rápido y 3 despacio, cinco veces.
-- Para la grasa visceral pide alta intensidad 3 días por semana (5 veces 1 minuto por encima del 80 % de tu pulso máximo, con 2 minutos suaves). Tus tres días de pádel ya lo son: no añadas más. Solo las semanas sin pádel, ese esquema en cuesta o en escaleras.
+- Para la grasa visceral pide alta intensidad 3 días por semana (5 veces 1 minuto por encima del 80 % de tu pulso máximo, con 2 minutos suaves). Tus tres días de pádel ya lo son: no añadas más. Solo las semanas sin pádel, ese esquema en cuesta.
 - Lo suave no genera deuda: andar deprisa se puede hacer a diario, también después de una sesión dura. De sus cinco errores, el primero fue entrenar siempre a tope sin esa base.
 
 *Vídeos: [grasa abdominal](https://www.youtube.com/watch?v=P04Ilq92aDw) · [autofagia](https://www.youtube.com/watch?v=y7_qy76qVms) · [10.000 pasos](https://www.youtube.com/watch?v=i24pOqZbVUw) · [hígado graso](https://www.youtube.com/watch?v=DJ0wgkmRISQ) · [grasa visceral](https://www.youtube.com/watch?v=sQWhdpdV5YQ) · [sus 5 errores](https://www.youtube.com/watch?v=ClUrWefSs6c) · [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y).*
@@ -298,7 +321,7 @@ Cuatro sesiones de 50–55 minutos, siempre en este orden: lo rápido primero, l
 ## Pádel
 
 - Dos clases y un partido: viernes a las 13:30, sábado a las 10:00 con Indi y, el domingo, el partido. Es tu cardio de intensidad y, además, tu vida social, que en la lista del endocrino contra el estrés va la tercera, por delante de cualquier suplemento.
-- Antes de jugar: el viernes, la fruta de la merienda a las 12:30 y la comida al acabar, a las 15:00; el sábado, la tostada con el cazo de proteína a las 8:30. La tostada lleva 20 g de jamón serrano y va antes del partido y, de momento, también antes de la clase del sábado: la de la clase es lo primero que se quita si hay que recortar.
+- Antes de jugar: el viernes, la fruta de la merienda a las 12:30 y la comida al acabar, a las 15:00; el sábado, la tostada con el cazo de proteína a las 8:30. La tostada lleva 20 g de jamón serrano y va antes del partido y antes de la clase del sábado. No se quita aunque haya que recortar: con varias sesiones fuertes por semana se bajan las grasas y los caprichos, no los hidratos buenos.
 - Lo ideal es terminar 4 horas antes de acostarte: con las clases a mediodía y por la mañana, de sobra. El partido del domingo, por la mañana o a primera hora de la tarde: el lunes se madruga.
 - Agua: medio litro antes y otro medio por cada hora de partido.
 - Si un día duele algo, paracetamol antes que ibuprofeno, y nunca ibuprofeno «por si acaso» antes de jugar ni justo después de sudar mucho: lo dicen el vídeo del riñón y el del colágeno.
@@ -309,39 +332,43 @@ Cuatro sesiones de 50–55 minutos, siempre en este orden: lo rápido primero, l
 
 - Pasos: 10.000 al día, repartidos en tres ratos (al levantarte, después de comer y después de cenar). Para la salud bastan 7.000 y los 10.000 son un eslogan, pero tú buscas gasto: cada 2.000 pasos son unas 80–100 kcal.
 - Cada 45 minutos sentado, 2–3 minutos de pie. Trabajar 8–10 horas sentado es un riesgo aunque entrenes. En Google Health es el dato «horas con 250 pasos»: el objetivo es 8 de las 9.
-- Escaleras siempre, de subida y de bajada: 3–6 pisos al día (50–100 escalones). Pisa con toda la planta y, al bajar, mira el escalón, no el móvil.
-- Test de los 4 pisos: 60 escalones seguidos, deprisa pero sin correr. Menos de 60 segundos está muy bien; en forma, menos de 45. Apúntalo hoy y repítelo en dos meses.
+- Escaleras, de subida y de bajada: 3–6 pisos al día (50–100 escalones), sin pasar de 150. Pisa con toda la planta y, al bajar, mira el escalón, no el móvil.
+- Test de los 4 pisos: 60 escalones seguidos, deprisa pero sin correr. Menos de 60 segundos está muy bien; en forma, menos de 45. Apúntalo hoy y repítelo en dos meses. Con dolor en el pecho, ahogo o una enfermedad del corazón, no lo hagas: antes, al médico.
 - Más de la mitad del movimiento del día, antes de comer: quien se mueve por la mañana duerme mejor.
 
 *Vídeos: [10.000 pasos](https://www.youtube.com/watch?v=i24pOqZbVUw) · [escaleras](https://www.youtube.com/watch?v=74Sl_6IlrZ4) · [engordar después de los 40](https://www.youtube.com/watch?v=tNwmrucgCVI) · [cáncer](https://www.youtube.com/watch?v=qpRLnXQ4G90) · [dormir 2 horas menos](https://www.youtube.com/watch?v=P72Vxlxyzqw) · [erección](https://www.youtube.com/watch?v=o-pKuh8To8Q).*
 
 ## Sueño
 
-- Horario fijo: 22:30–06:30, y 7 horas y media dormido. Es tu mayor margen de mejora: súbelo 15 minutos cada semana hasta llegar. El sábado y el domingo, levántate como mucho a las 7:30 aunque te acuestes tarde, y si hace falta, siesta de 20 minutos. La noche del martes es la del fútbol: 23:30–07:30, las mismas 8 horas en la cama, una hora más tarde.
-- Acostarte media hora antes vale más que cualquier suplemento: quien duerme 2 horas menos de lo que necesita sigue perdiendo peso, pero casi todo es músculo. Por eso el madrugón de los cursos se paga acostándote antes, no durmiendo menos: si una noche te acuestas tarde, a la mañana siguiente manda el sueño.
-- Entreno intenso, terminado 4 horas antes de dormir. Por eso viene tan bien el gimnasio de las 8:50.
+- Horario fijo: 23:00–07:00, y 7 horas y media dormido. Es tu mayor margen de mejora: súbelo 15 minutos cada semana hasta llegar. El sábado y el domingo, levántate como mucho a las 8:00 aunque te acuestes tarde, y si hace falta, siesta de 20 minutos. La noche del martes es la del fútbol: 00:30–08:30, las mismas 8 horas en la cama, hora y media más tarde.
+- Acostarte media hora antes vale más que cualquier suplemento: quien duerme 2 horas menos de lo que necesita sigue perdiendo peso, pero casi todo es músculo. Con el horario nuevo te acuestas media hora más tarde y te levantas media hora más tarde: siguen siendo 8 horas en la cama. Si una noche te acuestas tarde, a la mañana siguiente manda el sueño y se salta el estudio.
+- Entreno intenso, terminado 4 horas antes de dormir. Por eso viene tan bien el gimnasio de las 8:40.
+- Tapones todas las noches, no solo cuando algo te despierta: él los usa a diario y lo llama anticiparse. Buenos, de silicona y cómodos para dormir de lado.
+- El último vaso de agua, con la cena: él deja de beber a las 20:00. Levantarse a orinar es de lo que más corta el sueño.
 - Vitamina D por la mañana o a mediodía, nunca en el pastillero de la noche.
 - La ducha fría, si la quieres, por la mañana y nunca después de la sesión de fuerza: no hace perder grasa y puede frenar el músculo. No hace falta.
 - Si un día no hay manera de dormir, levántate, haz algo tranquilo y aguanta al día siguiente sin siesta larga: esa noche duermes.
 - Prueba de 4 semanas: 2 kiwis de postre en la cena. Son tu fruta del día, no fruta de más, y el kiwi es de tus prioritarios. En el estudio que comenta, 15 deportistas durmieron casi una hora más, pero es un estudio flojo, sin grupo de control: mídelo tú en Google Health y, si no cambia nada, vuelve a tu fruta de siempre.
 - La avena de cena juega a favor: los hidratos de la cena ayudan a dormirse antes, y la avena es de los alimentos con melatonina.
-- El móvil duerme fuera del dormitorio. Antes de entrar, 5 minutos apuntando en papel lo pendiente de mañana.
+- El móvil duerme fuera del dormitorio. A las 22:00, 15 minutos para dejar listo lo de mañana: con lo pendiente apuntado en papel, la cabeza no lo repasa en la cama.
 - Si roncas con pausas (te lo dirá quien duerme contigo), al médico: la apnea roba el sueño profundo, que es el que limpia el cerebro.
+- Si haciendo todo esto 3–4 semanas sigues durmiendo mal, al médico: el tratamiento de primera línea del insomnio es la terapia cognitivo-conductual, no una pastilla. Y las pastillas para dormir que ya se toman no se dejan de golpe.
 
 *Vídeos: [dormir 2 horas menos](https://www.youtube.com/watch?v=P72Vxlxyzqw) · [dormir mal](https://www.youtube.com/watch?v=OPQvgJTS_Ik) · [autofagia](https://www.youtube.com/watch?v=y7_qy76qVms) · [déficit invisible](https://www.youtube.com/watch?v=SnBzC_kcT60) · [baños fríos](https://www.youtube.com/watch?v=zC2xCZGkUIg) · [12 terapias contra el estrés](https://www.youtube.com/watch?v=Jnuc7E_xCvU) · [kiwi y sueño](https://www.youtube.com/watch?v=DTSOMB-PqOo) · [hábitos antiestrés](https://www.youtube.com/watch?v=gQ687j1SB_8) · [memoria](https://www.youtube.com/watch?v=e_hP7lkrag8).*
 
 ## Colesterol: plan de 8 semanas
 
-Según el endocrino, el LDL solo baja de una forma: que el hígado abra más receptores de LDL. Con comida se consigue entre un 15 y un 30 % como mucho; lo demás es genética y, si hace falta, medicación que decide tu médico. En el otro vídeo cuenta que la placa de las arterias deja de crecer, e incluso retrocede, con el LDL mantenido por debajo de 70; tu objetivo concreto lo pone tu médico según tu riesgo.
+Según el endocrino, el LDL solo baja de una forma: que el hígado abra más receptores de LDL. Con comida, los que cocinaban en su casa lo bajaron un 13 % en seis meses; con la comida ya hecha, un 28,6 % en un mes; el conjunto de los ensayos ronda el 17 %. Lo demás es genética y, si hace falta, medicación que decide tu médico. En el otro vídeo cuenta que la placa de las arterias deja de crecer, e incluso retrocede, con el LDL mantenido por debajo de 70; tu objetivo concreto lo pone tu médico según tu riesgo.
 
 | Cuándo | Qué |
 | :--- | :--- |
 | **Semana 0** | Analítica de partida: LDL, ApoB, lipoproteína (a) —basta una vez en la vida— y TSH. Dile a tu médico que tomas creatina. |
 | **Cada día** | Fibra soluble, que es lo que más receptores abre. Los días de avena de cena ya llevas 3 g de betaglucano. El resto de días, psyllium: 5 g en un vaso grande de agua antes de la comida; a las dos semanas, otros 5 g antes de la cena. Es una propuesta: coméntala con tu médico. |
-| **Cada día** | 20 g de pistachos o de cacahuetes naturales (unas 115 kcal: quítalas del pan de la cena). Un puñado de 30 g al día baja unos 5 puntos; con 20 g, algo menos. |
-| **Cada semana** | Legumbre 4 días: las 2 comidas del menú y, otros 2 días, media ración (100 g cocidos de garbanzos o lentejas de bote, enjuagados) en lugar de la mitad del arroz, la pasta o el pan. |
+| **Si haces los dos planes** | Manda la escalera de fibra del plan del intestino: psyllium y legumbre extra en la semana 3, pistachos en la 4 y la segunda toma de psyllium dos semanas después. |
+| **Cada día** | 20 g de pistachos o de cacahuetes naturales (unas 115 kcal). Los días de natillas, en lugar de las pipas de calabaza; los demás, aparte. Un puñado de 30 g al día baja unos 5 puntos; con 20 g, algo menos. |
+| **Cada semana** | Legumbre 4 días: el plato o los dos platos del menú y, hasta llegar a 4, media ración (100 g cocidos de garbanzos o lentejas de bote, enjuagados) en lugar de la mitad del arroz, la pasta o el pan. |
 | **Ya lo haces** | Cocinas con aceite de oliva y en tus recetas no hay mantequilla, nata ni quesos curados. Lo que queda por vigilar son las dos cenas fuera (fritos, quesos, hamburguesas) y el embutido: el jamón, de vez en cuando. |
-| **De regalo** | Cada kilo que pierdes baja más o menos 1 punto de LDL, y entrenar, unos 7. Tus 7–8 kilos pendientes cuentan casi tanto como todo lo anterior. |
+| **De regalo** | Cada kilo que pierdes baja más o menos 1 punto de LDL, y entrenar, unos 7. Tus 9 kilos pendientes cuentan casi tanto como todo lo anterior. |
 | **Semana 8** | Repite la analítica y decide con tu médico. Con LDL de 190 o más, o la lipoproteína (a) alta, hay que mirar si es de familia. |
 | **No** | Levadura roja de arroz (es una estatina sin control de dosis), aceite de coco, y vitamina K2 o infusiones «para limpiar las arterias». |
 
@@ -353,16 +380,18 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 
 | Cuándo | Qué |
 | :--- | :--- |
-| **Semana 1** | Fuera edulcorantes y emulsionantes durante 4 semanas: proteína whey sin edulcorar (casi todas las de sabor llevan sucralosa o acesulfamo, y muchas, lecitina de soja, que en tu test sale 45) y nada de refrescos zero. Mira la etiqueta de las natillas +Proteínas, de las salsas «sin azúcar» y de las tortillas de trigo: lo que lleve edulcorantes o emulsionantes (E-466, E-471, E-415), fuera este mes. Las natillas pasan a ser kéfir o yogur natural con la misma fruta y las pipas. |
+| **Antes de empezar** | Si tienes gases, hinchazón o heces sueltas a menudo, primero el diagnóstico y después la fibra: celiaquía y sobrecrecimiento bacteriano (SIBO) dan estos síntomas y, además, bajan la vitamina B12. Pídeselo a tu médico. |
+| **Semana 1** | Fuera edulcorantes y emulsionantes durante 4 semanas: proteína whey sin edulcorar (casi todas las de sabor llevan sucralosa o acesulfamo, y muchas, lecitina de soja, que en tu test sale 45) y nada de refrescos zero. Mira la etiqueta de las natillas +Proteínas, el jamón cocido, los panes y tortillas, las salsas y los caldos de cartón. Emulsionantes: E-466, E-433, E-471, E-472, E-415, E-322 y los fosfatos (E-338 a E-341 y E-450 a E-452). Edulcorantes: sucralosa, acesulfamo, sacarina y sorbitol (E-420). También fuera el jarabe de agave, la fructosa añadida y el glutamato (E-621). Los vídeos nombran las familias; los números E los he puesto yo. Las natillas pasan a ser kéfir o yogur natural con la misma fruta y las pipas. |
 | **Semana 1** | Kéfir de leche, 200 g al día, y 150 g de arándanos (congelados valen igual). Caben en el batido de la merienda: kéfir en vez de leche y arándanos en vez de plátano. |
 | **Semana 2** | Sube 5 g de fibra: una manzana con piel y un kiwi o una naranja enteros al día (cuenta la fruta que ya lleva tu merienda), y una cucharada de lino molido en la avena o en el yogur. |
 | **Semana 3** | Otros 5 g: el psyllium del plan de colesterol y la media ración de legumbre. |
 | **Semana 4** | Otros 5 g: los pistachos, y el arroz y la patata de los táperes, que al enfriarse en la nevera ya forman almidón resistente. Objetivo: unos 40 g de fibra al día. |
-| **Siempre** | Nada después de la cena. Los días de gimnasio pasan 11 horas hasta el desayuno de las 7:30 (el vídeo pide 12: es lo que cuesta desayunar antes de entrenar); el resto de días, 16 o más. Comer sentado, despacio y sin móvil. |
+| **Siempre** | Nada después de la cena. Los días de gimnasio pasan 11 horas hasta el desayuno de las 7:45 (el vídeo pide 12: es lo que cuesta desayunar antes de entrenar); el miércoles, unas 14. Comer sentado, despacio y sin móvil. |
 | **Siempre** | La creatina, disuelta en un vaso grande y recién hecha: tomada con poca agua da justo estos síntomas. |
+| **Las primeras semanas** | Cuenta con más gases las dos o tres primeras: a la paciente que pone de ejemplo le pasó, y después dejó de hincharse aun comiendo más fibra. |
 | **Si no mejora** | Si la fibra te hincha, quédate una semana más en ese escalón antes de subir. Y si a las 4 semanas sigue igual, o hay sangre, fiebre, pérdida de peso sin buscarla o te despierta de noche, al médico de digestivo. Esto último lo añado yo: el vídeo no habla de cuándo consultar. |
 
-*Vídeos: [gases y heces sueltas](https://www.youtube.com/watch?v=3yznvI3c7jI) · [daño digestivo](https://www.youtube.com/watch?v=IU47_6mH41E) · [intestino y ansiedad](https://www.youtube.com/watch?v=SR0BMLd87QI) · [creatina, 7 errores](https://www.youtube.com/watch?v=ONelPVEtN3Q) · [déficit invisible](https://www.youtube.com/watch?v=SnBzC_kcT60).*
+*Vídeos: [gases y heces sueltas](https://www.youtube.com/watch?v=3yznvI3c7jI) · [daño digestivo](https://www.youtube.com/watch?v=IU47_6mH41E) · [intestino y ansiedad](https://www.youtube.com/watch?v=SR0BMLd87QI) · [creatina, 7 errores](https://www.youtube.com/watch?v=ONelPVEtN3Q) · [déficit invisible](https://www.youtube.com/watch?v=SnBzC_kcT60) · [riñón](https://www.youtube.com/watch?v=JIbl3pQpHgI) · [vitamina B12](https://www.youtube.com/watch?v=7G4mIWffilw).*
 
 ## Comer: lo que añade el endocrino a tu menú
 
@@ -374,7 +403,7 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 - Frutos secos: en tu test, almendras, nueces y avellanas están fuera. Los tuyos son pistachos, cacahuetes naturales y pipas de calabaza.
 - Glicina y vitamina C para tendones y piel: tus carrilleras y el estofado ya ponen la primera; kiwi, naranja o pimiento cada día, la segunda.
 - Cada plato, montado sobre lo que más sacia: patata cocida, pescado blanco, avena, legumbre, huevo, carne magra, manzana y naranja. Tu menú ya está hecho así; es la regla para cuando comes fuera.
-- Más potasio y menos sodio: fruta y verdura en cada comida y poca sal añadida. Es la pareja que más pesa en la tensión.
+- Más potasio y menos sodio: fruta y verdura en cada comida y poca sal añadida. Es la pareja que más pesa en la tensión. El 70–80 % de la sal ya viene en la comida, y el pan es lo que más aporta: ahí se gana más que quitando el salero.
 
 *Vídeos: [engordar después de los 40](https://www.youtube.com/watch?v=tNwmrucgCVI) · [desayuno](https://www.youtube.com/watch?v=rIlxckCluXc) · [déficit invisible](https://www.youtube.com/watch?v=SnBzC_kcT60) · [hígado graso](https://www.youtube.com/watch?v=DJ0wgkmRISQ) · [10 mitos de la grasa](https://www.youtube.com/watch?v=ok7-K5p1TDQ) · [colágeno](https://www.youtube.com/watch?v=HuqlaRRQgGs) · [riñón](https://www.youtube.com/watch?v=JIbl3pQpHgI) · [sus 5 errores](https://www.youtube.com/watch?v=ClUrWefSs6c) · [prevenir el ictus](https://www.youtube.com/watch?v=5ZT418KIGcA).*
 
@@ -382,7 +411,7 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 
 - Es la grasa de dentro del abdomen, la que más pesa en el riesgo del corazón y la que mide la cintura. Su plan es de 8 semanas como mínimo; el tuyo, de 12.
 - 1. Azúcar fuera y proteína arriba (pide 1,3 g por kilo): hecho, vas a 1,9.
-- 2. Comer dentro de 12 horas: los días de gimnasio, de 7:30 a 20:30, son 13, una más de lo que pide, por desayunar antes de entrenar; los demás, 7 u 8.
+- 2. Comer dentro de 12 horas: los días de gimnasio, de 7:45 a 20:45, son 13, una más de lo que pide, por desayunar antes de entrenar; el miércoles, de 10:30 a 20:45, son 10.
 - 3. Grasa saturada al mínimo: en tus recetas no hay mantequilla, nata ni quesos curados. Queda vigilar las dos cenas fuera.
 - 4. 20 g de fibra soluble al día: avena, lino, legumbre, fruta entera y, si tu médico lo ve bien, psyllium.
 - 5. Alta intensidad 3 días: tus dos clases y tu partido de pádel.
@@ -415,26 +444,31 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 - Proteína whey de sabor neutro, sin edulcorantes ni lecitina de soja, para el mes del intestino.
 - No lo he metido en la lista de la compra compartida con Indi: es solo tuyo.
 
-## Los días sin desayuno: una propuesta
+## El miércoles, lo primero a las 10:30
 
-- Hoy, los tres días sin gimnasio comes de 13:15 a 20:45: una ventana de 7–8 horas. El endocrino dejó el ayuno: los datos nuevos (estudios de observación) apuntan a que lo mejor son 10–12 horas de ventana, y los ensayos, a que comer en menos de 8 hace perder músculo si no se acompaña de fuerza y de proteína alta.
-- Tú sí lo acompañas (4 días de fuerza y 1,9 g de proteína por kilo), así que tu esquema vale tal como está.
-- Si quieres afinarlo sin sumar calorías: los días sin gimnasio, toma uno de los dos cazos de proteína a las 10:30 con una fruta. Quedan tres tomas de proteína y una ventana de 10 horas. Tú decides: no lo he cambiado en tu plan.
-- La nutricionista a la que entrevista va más lejos: tres comidas al día sin saltarse ninguna, y no tener hambre por la mañana lo lee como señal de estrés. Es experiencia de consulta, sin estudios, pero apunta en la misma dirección que el cazo de las 10:30.
+- Desde el 30 de diciembre, el miércoles tomas a las 10:30 uno de tus dos cazos de proteína con el kiwi de la merienda. El otro cazo, de postre en la cena. No suma calorías: solo cambia la hora.
+- Por qué: sin desayuno pasabas 16 horas y media sin comer y lo hacías todo en 7 horas y media. En el estudio en el que se apoya para dejar el ayuno (33.000 personas), el riesgo más bajo está en 11–12 horas de ventana; comer en menos de 8, como costumbre, se asocia a un 30 % más de mortalidad, y en más de 15, a un 25 % más. Es un estudio de observación: no demuestra que la causa sea el horario, pero mover un cazo no cuesta nada.
+- Ahora son unas 14 horas de ayuno y 10 de ventana, con tres tomas de proteína en vez de dos. Es el horario que él ve realista para España: la primera comida hacia las 10:00 y la última a las 20:00–21:00.
+- Si algún día te mareas, te notas débil, ves borroso o te duele la cabeza, come: no es una carrera. Lo dicen en su entrevista sobre el intestino.
+- Las cifras bailan: 11–12 horas de ventana en el estudio grande, 11 horas y media de ayuno en otro y 8–10 de ventana en una revisión de 2026. Tus 14 y 10 quedan cerca de las tres y lejos de los extremos.
+- Él prefiere, además, que la primera comida sea siempre a la misma hora. La tuya cambia según el día (7:45, 8:30 o 10:30) porque solo desayunas si hay gimnasio: es lo que cuesta esa decisión.
+- Su tope son 16 horas de ayuno, y con condiciones: sin patologías, con la proteína cubierta y 3–4 días de fuerza por semana.
+- La nutricionista a la que entrevista va más lejos: tres comidas al día sin saltarse ninguna, y no tener hambre por la mañana lo lee como señal de estrés. Es experiencia de consulta, sin estudios, pero va en la misma dirección.
 
 *Vídeos: [ayuno](https://www.youtube.com/watch?v=iEbWjTQ_O4M) · [desayuno](https://www.youtube.com/watch?v=rIlxckCluXc) · [hábitos antiestrés](https://www.youtube.com/watch?v=gQ687j1SB_8) · [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y).*
 
 ## Estrés y cabeza
 
-- Su ranking contra el estrés crónico: ejercicio (9,8 sobre 10), sueño (9,5) y gente (9). Los goteros, los adaptógenos y el frío quedan muy por debajo.
+- Su ranking contra el estrés crónico: ejercicio (9,8 sobre 10), sueño (9,5), gente (9), terapia cognitivo-conductual (8) y un curso de mindfulness de 8 semanas (MBSR, 7,5). Los goteros, los adaptógenos y el frío quedan muy por debajo.
 - Naturaleza: 20 minutos andando entre árboles bajan el cortisol más que los mismos 20 minutos por una avenida. Es el paseo del domingo.
-- Antes de una reunión difícil: 5 minutos respirando 5 segundos al coger aire y 5 al soltarlo.
+- Antes de una conversación difícil: 30 minutos de ejercicio suave ese día amortiguan el pico de cortisol, y justo antes, 5 minutos respirando 5 segundos al coger aire y 5 al soltarlo. Esa respiración, un rato cada día, no solo cuando hace falta.
 - Beber poco alarga la respuesta de cortisol: no bajes de 1,5 litros; lo normal para ti son 2–2,5 entre bebida y comida, más lo del pádel. La orina, amarillo pálido.
-- Leer en papel cada noche, de 21:45 a 22:30, es a la vez tu gimnasio de concentración y tu señal de sueño.
+- Leer en papel cada noche, de 22:15 a 23:00, es a la vez tu gimnasio de concentración y tu señal de sueño. Novela o biografía: los de negocios o autoayuda activan, mejor a las 18:00.
 - El cortisol no hay que bajarlo, hay que ordenarlo: alto al despertar (luz, agua fría en la cara, moverte) y bajo de noche (luz baja, papel, ducha caliente).
 - Para cortar un pico de tensión: coge aire rápido por la nariz y suéltalo muy despacio por la boca, cinco veces.
 - Una cosa cada vez. Sin atención no se graba el recuerdo: cierra las pestañas que no toquen y deja el móvil fuera de la mesa en los bloques de trabajo.
 - Usa la inteligencia artificial y el GPS, pero no para todo: lo que nunca haces de memoria se desentrena. El estudio que cita sobre la IA es preliminar; la idea, razonable.
+- Setas variadas (de ostra, shiitake, enoki, rebozuelo), alimento para el cerebro y para la microbiota según otro invitado. El champiñón, y el portobello, que es el mismo hongo, siguen fuera por tu test. Las demás, poco a poco y pasado el mes del intestino.
 
 *Vídeos: [12 terapias contra el estrés](https://www.youtube.com/watch?v=Jnuc7E_xCvU) · [estrés y envejecimiento](https://www.youtube.com/watch?v=gJbuSRykwmk) · [hidratación y cortisol](https://www.youtube.com/watch?v=LtIIEj2nYC4) · [7 hábitos cognitivos](https://www.youtube.com/watch?v=R0ScFPgLf8U) · [capacidad lectora](https://www.youtube.com/watch?v=lanLeBjaF8w) · [biohacker estresado](https://www.youtube.com/watch?v=k2kqQztfZpQ) · [hábitos antiestrés](https://www.youtube.com/watch?v=gQ687j1SB_8) · [memoria](https://www.youtube.com/watch?v=e_hP7lkrag8).*
 
@@ -453,18 +487,31 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 - Solo el 2 % de los hombres de 40 a 79 años tiene la testosterona baja de verdad. Lo que la baja en el resto se arregla: grasa visceral, poco sueño y estrés. Tu plan va justo a las tres.
 - Lo que la sube: perder esa grasa, dormir 7 horas y media y la parte pesada de las sesiones (3 series de 4–6 repeticiones).
 - El deseo es un marcador de salud. Si baja mientras pierdes peso, es señal de freno, no de suplemento.
-- Calor fuera: ni portátil sobre las piernas ni ropa interior muy ajustada.
+- Calor fuera: ni portátil sobre las piernas ni ropa interior muy ajustada. La sauna a 80–90 °C dos veces por semana baja el recuento de espermatozoides; al dejarla, se recupera.
 - Maca, arginina, ginseng, fenogreco y tribulus: él mismo dice que ayudan «un poco» y solo sobre una buena base. Fuera.
 
 *Vídeos: [hormonas después de los 35](https://www.youtube.com/watch?v=wMIlL824Ses) · [libido](https://www.youtube.com/watch?v=WCp7vPK7nDI) · [salud testicular](https://www.youtube.com/watch?v=dhnYDJ4Vz8g) · [erección](https://www.youtube.com/watch?v=o-pKuh8To8Q).*
+
+## Para que decidas tú
+
+- Esto cambia la comida o la compra de los dos, o es cosa de tu médico. No lo he tocado: dime qué quieres y lo cambio.
+- Proteína whey de sabor neutro siempre, no solo el mes del intestino, y las natillas +Proteínas y las salsas «sin azúcar», 2–3 días por semana en vez de casi a diario.
+- Menos jamón: huevo cocido en la tostada de antes del pádel y la mitad de jamón en las lentejas, el arroz tres delicias y las cremas. Con eso, la semana que más lleva se queda en 66 g y las demás, por debajo de 45.
+- Ensalada de huevo y gambas con 2 huevos enteros y el resto claras: es la que más huevos suma.
+- Una comida de legumbre o de tofu en lugar de una de carne las semanas 2 y 5 del ciclo. Cambiar algunas comidas de proteína animal por vegetal baja unos 6 puntos el LDL.
+- Sal con potasio en vez de la normal: el nefrólogo la recomienda y sabe casi igual. Con una enfermedad de riñón o medicación para la tensión, antes pregunta a tu médico.
+- Esteroles vegetales, 2 g al día, solo si el LDL sale alto y tu médico lo ve bien: lo bajan entre un 6 y un 12 %, pero no hay ensayos que demuestren que eviten infartos.
+- Las 3 cervezas se quedan: en el vídeo de la piel, él pone el límite en menos de 5 a la semana y repartidas. Pero si en la analítica salen altos el FIB-4, los triglicéridos o la glucosa, sin alcohol hasta repetirla: sobre un hígado así, multiplica el daño.
+
+*Vídeos: [gases y heces sueltas](https://www.youtube.com/watch?v=3yznvI3c7jI) · [daño digestivo](https://www.youtube.com/watch?v=IU47_6mH41E) · [alimentos y cáncer](https://www.youtube.com/watch?v=8ESeboDxslc) · [colesterol](https://www.youtube.com/watch?v=6vy9dPQYcFY) · [riñón](https://www.youtube.com/watch?v=JIbl3pQpHgI) · [verano y piel](https://www.youtube.com/watch?v=oHdxRoq3lws) · [hígado graso](https://www.youtube.com/watch?v=DJ0wgkmRISQ).*
 
 ## Suplementos: qué cambia
 
 | Qué | Cómo queda | Tipo de cambio |
 | :--- | :--- | :--- |
-| **Creatina** | Misma dosis (5 g), nueva pauta: todos los días con la comida de mediodía, disuelta en 300–375 ml de agua y recién hecha. Ni en zumo ni preparada de antes. | Cambio de pauta |
+| **Creatina** | Misma dosis (5 g), nueva pauta: todos los días con la comida de mediodía, disuelta en 300–375 ml de agua y recién hecha. Si te cuesta tanta agua, en 150–200 ml de agua templada (50–60 °C, nunca hirviendo) también se disuelve. Ni en zumo ni preparada de antes. | Cambio de pauta |
 | **Proteína whey** | Durante el mes del intestino, sin edulcorantes ni lecitina de soja (sabor neutro, o aislada si la leche te sienta regular). | Cambio de producto |
-| **Vitamina D3** | Sigue con 1.000–2.000 UI a mediodía y pide la 25-OH vitamina D y el calcio. El endocrino apunta a 40–60 ng/mL, que suele pedir 2.000–4.000 UI al día; las guías oficiales se conforman con 20–30. No subas de 2.000 sin analítica. | Con tu médico |
+| **Vitamina D3** | Sigue con 1.000–2.000 UI a mediodía y pide la 25-OH vitamina D y el calcio. El endocrino apunta a 40–60 ng/mL, que suele pedir 2.000–4.000 UI al día; las guías oficiales se conforman con 20–30. No subas de 2.000 sin analítica; por encima de 80 ng/mL no hay más beneficio y sí más riesgo. No la cortes en marzo por calendario: sigue hasta la analítica de finales de marzo, porque al perder grasa el nivel puede caer. Si no sube, antes de aumentar la dosis se miran el magnesio y el intestino. | Con tu médico |
 | **Psyllium** | 5 g antes de la comida; a las dos semanas, 5 g también antes de la cena. Siempre con un vaso grande de agua y separado 2 horas de cualquier medicamento. | Propuesta nueva, con tu médico |
 | **Omega 3 y magnesio** | Como están. El magnesio hace falta para activar la vitamina D, pero con legumbres, pipas de calabaza y cacao no te falta. | Sin cambios |
 | **Melatonina** | Solo si hay que recolocar el horario: 1 mg una hora antes de acostarte, unas semanas. Más de 2 mg es medicamento con receta. | Opcional |
@@ -478,29 +525,31 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 - Tiroides: TSH.
 - Azúcar: glucosa y hemoglobina glicosilada.
 - Hígado: transaminasas y plaquetas (con la edad dan el índice FIB-4; las transaminasas normales no descartan hígado graso).
-- Riñón: creatinina y filtrado, y albúmina en orina. La creatina sube la creatinina sin dañar el riñón: si el filtrado sale bajo, se confirma con cistatina C.
+- Riñón: creatinina y filtrado, albúmina en orina y sedimento (que no haya sangre). La creatina sube la creatinina sin dañar el riñón: si el filtrado sale bajo, se confirma con cistatina C.
 - Vitamina D (25-OH) y calcio.
 - Hemograma y ferritina. La vitamina B12, solo si tomas omeprazol o metformina de forma habitual o notas hormigueos.
 
 ### En casa
 
-- Tensión, una mañana a la semana: sentado, tres tomas; se descarta la primera y se hace la media de las otras dos. Objetivo, por debajo de 130/80.
+- Tensión, una mañana a la semana: sentado y tranquilo. La primera toma no se apunta; a los 5 minutos, otras dos separadas 2 minutos, y vale la media de esas dos. Objetivo, por debajo de 130/80; con 140/90 o más, al médico.
 - Pulso en reposo (lo da el reloj): si sube 5–10 pulsaciones sobre tu media varios días, estás recuperando mal.
-- Cintura, una vez al mes: por debajo de 102 cm es lo mínimo; cuanto más baje, menos grasa visceral.
+- Cintura, los lunes: por debajo de 102 cm es lo mínimo; cuanto más baje, menos grasa visceral.
 - Test de los 4 pisos y sentadillas en 30 segundos, cada dos meses.
 - Peso: la media de la semana, como ya haces.
 
 ### Cuándo repetir
 
-- Colesterol, a las 8 semanas del plan. Vitamina D, a los 3 meses de cualquier cambio de dosis. Riñón, una vez al año.
+- Colesterol, a las 8 semanas del plan. Hígado y vitamina D, a finales de marzo, al acabar las 12 semanas; la vitamina D, también a los 3 meses de cualquier cambio de dosis. Riñón y dentista, una vez al año: las encías inflamadas suben el riesgo de ictus.
 - Testosterona, solo si hay síntomas (menos deseo, menos erecciones matutinas): en ayunas y antes de las 10:00. Lo que la sube de verdad es perder grasa visceral, dormir y la fuerza pesada.
 
 ### Cuándo no esperar
 
-- Media cara caída, un brazo que no responde o el habla rara, aunque se pase en 15 minutos: 112, diciendo la hora a la que empezó. Nada por la boca, tampoco aspirina.
-- Dolor fuerte y repentino en un testículo: a urgencias antes de 4–6 horas.
+- Media cara caída, un brazo que no responde o el habla rara, aunque se pase en 15 minutos: 112. Dos datos: qué lado falla y a qué hora se vio bien a la persona por última vez (si se ha despertado así, la hora de acostarse). Tumbada de lado, por si vomita, y nada por la boca, tampoco aspirina.
+- El peor dolor de cabeza de tu vida, de golpe: 112.
+- Dolor fuerte y repentino en un testículo: a urgencias antes de 4–6 horas. Un bulto blando de venas en el escroto, «como una bolsa de gusanos», de pie o al hacer fuerza: al urólogo, sin prisa.
 - Erecciones peores durante meses: al médico, y que mire también el corazón; suele avisar unos años antes.
 - Hormigueo en manos o pies que no se va: pide la vitamina B12.
+- Heces grasas, brillantes y que flotan a menudo, o una vitamina D que no sube con suplemento: pregunta por la elastasa fecal, que mira el páncreas.
 - Sangre en las heces, fiebre o pérdida de peso sin buscarla: al médico de digestivo.
 
 ## Lo que dejo fuera y por qué
@@ -510,7 +559,7 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 | Café, té verde, matcha y L-teanina con cafeína | La cafeína te sale 50 y la teína 44. Su truco del café de filtro para el colesterol no te hace falta. |
 | Nueces, almendras y chucrut | Fuera por tu test. En su lugar: pistachos, cacahuetes y pipas de calabaza; kéfir y yogur. |
 | Reducir la proteína 1–2 días por semana | Lo propone para la autofagia, pero choca con ganar músculo en déficit. Para cuando estés en mantenimiento. |
-| Ayuno 16/8 más estricto | Él mismo lo ha dejado. Tus 11 horas de noche los días de gimnasio, y más el resto, ya dan casi todo lo que busca para el intestino. |
+| Ayuno 16/8 más estricto | Él mismo lo ha dejado, y comer en menos de 8 horas, como costumbre, sale asociado a más mortalidad. Tus 11 horas de noche los días de gimnasio y 14 el miércoles ya dan casi todo lo que busca para el intestino. |
 | Sauna 3–5 veces por semana | No tienes; la ducha caliente de antes de dormir hace el papel para el sueño. |
 | Baños de hielo, mazas, estimulador del nervio vago, colchón | No hacen falta para tu objetivo, y todos llegan con patrocinio o código de descuento. |
 | Bicarbonato antes de entrenar | Mucho sodio y muchos problemas digestivos para un beneficio que el pádel no aprovecha. |

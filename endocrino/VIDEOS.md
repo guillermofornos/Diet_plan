@@ -4,6 +4,8 @@
 
 *Qué se ha hecho con cada consejo (adoptarlo, adaptarlo o dejarlo fuera, y por qué): [`SINTESIS.md`](SINTESIS.md). La rutina que sale de todo esto: [`../RUTINA_SEMANAL.md`](../RUTINA_SEMANAL.md).*
 
+*Repasadas el 30 de diciembre contra las transcripciones completas: se han añadido 81 puntos en 36 fichas, al final de cada lista.*
+
 *Hechas a partir de los subtítulos automáticos de YouTube: los nombres propios y alguna cifra pueden venir mal transcritos, y así se avisa en cada caso. No son consejo médico.*
 
 ## Índice
@@ -32,6 +34,9 @@
 - Fibra soluble a diario: cada gramo, ≈ 2 puntos menos de LDL; psyllium 10 g/día, ≈ 13 [10:10](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=610s).
 - Un puñado de frutos secos al día: ≈ 5 puntos menos [11:50](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=710s).
 - Con 3–4 huevos diarios y LDL alto, reducirlos 6 semanas y repetir analítica [8:40](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=520s).
+- Un huevo al día no le cambia la analítica a casi nadie; cada 100 mg de colesterol de la dieta suben el LDL 2–4,5 puntos, con mucha diferencia entre personas [9:18](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=558s).
+- Cambiar algunas comidas de proteína animal por vegetal: otros 6 puntos menos (112 ensayos) [11:51](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=711s).
+- Esteroles vegetales, 2 g al día: 6–12 % menos de LDL, sin ensayos que demuestren menos infartos [12:23](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=743s).
 
 **Ojo.** Lo de sustituir grasas es observacional, el mecanismo del cafestol viene de animales y la dieta combinada rinde un 28,6 % con comida entregada pero un 13 % en la vida real. Cuenta que una estatina a dosis baja reduce el LDL ≈ 28 % y que la levadura roja de arroz es una estatina sin control de dosis. Sin patrocinio.
 
@@ -60,6 +65,8 @@
 - Fuera refrescos, zumos y batidos; la fruta entera sí [16:30](https://www.youtube.com/watch?v=DJ0wgkmRISQ&t=990s).
 - Cribado en dos pasos: índice FIB-4 y, si sale alto, elastografía [9:20](https://www.youtube.com/watch?v=DJ0wgkmRISQ&t=560s).
 - Entrenar da 3,5 veces más probabilidad de bajar la grasa hepática un 30 %, aunque no se pierda peso [20:00](https://www.youtube.com/watch?v=DJ0wgkmRISQ&t=1200s).
+- El alcohol multiplica el daño sobre un hígado que ya está metabólicamente enfermo [7:17](https://www.youtube.com/watch?v=DJ0wgkmRISQ&t=437s).
+- Buscar el cuadro y no solo las transaminasas: triglicéridos altos, HDL bajo, glucosa en el límite y cintura de más de 102 cm en hombres [8:51](https://www.youtube.com/watch?v=DJ0wgkmRISQ&t=531s).
 
 **Ojo.** Describe fármacos (resmetirom, semaglutida, dapagliflozina) con aprobaciones condicionales que mejoran el tejido pero aún no han demostrado evitar cirrosis ni muertes, y pide no comparar porcentajes entre ensayos. Menciona su programa de acompañamiento, con enlace.
 
@@ -76,6 +83,10 @@
 - Reposo digestivo de 12 horas: cenar hacia las 20:30 y nada con calorías hasta las 8:30 [13:25](https://www.youtube.com/watch?v=3yznvI3c7jI&t=805s).
 - Fermentados: 200 g diarios de kéfir o chucrut [15:50](https://www.youtube.com/watch?v=3yznvI3c7jI&t=950s).
 - Comer sentado, despacio y sin móvil; luz natural por la mañana [6:00](https://www.youtube.com/watch?v=3yznvI3c7jI&t=360s).
+- También nombra difosfatos, goma xantana, lecitinas y mono- y diglicéridos; no se sabe cuáles son peores [2:04](https://www.youtube.com/watch?v=3yznvI3c7jI&t=124s).
+- Los edulcorantes sientan mal a unas personas y a otras no: depende de la microbiota de partida [3:36](https://www.youtube.com/watch?v=3yznvI3c7jI&t=216s).
+- Convencer al sistema nervioso: comer sentado y despacio, luz por la mañana, dormir, no pasarse entrenando [6:10](https://www.youtube.com/watch?v=3yznvI3c7jI&t=370s).
+- Subir la fibra de 5 en 5 g por semana, nunca de golpe [11:51](https://www.youtube.com/watch?v=3yznvI3c7jI&t=711s).
 
 **Ojo.** El ensayo del emulsificante usa una dosis muy alta (15 g/día), no se sabe qué aditivos son peores y los estudios de ayuno y microbiota son heterogéneos. El ejemplo de 45 g de fibra no suma del todo y el vídeo no dice cuándo consultar al médico. Sin patrocinio.
 
@@ -91,6 +102,12 @@
 - Cereales integrales y tubérculos cocidos, enfriados y tomados al día siguiente [29:40](https://www.youtube.com/watch?v=IU47_6mH41E&t=1780s).
 - Carne roja: se admiten unos 500 g semanales; las procesadas son grupo 1 de la OMS [16:10](https://www.youtube.com/watch?v=IU47_6mH41E&t=970s).
 - Café: una taza, como mucho dos, y solo por la mañana [47:50](https://www.youtube.com/watch?v=IU47_6mH41E&t=2870s).
+- Carne roja, unos 500 g a la semana [16:29](https://www.youtube.com/watch?v=IU47_6mH41E&t=989s).
+- Con gases, distensión o mala tolerancia, diagnóstico antes de subir la fibra [21:11](https://www.youtube.com/watch?v=IU47_6mH41E&t=1271s).
+- Lo que más daña hoy: azúcares simples, fructosa, jarabe de agave y aditivos [22:47](https://www.youtube.com/watch?v=IU47_6mH41E&t=1367s).
+- Edulcorantes: el riesgo es el consumo diario de muchos productos durante 15 o 20 años [26:28](https://www.youtube.com/watch?v=IU47_6mH41E&t=1588s).
+- Setas, granada, frutos rojos, aceite de oliva y cacao, como polifenoles que alimentan la microbiota [32:14](https://www.youtube.com/watch?v=IU47_6mH41E&t=1934s).
+- Ayuno: si hay mareo, debilidad, visión borrosa o dolor de cabeza, se corta [43:42](https://www.youtube.com/watch?v=IU47_6mH41E&t=2622s).
 
 **Ojo.** Son consejos sueltos de cada invitado, varios sin estudio citado (intolerancias, pesticidas, glutamato), y ningún estudio señala un edulcorante concreto como dañino. Dos invitados mencionan sus libros; sin patrocinios ni enlaces.
 
@@ -106,6 +123,8 @@
 - Cenar antes de las 21:00, a hora fija, y dejar 12 horas hasta el desayuno [17:40](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1060s).
 - Paseo de 15 minutos después de cenar [18:50](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1130s).
 - Probióticos: solo uno con cepa y ensayo publicado, 8 semanas y evaluar [19:20](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1160s).
+- Cenar antes de las 21:00 todos los días: cambiar la hora de una noche a otra es un pequeño jet lag [18:14](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1094s).
+- Al subir la fibra se hinchó más las primeras semanas; a las 3 dejó de hincharse [19:49](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1189s).
 
 **Ojo.** Reconoce que la evidencia de los polifenoles sobre el ánimo es escasa, que una cepa que calmaba a ratones no hizo nada en 29 hombres y que los probióticos añadidos al antidepresivo dan resultados pequeños. Insiste en no dejar la medicación por cuenta propia. Sin patrocinio.
 
@@ -136,6 +155,7 @@
 - Proteína en cada comida: 30–35 g para 85 kg (≈ 0,4 g/kg por toma) [22:55](https://www.youtube.com/watch?v=tNwmrucgCVI&t=1375s).
 - Comida fuerte en el desayuno o el almuerzo, y ninguna comida principal de menos de 20 min [13:50](https://www.youtube.com/watch?v=tNwmrucgCVI&t=830s).
 - Revisar con el médico tiroides y lista de fármacos [24:10](https://www.youtube.com/watch?v=tNwmrucgCVI&t=1450s).
+- El cuerpo compensa de media un 28 % del gasto del ejercicio (300 kcal se quedan en 216), y más con más grasa corporal [17:10](https://www.youtube.com/watch?v=tNwmrucgCVI&t=1030s).
 
 **Ojo.** Las cifras de proteína son para mayores de 65 y parte del modelo se presenta como simplificación; el desglose del gasto en reposo no cuadra del todo. De la testosterona cuenta que solo se plantea con déficit real y síntomas. Ofrece acompañamiento personal.
 
@@ -166,6 +186,7 @@
 - Moverse todo el día además de entrenar: una sesión de 45 min no compensa un día sedentario [5:50](https://www.youtube.com/watch?v=ok7-K5p1TDQ&t=350s).
 - Entrenar fuerza es innegociable aunque se camine mucho [7:10](https://www.youtube.com/watch?v=ok7-K5p1TDQ&t=430s).
 - Fines de semana en un punto medio, no estricto entre semana y caótico después [12:20](https://www.youtube.com/watch?v=ok7-K5p1TDQ&t=740s).
+- Al perder peso el mismo menú deja menos déficit: hay que recalcular, no culpar al metabolismo [2:34](https://www.youtube.com/watch?v=ok7-K5p1TDQ&t=154s).
 
 **Ojo.** Vídeo conceptual con pocas cifras; la pérdida localizada con fuerza local y cardio suave tiene, según reconoce, evidencia muy limitada, y no da tope de proteína. Promociona dos veces el servicio de acompañamiento de su equipo.
 
@@ -181,6 +202,7 @@
 - Carbohidratos saciantes, como patata cocida o asada con legumbres o huevo, en vez de eliminarlos [7:55](https://www.youtube.com/watch?v=P04Ilq92aDw&t=475s).
 - Eliminar azúcares simples y añadidos [8:45](https://www.youtube.com/watch?v=P04Ilq92aDw&t=525s).
 - Oblicuos: press Pallof, rotaciones con cable y plancha lateral [9:45](https://www.youtube.com/watch?v=P04Ilq92aDw&t=585s).
+- Mantener hidratos saciantes, como la patata cocida, para poder entrenar fuerte [7:48](https://www.youtube.com/watch?v=P04Ilq92aDw&t=468s).
 
 **Ojo.** No da series ni número de vueltas, y que el PHA superase al HIIT sale de un solo estudio. Su mención de los receptores alfa 2 en la alta intensidad es dudosa. Anuncia sus consultas y asesorías online.
 
@@ -196,6 +218,7 @@
 - Con gran déficit o fármacos GLP-1, proteína alta y pesas; mínimo 20–25 min de fuerza bien hechos [1:09:00](https://www.youtube.com/watch?v=DNps3U9TiW4&t=4140s).
 - Caminar a diario, pero añadir fuerza y cambios de ritmo [1:24:00](https://www.youtube.com/watch?v=DNps3U9TiW4&t=5040s).
 - Perder un 5 % del peso ya mejora el riesgo cardiometabólico [31:00](https://www.youtube.com/watch?v=DNps3U9TiW4&t=1860s).
+- Entre el 70 y el 80 % de la sal ya viene en los alimentos: pan, embutido, queso, conservas, encurtidos y caldos [55:52](https://www.youtube.com/watch?v=DNps3U9TiW4&t=3352s).
 
 **Ojo.** Varias afirmaciones son experiencia u opinión de cada invitado (hipotiroidismo y peso; GLP-1, ánimo y riesgo de suicidio), y la cifra de proteína por kilo no queda clara en los subtítulos. De los GLP-1 cuentan que sin fuerza ni proteína se pierde músculo. Un invitado menciona sus libros; sin patrocinadores.
 
@@ -211,6 +234,8 @@
 - Caprichos sin pasar del 10–20 % de las calorías [31:15](https://www.youtube.com/watch?v=jC5NM4e1Tqg&t=1875s).
 - En ejercicio de resistencia, 60 g/h de hidratos intentando llegar a 90 [41:50](https://www.youtube.com/watch?v=jC5NM4e1Tqg&t=2510s).
 - Un 8–9 % de grasa solo se sostiene 6–8 semanas al año [14:15](https://www.youtube.com/watch?v=jC5NM4e1Tqg&t=855s).
+- La restricción larga baja las defensas, sube el riesgo de lesión y pesa en la cabeza [15:09](https://www.youtube.com/watch?v=jC5NM4e1Tqg&t=909s).
+- Con varias sesiones intensas por semana, bajar las grasas y mantener los hidratos saludables [30:44](https://www.youtube.com/watch?v=jC5NM4e1Tqg&t=1844s).
 
 **Ojo.** Pese al título no da cifras exactas para la población general, sino referencias de deportistas. Varias explicaciones son hipótesis del invitado, la creatina a 10 g/día para la cognición tiene evidencia incipiente y los 34 g de fibra en hombres no quedan claros en los subtítulos. Holway dice que no le paga ninguna empresa; Bandera anuncia una gira.
 
@@ -243,6 +268,7 @@
 - Para el hambre nocturna, 35 g de proteína en el desayuno [12:20](https://www.youtube.com/watch?v=rIlxckCluXc&t=740s).
 - Plantilla: 25–40 g de proteína, 8–12 g de fibra, 10–20 g de grasa, 30–50 g de hidratos y menos de 5 g de azúcar añadido [14:40](https://www.youtube.com/watch?v=rIlxckCluXc&t=880s).
 - Ejemplo: 250 g de yogur griego, 40 g de avena, 30 g de nueces y frutos rojos [15:30](https://www.youtube.com/watch?v=rIlxckCluXc&t=930s).
+- Al hígado le importa la regularidad: desayunar siempre a la misma hora [9:18](https://www.youtube.com/watch?v=rIlxckCluXc&t=558s).
 
 **Ojo.** Admite que el estudio del reparto de proteína tiene 8 personas y el del hambre nocturna 20 chicas con sobrepeso, y que saltarse el desayuno funciona a algunos. Es dudoso que su ejemplo de tostada llegue a 30 g de proteína. Sin patrocinio.
 
@@ -253,10 +279,13 @@
 
 **Lo accionable.**
 - Sin patologías, empezar con 10–12 horas de ingesta [13:50](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=830s).
+- Lo mejor, 11–12 horas de ventana. Comer en menos de 8, como costumbre, se asocia a un 30 % más de mortalidad total, y en más de 15, a un 25 % más [4:40](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=280s) [5:11](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=311s).
+- En horario español: la primera comida hacia las 10:00 y la última a las 20:00–21:00 [5:11](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=311s).
 - 16/8 solo fuera de grupos de riesgo, con proteína suficiente y 3–4 estímulos de fuerza semanales [14:10](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=850s).
 - Mejor ventana temprana: calorías en las primeras 8–10 horas de vigilia [14:20](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=860s).
 - Si se ayuna: fuerza 2–3 veces por semana y 1,4–1,8 g de proteína por kilo y día [11:10](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=670s).
 - Vigilar masa magra y LDL desde la mediana edad [10:10](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=610s).
+- Otro estudio sitúa el óptimo en 11 horas y media de ayuno, y una revisión de 2026, en 8–10 horas de ventana [5:43](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=343s).
 
 **Ojo.** Los datos de mortalidad son observacionales y el propio vídeo da ventanas óptimas que no coinciden del todo (8–10 frente a 11–12 horas). Lo contraindica en embarazo, lactancia, mayores con sarcopenia e insulina sin protocolo de ajuste. Ofrece seguimiento personal.
 
@@ -301,6 +330,9 @@
 - Potencia: 30–70 % de 1RM a máxima velocidad; no más de 15–24 repeticiones por ejercicio [18:20](https://www.youtube.com/watch?v=r_qn1LmtffY&t=1100s).
 - En casa: levantarse de la silla a máxima velocidad, 3 × 5 con 90 s de descanso [21:45](https://www.youtube.com/watch?v=r_qn1LmtffY&t=1305s).
 - Dos sesiones semanales de 45–50 min con este orden: potencia, fuerza e hipertrofia [21:00](https://www.youtube.com/watch?v=r_qn1LmtffY&t=1260s).
+- Volumen: 10 series por grupo y semana; se sigue ganando, cada vez menos, hasta las 18–20 [11:53](https://www.youtube.com/watch?v=r_qn1LmtffY&t=713s).
+- Recorrido completo: solo se gana fuerza en el rango que se entrena [16:01](https://www.youtube.com/watch?v=r_qn1LmtffY&t=961s).
+- Antes del ejercicio pesado, 2–3 series de aproximación [16:31](https://www.youtube.com/watch?v=r_qn1LmtffY&t=991s).
 
 **Ojo.** Que la carga dé igual vale solo para la hipertrofia; para la fuerza hacen falta cargas altas. Con cardiopatía, artroplastia reciente u osteoporosis severa pide individualizar con el médico. Sin patrocinio.
 
@@ -316,6 +348,7 @@
 - 7.000 pasos ya dan casi todo el beneficio: 47 % menos mortalidad que 2.000 [9:35](https://www.youtube.com/watch?v=i24pOqZbVUw&t=575s).
 - Intervalos: 3 min rápido y 3 despacio, 5 veces [12:35](https://www.youtube.com/watch?v=i24pOqZbVUw&t=755s).
 - Cada 45 min sentado, 3 min de sentadillas o caminata [13:15](https://www.youtube.com/watch?v=i24pOqZbVUw&t=795s).
+- Usar más grasa como combustible en cuesta no significa perder más grasa al cabo del mes [8:18](https://www.youtube.com/watch?v=i24pOqZbVUw&t=498s).
 
 **Ojo.** El ensayo de las pausas es pequeño (18 hombres), el estudio histórico de los autobuses tenía un sesgo y lo del ritmo se da solo como probable. El chaleco lastrado en llano apenas sube el gasto un 5 %. Con enfermedad cardíaca o articular pide adaptarlo con el médico. Sin patrocinio.
 
@@ -331,6 +364,7 @@
 - Apoyar casi toda la planta y empujar desde el talón [13:35](https://www.youtube.com/watch?v=74Sl_6IlrZ4&t=815s).
 - En forma: 3 subidas de 20 s a tope con 2 min de descanso, 3 días por semana [14:55](https://www.youtube.com/watch?v=74Sl_6IlrZ4&t=895s).
 - Subir con peso sí; bajar con peso no [15:25](https://www.youtube.com/watch?v=74Sl_6IlrZ4&t=925s).
+- Más de 150 escalones al día se asociaron a un 13 % más de artrosis de rodilla; lo bueno para casi todos está en 50–100 [9:51](https://www.youtube.com/watch?v=74Sl_6IlrZ4&t=591s).
 
 **Ojo.** Los datos de mortalidad son observacionales, y más de 150 escalones diarios se asociaron a un 13 % más de artrosis de rodilla. El test solo vale sin síntomas ni cardiopatía conocida. Sin patrocinio.
 
@@ -360,6 +394,7 @@
 - Por la mañana: la respuesta vagal llega unas 12 horas después y ayuda a dormir [3:55](https://www.youtube.com/watch?v=zC2xCZGkUIg&t=235s).
 - No sumarlo a un día de poco sueño, poca comida y estrés [7:25](https://www.youtube.com/watch?v=zC2xCZGkUIg&t=445s).
 - Cuidado si se busca hipertrofia: puede empeorarla a largo plazo [7:00](https://www.youtube.com/watch?v=zC2xCZGkUIg&t=420s).
+- Mal dormido, con pocas calorías y estresado, el frío es un estrés más y baja las defensas [7:15](https://www.youtube.com/watch?v=zC2xCZGkUIg&t=435s).
 
 **Ojo.** El beneficio principal es experiencia personal, sin grandes ensayos que lo confirmen, y no menciona contraindicaciones cardiovasculares. Da un código de descuento de 100 € para la empresa de bañeras y saunas de un amigo (afiliado).
 
@@ -375,6 +410,9 @@
 - Si aparecen, menos alta intensidad y más zona 2, movilidad y sauna [7:00](https://www.youtube.com/watch?v=ClUrWefSs6c&t=420s).
 - No entrenar intenso con el glucógeno bajo el 30 % [7:55](https://www.youtube.com/watch?v=ClUrWefSs6c&t=475s).
 - Tiroides: sal yodada, selenio y zinc [9:55](https://www.youtube.com/watch?v=ClUrWefSs6c&t=595s).
+- Otras señales de que no recuperaba: infecciones respiratorias seguidas, lesiones, fatiga y una variabilidad del pulso más baja [6:13](https://www.youtube.com/watch?v=ClUrWefSs6c&t=373s).
+- Su salida: mucha menos alta intensidad, más zona 2, movilidad y andar [6:44](https://www.youtube.com/watch?v=ClUrWefSs6c&t=404s).
+- Quitar muchos hidratos y seguir entrenando fuerte fue otro de sus errores [7:15](https://www.youtube.com/watch?v=ClUrWefSs6c&t=435s).
 
 **Ojo.** Experiencia personal, sin estudios ni cifras de volumen o carbohidratos. Promociona un suplemento para tiroides de la marca Full Gas (su nombre no queda claro en los subtítulos) y su asesoría de pago; insiste en que no sustituye a la levotiroxina, que es de receta.
 
@@ -392,6 +430,7 @@
 - Tomarla a diario, a hora fija y ligada a una comida, también sin entrenar [9:40](https://www.youtube.com/watch?v=ONelPVEtN3Q&t=580s).
 - Saltarse la carga de 20 g/día durante 5 días: se orina del 40 al 68 % de la dosis [6:35](https://www.youtube.com/watch?v=ONelPVEtN3Q&t=395s).
 - Elegir marca por sus análisis de pureza por lote, no por el país ni por un sello [14:55](https://www.youtube.com/watch?v=ONelPVEtN3Q&t=895s).
+- En agua templada (50–60 °C, nunca hirviendo) bastan 150–200 ml para 5 g [4:08](https://www.youtube.com/watch?v=ONelPVEtN3Q&t=248s).
 
 **Ojo.** Pese al título, nada es específico de mayores de 40. Hay relación comercial: recomienda la marca Full Gas con el código de descuento «Empodera», algo a tener en cuenta al leer su postura sobre Creapure.
 
@@ -450,6 +489,9 @@
 - Revisar el intestino antes de escalar dosis [9:30](https://www.youtube.com/watch?v=HNMkm9C0L8A&t=570s).
 - Vigilar el nivel durante una pérdida de peso activa, porque suele caer [11:10](https://www.youtube.com/watch?v=HNMkm9C0L8A&t=670s).
 - Reducir ultraprocesados y refrescos por su fósforo inorgánico [6:10](https://www.youtube.com/watch?v=HNMkm9C0L8A&t=370s).
+- El sol explica menos de la mitad de las diferencias entre personas [1:00](https://www.youtube.com/watch?v=HNMkm9C0L8A&t=60s).
+- Heces blandas, brillantes y que flotan: elastasa fecal para mirar el páncreas [10:16](https://www.youtube.com/watch?v=HNMkm9C0L8A&t=616s).
+- Si no remonta con 2.000–4.000 UI, revisar magnesio, intestino, inflamación, riñón y grasa corporal antes de subir la dosis [17:33](https://www.youtube.com/watch?v=HNMkm9C0L8A&t=1053s).
 
 **Ojo.** Pide no superar esas dosis sin analítica y médico, y los autores de dos trabajos citados salen dudosos en los subtítulos. Menciona dos productos de su marca Fullgas: el magnesio Triomag y un calcifediol recién lanzado.
 
@@ -464,6 +506,7 @@
 - Ajustar la dosis con analíticas; en el ensayo TARGET-D se revisaba cada 3 meses [8:10](https://www.youtube.com/watch?v=Q_wJBSxAdsE&t=490s).
 - Acompañarla de magnesio y vitamina K2, y quizá zinc [11:10](https://www.youtube.com/watch?v=Q_wJBSxAdsE&t=670s).
 - Sin entrenamiento de fuerza y nutrición adecuada no mejora la función muscular [5:20](https://www.youtube.com/watch?v=Q_wJBSxAdsE&t=320s).
+- Por encima de 80 ng/mL no hay beneficio extra y sí más riesgo [10:54](https://www.youtube.com/watch?v=Q_wJBSxAdsE&t=654s).
 
 **Ojo.** En TARGET-D el criterio principal no alcanzó significación y la muestra es pequeña (lo sólido es el 52 % menos de reinfarto); lo de la demencia es asociación y que algunas personas necesiten niveles más altos, una hipótesis. Promociona el suplemento de vitamina D con cofactores de su marca Fullgas.
 
@@ -493,6 +536,7 @@
 - Vía oral: 1.000–2.000 µg/día de cianocobalamina, tan eficaz como la inyectada [6:50](https://www.youtube.com/watch?v=7G4mIWffilw&t=410s).
 - Veganos: suplementación obligatoria, y no fiarse de la B12 de algas [7:30](https://www.youtube.com/watch?v=7G4mIWffilw&t=450s).
 - B12 persistentemente alta: repetir la analítica en 1 mes y revisar suplementos [11:40](https://www.youtube.com/watch?v=7G4mIWffilw&t=700s).
+- La celiaquía sin tratar, el Crohn y el SIBO también impiden absorber la B12 [10:20](https://www.youtube.com/watch?v=7G4mIWffilw&t=620s).
 
 **Ojo.** El umbral dudoso lo da como 200–300 en un momento y 200–350 en otro, y su preferencia por la vía oral es personal, salvo déficit grave o clínica neurológica. Vende cianocobalamina oral de su marca Fullgas.
 
@@ -509,6 +553,9 @@
 - Al menos 15 min de sauna, baño o ducha caliente 2–3 h antes de dormir [15:10](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=910s).
 - Dejar de beber a las 20 h, 2–3 h antes de acostarse [16:50](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=1010s).
 - Leer un libro en papel cada noche y dormir con tapones por defecto [13:20](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=800s).
+- Tapones buenos y cómodos todas las noches, antes de que algo te despierte [13:55](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=835s).
+- Al menos 15 minutos de ducha, baño o sauna, 2–3 horas antes de dormir [14:57](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=897s).
+- Dejar de beber a las 20:00: levantarse a orinar parte el sueño [16:29](https://www.youtube.com/watch?v=P72Vxlxyzqw&t=989s).
 
 **Ojo.** Cuenta que usa melatonina unos 60 min antes de dormir y avisa de que por encima de 2 mg es medicamento con receta; cita de pasada el tadalafilo, también con receta, para las micciones nocturnas, y admite que el plan choca con muchos horarios. Enseña el dispositivo de estimulación vagal Nurosym, con enlace en la descripción, y los tapones Loop.
 
@@ -524,6 +571,9 @@
 - Complejo B y multivitamínico por la mañana; vitamina D por la mañana o a mediodía con una comida grasa [10:40](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=640s).
 - No usar difenhidramina ni doxilamina de forma habitual: su efecto sedante desaparece al 4.º día [12:50](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=770s).
 - Si el mal sueño empezó con un betabloqueante o un corticoide (fármacos con receta), hablarlo con el médico sin cambiar nada por cuenta propia [4:00](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=240s).
+- Aunque salgas, levántate como mucho una hora más tarde; siesta corta si hace falta [10:20](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=620s).
+- Doxilamina y difenhidramina: el efecto se pierde al cuarto día y la resaca dura hasta media mañana [12:52](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=772s).
+- Insomnio crónico: primero, terapia cognitivo-conductual; las pastillas no se dejan de golpe [13:55](https://www.youtube.com/watch?v=OPQvgJTS_Ik&t=835s).
 
 **Ojo.** Lo de las vitaminas B y D por la noche es una hipótesis con poca evidencia, lo del jet lag social es observacional y anuncia siete saboteadores cuando salen seis. Vídeo patrocinado por los colchones Emma, con enlace de descuento.
 
@@ -539,6 +589,10 @@
 - Agua fría por la mañana y no antes de dormir: los marcadores de estrés bajan hacia las 12 h [7:00](https://www.youtube.com/watch?v=Jnuc7E_xCvU&t=420s).
 - Adaptógenos solo en extracto estandarizado y en ventanas de 6–12 semanas [6:00](https://www.youtube.com/watch?v=Jnuc7E_xCvU&t=360s).
 - Estimulación vagal en la oreja: 30 min diarios durante semanas [10:00](https://www.youtube.com/watch?v=Jnuc7E_xCvU&t=600s).
+- Mindfulness de 8 semanas (MBSR), 7,5 sobre 10 [15:31](https://www.youtube.com/watch?v=Jnuc7E_xCvU&t=931s).
+- Terapia cognitivo-conductual del estrés, 8 sobre 10: el efecto dura meses [17:02](https://www.youtube.com/watch?v=Jnuc7E_xCvU&t=1022s).
+- 30 minutos de aeróbico antes de una conversación difícil amortiguan el cortisol [22:42](https://www.youtube.com/watch?v=Jnuc7E_xCvU&t=1362s).
+- Demasiada alta intensidad con falta de sueño empeora las cosas; lo óptimo, 3–5 horas de actividad moderada [23:12](https://www.youtube.com/watch?v=Jnuc7E_xCvU&t=1392s).
 
 **Ojo.** Anuncia 12 terapias y solo aparecen 11; admite un posible sesgo en las cohortes finlandesas de sauna y que la conexión social no puede aleatorizarse. Recomienda un dispositivo de estimulación vagal con enlace y código de descuento en la descripción.
 
@@ -583,6 +637,9 @@
 - Regla 70/30: 70 % bien y 30 % de flexibilidad [17:20](https://www.youtube.com/watch?v=1kJdJtgsaSQ&t=1040s).
 - Al menos 10 min de sol en la piel por la mañana [22:00](https://www.youtube.com/watch?v=1kJdJtgsaSQ&t=1320s).
 - Separar el frío 4–6 h del entrenamiento de hipertrofia [1:11:10](https://www.youtube.com/watch?v=1kJdJtgsaSQ&t=4270s).
+- 80/20, solo una temporada con un objetivo grande; el resto, 70/30 [17:37](https://www.youtube.com/watch?v=1kJdJtgsaSQ&t=1057s).
+- Vídeo corto, comida rápida y compras compiten con los hábitos nuevos por la dopamina [31:37](https://www.youtube.com/watch?v=1kJdJtgsaSQ&t=1897s).
+- Castigarse por fallar sube el cortisol y aleja del hábito; tratarse bien ayuda a seguir [38:48](https://www.youtube.com/watch?v=1kJdJtgsaSQ&t=2328s).
 
 **Ojo.** Casi todas las cifras las da el invitado de memoria y sin citar estudios; Bandera recuerda que una revisión Cochrane de 17 ensayos no halló que las gafas de luz azul mejoren el sueño. Sin patrocinador: Apud menciona sus mentorías y formaciones, y Bandera sus retiros.
 
@@ -598,6 +655,8 @@
 - Caminata por intervalos: 3 minutos tranquilo y 3 a todo lo que se pueda, alternando [45:10](https://www.youtube.com/watch?v=R0ScFPgLf8U&t=2710s).
 - Una ráfaga corta de alta intensidad, como flexiones al fallo, para ganar foco inmediato [6:30](https://www.youtube.com/watch?v=R0ScFPgLf8U&t=390s).
 - L-tirosina como opción de acción rápida: efecto en 30–40 minutos [1:15:30](https://www.youtube.com/watch?v=R0ScFPgLf8U&t=4530s).
+- Coherencia cardíaca: 5 segundos al coger aire y 5 al soltarlo, o respiración en caja de 4 tiempos [17:07](https://www.youtube.com/watch?v=R0ScFPgLf8U&t=1027s).
+- Variedad de setas: rebozuelo, enoki, shiitake, maitake, de ostra y champiñón [1:20:47](https://www.youtube.com/watch?v=R0ScFPgLf8U&t=4847s).
 
 **Ojo.** No se da ninguna dosis de suplementos ni contraindicaciones; la respiración en caja no tiene estudios, la lámpara de 40 Hz es un caso único y los datos de amiloide son de ratones. Patrocina Zenn Focus, nootrópico que Bandera ayudó a formular, con el código Borja10; el invitado promociona su libro.
 
@@ -641,6 +700,11 @@
 - Suspiro: inspirar rápido y soltar muy despacio por la boca [1:00:30](https://www.youtube.com/watch?v=gQ687j1SB_8&t=3630s).
 - De noche: 5 min apuntando preocupaciones, ducha caliente y gratitud [1:40:00](https://www.youtube.com/watch?v=gQ687j1SB_8&t=6000s).
 - Ayuno y frío, progresivos: no saltar a ayunos de 18–20 h [1:25:00](https://www.youtube.com/watch?v=gQ687j1SB_8&t=5100s).
+- Para el cuerpo, el entreno, el frío y una dieta muy baja en calorías son también estrés, y se suman [27:29](https://www.youtube.com/watch?v=gQ687j1SB_8&t=1649s).
+- Respirar despacio antes de comer y masticar hasta hacer papilla [1:02:43](https://www.youtube.com/watch?v=gQ687j1SB_8&t=3763s).
+- En época de mucho estrés, ni ayunos ni dietas muy bajas en calorías [1:22:26](https://www.youtube.com/watch?v=gQ687j1SB_8&t=4946s).
+- Rutinas y no retos: lo que se sostiene es lo que cuenta [1:26:33](https://www.youtube.com/watch?v=gQ687j1SB_8&t=5193s).
+- Al levantarse: agua en la cara, luz, agua y unas sentadillas o flexiones, sin pantalla [1:38:03](https://www.youtube.com/watch?v=gQ687j1SB_8&t=5883s).
 
 **Ojo.** Experiencia de consulta, sin estudios citados ni dosis; los suplementos (ashwagandha, rodiola, magnesio) son solo apoyo. Patrocina un estimulador vagal de oreja (marca: no queda claro en los subtítulos) y se promociona el libro de Bolívar.
 
@@ -656,6 +720,7 @@
 - Una tarea cada vez: sin atención no se graba el recuerdo [5:20](https://www.youtube.com/watch?v=e_hP7lkrag8&t=320s).
 - Vigilar la B12 con metformina o dieta vegana sin suplementar [7:05](https://www.youtube.com/watch?v=e_hP7lkrag8&t=425s).
 - No delegarlo todo en GPS, notas, fotos e IA [9:25](https://www.youtube.com/watch?v=e_hP7lkrag8&t=565s).
+- Los antihistamínicos de primera generación bloquean la acetilcolina, clave en la memoria: hablarlo con el médico [2:35](https://www.youtube.com/watch?v=e_hP7lkrag8&t=155s).
 
 **Ojo.** Pese al título, apenas da pautas concretas. Las cifras son asociaciones observacionales y el estudio del MIT sobre IA es preliminar, sin revisión por pares. Esos fármacos son de receta. Sin patrocinio.
 
@@ -686,6 +751,8 @@
 - Mantener un músculo activo que capte glucosa, frente a la hiperinsulinemia crónica [22:20](https://www.youtube.com/watch?v=wMIlL824Ses&t=1340s).
 - Hombre con sobrepeso: perder un 10–15 % de grasa visceral, corregir la resistencia a la insulina y entrenar fuerza [14:50](https://www.youtube.com/watch?v=wMIlL824Ses&t=890s).
 - No bajar de unas 30 kcal por kg de masa magra al día [10:20](https://www.youtube.com/watch?v=wMIlL824Ses&t=620s).
+- La cifra de 30 kcal por kilo de masa magra es energía disponible, y la cuenta para la pérdida de la regla en mujeres [10:23](https://www.youtube.com/watch?v=wMIlL824Ses&t=623s).
+- Un déficit severo o la inflamación frenan la conversión de la hormona tiroidea aunque la analítica salga normal [15:33](https://www.youtube.com/watch?v=wMIlL824Ses&t=933s).
 
 **Ojo.** Según el estudio EMAS, solo el 2 % de los hombres de 40–79 años cumple el criterio estricto de hipogonadismo; critica las hormonas a dosis suprafisiológicas y da pocas pautas cuantificadas (el ejemplo de los 12 kg de grasa visceral es retórico). Sin patrocinio.
 
@@ -729,6 +796,8 @@
 - No calentar comida en plástico, ventilar la casa y no fumar [4:10](https://www.youtube.com/watch?v=dhnYDJ4Vz8g&t=250s).
 - Ante un dolor testicular súbito, urgencias de inmediato: pasadas 4–6 h cae mucho la probabilidad de salvar el testículo [9:50](https://www.youtube.com/watch?v=dhnYDJ4Vz8g&t=590s).
 - Si se nota una «bolsa de gusanos» en el escroto, ir al urólogo [7:50](https://www.youtube.com/watch?v=dhnYDJ4Vz8g&t=470s).
+- La sauna a 80–90 °C dos veces por semana baja el recuento de espermatozoides, de forma reversible [1:03](https://www.youtube.com/watch?v=dhnYDJ4Vz8g&t=63s).
+- Varicocele, «una bolsa de gusanos» en el escroto, de pie o al hacer fuerza: al urólogo [8:18](https://www.youtube.com/watch?v=dhnYDJ4Vz8g&t=498s).
 
 **Ojo.** De la testosterona exógena (con receta) y los anabolizantes cuenta que suprimen la producción de espermatozoides, de forma reversible en muchos casos pero no siempre; admite datos variables en drogas y tiroides. Sin patrocinio.
 
@@ -761,6 +830,9 @@
 - 1–2 tazas diarias de té verde o matcha [11:00](https://www.youtube.com/watch?v=HuqlaRRQgGs&t=660s).
 - No recortar mucho las calorías durante una lesión o enfermedad [10:20](https://www.youtube.com/watch?v=HuqlaRRQgGs&t=620s).
 - Antiinflamatorios tras un esguince, solo de forma puntual; cafeína, 1–2 cafés al día sin problema [12:50](https://www.youtube.com/watch?v=HuqlaRRQgGs&t=770s).
+- Los isométricos cargan el tendón y lo fortalecen [14:32](https://www.youtube.com/watch?v=HuqlaRRQgGs&t=872s).
+- Infiltrarse corticoides y seguir entrenando igual: menos dolor, pero un tejido más frágil [16:35](https://www.youtube.com/watch?v=HuqlaRRQgGs&t=995s).
+- Volver a entrenar poco a poco: el tejido conectivo necesita progresión [19:39](https://www.youtube.com/watch?v=HuqlaRRQgGs&t=1179s).
 
 **Ojo.** No da dosis de glicina, proteína de suero, vitamina C ni cúrcuma; lo de las dietas cetogénicas y la cafeína lo plantea con reservas y, pese al título, no recomienda el colágeno hidrolizado. Sin patrocinio externo: ofrece su consulta y sus asesorías.
 
@@ -791,6 +863,8 @@
 - Vitamina C, vitamina E y ácido ferúlico por la mañana, bajo el fotoprotector [3:10](https://www.youtube.com/watch?v=oHdxRoq3lws&t=190s).
 - No quemarse nunca: cada quemadura grave multiplica por 2 el riesgo de melanoma [6:20](https://www.youtube.com/watch?v=oHdxRoq3lws&t=380s).
 - Alcohol, si se bebe, menos de 5 unidades a la semana [8:50](https://www.youtube.com/watch?v=oHdxRoq3lws&t=530s).
+- No olvidar cuello, escote, orejas y dorso de las manos; repetir cada 2 horas [2:04](https://www.youtube.com/watch?v=oHdxRoq3lws&t=124s).
+- Si se bebe, menos de cinco unidades a la semana y repartidas [8:47](https://www.youtube.com/watch?v=oHdxRoq3lws&t=527s).
 
 **Ojo.** El reparto 70/30 lo da sin estudio y la cantidad de crema para el cuerpo entero sale dudosa en los subtítulos. La rutina está patrocinada por Vichy, La Roche-Posay, SkinCeuticals y CeraVe, cuyos productos nombra.
 
@@ -867,6 +941,10 @@
 - Antiinflamatorios solo cuando hagan falta: primero paracetamol, ibuprofeno como rescate y nunca de forma preventiva [42:00](https://www.youtube.com/watch?v=JIbl3pQpHgI&t=2520s).
 - Sal: unos 5 g/día [54:40](https://www.youtube.com/watch?v=JIbl3pQpHgI&t=3280s).
 - Tensión arterial objetivo, en general, de 130/80 [1:01:30](https://www.youtube.com/watch?v=JIbl3pQpHgI&t=3690s).
+- El fósforo peligroso es el de los aditivos de los ultraprocesados [4:40](https://www.youtube.com/watch?v=JIbl3pQpHgI&t=280s).
+- En orina, mirar albúmina y también glóbulos rojos [10:53](https://www.youtube.com/watch?v=JIbl3pQpHgI&t=653s).
+- Sal de potasio en lugar de la normal [55:34](https://www.youtube.com/watch?v=JIbl3pQpHgI&t=3334s).
+- Tensión bien tomada: la primera no se mira; a los 5 minutos, otras dos separadas 2, y la media [1:02:52](https://www.youtube.com/watch?v=JIbl3pQpHgI&t=3772s).
 
 **Ojo.** Con creatina sube la creatinina sin daño renal y conviene confirmar con cistatina C u orina de 24 h; Quiroga admite que da valores generales y que la restricción de proteína en enfermedad renal se apoya en estudios de baja calidad. Sin patrocinador: se promociona el libro del invitado.
 
@@ -897,6 +975,9 @@
 - Al llamar, decir qué síntomas hay, de qué lado y la última hora en que estaba normal [21:20](https://www.youtube.com/watch?v=l_mCZ4oQvYA&t=1280s).
 - Ventanas de tratamiento: fibrinólisis hasta 4,5 horas y trombectomía hasta 24 horas [25:20](https://www.youtube.com/watch?v=l_mCZ4oQvYA&t=1520s).
 - Para prevenir: cuidar tensión, colesterol, tabaco y azúcar, y evitar cocaína y anfetaminas [50:50](https://www.youtube.com/watch?v=l_mCZ4oQvYA&t=3050s).
+- Tumbar a la persona de lado, por si vomita [20:40](https://www.youtube.com/watch?v=l_mCZ4oQvYA&t=1240s).
+- Dos datos para emergencias: qué lado falla y cuándo se la vio bien por última vez [21:43](https://www.youtube.com/watch?v=l_mCZ4oQvYA&t=1303s).
+- Si se despierta con síntomas, cuenta la hora de acostarse [22:45](https://www.youtube.com/watch?v=l_mCZ4oQvYA&t=1365s).
 
 **Ojo.** La parte de hábitos es breve y sin cifras; los resultados del invitado sobre glucosa y pronóstico son observacionales y de un solo centro, y el eje intestino-cerebro está por demostrar. Sin patrocinio.
 
@@ -912,6 +993,7 @@
 - Fibra a diario; rechaza las dietas sin ella, como la carnívora [5:00](https://www.youtube.com/watch?v=8ESeboDxslc&t=300s).
 - Cada semana: té verde, café, cacao puro, arándanos, nueces pecanas, brócoli, espinacas [7:25](https://www.youtube.com/watch?v=8ESeboDxslc&t=445s).
 - Tirar frutos secos y cereales blandos, descoloridos o con olor a humedad [11:00](https://www.youtube.com/watch?v=8ESeboDxslc&t=660s).
+- Alcohol y carne procesada: la dosis a la que aspirar es cero [9:19](https://www.youtube.com/watch?v=8ESeboDxslc&t=559s).
 
 **Ojo.** Sin cifras de riesgo por alimento. Admite que la evidencia contra la carne procesada es sobre todo observacional. Nombra carencias (magnesio, vitamina D, B12, folato, zinc, selenio) sin dosis ni valores objetivo. Sin patrocinio.
 
@@ -927,5 +1009,8 @@
 - Dormir entre 6 y 9 horas; con ronquidos y pausas respiratorias, ir al neumólogo [6:00](https://www.youtube.com/watch?v=5ZT418KIGcA&t=360s).
 - Menos sodio y más potasio: fruta y verdura, pocos ultraprocesados [7:10](https://www.youtube.com/watch?v=5ZT418KIGcA&t=430s).
 - Sin tabaco, cocaína ni alcohol; cuidar las encías [7:35](https://www.youtube.com/watch?v=5ZT418KIGcA&t=455s).
+- Presión y el peor dolor de cabeza de la vida, de golpe: ictus hemorrágico [0:32](https://www.youtube.com/watch?v=5ZT418KIGcA&t=32s).
+- Mucho sodio y poco potasio es la peor combinación [6:47](https://www.youtube.com/watch?v=5ZT418KIGcA&t=407s).
+- La inflamación de las encías suma riesgo durante décadas [7:19](https://www.youtube.com/watch?v=5ZT418KIGcA&t=439s).
 
 **Ojo.** Sin valores objetivo de tensión, lípidos ni sodio, ni estudios citados. Hay causas no modificables (aneurismas, foramen oval permeable en el 20–25 % de la población) y otras que piden médico, como la fibrilación auricular. Cierra anunciando su academia de pago.

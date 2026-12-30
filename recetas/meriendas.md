@@ -62,6 +62,8 @@
 **Instrucciones:**
 1. Natillas con el kiwi en dados y las pipas por encima.
 
+*Para Guillermo, los miércoles: el kiwi va a las 10:30, con uno de sus cazos de proteína.*
+
 ---
 
 ### 6. Batido de proteínas con leche y plátano (días de entreno que van cortos de proteína)
@@ -88,5 +90,5 @@
 **Instrucciones:**
 1. Agita la proteína con la leche en el vaso agitador (o con la batidora) y toma el kiwi aparte.
 
-*Para Guillermo, el batido va aparte de sus cazos de siempre (1 con el desayuno los días de gimnasio; 2 los días sin gimnasio).*
+*Para Guillermo, el batido va aparte de sus cazos de siempre (1 con el desayuno los días de gimnasio; 2 los días sin gimnasio). Los miércoles, el kiwi va a las 10:30 con uno de esos dos cazos.*
 

@@ -5,7 +5,7 @@ Repositorio personal de dieta, deporte y sueño de Guillermo. Es público: aquí
 ## Objetivo (desde el 29 de diciembre de 2026)
 - **14 % de grasa a finales de marzo de 2027** (unos 79–80 kg), sin perder músculo.
 - **Ritmo:** unos 0,75 kg por semana durante 12 semanas, del 4 de enero al 29 de marzo.
-- **Entreno:** gimnasio lunes (pecho), martes, jueves y viernes (8:50, con Indi); pádel, 2 clases y 1 partido.
+- **Entreno:** gimnasio lunes (pecho), martes, jueves y viernes (8:40, con Indi); pádel, 2 clases y 1 partido.
 - El plan, con sus hitos y sus señales de freno: **[`RUTINA_SEMANAL.md`](RUTINA_SEMANAL.md)**.
 
 *El plan original (octubre de 2026) era bajar de 91 a 81 kg en 8 semanas; de ahí vienen `MACROS_Y_CALORIAS.md` y las primeras semanas de menús.*

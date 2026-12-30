@@ -29,7 +29,9 @@ El peso objetivo parte de tu último dato (88,7 kg el 23 de noviembre). Si el lu
 | 12 | 29 mar | 79,5 |  |  |  |  |  |  |
 
 ## Cómo leerla
-- **Las dos primeras semanas** bajan más: es agua y glucógeno. No cuentan para decidir nada.
-- **Menos de 0,5 kg por semana durante dos semanas:** 150 kcal menos (el pan de la cena y la tostada de antes de las clases de pádel).
-- **Más de 1 kg por semana durante dos semanas, pesos que bajan dos sesiones seguidas, pulso en reposo 5 pulsaciones por encima de tu media o peor sueño:** una semana con 200 kcal más y una serie menos por ejercicio, y se sigue.
-- **Semana del 15 de febrero:** semana más suelta aunque no haya señales.
+- **Las dos primeras semanas** bajan más: es agua y glucógeno. No cuentan para decidir nada: la primera decisión es el lunes 1 de febrero, con la media de las semanas 3 y 4 y la cintura.
+- **Menos de 0,5 kg por semana durante dos semanas:** una de las dos cenas fuera se hace como en casa; si no basta, las dos (unas 135 kcal al día). El pan de la cena y la tostada de antes del pádel se quedan.
+- **Más de 1 kg por semana durante dos semanas, pesos que bajan dos sesiones seguidas, pulso en reposo 5 pulsaciones por encima de tu media, peor sueño, un tendón que molesta más de una semana o resfriados seguidos:** semana de freno. 200 kcal más los días de pádel, sin partido (45 minutos andando) y los mismos pesos con una serie menos por ejercicio.
+- **Báscula parada y alguna de esas señales a la vez:** se frena, no se recorta. Con una lesión, el déficit se para hasta que cure.
+- **Semana del 15 de febrero:** semana de freno aunque no haya señales.
+- **Al llegar a marzo:** cuanto menos pesas, menos gastas. Acabar cerca de 80 kg es ir bien; no hace falta añadir cinta.

@@ -5,7 +5,7 @@ El 29 de diciembre de 2026 Guillermo pasó 61 vídeos del canal del Dr. Borja Ba
 | Documento | Qué es |
 | :--- | :--- |
 | [`VIDEOS.md`](VIDEOS.md) | Los 61 vídeos, uno a uno: qué dice, lo accionable con el minuto enlazado y qué leer con cautela. |
-| [`SINTESIS.md`](SINTESIS.md) | 200 consejos ordenados por temas, cada uno con su vídeo y su minuto y con lo que se ha hecho con él: adoptarlo, adaptarlo, dejarlo fuera o llevarlo al médico. |
+| [`SINTESIS.md`](SINTESIS.md) | 229 consejos ordenados por temas, cada uno con su vídeo y su minuto y con lo que se ha hecho con él: adoptarlo, adaptarlo, dejarlo fuera o llevarlo al médico. |
 | [`../RUTINA_SEMANAL.md`](../RUTINA_SEMANAL.md) | La rutina que sale de todo esto. Es la misma que la pestaña «Rutina» de la página del mes. |
 
 ## Cómo se ha hecho
@@ -15,6 +15,7 @@ El 29 de diciembre de 2026 Guillermo pasó 61 vídeos del canal del Dr. Borja Ba
 3. **Fichas.** Cada nota, condensada con palabras propias en la ficha de `VIDEOS.md`. Las notas largas y las transcripciones no están en el repositorio, que es público: son contenido del autor de los vídeos.
 4. **Cruce.** Cada consejo, contra el test de intolerancias (`../PERFIL.md`), el objetivo, el horario de entrenos y el plan de comidas. El resultado está en `SINTESIS.md`.
 5. **Rutina.** Lo adoptado y lo adaptado, en `generador/rutina.py`, de donde salen `RUTINA_SEMANAL.md` y la pestaña «Rutina».
+6. **Segunda revisión (30 de diciembre).** Al condensar las transcripciones en notas y las notas en fichas se perdieron cosas. Se han vuelto a comparar los 61 vídeos con lo escrito y han salido 45 puntos que faltaban, estaban mal resumidos o no cuadraban con el menú. Cada uno se ha comprobado en su minuto y está corregido en las fichas, la síntesis y la rutina.
 
 ## Con qué criterio
 

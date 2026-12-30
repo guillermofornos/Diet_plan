@@ -6,7 +6,7 @@
 - **Masa muscular:** 64,4 kg (esquelética 37,8 kg) · masa libre de grasa 68,2 kg.
 - **Metabolismo basal:** 1843 kcal · frecuencia cardíaca en reposo 59 lpm.
 - **Objetivo (29/12/2026):** 14 % de grasa a finales de marzo de 2027 (unos 79–80 kg) sin perder músculo, a unos 0,75 kg por semana. El plan y sus señales de freno: `RUTINA_SEMANAL.md`.
-- **Actividad física:** gimnasio 4 días (lunes, pecho por tu cuenta; martes, jueves y viernes a las 8:50 con Indi, sin pecho) y pádel 3 (2 clases y 1 partido). En Vigo o de viaje, calistenia.
+- **Actividad física:** gimnasio 4 días (lunes, pecho por tu cuenta; martes, jueves y viernes a las 8:40 con Indi, sin pecho) y pádel 3 (2 clases y 1 partido). En Vigo o de viaje, calistenia.
 - **Reparto del menú:** comes el 60 % de la comida y la cena que se cocina para los dos (Indi, el 40 %) y desayunas solo los días de gimnasio. Tu plan diario y los suplementos: `PLAN_PERSONAL.md` (y la pestaña «Tú» de la página del mes).
 - **Consumo de Alcohol:** 3 cervezas semanales (NO negociables).
 
