@@ -88,5 +88,5 @@
 **Instrucciones:**
 1. Agita la proteína con la leche en el vaso agitador (o con la batidora) y toma el kiwi aparte.
 
-*Para Guillermo, el batido va aparte de sus cazos de siempre (1 después del gimnasio; 2 los días sin gimnasio).*
+*Para Guillermo, el batido va aparte de sus cazos de siempre (1 con el desayuno los días de gimnasio; 2 los días sin gimnasio).*
 

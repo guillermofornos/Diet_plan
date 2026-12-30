@@ -437,14 +437,14 @@ main{padding-block:16px 40px}
     return [k, p];
   }
   var MERIENDA = {
-    gym: "Tú: la merienda tal cual. El cazo de proteína va después del gimnasio.",
+    gym: "Tú: la merienda tal cual. El cazo de proteína va con el desayuno.",
     padel: "Tú: antes de jugar (el sábado, a las 8:30), 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano. Con la merienda, el otro cazo.",
     carrera: "Tú: + 1 cazo de proteína (y un plátano antes si corres más de 45 minutos). Al terminar, otro cazo.",
     descanso: "Tú: + 1 cazo de proteína. Otro de postre en la cena.",
     "": "Tú: + 1 cazo de proteína (2 los días sin gimnasio). Antes del pádel, + 1 tostada integral con jamón."
   };
   var MERIENDA_B = {
-    gym: "Tú: el batido tal cual. Después del gimnasio, tu cazo de siempre.",
+    gym: "Tú: el batido tal cual. Tu cazo de siempre va con el desayuno.",
     padel: "Tú: antes de jugar (el sábado, a las 8:30), 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano. A la hora de la merienda, el batido y el otro cazo.",
     carrera: "Tú: el batido y tu cazo de siempre (y un plátano antes si corres más de 45 minutos). Al terminar, otro cazo.",
     descanso: "Tú: el batido y, aparte, tus 2 cazos de siempre (uno con la merienda y otro de postre en la cena).",
@@ -453,11 +453,11 @@ main{padding-block:16px 40px}
   function suppText(act, salmon, wm) {
     if (wm) {
       var o2 = salmon ? "1 cápsula de omega 3 (esta semana hay salmón)" : "2 cápsulas de omega 3";
-      var p2 = act === "gym" ? "Proteína: el batido de la merienda y 1 cazo después del gimnasio." : act ? "Proteína: el batido de la merienda y tus 2 cazos." : "Proteína: el batido de la merienda y tus cazos (1 con gimnasio; 2 sin gimnasio).";
+      var p2 = act === "gym" ? "Proteína: 1 cazo con el desayuno y el batido de la merienda." : act ? "Proteína: el batido de la merienda y tus 2 cazos." : "Proteína: el batido de la merienda y tus cazos (1 con gimnasio; 2 sin gimnasio).";
       return "Con la comida: 5 g de creatina, " + o2 + " y vitamina D3 (1.000–2.000 UI). " + p2;
     }
     var o = salmon ? "1 cápsula de omega 3 (esta semana hay salmón)" : "2 cápsulas de omega 3";
-    var p = act === "gym" ? "Proteína: 1 cazo, después del gimnasio." : act ? "Proteína: 2 cazos." : "Proteína: 1 cazo con gimnasio; 2, sin gimnasio.";
+    var p = act === "gym" ? "Proteína: 1 cazo, con el desayuno." : act ? "Proteína: 2 cazos." : "Proteína: 1 cazo con gimnasio; 2, sin gimnasio.";
     return "Con la comida: 5 g de creatina, " + o + " y vitamina D3 (1.000–2.000 UI). " + p;
   }
   function headTarget(d, act) {

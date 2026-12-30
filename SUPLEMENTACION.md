@@ -4,7 +4,7 @@ Objetivo (29/12/2026): bajar del 23,1 % al 14 % de grasa a finales de marzo sin 
 
 | Qué | Cuánto | Cuándo |
 | :--- | :--- | :--- |
-| Proteína whey | 1 cazo (30 g) los días de gimnasio; 2 los demás | Después de entrenar; los días sin gimnasio, en la merienda y al terminar el pádel o de postre en la cena |
+| Proteína whey | 1 cazo (30 g) los días de gimnasio; 2 los demás | Con gimnasio, en el desayuno; con pádel y sin gimnasio, antes de jugar y en la merienda; los días de descanso, en la merienda y de postre en la cena |
 | Creatina monohidrato | 5 g al día, todos los días | Con la comida de mediodía, en un vaso grande de agua (300–375 ml) y recién hecha |
 | Omega 3 (MyProtein) | 2 cápsulas (1 las semanas con salmón) | Con la comida |
 | Vitamina D3 | 1.000–2.000 UI, de octubre a marzo | Con la comida de mediodía, nunca por la noche; la dosis, con analítica (25-OH y calcio) y tu médico |
@@ -13,7 +13,7 @@ Objetivo (29/12/2026): bajar del 23,1 % al 14 % de grasa a finales de marzo sin 
 
 ### 1. Proteína de suero (whey)
 *   **Por qué:** con tu parte del menú (el 60 %) llegas a unos 140–150 g de proteína; con el batido, a los 170–180 g que necesitas para no perder músculo en déficit y ganar algo.
-*   **Cuándo:** después de entrenar. Los días sin gimnasio (pádel o descanso), 2 cazos: uno en la merienda y otro al terminar el pádel o de postre en la cena.
+*   **Cuándo:** los días de gimnasio, con el desayuno, antes de entrenar. Los días sin gimnasio, 2 cazos: uno en la merienda y otro antes del pádel o, si no juegas, de postre en la cena.
 *   **Dosis:** 1 cazo (unos 30 g de polvo: 24 g de proteína y unas 120 kcal). Un bote de 1 kg dura unas 3 semanas.
 *   **Recomendación:** sabor vainilla o chocolate, de marca transparente (HSN, MyProtein). Si la leche te sienta mal, mejor aislada (isolate).
 

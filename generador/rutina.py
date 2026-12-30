@@ -307,7 +307,7 @@ def rutina():
             ], fuentes=_f("P04Ilq92aDw", "y7_qy76qVms", "i24pOqZbVUw", "DJ0wgkmRISQ", "sQWhdpdV5YQ", "ClUrWefSs6c", "35YX6Pq8e6Y")),
             dict(h="Pádel", items=[
                 "Dos clases y un partido: viernes a las 13:30, sábado a las 10:00 con Indi y, el domingo, el partido. Es tu cardio de intensidad y, además, tu vida social, que en la lista del endocrino contra el estrés va la tercera, por delante de cualquier suplemento.",
-                "Antes de jugar: el viernes, la fruta de la merienda a las 12:30 y la comida al acabar, a las 15:00; el sábado, la tostada con el cazo de proteína a las 8:30. La tostada con jamón, solo antes del partido; antes de las clases, de momento sí, y es lo primero que se quita si hay que recortar.",
+                "Antes de jugar: el viernes, la fruta de la merienda a las 12:30 y la comida al acabar, a las 15:00; el sábado, la tostada con el cazo de proteína a las 8:30. La tostada lleva 20 g de jamón serrano y va antes del partido y, de momento, también antes de la clase del sábado: la de la clase es lo primero que se quita si hay que recortar.",
                 "Lo ideal es terminar 4 horas antes de acostarte: con las clases a mediodía y por la mañana, de sobra. El partido del domingo, por la mañana o a primera hora de la tarde: el lunes se madruga.",
                 "Agua: medio litro antes y otro medio por cada hora de partido.",
                 "Si un día duele algo, paracetamol antes que ibuprofeno, y nunca ibuprofeno «por si acaso» antes de jugar ni justo después de sudar mucho: lo dicen el vídeo del riñón y el del colágeno.",

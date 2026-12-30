@@ -78,8 +78,8 @@ FESTIVOS = {
  date(2026, 12, 31): dict(cena=LIBRE, aviso="Nochevieja: cena libre."),
  date(2027, 1, 1): dict(comida=LIBRE, cena=LIBRE, aviso="Año Nuevo: comida y cena libres.", cerrado=True),
  # Cumpleaños (30 de diciembre): la cena de ese día es libre. Son de todos los años: al generar esas semanas, añadir la fecha.
- date(2027, 1, 11): dict(cena=LIBRE, aviso="Cumpleaños de la madre de Guillermo: cena libre."),
- date(2027, 5, 19): dict(cena=LIBRE, aviso="Cumpleaños de Indi: cena libre."),
+ date(2027, 1, 11): dict(cena=LIBRE, aviso="Cumpleaños: cena libre."),
+ date(2027, 5, 19): dict(cena=LIBRE, aviso="Cumpleaños: cena libre."),
 }
 # Semanas partidas (30 de diciembre): el batch del domingo solo puede llevar los primeros días y el resto se cocina entre
 # semana. `filas` cambia días enteros (0 = lunes); `fuera_batch` son los platos que no entran en las tandas del domingo;

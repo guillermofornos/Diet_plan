@@ -754,7 +754,7 @@
 
 
 **Recordatorios de la semana:**
-- **Lunes 11:** Cumpleaños de la madre de Guillermo: cena libre.
+- **Lunes 11:** Cumpleaños: cena libre.
 - **Martes 12:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 13 por la mañana:** Compra a las 9:00: todo lo que queda de la lista (de hoy al domingo). Los solomillos de los fingers del domingo, al congelador al llegar; las gambas cocidas, a la nevera.
 - **Miércoles 13:** Comida: arroz tres delicias con tofu, al momento (35 minutos): cuece el arroz con la zanahoria y los guisantes, tuesta el tofu y saltéalo todo. Los pasos, en su receta.
