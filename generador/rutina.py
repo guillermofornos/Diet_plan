@@ -170,7 +170,7 @@ def rutina():
                 ]),
                 dict(h="Nunca: aquí manda tu test, aunque el endocrino lo recomiende", items=[
                     ("✕", "Nueces, almendras y avellanas (y, por prudencia mía, pecanas). Él las pone en casi cada desayuno. Los tuyos: pistachos, cacahuetes naturales y pipas de calabaza."),
-                    ("✕", "Café, té verde, matcha y mate (cafeína 50, teína 44). Tus polifenoles: arándanos, granada, aceite de oliva y el cacao de la avena."),
+                    ("✕", "Té verde, matcha y mate (teína 44), y el café sin filtrar. El tuyo, con filtro de papel, mejor descafeinado (cafeína 50) y solo por la mañana. Tus polifenoles: arándanos, granada, aceite de oliva y el cacao de la avena."),
                     ("✕", "Chocolate del 85 %: tu cacao es solo el de la avena y las natillas."),
                     ("✕", "Chucrut y col (42). Tus fermentados: kéfir y yogur natural."),
                     ("✕", "Espinacas, champiñones, rábano, espárragos, alcachofa, lechuga, pepino y calabacín. En su lugar: canónigos, rúcula, zanahoria, calabaza, pimiento y judías verdes."),
@@ -252,7 +252,7 @@ def rutina():
         horario=[
             ("07:00", "Arriba", "Lunes, martes, jueves y viernes; el miércoles, a las 8:30, y el fin de semana, a las 8:00 como tarde. Luz fuerte encendida, agua fría en la cara, un vaso grande de agua y unas sentadillas. El móvil, que duerme fuera del dormitorio, todavía no se mira."),
             ("07:15", "Estudio", "De lunes a viernes, 30 minutos con temporizador: un solo curso, en la mesa, sin correo ni mensajes. El miércoles, a las 8:45."),
-            ("07:45", "Desayuno", "Solo los días de gimnasio: el del menú con el cazo de proteína, sentado y sin pantalla. Han pasado 11 horas desde la cena. Los días sin gimnasio, agua; el miércoles, hasta las 10:30."),
+            ("07:45", "Desayuno", "Solo los días de gimnasio: el del menú con el cazo de proteína, sentado y sin pantalla. El café, con filtro de papel y mejor descafeinado. Han pasado 11 horas desde la cena. Los días sin gimnasio, agua; el miércoles, hasta las 10:30."),
             ("08:15", "Duolingo", "20 minutos, los siete días. Es lo único del móvil antes de salir de casa, con el «no molestar» puesto. El miércoles, a las 9:15."),
             ("08:40", "Gimnasio", "Lunes, pecho; martes, jueves y viernes, con Indi. Sesión de 50–55 minutos, y 25 de cinta martes y jueves. Los días sin gimnasio, 20 minutos andando a paso vivo, con luz de día."),
             ("10:15", "Trabajo", "Alarma cada 45 minutos: 2–3 minutos de pie, con 15–20 sentadillas, un tramo de escaleras o un paseo por casa. Son los 250 pasos por hora que mide Google Health. Botella de agua a la vista."),
@@ -512,7 +512,7 @@ def rutina():
             ]),
         ],
         fuera=[
-            ("Café, té verde, matcha y L-teanina con cafeína", "La cafeína te sale 50 y la teína 44. Si alguna vez tomas café, o lo toma Indi: con filtro de papel, que retiene lo que sube el colesterol, y solo por la mañana."),
+            ("Café sin filtrar, té verde, matcha y L-teanina con cafeína", "La cafeína te sale 50 y la teína 44. El café que sí entra: con filtro de papel, que retiene lo que sube el colesterol, mejor descafeinado y solo por la mañana."),
             ("Nueces, almendras y chucrut", "Fuera por tu test. En su lugar: pistachos, cacahuetes y pipas de calabaza; kéfir y yogur."),
             ("Reducir la proteína 1–2 días por semana", "Lo propone para la autofagia, pero choca con ganar músculo en déficit. Para cuando estés en mantenimiento."),
             ("Ayuno 16/8 más estricto", "Él mismo lo ha dejado, y comer en menos de 8 horas, como costumbre, sale asociado a más mortalidad. Tus 11 horas de noche los días de gimnasio y 14 el miércoles ya dan casi todo lo que busca para el intestino."),

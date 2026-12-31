@@ -11,7 +11,7 @@
 
 El LDL baja con fibra soluble, menos grasa saturada y perdiendo peso. Cocinando en casa, de media un 13 %.
 
-- **Café, siempre con filtro de papel.** El de prensa, el de puchero y el de muchas máquinas de oficina llevan cafestol, que sube el LDL; el filtro de papel lo retiene casi todo. Vale para quien tome café en casa. En el plan de Guillermo sigue sin entrar, porque la cafeína le sale alta en el test.
+- **Café, siempre con filtro de papel.** De goteo, de V60 o soluble. El de prensa, el de puchero y el de muchas máquinas de oficina llevan cafestol, que sube el LDL; el filtro de papel lo retiene casi todo. El espresso, la cápsula y la italiana se quedan a medio camino. El descafeinado también lleva cafestol: el filtro hace falta igual. Guillermo, mejor descafeinado, porque la cafeína le sale alta en el test.
 - **Nada frito: freidora de aire u horno.** Queda crujiente con una cucharadita de aceite en vez de una sartén llena. Así van las albóndigas, los fingers, el crispy y las patatas del kebab.
 - **Avena o legumbre, todos los días.** Llevan la fibra que ayuda al hígado a retirar LDL. El día que el menú no ponga ninguna, una manzana con piel.
 - **Aceite de oliva, medido con cuchara.** Virgen extra y como única grasa de cocina: ni mantequilla, ni nata, ni aceite de coco. Medido, porque cada cucharada son unas 90 kcal.
@@ -98,7 +98,7 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 
 ### En la compra
 
-- Si en casa se toma café, filtros de papel: retienen lo que sube el colesterol.
+- Café molido para filtro, mejor descafeinado, y filtros de papel. Si no hay cafetera de goteo, basta un cono (V60) o el soluble.
 - Compara la sal en la etiqueta del pan, los caldos, el jamón cocido y las salsas: con 1,25 g o más por cada 100 g ya es mucha.
 - Fruta entera, no zumo; yogur natural sin azúcar; pan 100 % integral.
 - Lo que no entra en casa no se pica: ni bollería, ni patatas fritas, ni refrescos.
@@ -169,7 +169,7 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 
 *La freidora de aire gana por la grasa, no por la acrilamida: en eso los estudios no coinciden, y por eso lo de dorado y no marrón. Quitar la grasa de los guisos fríos, enjuagar la legumbre y mirar la sal en las etiquetas no sale de los vídeos: es recomendación general. Son hábitos, no un tratamiento: si una analítica o la tensión salen altas, manda el médico.*
 
-*Fuentes aparte de los vídeos: [Café hervido, con y sin filtro de papel (ensayo)](https://pubmed.ncbi.nlm.nih.gov/2029499/) · [Café de las máquinas de oficina](https://research.chalmers.se/publication/545621/file/545621_Fulltext.pdf) · [Patatas en freidora de aire, horno y sartén](https://pmc.ncbi.nlm.nih.gov/articles/PMC10808661/) · [Acrilamida: «Elige dorado, elige salud» (AESAN)](https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/campanyas/acrilamida.htm).*
+*Fuentes aparte de los vídeos: [Café hervido, con y sin filtro de papel (ensayo)](https://pubmed.ncbi.nlm.nih.gov/2029499/) · [Cafestol según cómo se hace el café, también en el descafeinado](https://doi.org/10.1021/jf00056a039) · [Café de las máquinas de oficina](https://research.chalmers.se/publication/545621/file/545621_Fulltext.pdf) · [Patatas en freidora de aire, horno y sartén](https://pmc.ncbi.nlm.nih.gov/articles/PMC10808661/) · [Acrilamida: «Elige dorado, elige salud» (AESAN)](https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/campanyas/acrilamida.htm).*
 <!-- consejos.py: termina -->
 
 ## 1. Sueño: lo primero

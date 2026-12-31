@@ -145,7 +145,7 @@ def plan_personal_md():
             "| " + " | ".join(c[1] for c in y["cifras"]) + " |", ""]
     for h, items in y["secciones"][:4]:
         out += [f"## {h}", ""] + [f"- {t}" for t in items] + [""]
-    out += ["## Suplementos", "", "| Qué | Cuánto | Cuándo |", "| :--- | :--- | :--- |"]
+    out += ["## Café y suplementos", "", "| Qué | Cuánto | Cuándo |", "| :--- | :--- | :--- |"]
     out += [f"| **{a}** | {b} | {c} |" for a, b, c in y["suplementos"]] + [""]
     for h, items in y["secciones"][4:]:
         out += [f"## {h}", ""] + [f"- {t}" for t in items] + [""]

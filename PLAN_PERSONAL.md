@@ -35,16 +35,17 @@
 - Las calorías son las mismas: solo cambia la hora. Entre la cena del martes y la primera toma pasan unas 14 horas, y no 16 y media.
 - Si descansas otro día, los 2 cazos van en la merienda y de postre en la cena.
 
-## Suplementos
+## Café y suplementos
 
 | Qué | Cuánto | Cuándo |
 | :--- | :--- | :--- |
+| **Café** | 1 taza por la mañana, 2 como mucho. Con filtro de papel (goteo o V60) o soluble, y mejor descafeinado. | Con el desayuno; los días sin desayuno, a media mañana, solo y sin azúcar. El filtro retiene el cafestol, que es lo que sube el LDL, y descafeinado porque la cafeína sale 50 en tu test. Ni de prensa, ni de puchero, ni de la máquina de la oficina; el de cápsula o el espresso, solo de vez en cuando. |
 | **Proteína whey** | 1 cazo (30 g: 24 g de proteína y 120 kcal). 2 al día los días sin gimnasio. Los días que toca batido de merienda (los que van cortos de proteína), ese batido va aparte. | Con gimnasio, en el desayuno. Con pádel y sin gimnasio, antes de jugar y en la merienda. El miércoles, a las 10:30 y de postre en la cena. Si descansas otro día, en la merienda y de postre en la cena. Tú solo gastas un bote de 1 kg en unas 3 semanas; con los batidos de merienda de Indi, algo menos: la que hace falta para esos batidos sale en la lista de la compra. |
 | **Creatina monohidrato** | 5 g al día, también los días que no entrenas. | Con la comida de mediodía, todos los días a la misma hora, disuelta en un vaso grande de agua (300–375 ml) y recién hecha: con poca agua da gases y molestias. En agua templada (50–60 °C) bastan 150–200 ml. Sin fase de carga. |
 | **Omega 3 (MyProtein)** | 2 cápsulas al día; 1 las semanas con salmón (la 1 y la 3 del ciclo). | Con la comida, que lleva algo de grasa. |
 | **Vitamina D3** | 1.000–2.000 UI al día, desde octubre y hasta la analítica de finales de marzo. | Con la comida, nunca por la noche. Pide en la próxima analítica la vitamina D (25-OH) y el calcio, y ajusta la dosis con tu médico: por encima de 80 ng/mL hay más riesgo y ningún beneficio. |
 | **Magnesio (bisglicinato), opcional** | 200–300 mg. | 30 minutos antes de dormir, si duermes mal o te dan calambres después del pádel. |
-| **Nada de** | Cafeína ni pre-entrenos (la cafeína sale 50 en tu test), quemagrasas ni BCAA. | Con 170 g de proteína al día, los BCAA no aportan nada. |
+| **Nada de** | Pre-entrenos ni bebidas energéticas (la cafeína sale 50 en tu test), quemagrasas ni BCAA. | Con 170 g de proteína al día, los BCAA no aportan nada. |
 
 ## Fin de semana
 

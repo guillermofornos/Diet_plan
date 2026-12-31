@@ -75,5 +75,5 @@ Estos alimentos se han incluido activamente en el plan según tus preferencias:
 ### ⚠️ A TENER EN CUENTA
 *   El test de intolerancia también mostró niveles altos para **alcohol etílico (51)**, **cafeína (50)** y **teína (44)**.
 *   Las 3 cervezas se mantienen a petición tuya.
-*   Si consumes café, intenta limitarlo a 1 o 2 tazas al día máximo, preferiblemente antes de las 14:00 para no afectar el sueño. El té (también el verde) lleva teína: mejor infusiones sin teína.
+*   Café: 1 taza por la mañana, 2 como mucho. Con filtro de papel (goteo o V60) o soluble, porque sin filtrar sube el LDL, y mejor descafeinado. El té (también el verde) lleva teína: mejor infusiones sin teína.
 *   **Queso fresco (45):** el queso cottage es un queso fresco. En el plan solo aparece en el cuscús del sábado (30g); en las recetas fast food se ha cambiado por yogur.

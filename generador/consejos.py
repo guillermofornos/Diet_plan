@@ -17,7 +17,7 @@ METAS = [
     dict(id="colesterol", corto="Colesterol", h="Colesterol y arterias",
          intro="El LDL baja con fibra soluble, menos grasa saturada y perdiendo peso. Cocinando en casa, de media un 13 %.",
          items=[
-             ("Café, siempre con filtro de papel", "El de prensa, el de puchero y el de muchas máquinas de oficina llevan cafestol, que sube el LDL; el filtro de papel lo retiene casi todo. Vale para quien tome café en casa. En el plan de Guillermo sigue sin entrar, porque la cafeína le sale alta en el test."),
+             ("Café, siempre con filtro de papel", "De goteo, de V60 o soluble. El de prensa, el de puchero y el de muchas máquinas de oficina llevan cafestol, que sube el LDL; el filtro de papel lo retiene casi todo. El espresso, la cápsula y la italiana se quedan a medio camino. El descafeinado también lleva cafestol: el filtro hace falta igual. Guillermo, mejor descafeinado, porque la cafeína le sale alta en el test."),
              ("Nada frito: freidora de aire u horno", "Queda crujiente con una cucharadita de aceite en vez de una sartén llena. Así van las albóndigas, los fingers, el crispy y las patatas del kebab."),
              ("Avena o legumbre, todos los días", "Llevan la fibra que ayuda al hígado a retirar LDL. El día que el menú no ponga ninguna, una manzana con piel."),
              ("Aceite de oliva, medido con cuchara", "Virgen extra y como única grasa de cocina: ni mantequilla, ni nata, ni aceite de coco. Medido, porque cada cucharada son unas 90 kcal."),
@@ -150,7 +150,7 @@ PLATOS = {
 
 # ---------- Mientras se compra y se cocina ----------
 COMPRA = [
-    "Si en casa se toma café, filtros de papel: retienen lo que sube el colesterol.",
+    "Café molido para filtro, mejor descafeinado, y filtros de papel. Si no hay cafetera de goteo, basta un cono (V60) o el soluble.",
     "Compara la sal en la etiqueta del pan, los caldos, el jamón cocido y las salsas: con 1,25 g o más por cada 100 g ya es mucha.",
     "Fruta entera, no zumo; yogur natural sin azúcar; pan 100 % integral.",
     "Lo que no entra en casa no se pica: ni bollería, ni patatas fritas, ni refrescos.",
@@ -163,7 +163,9 @@ BATCH_SALUD = [
 ]
 
 # ---------- Lo que acompaña a cada evento de la rutina en el calendario ----------
-CAFE = "Si tomas café: con filtro de papel (retiene lo que sube el LDL) y solo por la mañana."
+# Desde el 31 de diciembre de 2026 el café entra en su plan (antes ponía «si tomas café»): manda el filtro, no la marca.
+CAFE = "<b>Tu café:</b> con filtro de papel (goteo o V60) o soluble, y mejor descafeinado. Una taza, dos como mucho, y solo por la mañana. De prensa, de puchero o de la máquina de la oficina, no: sube el LDL."
+CAFE_CORTO = "Café con filtro de papel o soluble, mejor descafeinado: una taza, dos como mucho, y solo por la mañana."
 MOMENTOS = {
     "pecho": ("Vivir más", "La fuerza es lo que mantiene músculo y hueso con los años. No hace falta llegar al fallo: hace falta no saltárselo."),
     "pierna": ("Vivir más", "Las piernas fuertes son las que te mantienen ágil a los 80. Y la cuesta del final cuida el corazón y baja la grasa de la cintura."),
@@ -178,12 +180,14 @@ MOMENTOS = {
     "preparar": ("Dormir", "Lo que apuntas en papel no lo repasas en la cama. Desde ahora, luces bajas y el dormitorio a 18–19 °C."),
     "serie": ("Dormir", "Con luz baja y sin móvil. Durmiendo 7 horas y media se pierde grasa; con 2 menos, músculo. Tapones, y a las 23:00, apagado."),
     "tostada_padel": ("Colesterol", "El jamón, lo justo, que es carne curada: con plátano la tostada vale igual."),
+    "suplementos": ("Vivir más", "Cuenta más no saltarse ningún día que la hora exacta. Con la comida, porque la vitamina D y el omega 3 se absorben mejor con algo de grasa."),
     "cazo": ("Colesterol", "El kiwi, entero y no en zumo: la fibra va dentro."),
     "mercadona": ("Colesterol", "Avena, legumbre, fruta entera, verdura y pescado. Si en casa se toma café, filtros de papel. Fuera del carro: bollería, refrescos, zumos y embutido."),
 }
 
 FUENTES = [
     ("Café hervido, con y sin filtro de papel (ensayo)", "https://pubmed.ncbi.nlm.nih.gov/2029499/"),
+    ("Cafestol según cómo se hace el café, también en el descafeinado", "https://doi.org/10.1021/jf00056a039"),
     ("Café de las máquinas de oficina", "https://research.chalmers.se/publication/545621/file/545621_Fulltext.pdf"),
     ("Patatas en freidora de aire, horno y sartén", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10808661/"),
     ("Acrilamida: «Elige dorado, elige salud» (AESAN)", "https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/campanyas/acrilamida.htm"),
@@ -209,7 +213,7 @@ def evento(par, cafe=False):
 
 def salud():
     """Lo que necesita la página."""
-    return dict(metas=METAS, compra=COMPRA, batch=BATCH_SALUD, nota=NOTA, fuentes=FUENTES, doc=REPO + "TIPS_Y_HABITOS.md")
+    return dict(metas=METAS, compra=COMPRA, batch=BATCH_SALUD, cafe=CAFE_CORTO, nota=NOTA, fuentes=FUENTES, doc=REPO + "TIPS_Y_HABITOS.md")
 
 
 def salud_md(nombres):

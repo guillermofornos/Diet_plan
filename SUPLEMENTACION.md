@@ -47,7 +47,7 @@ Objetivo (29/12/2026): bajar del 23,1 % al 14 % de grasa a finales de marzo sin 
 *   **Cómo:** en polvo, sin sabor ni edulcorante, con un vaso grande de agua y separado 2 horas de cualquier medicamento.
 
 ### Qué no tomar
-*   **Cafeína y pre-entrenos:** la cafeína sale 50 en tu test de intolerancias.
+*   **Pre-entrenos y bebidas energéticas:** la cafeína sale 50 en tu test de intolerancias. El café, con filtro de papel, mejor descafeinado y solo por la mañana (`PLAN_PERSONAL.md`).
 *   **Quemagrasas, L-carnitina o CLA:** no hacen nada que no haga el déficit.
 *   **BCAA o EAA:** con 170 g de proteína al día no aportan nada.
 *   **Lo que sale en los vídeos del endocrino y queda fuera:** zinc (54 en tu test) y vitamina K2 «para acompañar» la vitamina D; L-teanina con cafeína; ashwagandha, rodiola y otros adaptógenos; NAC; berberina; bicarbonato; espermidina y urolitina; levadura roja de arroz; cereza ácida; colágeno, niacinamida, Polypodium y silicio; maca, arginina, ginseng, fenogreco y tribulus. El motivo de cada uno: `endocrino/SINTESIS.md`, sección 10.
