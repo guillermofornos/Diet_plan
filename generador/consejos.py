@@ -177,6 +177,8 @@ MOMENTOS = {
     "lectura": ("Vivir más", "Leer en papel entrena la concentración, y el rato sin pantalla baja el estrés del trabajo."),
     "preparar": ("Dormir", "Lo que apuntas en papel no lo repasas en la cama. Desde ahora, luces bajas y el dormitorio a 18–19 °C."),
     "serie": ("Dormir", "Con luz baja y sin móvil. Durmiendo 7 horas y media se pierde grasa; con 2 menos, músculo. Tapones, y a las 23:00, apagado."),
+    "tostada_padel": ("Colesterol", "El jamón, lo justo, que es carne curada: con plátano la tostada vale igual."),
+    "cazo": ("Colesterol", "El kiwi, entero y no en zumo: la fibra va dentro."),
     "mercadona": ("Colesterol", "Avena, legumbre, fruta entera, verdura y pescado. Si en casa se toma café, filtros de papel. Fuera del carro: bollería, refrescos, zumos y embutido."),
 }
 
