@@ -28,7 +28,7 @@ Repositorio personal de dieta, deporte y sueño de Guillermo. Es público: aquí
 - **`SEGUIMIENTO.md`**: la tabla de las 12 semanas, con el peso objetivo de cada lunes.
 - **`SUPLEMENTACION.md`**: Recomendaciones opcionales para complementar tu dieta.
 - **`GUIA_CERVEZA.md`**: Cómo integrar tus 3 cervezas semanales sin arruinar el progreso.
-- **`TIPS_Y_HABITOS.md`**: Consejos sobre sueño, hidratación y longevidad.
+- **`TIPS_Y_HABITOS.md`**: lo de cada día para vivir más (colesterol, grasa, sueño, cocina, moverse y cabeza), con un consejo por plato. Sale también en la pestaña «Salud» de la página y en los eventos del calendario.
 - **`Consejo.md`**: Archivo original con tus notas base.
 
 ## Reglas de oro

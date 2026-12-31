@@ -320,7 +320,8 @@ def comprobar_ciclo():
     return errores
 def comprobar_todo():
     from batch import comprobar_fuegos
-    return comprobar_pescados() + comprobar_repeticiones() + comprobar_pollo() + comprobar_avena() + comprobar_ciclo() + comprobar_fuegos(BATCH)
+    from consejos import comprobar as comprobar_salud
+    return comprobar_pescados() + comprobar_repeticiones() + comprobar_pollo() + comprobar_avena() + comprobar_ciclo() + comprobar_fuegos(BATCH) + comprobar_salud({c for s in CICLO for f in s for c in f if c not in NO_PLATO})
 CAMBIOS = {
  "LENT1": "Solomillos en vez de contramuslo, mucho menos aceite y sin chorizo; pimiento rojo en vez de calabacín; la patata es el extra para días de entreno.",
  "LENT2": "Huevo cocido añadido para la proteína (la original es vegana) y 80 g de lentejas en vez de 150; el arroz es el extra para días de entreno.",

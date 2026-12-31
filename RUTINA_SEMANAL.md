@@ -559,7 +559,7 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 
 | Qué | Por qué |
 | :--- | :--- |
-| Café, té verde, matcha y L-teanina con cafeína | La cafeína te sale 50 y la teína 44. Su truco del café de filtro para el colesterol no te hace falta. |
+| Café, té verde, matcha y L-teanina con cafeína | La cafeína te sale 50 y la teína 44. Si alguna vez tomas café, o lo toma Indi: con filtro de papel, que retiene lo que sube el colesterol, y solo por la mañana. |
 | Nueces, almendras y chucrut | Fuera por tu test. En su lugar: pistachos, cacahuetes y pipas de calabaza; kéfir y yogur. |
 | Reducir la proteína 1–2 días por semana | Lo propone para la autofagia, pero choca con ganar músculo en déficit. Para cuando estés en mantenimiento. |
 | Ayuno 16/8 más estricto | Él mismo lo ha dejado, y comer en menos de 8 horas, como costumbre, sale asociado a más mortalidad. Tus 11 horas de noche los días de gimnasio y 14 el miércoles ya dan casi todo lo que busca para el intestino. |

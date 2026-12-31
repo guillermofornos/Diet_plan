@@ -1,5 +1,5 @@
 <title>Menú del mes</title>
-<meta name="claude:search" content="Menú semanal de comidas y cenas, con el batch cooking del domingo paso a paso y la lista de la compra. Se elige la semana y se cambia entre las pestañas de menú, batch, compra, plan personal y rutina semanal de deporte y sueño; los pasos y los productos se marcan con casillas. Página de una sola columna pensada para el móvil. También: planificador de menús, meal prep, plan de comidas.">
+<meta name="claude:search" content="Menú semanal de comidas y cenas, con el batch cooking del domingo paso a paso y la lista de la compra. Se elige la semana y se cambia entre las pestañas de menú, batch, compra, consejos de salud (colesterol, grasa, sueño), plan personal y rutina semanal de deporte y sueño; los pasos y los productos se marcan con casillas. Página de una sola columna pensada para el móvil. También: planificador de menús, meal prep, plan de comidas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@500;600;700&display=swap">
@@ -71,6 +71,20 @@ main{padding-block:16px 40px}
 .before b{display:block;font-family:var(--font-display);font-weight:700;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
 .before p{margin:0}
 .before .btn{margin-top:10px;background:var(--surface)}
+.before.verde,.tips.verde{background:var(--ok-soft)}
+.before.verde>b{color:var(--ok)}
+.before.verde ul{margin:4px 0 0;padding-left:1.15em}
+.before.verde li{margin:3px 0}
+.hoy-s{border-top:1px solid color-mix(in srgb,var(--ok) 30%,transparent)}
+.hoy-s:first-of-type{border-top:0}
+.hoy-s>summary{list-style:none;display:flex;gap:10px;justify-content:space-between;align-items:baseline;padding:8px 0;font-weight:700;cursor:pointer;min-height:44px}
+.hoy-s>summary::-webkit-details-marker{display:none}
+.hoy-s>summary:focus-visible{outline:2px solid var(--ok);outline-offset:2px}
+.hoy-s>summary span:first-child{align-self:center}
+.hoy-s>summary .chev{align-self:center;flex:none}
+.hoy-s>p{padding:0 0 10px}
+.store-box li b{display:block}
+.store-box .por{margin:0 0 6px;color:var(--muted);font-size:.95rem}
 .days{display:grid;gap:14px}
 .day{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .day.is-today{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
@@ -96,6 +110,8 @@ main{padding-block:16px 40px}
 .dish{min-width:0}
 .dish small{display:block;color:var(--muted);font-size:.86rem}
 .dish small.yo{color:var(--accent)}
+.dish small.salud{color:var(--ok);margin-top:4px}
+.salud-line{margin:0;color:var(--ok);font-size:.95rem}
 .dish small.qline{color:var(--ink);margin-top:4px;font-variant-numeric:tabular-nums}
 .dish small.qline b{font-weight:700}
 .dish small.qlist{color:var(--muted)}
@@ -220,9 +236,13 @@ main{padding-block:16px 40px}
 
 @media (max-width:420px){
   .tabs{gap:0}
-  .tab{font-size:.95rem;letter-spacing:.02em;padding-inline:2px;gap:4px}
+  .tab{flex:1 1 auto;font-size:.95rem;letter-spacing:.01em;padding-inline:2px;gap:3px}
   .count{font-size:.7rem}
   .count{padding:1px 6px}
+}
+@media (max-width:359px){
+  .tab{letter-spacing:0}
+  .count{display:none}
 }
 @media (min-width:560px){
   h1{font-size:2.5rem}
@@ -247,6 +267,7 @@ main{padding-block:16px 40px}
       <button class="tab" type="button" role="tab" id="tab-menu" aria-controls="panel-menu" aria-selected="true">Menú</button>
       <button class="tab" type="button" role="tab" id="tab-batch" aria-controls="panel-batch" aria-selected="false" tabindex="-1">Batch</button>
       <button class="tab" type="button" role="tab" id="tab-compra" aria-controls="panel-compra" aria-selected="false" tabindex="-1">Compra <span class="count" id="count">0/0</span></button>
+      <button class="tab" type="button" role="tab" id="tab-salud" aria-controls="panel-salud" aria-selected="false" tabindex="-1">Salud</button>
       <button class="tab" type="button" role="tab" id="tab-yo" aria-controls="panel-yo" aria-selected="false" tabindex="-1">Tú</button>
       <button class="tab" type="button" role="tab" id="tab-rutina" aria-controls="panel-rutina" aria-selected="false" tabindex="-1">Rutina</button>
     </div>
@@ -266,6 +287,7 @@ main{padding-block:16px 40px}
         </span>
       </div>
     </div>
+    <div id="hoy-salud"></div>
     <div id="before"></div>
     <div class="days" id="days"></div>
   </section>
@@ -292,6 +314,10 @@ main{padding-block:16px 40px}
     </div>
     <p class="copy-msg" id="copy-msg" role="status"></p>
     <textarea id="copy-fallback" rows="8" readonly hidden aria-label="Lista para copiar"></textarea>
+  </section>
+
+  <section id="panel-salud" role="tabpanel" aria-labelledby="tab-salud" hidden>
+    <div id="salud"></div>
   </section>
 
   <section id="panel-yo" role="tabpanel" aria-labelledby="tab-yo" hidden>
@@ -402,6 +428,7 @@ main{padding-block:16px 40px}
     if (r.nota) box.append(el("p", { class: "rnote", text: scale(r.nota, k) }));
     r.grupos.forEach(function (g) { box.append(el("div", null, el("h3", { text: g[0] }), list(g[1], false, k))); });
     box.append(el("div", null, el("h3", { text: "Preparación" }), list(r.pasos, true, k)));
+    if (r.tipo === "desayuno" || r.tipo === "merienda") r.salud.forEach(function (s) { box.append(el("p", { class: "salud-line" }, el("strong", { text: s[0] + ": " }), s[1])); });
     if (r.tupper) box.append(el("p", { class: "small" }, el("strong", { text: "Tupper: " }), r.tupper + "."));
     if (r.batch) box.append(el("p", { class: "small" }, el("strong", { text: "Batch cooking: " }), r.batch));
     if (r.cambios) box.append(el("p", { class: "small" }, el("strong", { text: "Cambios respecto a la fuente: " }), r.cambios));
@@ -501,10 +528,30 @@ main{padding-block:16px 40px}
       if (r.corto.length) dish2.append(el("small", { class: "qlist", text: r.corto.map(function (t) { return scale(t, k); }).join(" · ") }));
     }
     if (slot === "Merienda" && /^Batido de proteínas/.test(r.nombre)) dish2.append(el("small", { class: "yo", text: "Hoy toca batido: el día no llega a " + DATA.yo.umbral + " g de proteína por persona." }));
+    if (slot === "Comida" || slot === "Cena") {
+      var sa = r.salud[lunes0(d.fecha) % r.salud.length];
+      dish2.append(el("small", { class: "salud" }, el("b", { text: sa[0] + ": " }), sa[1]));
+    }
     if (yo && slot === "Merienda") dish2.append(el("small", { class: "yo", text: esMie(d, act) ? (d.yo.wm ? MERIENDA_MIE_B : MERIENDA_MIE) : (d.yo.wm ? MERIENDA_B : MERIENDA)[act] }));
     sum = el("summary", null, el("span", { class: "slot", text: slot === "Comida" ? "Mediodía" : slot }), dish2, el("span", { class: "chev", "aria-hidden": "true" }));
     body = el("div", { class: "recipe" }); recipeParts(r, body);
     return el("li", null, el("details", { class: "meal" + (off ? " off" : "") }, sum, body));
+  }
+  // 0 = lunes. Los platos con varios consejos van cambiando según el día.
+  function lunes0(f) { var x = f.split("-"); return (new Date(+x[0], x[1] - 1, +x[2]).getDay() + 6) % 7; }
+  // Tres consejos al día, uno de cada pareja de objetivos: hoy de uno, mañana del otro.
+  var PAREJAS = [["colesterol", "cocina"], ["grasa", "moverse"], ["dormir", "vivir"]];
+  function renderHoy() {
+    var host = document.getElementById("hoy-salud"), S = DATA.salud; host.textContent = "";
+    var n = Math.floor(Date.UTC(t0.getFullYear(), t0.getMonth(), t0.getDate()) / 864e5);
+    var bx = el("section", { class: "before verde", "aria-labelledby": "h-hoy" }, el("b", { id: "h-hoy", text: "Hoy, por tu salud" }));
+    PAREJAS.forEach(function (p) {
+      var m = S.metas.find(function (x) { return x.id === p[n % 2]; }), it = m.items[Math.floor(n / 2) % m.items.length];
+      bx.append(el("details", { class: "hoy-s" }, el("summary", null, el("span", { text: it[0] }), el("span", { class: "chev", "aria-hidden": "true" })), el("p", { text: it[1] })));
+    });
+    var go = el("button", { class: "btn", type: "button", text: "Ver todos los consejos" });
+    go.addEventListener("click", function () { show("salud"); window.scrollTo(0, 0); });
+    bx.append(go); host.append(bx);
   }
   function dayCard(d, salmon) {
     var act = d.yo && mode === "yo" ? actOf(d.fecha) : "";
@@ -568,6 +615,11 @@ main{padding-block:16px 40px}
     renderDays();
   }
 
+  function verde(titulo, items) {
+    var ul = el("ul"); items.forEach(function (t) { ul.append(el("li", { text: t })); });
+    return el("div", { class: "before verde" }, el("b", { text: titulo }), ul);
+  }
+
   // ---------- Batch ----------
   // Desde la semana 8, el batch va en dos tandas: mediodía (táperes) y cenas, cada una con su paso a paso.
   function tandasOf(b) { return b.tandas || [{ nombre: "Batch cooking", duracion: b.duracion, nevera: b.nevera, congelador: b.congelador, pasos: b.pasos }]; }
@@ -599,6 +651,7 @@ main{padding-block:16px 40px}
     var tips = el("div", { class: "tips" });
     DATA.normas.forEach(function (n) { tips.append(el("p", { text: n })); });
     host.append(tips);
+    host.append(verde("Por tu salud, mientras cocinas", DATA.salud.batch));
     var store2 = el("div", { class: "store" });
     [["A la nevera", t.nevera, null], ["Al congelador", t.congelador, "Pásalo a la nevera la noche antes."]].forEach(function (c) {
       var bx = el("section", { class: "store-box" }, el("h3", { class: "sec-h", text: c[0] }));
@@ -645,6 +698,7 @@ main{padding-block:16px 40px}
   function key(id) { return P + "s" + W[week].num + ":" + id; }
   function renderShop() {
     var host = document.getElementById("shop"); host.textContent = "";
+    host.append(verde("Por tu salud, en el carro", DATA.salud.compra));
     if (W[week].nota_compra) host.append(el("div", { class: "before" }, el("b", { text: "Ojo con esta compra" }), el("p", { text: W[week].nota_compra })));
     var secs = W[week].bigmac ? W[week].compra.concat([{ h: "Opcional · Big Mac en casa el sábado", items: W[week].opcional, opt: true,
       note: "Solo si el sábado cenáis en casa en vez de fuera. La carne picada, cómprala el mismo día que la vayas a cocinar." }]) : W[week].compra;
@@ -691,6 +745,27 @@ main{padding-block:16px 40px}
       });
     });
     return out.join("\n");
+  }
+
+  // ---------- Salud ----------
+  function renderSalud() {
+    var S = DATA.salud, host = document.getElementById("salud"); host.textContent = "";
+    function enlaces(que, fs) {
+      var p = el("p", { class: "ru-src" }, que);
+      fs.forEach(function (f, i) { if (i) p.append(" · "); p.append(el("a", { href: f[1], target: "_blank", rel: "noopener", text: f[0] })); });
+      return p;
+    }
+    host.append(el("div", { class: "batch-head" }, el("p", { class: "eyebrow", text: "Para los dos" }), el("h2", { class: "batch-title", text: "Lo de cada día para vivir más" })));
+    host.append(el("div", { class: "tips verde" }, el("p", { text: "Cada día salen tres encima del menú, y cada plato lleva el suyo en verde. Los eventos del calendario empiezan por el que toca." })));
+    var g = el("div", { class: "yo-secs" });
+    S.metas.forEach(function (m) {
+      var ul = el("ul");
+      m.items.forEach(function (it) { ul.append(el("li", null, el("b", { text: it[0] }), it[1])); });
+      g.append(el("section", { class: "store-box" }, el("h3", { class: "sec-h", text: m.h }), el("p", { class: "por", text: m.intro }), ul, enlaces("Vídeos: ", m.fuentes)));
+    });
+    host.append(g);
+    host.append(el("p", { class: "small", text: S.nota }));
+    host.append(enlaces("Fuentes aparte de los vídeos: ", S.fuentes));
   }
 
   // ---------- Tú ----------
@@ -886,10 +961,10 @@ main{padding-block:16px 40px}
   }
 
   // ---------- Pestañas ----------
-  var tabMenu = document.getElementById("tab-menu"), tabBatch = document.getElementById("tab-batch"), tabCompra = document.getElementById("tab-compra"), tabYo = document.getElementById("tab-yo"), tabRutina = document.getElementById("tab-rutina");
+  var tabMenu = document.getElementById("tab-menu"), tabBatch = document.getElementById("tab-batch"), tabCompra = document.getElementById("tab-compra"), tabSalud = document.getElementById("tab-salud"), tabYo = document.getElementById("tab-yo"), tabRutina = document.getElementById("tab-rutina");
   var panels = { menu: [tabMenu, document.getElementById("panel-menu")], batch: [tabBatch, document.getElementById("panel-batch")],
-                 compra: [tabCompra, document.getElementById("panel-compra")], yo: [tabYo, document.getElementById("panel-yo")], rutina: [tabRutina, document.getElementById("panel-rutina")] };
-  var order = [tabMenu, tabBatch, tabCompra, tabYo, tabRutina];
+                 compra: [tabCompra, document.getElementById("panel-compra")], salud: [tabSalud, document.getElementById("panel-salud")], yo: [tabYo, document.getElementById("panel-yo")], rutina: [tabRutina, document.getElementById("panel-rutina")] };
+  var order = [tabMenu, tabBatch, tabCompra, tabSalud, tabYo, tabRutina];
   function show(name) {
     Object.keys(panels).forEach(function (k) {
       var on = k === name;
@@ -900,6 +975,7 @@ main{padding-block:16px 40px}
   tabMenu.addEventListener("click", function () { show("menu"); });
   tabBatch.addEventListener("click", function () { show("batch"); });
   tabCompra.addEventListener("click", function () { show("compra"); });
+  tabSalud.addEventListener("click", function () { show("salud"); });
   tabYo.addEventListener("click", function () { show("yo"); });
   tabRutina.addEventListener("click", function () { show("rutina"); });
   document.getElementById("tablist").addEventListener("keydown", function (e) {
@@ -910,10 +986,12 @@ main{padding-block:16px 40px}
 
   function renderAll() { renderWeeks(); renderDays(); renderBatch(); renderShop(); updateProgress(); }
   renderAll();
+  renderHoy();
+  renderSalud();
   renderYo();
   renderRutina();
   updateStatus();
-  var saved = store.get(P + "tab"), TABS = ["compra", "batch", "yo", "rutina"];
+  var saved = store.get(P + "tab"), TABS = ["compra", "batch", "salud", "yo", "rutina"];
   show(TABS.indexOf(hash) >= 0 ? hash : (TABS.indexOf(saved) >= 0 ? saved : "menu"));
   Object.keys(MODES).forEach(function (k) {
     var b = document.getElementById("srv-" + k);

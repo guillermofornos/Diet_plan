@@ -6,6 +6,7 @@ from shop import lista, opcional_bigmac
 from lib import macros_receta
 from yo import dia_yo, plan_yo, miles, reglas, BATIDO, PREPADEL
 from rutina import rutina
+from consejos import PLATOS, salud, comprobar as comprobar_salud
 from plan import pescados_semana, UMBRAL_PROTEINA
 
 MESES = {"01": "ene", "02": "feb", "03": "mar", "04": "abr", "05": "may", "06": "jun", "07": "jul", "08": "ago", "09": "sep", "10": "oct", "11": "nov", "12": "dic"}
@@ -18,6 +19,7 @@ for s in SEMANAS:
     for fila in s["filas"]: usadas |= {c for c in fila if c not in NO_PLATO}
 usadas.add("FF2")
 recetas = {}
+if comprobar_salud(usadas): raise SystemExit("\n".join(comprobar_salud(usadas)))
 MENORES = {"aove", "caldo_pollo", "caldo_carne", "caldo_verd", "caldo_pesc", "balsamico", "soja", "mostaza", "miel", "bbq0", "guindilla"}
 def corto(t):
     """Versión corta de un ingrediente para la línea de cantidades del menú: sin paréntesis (salvo «en seco» o «en crudo»),
@@ -29,6 +31,7 @@ for k in sorted(usadas):
     recetas[k] = dict(nombre=r["nombre"], tipo=r["tipo"], fuente=r.get("fuente"), url=r.get("url"), url2=r.get("url2"), robot=r.get("robot"), libro=r.get("libro"),
                       kcal=round(kc), prot=round(p), hc=round(h), grasa=round(g), tupper=r.get("tupper"), batch=r.get("batch"), nota=r.get("nota"),
                       corto=[corto(t) for _gh, ings in r["grupos"] for c, _q, t in ings if c and not c.startswith("x:") and c not in MENORES],
+                      salud=PLATOS[k] if isinstance(PLATOS[k], list) else [PLATOS[k]],
                       cambios=CAMBIOS.get(k), grupos=[[gh, [t for _c, _q, t in ings]] for gh, ings in r["grupos"]], pasos=r["pasos"])
 semanas = []
 for s in SEMANAS:
@@ -54,7 +57,7 @@ for s in SEMANAS:
     semanas.append(dict(num=s["num"], ciclo=s.get("ciclo"), bigmac=bigmac, titulo=s["titulo"], corto=f"{dias[0]['n']} {dias[0]['mes']}", inicio=s["fechas"][0], fin=s["fechas"][-1],
                         antes=antes, dias=dias, compra=compra, salmon="salmón" in pescados_semana(s), opcional=opcional_bigmac(), batch=BATCH[s["num"]], nota_compra=NOTA_COMPRA.get(s["num"])))
 yo_plan = plan_yo([s for s in SEMANAS if s["num"] >= 8]); yo_plan.update(batido=list(BATIDO), pre=list(PREPADEL), umbral=UMBRAL_PROTEINA)
-data = dict(recetas=recetas, semanas=semanas, normas=NORMAS, yo=yo_plan, reglas=reglas(), rutina=rutina())
+data = dict(recetas=recetas, semanas=semanas, normas=NORMAS, yo=yo_plan, reglas=reglas(), rutina=rutina(), salud=salud())
 AQUI = Path(__file__).resolve().parent
 plantilla = (AQUI / "plantilla.html").read_text()
 def largo(f): _, m, d = f.split("-"); return f"{int(d)} de {MES_LARGO[m]}"

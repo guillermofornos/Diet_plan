@@ -162,7 +162,15 @@ def plan_personal_md():
         out.append("")
     return "\n".join(out)
 
+def tips_md():
+    """TIPS_Y_HABITOS.md: solo se reescribe lo que hay entre las dos marcas; el resto se edita a mano."""
+    from consejos import salud_md
+    ini, fin = "<!-- consejos.py: empieza -->", "<!-- consejos.py: termina -->"
+    antes, resto = (REPO / "TIPS_Y_HABITOS.md").read_text().split(ini)
+    return antes + ini + "\n" + salud_md({k: r["nombre"] for k, r in R.items()}) + "\n" + fin + resto.split(fin)[1]
+
 if __name__ == "__main__":
+    (REPO / "TIPS_Y_HABITOS.md").write_text(tips_md())
     (REPO / "PLAN_PERSONAL.md").write_text(plan_personal_md())
     from rutina import rutina_md
     (REPO / "RUTINA_SEMANAL.md").write_text(rutina_md() + "\n")
