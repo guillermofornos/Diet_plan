@@ -20,7 +20,7 @@ def _m(k):
 
 def dia_yo(fila):
     """Kcal y proteína de Guillermo un día del menú, según lo que entrene.
-    Sin entreno y con pádel: sin desayuno y 2 cazos de proteína (el miércoles, uno a las 10:30). Con gimnasio: el desayuno del menú y 1 cazo."""
+    Sin entreno y con pádel: sin desayuno y 2 cazos de proteína (el miércoles y el domingo sin partido, uno a las 10:30). Con gimnasio: el desayuno del menú y 1 cazo."""
     d, c, me, ce = fila
     k = p = 0.0
     partes = {}
@@ -76,7 +76,7 @@ def plan_yo(semanas):
         secciones=[
             ("Tu parte del menú", [
                 "Comida y cena: el 60 % de lo que se cocina para los dos, también el pan y la patata. Indi, el 40 %. De cada 5 cazos, 3 son tuyos.",
-                "Desayuno: solo los días de gimnasio. El miércoles, lo primero es a las 10:30: 1 cazo de proteína con el kiwi de la merienda.",
+                "Desayuno: solo los días de gimnasio. El miércoles y el domingo sin partido, lo primero es a las 10:30: 1 cazo de proteína con el kiwi de la merienda.",
                 "Merienda: la del menú, todos los días.",
                 "En cada día del menú tienes tus kcal y lo que cambian según entrenes.",
             ]),
@@ -92,8 +92,8 @@ def plan_yo(semanas):
                 "Agua: medio litro antes y otro medio por cada hora de partido.",
             ]),
             ("Días sin entreno", [
-                "El miércoles, sin desayuno. A las 10:30, 1 cazo de proteína con el kiwi de la merienda; por la tarde, el resto de la merienda; y el segundo cazo, de postre en la cena (o con un vaso de leche).",
-                "Las calorías son las mismas: solo cambia la hora. Entre la cena del martes y la primera toma pasan unas 14 horas, y no 16 y media.",
+                "El miércoles y el domingo sin partido, sin desayuno. A las 10:30, 1 cazo de proteína con el kiwi de la merienda; por la tarde, el resto de la merienda; y el segundo cazo, de postre en la cena (o con un vaso de leche).",
+                "Las calorías son las mismas: solo cambia la hora. Entre la cena de la víspera y la primera toma pasan unas 14 horas el miércoles y 13 el domingo, y no 16 o más.",
                 "Si descansas otro día, los 2 cazos van en la merienda y de postre en la cena.",
             ]),
             ("Fin de semana", [
@@ -116,7 +116,7 @@ def plan_yo(semanas):
             ("Café", "1 taza por la mañana, 2 como mucho. Con filtro de papel (goteo o V60) o soluble, y mejor descafeinado.",
              "Con el desayuno; los días sin desayuno, a media mañana, solo y sin azúcar. El filtro retiene el cafestol, que es lo que sube el LDL, y descafeinado porque la cafeína sale 50 en tu test. Ni de prensa, ni de puchero, ni de la máquina de la oficina; el de cápsula o el espresso, solo de vez en cuando."),
             ("Proteína whey", "1 cazo (30 g: 24 g de proteína y 120 kcal). 2 al día los días sin gimnasio. Los días que toca batido de merienda (los que van cortos de proteína), ese batido va aparte.",
-             "Con gimnasio, en el desayuno. Con pádel y sin gimnasio, antes de jugar y en la merienda. El miércoles, a las 10:30 y de postre en la cena. Si descansas otro día, en la merienda y de postre en la cena. Tú solo gastas un bote de 1 kg en unas 3 semanas; con los batidos de merienda de Indi, algo menos: la que hace falta para esos batidos sale en la lista de la compra."),
+             "Con gimnasio, en el desayuno. Con pádel y sin gimnasio, antes de jugar y en la merienda. El miércoles y el domingo sin partido, a las 10:30 y de postre en la cena. Si descansas otro día, en la merienda y de postre en la cena. Tú solo gastas un bote de 1 kg en unas 3 semanas; con los batidos de merienda de Indi, algo menos: la que hace falta para esos batidos sale en la lista de la compra."),
             ("Creatina monohidrato", "5 g al día, también los días que no entrenas.",
              "Con la comida de mediodía, todos los días a la misma hora, disuelta en un vaso grande de agua (300–375 ml) y recién hecha: con poca agua da gases y molestias. En agua templada (50–60 °C) bastan 150–200 ml. Sin fase de carga."),
             ("Omega 3 (MyProtein)", "2 cápsulas al día; 1 las semanas con salmón (la 1 y la 3 del ciclo).",

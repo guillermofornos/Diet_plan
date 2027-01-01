@@ -83,7 +83,7 @@ La grasa de dentro del abdomen es la que más pesa en el riesgo del corazón, la
 | Qué dice | Dónde | Qué hago | Cómo queda en tu plan |
 | :--- | :--- | :--- | :--- |
 | Azúcares simples por debajo del 20–25 % de las calorías; proteína, 1,3 g por kilo o más | [grasa visceral · 5:05](https://www.youtube.com/watch?v=sQWhdpdV5YQ&t=305s) | **Adopto** | Cero azúcar líquido y nada de bollería. La proteína ya está. |
-| Comer dentro de una ventana de 12 horas | [grasa visceral · 6:40](https://www.youtube.com/watch?v=sQWhdpdV5YQ&t=400s) | **Adapto** | 13 horas los días de gimnasio (de 7:45 a 20:45), porque desayunas antes de entrenar, y 10 el miércoles, porque empiezas a las 10:30. |
+| Comer dentro de una ventana de 12 horas | [grasa visceral · 6:40](https://www.youtube.com/watch?v=sQWhdpdV5YQ&t=400s) | **Adapto** | 13 horas los días de gimnasio (de 7:45 a 20:45), porque desayunas antes de entrenar, y 10 el miércoles y el domingo sin partido, porque empiezas a las 10:30. |
 | Grasa saturada al mínimo; aceite de oliva, aguacate, pescado azul y semillas | [grasa visceral · 7:10](https://www.youtube.com/watch?v=sQWhdpdV5YQ&t=430s) | **Ya lo haces** | Tus recetas no llevan mantequilla, nata ni quesos curados. Quedan las cenas fuera. |
 | 20 g de fibra soluble al día: fruta entera, lino, chía, psyllium | [grasa visceral · 8:05](https://www.youtube.com/watch?v=sQWhdpdV5YQ&t=485s) | **Adopto** | Avena, lino molido, legumbre y fruta. El psyllium, como propuesta para tu médico. |
 | Alta intensidad 3 días por semana: 5 veces 1 minuto fuerte y 2 suaves | [grasa visceral · 9:20](https://www.youtube.com/watch?v=sQWhdpdV5YQ&t=560s) | **Adapto** | Tus dos clases y tu partido de pádel. Ese esquema, solo las semanas sin pádel. |
@@ -131,7 +131,7 @@ El otro vídeo que marcaste. Para gases y heces sueltas sin un diagnóstico detr
 | Con muchos gases o mala tolerancia, primero el diagnóstico y luego la fibra; la celiaquía y el SIBO bajan además la B12 | [daño digestivo · 21:11](https://www.youtube.com/watch?v=IU47_6mH41E&t=1271s)<br>[vitamina B12 · 10:20](https://www.youtube.com/watch?v=7G4mIWffilw&t=620s) | **Con tu médico** | Nuevo primer paso del plan del intestino. |
 | Al subir la fibra, más hinchazón las 2 o 3 primeras semanas; después baja | [intestino y ansiedad · 19:49](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1189s) | **Adopto** | Avisado en el plan, para no dejarlo antes de tiempo. |
 | Cenar antes de las 21:00 todos los días: las 23:00 una noche y las 20:00 la siguiente es un pequeño cambio de hora | [intestino y ansiedad · 18:14](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1094s) | **Adopto** | En casa, a las 20:00; fuera, en la mesa a las 20:30 como tarde. |
-| 12 horas de reposo digestivo | [gases y heces sueltas · 13:25](https://www.youtube.com/watch?v=3yznvI3c7jI&t=805s)<br>[intestino y ansiedad · 17:40](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1060s) | **Adapto** | 11 horas los días de gimnasio, porque desayunas a las 7:45, y unas 14 el miércoles, hasta el cazo de las 10:30. |
+| 12 horas de reposo digestivo | [gases y heces sueltas · 13:25](https://www.youtube.com/watch?v=3yznvI3c7jI&t=805s)<br>[intestino y ansiedad · 17:40](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1060s) | **Adapto** | 11 horas los días de gimnasio, porque desayunas a las 7:45, y unas 14 el miércoles y 13 el domingo sin partido, hasta el cazo de las 10:30. |
 | Fermentados: 200 g diarios de kéfir o chucrut | [gases y heces sueltas · 15:50](https://www.youtube.com/watch?v=3yznvI3c7jI&t=950s) | **Adapto** | Kéfir o yogur natural. Chucrut no: la col te sale 42. |
 | Comer sentado, despacio y sin móvil | [gases y heces sueltas · 6:00](https://www.youtube.com/watch?v=3yznvI3c7jI&t=360s)<br>[daño digestivo · 13:30](https://www.youtube.com/watch?v=IU47_6mH41E&t=810s)<br>[gases y heces sueltas · 6:10](https://www.youtube.com/watch?v=3yznvI3c7jI&t=370s)<br>[hábitos antiestrés · 1:02:43](https://www.youtube.com/watch?v=gQ687j1SB_8&t=3763s) | **Adopto** | 20 minutos por comida. Nuevo: un minuto de respiración lenta antes de empezar y masticar bien. |
 | Más de 30 plantas distintas a la semana; legumbre 4 veces; verdura en cada comida | [intestino y ansiedad · 15:10](https://www.youtube.com/watch?v=SR0BMLd87QI&t=910s) | **Adopto** | Lista semanal. Las dos legumbres que faltan van como media ración de guarnición. |
@@ -146,9 +146,9 @@ El otro vídeo que marcaste. Para gases y heces sueltas sin un diagnóstico detr
 
 ## 5. Desayuno, ayuno y reparación celular
 
-Ha cambiado de opinión sobre el ayuno: ya no lo ve especial, solo otra forma de comer menos, con el riesgo de perder músculo si la ventana es corta y faltan fuerza y proteína. Del desayuno dice que no adelgaza ni engorda, pero que, si se hace, lleve 25–35 g de proteína. Tú desayunas solo los días de gimnasio; el miércoles, desde el 30 de diciembre, empiezas a las 10:30 con un cazo de proteína y un kiwi.
+Ha cambiado de opinión sobre el ayuno: ya no lo ve especial, solo otra forma de comer menos, con el riesgo de perder músculo si la ventana es corta y faltan fuerza y proteína. Del desayuno dice que no adelgaza ni engorda, pero que, si se hace, lleve 25–35 g de proteína. Tú desayunas solo los días de gimnasio; el miércoles (desde el 30 de diciembre) y el domingo sin partido (desde el 1 de enero) empiezas a las 10:30 con un cazo de proteína y un kiwi.
 
-En resumen, tu ayuno es el de la noche: 11 horas los días de gimnasio y 14 el miércoles.
+En resumen, tu ayuno es el de la noche: 11 horas los días de gimnasio, 14 el miércoles y 12–13 el domingo.
 
 | Qué dice | Dónde | Qué hago | Cómo queda en tu plan |
 | :--- | :--- | :--- | :--- |
@@ -156,8 +156,8 @@ En resumen, tu ayuno es el de la noche: 11 horas los días de gimnasio y 14 el m
 | Por qué lo dejó: necesita comer más para entrenar, y los estudios nuevos miden músculo perdido y, de mediana edad en adelante, más LDL | [ayuno · 9:12](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=552s)<br>[ayuno · 9:45](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=585s)<br>[ayuno · 10:20](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=620s) | **Adopto** | Son tus dos mismos motivos: guardar músculo en déficit y cuidar el colesterol. |
 | El ayuno no adelgaza más que otra dieta con las mismas calorías: sirve si a ti te cuesta menos | [ayuno · 7:02](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=422s)<br>[ayuno y corazón · 10:21](https://www.youtube.com/watch?v=5kU6iqg-ZOQ&t=621s) | **Ya lo haces** | Tu déficit ya sale de pesar la comida. Dato a favor que él no cita: en 11 ensayos con gente con sobrepeso que además entrenaba, recortar el horario sumó 1,3 kg menos de grasa sin perder músculo ([metaanálisis de 2026](https://doi.org/10.1093/nutrit/nuag137)). |
 | El titular del 91 % más de muerte cardiovascular sale de un póster hecho con encuestas: no asustarse | [ayuno y corazón · 3:16](https://www.youtube.com/watch?v=5kU6iqg-ZOQ&t=196s)<br>[ayuno · 2:08](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=128s) | Dato | Los mismos datos, mejor analizados, son los de la curva de más abajo. |
-| Sin patologías, empezar por 10–12 horas de ventana de comida | [ayuno · 13:50](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=830s) | **Adopto** | El miércoles, 10 horas: de las 10:30 (un cazo de proteína y el kiwi de la merienda) a las 20:45. Lo decidiste el 30 de diciembre. Los días de gimnasio son 13. |
-| El riesgo más bajo, con 11–12 horas de ventana. Comer en menos de 8, como costumbre, se asocia a un 30 % más de mortalidad; en más de 15, a un 25 % más | [ayuno · 4:40](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=280s)<br>[ayuno · 5:11](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=311s) | **Adopto** | Faltaba aquí hasta el 30 de diciembre. El miércoles ya no baja de 8 horas. El domingo sin partido, sí: se me pasó el 30 de diciembre y hay propuesta (sección 17). Es un [estudio de observación](https://doi.org/10.1111/acel.70230) (33.000 personas): no prueba la causa. |
+| Sin patologías, empezar por 10–12 horas de ventana de comida | [ayuno · 13:50](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=830s) | **Adopto** | El miércoles y el domingo sin partido, 10 horas: de las 10:30 (un cazo de proteína y el kiwi de la merienda) a las 20:45. Lo decidiste el 30 de diciembre y el 1 de enero. Los días de gimnasio son 13. |
+| El riesgo más bajo, con 11–12 horas de ventana. Comer en menos de 8, como costumbre, se asocia a un 30 % más de mortalidad; en más de 15, a un 25 % más | [ayuno · 4:40](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=280s)<br>[ayuno · 5:11](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=311s) | **Adopto** | Faltaba aquí hasta el 30 de diciembre. Ningún día baja ya de 8 horas: el miércoles se arregló el 30 de diciembre, y el domingo sin partido, que se me había pasado, el 1 de enero. Es un [estudio de observación](https://doi.org/10.1111/acel.70230) (33.000 personas): no prueba la causa. |
 | En horario español: la primera comida hacia las 10:00 y la última a las 20:00–21:00 | [ayuno · 5:11](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=311s) | **Adopto** | Es el miércoles, casi clavado. |
 | Si el ayuno te marea, te debilita, te nubla la vista o te da dolor de cabeza, se corta: no es una carrera | [daño digestivo · 43:42](https://www.youtube.com/watch?v=IU47_6mH41E&t=2622s) | **Adopto** | En la sección «Tu ayuno» de la rutina. |
 | Otro estudio da 11 horas y media de ayuno, y una revisión de 2026, 8–10 horas de ventana | [ayuno · 5:43](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=343s) | Dato | Las cifras bailan; tu miércoles (14 de ayuno y 10 de ventana) queda lejos de los dos extremos. |
@@ -167,7 +167,7 @@ En resumen, tu ayuno es el de la noche: 11 horas los días de gimnasio y 14 el m
 | Desayunar siempre a la misma hora | [desayuno · 9:20](https://www.youtube.com/watch?v=rIlxckCluXc&t=560s) | **Adapto** | Los días de gimnasio, a las 7:45. La primera toma cambia según el día (7:45, 8:30 o 10:30) porque solo desayunas si hay gimnasio. |
 | 25–30 g de proteína en el desayuno; 35 g contra el hambre de la noche | [desayuno · 11:40](https://www.youtube.com/watch?v=rIlxckCluXc&t=700s)<br>[desayuno · 12:20](https://www.youtube.com/watch?v=rIlxckCluXc&t=740s) | **Ya lo haces** | Desayuno del menú con el cazo. |
 | Plantilla: 25–40 g de proteína, 8–12 g de fibra, menos de 5 g de azúcar añadido | [desayuno · 14:40](https://www.youtube.com/watch?v=rIlxckCluXc&t=880s) | **Ya lo haces** | Tus desayunos la cumplen. Su ejemplo lleva nueces: en el tuyo, pipas de calabaza. |
-| Tres comidas al día sin saltarse ninguna | [hábitos antiestrés · 1:24:00](https://www.youtube.com/watch?v=gQ687j1SB_8&t=5040s) | **Tú decides** | Es experiencia de consulta de la nutricionista invitada, sin estudios. El cazo de las 10:30 del miércoles va en esa dirección. |
+| Tres comidas al día sin saltarse ninguna | [hábitos antiestrés · 1:24:00](https://www.youtube.com/watch?v=gQ687j1SB_8&t=5040s) | **Tú decides** | Es experiencia de consulta de la nutricionista invitada, sin estudios. El cazo de las 10:30 del miércoles y del domingo sin partido va en esa dirección. |
 | Ayuno nocturno de 12–14 horas casi a diario | [escudo antiedad · 8:45](https://www.youtube.com/watch?v=35YX6Pq8e6Y&t=525s) | **Adapto** | Unas 14 el miércoles y 11 los días de gimnasio, por desayunar antes de entrenar. |
 | Evitar el superávit de calorías crónico | [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y)<br>[alimentos y cáncer · 4:20](https://www.youtube.com/watch?v=8ESeboDxslc&t=260s) | **Ya lo haces** | Estás en déficit. |
 | Brotes de brócoli crudos 4–5 días, o brócoli al vapor 3–5 minutos con mostaza o rábano | [escudo antiedad · 5:35](https://www.youtube.com/watch?v=35YX6Pq8e6Y&t=335s) | **Adapto** | Brócoli al vapor con mostaza, 2 veces por semana. El rábano te sale 43. |
@@ -369,7 +369,7 @@ Cinco vídeos de prevención, tres con especialistas invitados. Coinciden en lo 
 | La cesta sin llenar y dos sacudidas; el boniato, un par de minutos menos | [freidora de aire · 16:18](https://www.youtube.com/watch?v=28o-5mfDP2s&t=978s) | **Adopto** | En la pestaña «Salud» y en los platos que pasan por la freidora. |
 | Carne marinada con cúrcuma, ajo o romero, y sin aceite añadido | [freidora de aire · 17:23](https://www.youtube.com/watch?v=28o-5mfDP2s&t=1043s) | **Adapto** | Los solomillos ya van marinados. El ajo, con moderación, por tu test. |
 | Pescado azul, poco tiempo y con hierbas; mejor al vapor o en papillote | [freidora de aire · 17:56](https://www.youtube.com/watch?v=28o-5mfDP2s&t=1076s) | **Ya lo haces** | El salmón va a la plancha o en papillote, nunca en la freidora. |
-| Campana o ventana al cocinar, y la resistencia limpia una vez al mes | [freidora de aire · 21:15](https://www.youtube.com/watch?v=28o-5mfDP2s&t=1275s) | **Adopto** | En la pestaña «Salud». La cifra de las partículas es del [estudio original](https://doi.org/10.1021/acsestair.5c00363). |
+| Campana o ventana al cocinar, y la resistencia limpia una vez al mes | [freidora de aire · 21:15](https://www.youtube.com/watch?v=28o-5mfDP2s&t=1275s) | **Adopto** | En la pestaña «Salud» y en el calendario: la limpieza, cada dos semanas (decisión tuya; él dice una vez al mes). La cifra de las partículas es del [estudio original](https://doi.org/10.1021/acsestair.5c00363). |
 | Cuidar las encías | [prevenir el ictus · 7:35](https://www.youtube.com/watch?v=5ZT418KIGcA&t=455s) | **Adopto** | Dentista una vez al año: la frecuencia la pongo yo. |
 
 ## 14. Donde manda tu test, y no el endocrino
@@ -384,7 +384,7 @@ Cinco vídeos de prevención, tres con especialistas invitados. Coinciden en lo 
 | Pescado azul a menudo | Sardinas 45, caballa 45, atún fuera; salmón 45, dos semanas al mes | Salmón cuando toca y 2 cápsulas de omega 3 las demás semanas |
 | Zinc con la vitamina D, para el tiroides y para la piel | Zinc 54 | Nada: pescado, legumbres y pipas |
 | Alcohol cero | 3 cervezas a la semana, no negociables | Con comida, repartidas en dos días, nunca en casa entre semana |
-| Desayunar siempre (la nutricionista invitada) | Desayunas solo los días de gimnasio | Un cazo de proteína y un kiwi a las 10:30 los miércoles |
+| Desayunar siempre (la nutricionista invitada) | Desayunas solo los días de gimnasio | Un cazo de proteína y un kiwi a las 10:30 los miércoles y los domingos sin partido |
 | Calorías en la primera mitad del día | Cenas a las 20:00 con Indi | Comida fuerte a mediodía y cena ligera |
 
 ## 15. Donde los vídeos se contradicen
@@ -426,7 +426,6 @@ No invalidan lo que dice, pero conviene saberlo al leer sus recomendaciones de p
 
 **Para que decidas tú**
 
-- El domingo sin partido, un cazo de proteína y un kiwi a las 10:30, como el miércoles.
 - La prueba de los 2 kiwis de postre en la cena.
 - La proteína sin edulcorantes durante el mes del intestino.
 - Menos jamón: huevo cocido en la tostada de antes del pádel y la mitad en lentejas, arroz tres delicias y cremas.
@@ -448,7 +447,7 @@ Para que no se confunda con lo que dice el endocrino:
 - Los topes de jamón (60 g) y de caprichos (10 %), y el de huevos (1 al día de media; él dice que con uno casi nadie cambia la analítica).
 - El umbral de una semana para un tendón que molesta, el de 6 horas de sueño para no entrenar a tope, la fecha del 1 de febrero para decidir y el contenido de la semana de freno.
 - Los números de las dos semanas de entrada al gimnasio y las elevaciones laterales del lunes.
-- Que la primera toma del miércoles sea a las 10:30 y lleve el kiwi.
+- Que la primera toma del miércoles y del domingo sin partido sea a las 10:30 y lleve el kiwi.
 - Cuándo ir al médico por el intestino y la visita anual al dentista.
 - Dejar fuera las nueces pecanas por parentesco con las nueces.
 - Que el lunes entrenas a la misma hora que los días con Indi: es un supuesto, se cambia en un momento. El pádel ya no lo es (30 de diciembre): clase el viernes a las 13:30 y el sábado a las 10:00 con Indi, y el partido, el domingo. Por eso la cinta del viernes pasó al jueves; eso es mío.

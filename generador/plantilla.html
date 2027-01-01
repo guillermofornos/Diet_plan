@@ -485,10 +485,15 @@ main{padding-block:16px 40px}
     descanso: "Tú: el batido y, aparte, tus 2 cazos de siempre (uno con la merienda y otro de postre en la cena).",
     "": "Tú: el batido y, aparte, tus cazos de siempre (1 con gimnasio; 2 sin gimnasio). Antes del pádel, + 1 tostada integral con jamón."
   };
-  // Los miércoles sin gimnasio no hay desayuno: uno de los dos cazos va a las 10:30 con el kiwi de la merienda (30 de diciembre).
-  var MERIENDA_MIE = "Tú: sin el kiwi, que ya va a las 10:30 con uno de tus 2 cazos. El otro, de postre en la cena.";
-  var MERIENDA_MIE_B = "Tú: el batido, sin el kiwi, que ya va a las 10:30 con uno de tus 2 cazos de siempre. El otro, de postre en la cena.";
-  function esMie(d, act) { return mode === "yo" && !!d.yo && act === "descanso" && new Date(d.fecha + "T00:00:00").getDay() === 3; }
+  // El miércoles sin gimnasio (30 de diciembre) y el domingo sin partido (1 de enero) no hay desayuno: uno de los dos cazos
+  // va a las 10:30 con el kiwi de la merienda. Si el domingo corre, el otro cazo es para después de correr.
+  function merienda1030(act, wm) {
+    return (wm ? "Tú: el batido, sin el kiwi, que ya va a las 10:30 con uno de tus 2 cazos de siempre." : "Tú: sin el kiwi, que ya va a las 10:30 con uno de tus 2 cazos.") +
+      (act === "carrera" ? " El otro, al acabar de correr." : " El otro, de postre en la cena.");
+  }
+  function toca1030(dia, act) { return (dia === 3 && act === "descanso") || (dia === 0 && (act === "descanso" || act === "carrera")); }
+  function es1030(d, act) { return mode === "yo" && !!d.yo && toca1030(diaSem(d), act); }
+  function diaSem(d) { return new Date(d.fecha + "T00:00:00").getDay(); }
   function suppText(act, salmon, wm) {
     if (wm) {
       var o2 = salmon ? "1 cápsula de omega 3 (esta semana hay salmón)" : "2 cápsulas de omega 3";
@@ -530,7 +535,7 @@ main{padding-block:16px 40px}
     if (r.url) dish2.append(el("span", { class: "pill pill-video", text: "Vídeo" }));
     else if (r.robot) dish2.append(el("span", { class: "pill pill-video", text: "Robot" }));
     else if (r.url2) dish2.append(el("span", { class: "pill pill-video", text: "Web" }));
-    if (yo && slot === "Desayuno") dish2.append(el("small", { class: "yo", text: act === "gym" ? "Hoy desayunas (día de gimnasio): a las 7:45, antes de entrenar, con 1 cazo de proteína." : esMie(d, act) ? "Hoy no desayunas: lo primero, a las 10:30." : act ? "Hoy no desayunas: solo los días de gimnasio." : "Tú, solo los días de gimnasio." }), el("small", { class: "yo", text: "☕ " + DATA.salud.cafe }));
+    if (yo && slot === "Desayuno") dish2.append(el("small", { class: "yo", text: act === "gym" ? "Hoy desayunas (día de gimnasio): a las 7:45, antes de entrenar, con 1 cazo de proteína." : es1030(d, act) ? "Hoy no desayunas: lo primero, a las 10:30." : act === "padel" && diaSem(d) === 0 ? "Hoy no desayunas: la tostada y el cazo, 1–2 horas antes del partido. ¿No hay partido? Marca «Descanso»." : act ? "Hoy no desayunas: solo los días de gimnasio." : "Tú, solo los días de gimnasio." }), el("small", { class: "yo", text: "☕ " + DATA.salud.cafe }));
     if (!off) {
       dish2.append(el("small", { class: "qline" }, el("b", { text: MODES[mode].label + " ≈" + miles(r.kcal * k) + " kcal" }), " · " + Math.round(r.prot * k) + " g prot."));
       if (r.corto.length) dish2.append(el("small", { class: "qlist", text: r.corto.map(function (t) { return scale(t, k); }).join(" · ") }));
@@ -540,7 +545,7 @@ main{padding-block:16px 40px}
       var sa = r.salud[lunes0(d.fecha) % r.salud.length];
       dish2.append(el("small", { class: "salud" }, el("b", { text: sa[0] + ": " }), sa[1]));
     }
-    if (yo && slot === "Merienda") dish2.append(el("small", { class: "yo", text: esMie(d, act) ? (d.yo.wm ? MERIENDA_MIE_B : MERIENDA_MIE) : (d.yo.wm ? MERIENDA_B : MERIENDA)[act] }));
+    if (yo && slot === "Merienda") dish2.append(el("small", { class: "yo", text: es1030(d, act) ? merienda1030(act, d.yo.wm) : (d.yo.wm ? MERIENDA_B : MERIENDA)[act] }));
     sum = el("summary", null, el("span", { class: "slot", text: slot === "Comida" ? "Mediodía" : slot }), dish2, el("span", { class: "chev", "aria-hidden": "true" }));
     body = el("div", { class: "recipe" }); recipeParts(r, body);
     return el("li", null, el("details", { class: "meal" + (off ? " off" : "") }, sum, body));
@@ -566,13 +571,13 @@ main{padding-block:16px 40px}
     var host = document.getElementById("hoy-toca"); host.textContent = "";
     if (mode !== "yo") return;
     var sem = W.find(function (w) { return w.dias.some(function (d) { return d.fecha === today; }); }), act = actOf(today);
-    var mie = act === "descanso" && t0.getDay() === 3;
+    var mie = toca1030(t0.getDay(), act);
     var o3 = !sem ? "2 cápsulas de omega 3 (1 si esta semana hay salmón)" : sem.salmon ? "1 cápsula de omega 3 (esta semana hay salmón)" : "2 cápsulas de omega 3";
-    var caz = { gym: [["Desayuno", "1 cazo de proteína"]], padel: [["Antes de jugar", "1 cazo de proteína"], ["Merienda", "El otro cazo de proteína"]],
+    var caz = { gym: [["Desayuno", "1 cazo de proteína"]], padel: [["Antes de jugar", "1 cazo de proteína", t0.getDay() === 0 ? "¿No hay partido? Marca «Descanso» en tu entreno de hoy: va a las 10:30, con el kiwi." : ""], ["Merienda", "El otro cazo de proteína"]],
       carrera: [["Merienda", "1 cazo de proteína"], ["Al acabar", "El otro cazo de proteína"]], descanso: [["Merienda", "1 cazo de proteína"], ["Cena", "El otro cazo, de postre"]] }[act];
-    if (mie) caz = [["10:30", "1 cazo de proteína, con el kiwi"], ["Cena", "El otro cazo, de postre"]];
+    if (mie) caz = [["10:30", "1 cazo de proteína, con el kiwi"], act === "carrera" ? ["Al acabar", "El otro cazo de proteína"] : ["Cena", "El otro cazo, de postre"]];
     var com = ["Comida", "5 g de creatina, " + o3 + " y vitamina D3", "La creatina, en un vaso grande de agua. Vitamina D3: 1.000–2.000 UI."];
-    var luego = act === "carrera" || (act === "descanso" && !mie);
+    var luego = !mie && (act === "carrera" || act === "descanso");
     var its = [[act === "gym" ? "Desayuno" : mie ? "10:30" : "8–12 h", "Café con filtro de papel", "O soluble. Mejor descafeinado; una taza, dos como mucho, y nunca por la tarde."]].concat(luego ? [com] : [caz[0], com], luego ? caz : caz.slice(1));
     var sv = (store.get(P + "toca") || "").split("|"), on = sv[0] === today + act ? sv[1].split("") : [];
     var ul = el("ul", { class: "toca" });
@@ -619,8 +624,8 @@ main{padding-block:16px 40px}
     d.comidas.forEach(function (m) {
       ul.append(mealRow(d, act, m));
       if (m[0] === "Comida") supl();
-      if (m[0] === "Desayuno" && esMie(d, act)) ul.append(el("li", null, el("div", { class: "meal meal-free" }, el("span", { class: "slot", text: "10:30" }),
-        el("span", { class: "dish" }, "Cazo de proteína y kiwi", el("small", { class: "yo", text: "Lo primero de los miércoles: 1 cazo con agua y el kiwi de la merienda. No suma calorías y el ayuno se queda en unas 14 horas." })))));
+      if (m[0] === "Desayuno" && es1030(d, act)) ul.append(el("li", null, el("div", { class: "meal meal-free" }, el("span", { class: "slot", text: "10:30" }),
+        el("span", { class: "dish" }, "Cazo de proteína y kiwi", el("small", { class: "yo", text: "Lo primero de " + (diaSem(d) === 0 ? "los domingos sin partido" : "los miércoles") + ": 1 cazo con agua y el kiwi de la merienda. No suma calorías y el ayuno se queda en unas " + (diaSem(d) === 0 ? 13 : 14) + " horas." })))));
     });
     if (!hayComida) supl();
     sec.append(ul);

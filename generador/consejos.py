@@ -56,7 +56,7 @@ METAS = [
              ("Dorado, no marrón", "Patatas, pan y rebozados: lo tostado de más forma acrilamida, también en la freidora de aire. Patata o boniato, 15–30 minutos en remojo y bien secos. Hervidos no la forman."),
              ("Freidora de aire: media cesta y dos sacudidas", "Llena y sin mover, unas esquinas se queman y otras quedan blancas. El boniato, un par de minutos menos: tiene más azúcar y se tuesta antes."),
              ("Campana encendida siempre que se cocine", "También con la freidora de aire, o la ventana abierta: en la cocina quedan más de 10 veces menos partículas en el aire."),
-             ("Freidora de aire por dentro, una vez al mes", "Fría y desenchufada, dale la vuelta y limpia la resistencia de arriba con un paño húmedo bien escurrido. Con más de 70 usos, la grasa pegada ahí soltaba más del triple de partículas que de nueva, y eso vacía."),
+             ("Freidora de aire por dentro, cada dos semanas", "Fría y desenchufada, dale la vuelta y limpia la resistencia de arriba con un paño húmedo bien escurrido. Con más de 70 usos, la grasa pegada ahí soltaba más del triple de partículas que de nueva, y eso vacía."),
              ("Especias antes que sal", "Pimentón, laurel, limón, orégano o mostaza. Para cocinar queda media cucharadita de sal por persona y día: el 70–80 % ya viene en el pan, el jamón, los caldos y las salsas."),
              ("La legumbre de bote, bien enjuagada", "Bajo el grifo hasta que deje de hacer espuma: se va buena parte de la sal."),
              ("El táper, a un plato antes de calentar", "Nada de plástico en el microondas: plato o vidrio."),
