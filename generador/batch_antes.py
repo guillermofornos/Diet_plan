@@ -1,6 +1,7 @@
-"""Las plantillas de batch de las semanas 1 a 3 del ciclo tal como eran hasta el 27 de diciembre de 2026, antes de la norma
-de la avena de cena. Solo las usan las semanas 9 a 11 (7 a 27 de diciembre), que ya pasaron con ese menú (plan.CICLO_ANTES):
-no se tocan. Las plantillas vigentes están en batch.CICLO_BATCH."""
+"""Las plantillas de batch de las semanas del ciclo que ya se comieron con otro menú (plan.CICLO_ANTES): de la 1 a la 3, como eran
+hasta el 27 de diciembre de 2026, antes de la norma de la avena de cena (semanas 9 a 11), y la 4, como era hasta el 1 de enero de
+2027, antes del kebab de tofu de los viernes y el pescado de horno de los lunes (semana 12). No se tocan. Las plantillas vigentes
+están en batch.CICLO_BATCH."""
 from batch import *
 
 CREMVER_ROBOT = ("Crema de verduras: puerro y cebolla 6 s/vel 6 y sofrito 3 min/120 °C/vel 1; la zanahoria, la patata, las judías verdes y el caldo, 20 min/110 °C/vel 0; "
@@ -185,5 +186,55 @@ CICLO_BATCH_ANTES = {
     (5, "noche", "SEPIA", "Pasa la sepia del congelador a la nevera (guiso del domingo)."),
     (5, "noche", "ENSHUEVO", "Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena del domingo)."),
     (6, "", "ENSHUEVO", "Cena: ensalada de huevo y gambas. Los 6 huevos se cuecen en la tanda de cenas del batch de hoy: pélalos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado."),
+   ]),
+ 4: dict(nota_dia="Ese día comes el guiso de sepia y cenas la ensalada de huevo y gambas (los huevos se cuecen en la tanda de cenas).",
+   tandas=[
+    dict(nombre="Mediodía (táperes)", duracion="2 h 35 min, aproximadamente, por el estofado: a la 1 h 15 están los táperes, a la 1 h 45 el risotto y hacia las 2 h 05 coméis el guiso de sepia; luego el estofado acaba solo, a fuego suave (en ese rato cabe la tanda de cenas)",
+     nevera=[[("RISOT", "Risotto de pollo, puerro y setas, 2 raciones (lunes)")], [("PULPO", "Cachelos del pulpo, cocidos y pelados (martes; el pulpo, en su envase)")],
+             [("ESTOF", "Estofado de ternera, 2 raciones (miércoles)")]],
+     congelador=[[("BOLO", "Macarrones a la boloñesa, 2 raciones (jueves)")], [("CERSAL", "Magro de cerdo en salsa, 2 raciones (viernes; las patatas, el jueves por la noche)")]],
+     pasos=[
+      ("0:00", "Preparación", [("ESTOF", ESTOF_PREP), ("CERSAL", CERSAL_PREP), ("BOLO", BOLO_VERDURA),
+                               ("RISOT", "Trocea en el robot el puerro y las setas del risotto (10 s/vel 5) y corta la pechuga en dados; a la nevera hasta el final.")]),
+      ("0:05", "Fuego 1 · Le Creuset", [("ESTOF", ESTOF_INICIO)]),
+      ("0:05", "Fuego 3 · sartén", [("CERSAL", CERSAL_DORAR)]),
+      ("0:10", "Robot", [("CERSAL", CERSAL_ROBOT)]),
+      ("0:12", "Fuego 3 · sartén honda", [("BOLO", BOLO_SALSA)]),
+      ("0:15", "Fuego 2 · olla", [("PULPO", CACHELOS)]),
+      ("0:50", "Fuego 2 · olla", [("BOLO", BOLO_PASTA)]),
+      ("1:10", "Robot", [("CERSAL", CERSAL_FIN)]),
+      ("1:15", "Táperes", [(None, REPARTO), L("Nevera: ", [("PULPO", "los cachelos")]),
+                           L("Congelador, en cuanto temple: ", [("BOLO", "los macarrones a la boloñesa"), ("CERSAL", "el magro en salsa")]),
+                           ("ESTOF", "El estofado sigue solo, a fuego suave.")]),
+      ("1:15", "Robot", [("RISOT", "Risotto del lunes (2 raciones), lo último: con la mariposa, el aceite, el jamón, el pollo, el puerro y las setas, 6 min/120 °C/vel 1/giro inverso; añade el arroz (120 g) y el caldo caliente (600 ml), 15 min/95 °C/vel 1; la mozzarella, los últimos 2 minutos.")]),
+      ("1:15", "Fuego 2 · cazuela", [("SEPIA", "Guiso de sepia para comer hoy (unos 50 minutos): rehoga el ajo y la cebolla 6–8 minutos; añade la guindilla, el pimentón y el tomate, las patatas chascadas, agua hasta cubrir y sal.")]),
+      ("1:25", "Fuego 3 · sartén", [("SEPIA", "Dora la sepia salpimentada a fuego fuerte 2–3 minutos y pásala a la cazuela; tapa y cuece 30 minutos a fuego medio; añade los guisantes, 10 minutos más. A comer.")]),
+      ("1:45", "Táperes", [("RISOT", "Deja templar el risotto y a la nevera: es la comida de mañana.")]),
+      ("2:00", "Fuego 1 · Le Creuset", [("ESTOF", ESTOF_FINAL)]),
+      ("2:35", "Táperes", [("ESTOF", ESTOF_TAPER)]),
+     ]),
+    dict(nombre="Cenas", duracion="15 min, aproximadamente. Cabe después de comer",
+     nevera=[[("CRI", "Solomillos del crispy en la leche, y 1 huevo cocido para su mayonesa (martes)")], [("KEB", "Pollo del kebab marinado (martes; la salsa blanca, el mismo martes)")]],
+     congelador=[],
+     pasos=[
+      ("0:00", "Fuego 2 · olla", [L("Cuece 10 minutos: ", [("ENSHUEVO", "6 huevos para la ensalada de esta noche (se enfrían y se pelan)"), ("CRI", "1 huevo para la mayonesa del crispy")])]),
+      ("0:05", "Encimera", [("CRI", CRI_LECHE), ("KEB", "Kebab del martes: marina los solomillos (360 g) con las especias y el yogur, en un táper a la nevera.")]),
+      ("0:15", "Táperes", [L("Guarda en la nevera ", [("CRI", "los solomillos del crispy y su huevo"), ("KEB", "el pollo del kebab")]),
+                           ("ENSHUEVO", "Para cenar, la ensalada de huevo y gambas: machaca los 6 huevos pelados con el yogur y las mostazas y añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.")]),
+     ]),
+   ],
+   recordatorios=[
+    (0, "noche", "CRI", CRI_MAYO),
+    (1, "", "PULPO", PULPO_HOY),
+    (1, "", "PULPO", BROCOLI_HOY),
+    (1, "", "CRI", CRI_HOY),
+    (1, "", "KEB", "Kebab: pon las patatas en remojo al llegar a casa y haz la salsa blanca (yogur, especias y limón)."),
+    (2, "noche", "BOLO", "Pasa los macarrones a la boloñesa del jueves a la nevera."),
+    (3, "noche", "CERSAL", CERSAL_JUEVES),
+    (4, "", "CERSAL", BROCOLI_HOY),
+    (4, "", "DORSAL", "Compra las 2 doradas frescas, enteras y sin escamar, para la comida del sábado (a la sal). Si son congeladas, a la nevera la noche antes.", "compra"),
+    (5, "noche", "GCAL", "Pasa el calamar del congelador a la nevera (guiso del domingo)."),
+    (5, "noche", "ENSHUEVO", "Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena del domingo)."),
+    (6, "", "ENSHUEVO", "Cena: ensalada de huevo y gambas. Los 6 huevos se cuecen en la tanda de mediodía del batch de hoy: pélalos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado."),
    ]),
 }

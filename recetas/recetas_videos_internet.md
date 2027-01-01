@@ -4,7 +4,7 @@
 
 *Todas vienen de vídeos de YouTube o recetas de internet (enlace en cada una) y están adaptadas a `PERFIL.md` y a tus normas: solomillos en vez de contramuslos, merluza siempre rebozada, nada de lechuga, espinacas, pepinillos ni quesos curados.*
 
-*Las 6 cenas de tus vídeos (tacos, crispy, fajitas, kebab, fingers y Big Mac) siguen en `fast_food_saludable.md`. Cada receta dice qué se adelanta en el batch cooking del domingo (paso a paso en `batch_cooking.md`); el pescado se cocina siempre el día que se come.*
+*Las 6 cenas de tus vídeos (tacos, crispy, fajitas, kebab, fingers y Big Mac) siguen en `fast_food_saludable.md`. Cada receta dice qué se adelanta en el batch cooking del domingo (paso a paso en `batch_cooking.md`); el pescado se cocina siempre el día que se come, y el que va al horno, los lunes.*
 
 ---
 
@@ -307,7 +307,7 @@
 6. Reparte el refrito por encima del pescado y sirve enseguida, con unas gotas de limón.
 
 *Tupper:* Se hace y se come el mismo día.
-*Batch cooking:* Pescado: se hace el mismo día (unos 50 minutos, casi todo de horno). Compradlo fresco el viernes o el mismo sábado: lenguado o gallos, el que haya.
+*Batch cooking:* Pescado: se hace el mismo día (unos 50 minutos, casi todo de horno). Es de horno: va el lunes a mediodía. Compradlo fresco el sábado, lenguado o gallos, el que haya, y a la parte más fría de la nevera, dos días como mucho. Si vais justos, las patatas se pueden hornear antes.
 *Cambios respecto a la fuente:* Con cama de patata, cebolla y pimiento verde para que sea un plato completo; el aceite, medido (12 ml por persona: el vídeo de los gallos pone 100 ml para tres) y medio diente de ajo por persona (ajo 43 en tu test). Ni el lenguado ni el gallo salen en tu test. La misma receta vale para los dos: comprad el que haya ese día. El brócoli con mostaza lo he puesto yo el 1 de enero; no es de la receta.
 
 ---
@@ -371,7 +371,7 @@
 6. Rompe la costra de sal, quita la piel y saca los lomos. Unas gotas de aceite por encima y sirve con el pisto, la patata y perejil.
 
 *Tupper:* Se hace y se come el mismo día.
-*Batch cooking:* Pescado: se hace el mismo día (unos 30 minutos; el pisto, mientras la lubina está en el horno).
+*Batch cooking:* Pescado de horno: el lunes a mediodía, al momento (unos 30 minutos; el pisto, mientras la lubina está en el horno). Se compra el sábado: a la parte más fría de la nevera, dos días como mucho.
 *Cambios respecto a la fuente:* Pisto sin calabacín (te sienta mal): con cebolla, pimientos y tomate, y el aceite medido; patata cocida para que sea un plato completo; una lubina de ración por persona. La receta es para 4: cantidades pasadas a 2.
 
 ---
@@ -461,7 +461,7 @@
 6. Rompe la costra con una espátula, quita la sal que quede, abre la dorada de la cola a la cabeza, quita la piel y saca los lomos. Perejil por encima y a la mesa.
 
 *Tupper:* Se hace y se come el mismo día.
-*Batch cooking:* Pescado: se hace el mismo día (unos 30 minutos, casi todo de horno).
+*Batch cooking:* Pescado de horno: el lunes a mediodía, al momento (unos 30 minutos, casi todo de horno). Se compra el sábado: a la parte más fría de la nevera, dos días como mucho.
 *Cambios respecto a la fuente:* Doradas de ración (una por persona) en vez de una pieza de 2 kg, a 190 °C como recomienda la receta para piezas pequeñas; sin mayonesa ni alioli: patata cocida con AOVE y una ensalada de tomate para que sea un plato completo.
 
 ---
@@ -497,12 +497,12 @@
 ---
 
 ### Salmón en papillote con verduras y patata
-*Fuente: El Mundo En Recetas · ≈ 560 kcal · 35 g proteína · 35 g HC · 28 g grasa · por persona*
+*Fuente: El Mundo En Recetas · ≈ 602 kcal · 39 g proteína · 40 g HC · 28 g grasa · por persona*
 
 ▶ **Vídeo:** <https://www.youtube.com/watch?v=2KHoXNxdMTc>  
 📄 **Receta escrita:** <https://elmundoenrecetas.com/receta/salmon-en-papillote>
 
-**Ingredientes:**
+**Ingredientes (Ingredientes):**
 - 2 lomos de salmón (unos 300 g).
 - 300 g de patata en láminas finas.
 - 120 g de zanahoria en tiras finas (en vez del calabacín).
@@ -511,15 +511,20 @@
 - 16 ml de AOVE.
 - 1 diente de ajo laminado, sal y pimienta.
 
+**Ingredientes (Verdura al lado):**
+- 240 g de brócoli en ramilletes.
+- 1 cucharadita de mostaza, para servir.
+
 **Instrucciones:**
 1. Horno a 200 °C. Si quieres la patata más tierna, dale antes 3 minutos de microondas en un bol tapado.
 2. Para cada papillote, pon sobre papel de horno o de aluminio un poco del aceite, la patata, la zanahoria, el pimiento, la cebolla y el ajo, con sal y pimienta.
 3. Pon el salmón encima, salpimiéntalo, riega con el resto del aceite y cierra el papel en un paquete bien sellado.
-4. Hornea en una bandeja 12–15 minutos y ábrelo en la mesa.
+4. Brócoli: en ramilletes, 3–5 minutos al vapor, o 3 en el microondas, tapado y con dos cucharadas de agua. Que quede verde y firme. La mostaza, al servir, y se come lo primero.
+5. Hornea en una bandeja 12–15 minutos y ábrelo en la mesa.
 
 *Tupper:* Al momento.
-*Batch cooking:* Pescado: se hace al momento (unos 20 minutos). El salmón, a la nevera la noche antes si es congelado.
-*Cambios respecto a la fuente:* Zanahoria en tiras en vez de calabacín y medio diente de ajo; el salmón, pesado (150 g por persona; la receta no lo dice). Salmón: 45 en tu test, con moderación. La receta es para 1: cantidades pasadas a 2.
+*Batch cooking:* Pescado de horno: el lunes a mediodía, al momento (unos 20 minutos). El salmón se compra el sábado: a la parte más fría de la nevera o, si es congelado, a la nevera el domingo por la noche.
+*Cambios respecto a la fuente:* Zanahoria en tiras en vez de calabacín y medio diente de ajo; el salmón, pesado (150 g por persona; la receta no lo dice). Salmón: 45 en tu test, con moderación. La receta es para 1: cantidades pasadas a 2. El brócoli con mostaza lo he puesto yo el 1 de enero; no es de la receta.
 
 ---
 
@@ -811,7 +816,7 @@
 4. Monta la ensalada con los canónigos, los cherrys en mitades, la cebolla en juliana, la granada y la mozzarella, y alíñala al servir.
 
 *Tupper:* El pollo y las patatas, 3 días; la ensalada sin aliñar.
-*Batch cooking:* En fin de semana, se hace el mismo día. Entre semana, en el batch: los solomillos marinados y hechos en la airfryer, con sus patatas, a la nevera; la ensalada, al momento.
+*Batch cooking:* En fin de semana, se hace el mismo día (25 minutos): en el batch, los solomillos se congelan ya en su adobo. Entre semana, en el batch: los solomillos marinados y hechos en la airfryer, con sus patatas, a la nevera; la ensalada, al momento.
 *Cambios respecto a la fuente:* Solomillos en vez de alitas; mozzarella en vez de queso de cabra; granada en vez de higos.
 
 ---
@@ -843,7 +848,7 @@
 5. Pon la mozzarella bien seca en trocitos y gratina 3 minutos a 200 °C. Sirve con la ensalada.
 
 *Tupper:* 2–3 días en la nevera; no se congela.
-*Batch cooking:* Entero en el batch: 2–3 días en la nevera (no se congela).
+*Batch cooking:* Al momento, el sábado (45 minutos, casi todo de horno); en el batch solo se cortan los solomillos, y al congelador. Entre semana, entero en el batch: 2–3 días en la nevera (no se congela).
 *Cambios respecto a la fuente:* Mozzarella fresca en vez de rallada; sin nata ni leche de coco.
 
 ---
@@ -995,7 +1000,7 @@
 ---
 
 ### Pastel de carne con puré de boniato
-*Fuente: Rosa, cocinera y madre (YouTube); el de patata, de Karlos Arguiñano · ≈ 596 kcal · 46 g proteína · 55 g HC · 18 g grasa · por persona*
+*Fuente: Rosa, cocinera y madre (YouTube); el de patata, de Karlos Arguiñano · ≈ 639 kcal · 50 g proteína · 60 g HC · 19 g grasa · por persona*
 
 ▶ **Vídeo:** <https://www.youtube.com/watch?v=athmx4a_hNY>  
 ▶ **Otro vídeo:** <https://www.youtube.com/watch?v=M_Femj-6W9A&t=91s>
@@ -1014,6 +1019,10 @@
 - 1 huevo.
 - 60 g de mozzarella fresca light en trocitos (en vez del queso rallado).
 
+**Ingredientes (Verdura al lado):**
+- 240 g de brócoli en ramilletes.
+- 1 cucharadita de mostaza, para servir.
+
 **Instrucciones:**
 1. Pela el boniato, trocéalo y cuécelo en agua con sal 10–15 minutos, hasta que esté tierno. Escúrrelo y guarda un poco del agua.
 2. Pica fino la cebolla, el ajo y la zanahoria y póchalos con el aceite a fuego medio unos 10 minutos.
@@ -1021,10 +1030,11 @@
 4. Aplasta el boniato con un tenedor y mézclalo con la leche, el huevo batido, sal y pimienta. Si queda muy espeso, un poco del agua de cocerlo.
 5. En una fuente untada con unas gotas de aceite, pon una capa fina de puré, toda la carne y el resto del puré; reparte la mozzarella por encima.
 6. Horno precalentado a 200 °C, 20 minutos, hasta que se dore. Deja que temple antes de cortarlo en raciones.
+7. Brócoli: en ramilletes, 3–5 minutos al vapor, o 3 en el microondas, tapado y con dos cucharadas de agua. Que quede verde y firme. La mostaza, al servir, y se come lo primero.
 
 *Tupper:* 3 días en la nevera; se congela bien por raciones (caliéntalo en el horno, en la airfryer o en el microondas).
-*Batch cooking:* Entero en el batch: la carne en la sartén, el boniato cocido y 20 minutos de horno; se corta en raciones. 3 días en la nevera o al congelador.
-*Cambios respecto a la fuente:* Carne picada magra, 150 g por persona; mozzarella light en vez de queso rallado y tomate triturado natural en vez de frito; medio huevo en el puré, como hace Arguiñano en el suyo de patata, para que aguante el táper y el congelador; sin vino.
+*Batch cooking:* Entero en el batch: la carne en la sartén, el boniato cocido y 20 minutos de horno; se corta en raciones. 3 días en la nevera o al congelador. El brócoli, al momento.
+*Cambios respecto a la fuente:* Carne picada magra, 150 g por persona; mozzarella light en vez de queso rallado y tomate triturado natural en vez de frito; medio huevo en el puré, como hace Arguiñano en el suyo de patata, para que aguante el táper y el congelador; sin vino. El brócoli con mostaza lo he puesto yo el 1 de enero; no es de la receta.
 
 ---
 
@@ -1176,7 +1186,7 @@
 
 ---
 
-### Tortitas de tofu especiado al horno con salsa de yogur
+### Kebab de tofu especiado al horno con salsa de yogur
 *Fuente: Receta que pasaste (1 de enero) · ≈ 591 kcal · 44 g proteína · 48 g HC · 23 g grasa · por persona*
 
 **Ingredientes (Tofu especiado):**
@@ -1207,7 +1217,7 @@
 7. Con pollo en lugar de tofu: 340 g de solomillos en tiras, con el mismo adobo y el mismo horno, hasta que no queden rosas por dentro. Ese día cuenta como plato de pollo (como mucho, 2 a la semana).
 
 *Tupper:* El tofu, ya horneado: 3 días en la nevera o congelado. Las tortitas, la salsa, el tomate y los canónigos, al momento.
-*Batch cooking:* En el batch: el tofu, en su adobo desde el principio y 15–20 minutos de horno al final. A la nevera si es para el martes; al congelador si es para el jueves. El día que se come: tofu recalentado 3–4 minutos en la airfryer, salsa, tomate rallado y montar (10 minutos).
+*Batch cooking:* En el batch: el tofu, en su adobo desde el principio y 15–20 minutos de horno al final. Como es para el viernes, al congelador, y a la nevera el jueves por la noche. El día que se come: tofu recalentado 3–4 minutos en la airfryer, salsa, tomate rallado y montar (10 minutos).
 *Cambios respecto a la fuente:* Es tu receta, con tus especias y tus medidas para los dos. He puesto yo lo que no decías: un bloque de tofu de 400 g, 180 g de yogur para la salsa, 5 tortitas y 2 tomates. Con yogur +Proteínas y no con queso batido, que es queso fresco (45 en tu test). La cucharadita de ajo en polvo es la tuya; el ajo te sale 43: si un día te sienta pesado, la mitad. La canela, de Ceilán.
 
 ---
@@ -1462,7 +1472,7 @@
 2. Caliente: 2–3 minutos de microondas, removiendo a mitad. Fría: déjala reposar unos minutos para que la avena se ablande y los arándanos se descongelen.
 
 *Tupper:* Al momento (2–3 minutos).
-*Cambios respecto a la fuente:* Desde el 1 de enero lleva arándanos (fibra y polifenoles) y canela de Ceilán. El cacao, puro y el mismo de siempre.
+*Cambios respecto a la fuente:* Desde el 1 de enero lleva arándanos (fibra y polifenoles) y canela de Ceilán. El cacao, puro y el mismo de siempre. Los días de gimnasio, además, un yogur +Proteínas natural, sin sabor, para llegar a la proteína.
 
 ---
 

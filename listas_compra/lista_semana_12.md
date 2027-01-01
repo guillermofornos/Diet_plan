@@ -2,7 +2,7 @@
 
 *Nota: cantidades para los dos (x2), calculadas sumando las recetas del menú de esta semana. La merienda también va para los dos: si un día merienda solo uno, sobra la mitad de natillas, plátanos y kiwis.*
 
-*Truco: compra el pescado congelado. Casi todo el pollo se cocina o se marina en el batch del domingo; el del fin de semana va crudo al congelador y se pasa a la nevera la noche antes (ver «Recordatorios de la semana» en el menú).*
+*Truco: compra el pescado congelado, menos el de horno del lunes, que puede ser fresco. Casi todo el pollo se cocina o se marina en el batch del domingo; el del fin de semana va crudo al congelador y se pasa a la nevera la noche antes (ver «Recordatorios de la semana» en el menú).*
 
 > **Ojo:** Semana de Año Nuevo: la cena del jueves 31 (Nochevieja) y la comida y la cena del viernes 1 quedan libres y no están en la lista. Las doradas de la comida del sábado 2, compradlas el jueves 31 (el 1 cierran las tiendas), o congeladas y a la nevera la noche antes. Las 2 doradas de la comida del sábado se hacen a la sal: enteras y sin escamar. Mejor frescas, compradas el viernes o el mismo sábado; si no, congeladas enteras, y a la nevera la noche antes. El pulpo del martes viene cocido y envasado: mirad la fecha. El calamar del domingo, congelado.
 
@@ -42,8 +42,8 @@
 
 ## Lácteos
 - 9 Yogures naturales sin azúcar (de 125 g)
-- 1 Yogur +Proteínas natural (vasitos de 120 g, en packs de 4)
-- 10 Natillas +Proteínas (3 packs de 4)
+- 1 pack de 4 Yogur +Proteínas natural neutro, sin sabor (vasitos de 120 g; se usan 1, sobran 3)
+- 3 packs de 4 Natillas +Proteínas (vasitos de 120 g; se usan 10, sobran 2)
 - 1 bola Mozzarella fresca (se usan 70 g)
 - 2,06 L Leche o bebida de soja sin azúcar
 

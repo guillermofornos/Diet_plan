@@ -1,10 +1,11 @@
 """Genera los Markdown del repo a partir del plan."""
 from datetime import date
 from pathlib import Path
-from plan import R, SEMANAS, DIAS, TIPO, FUERA, LIBRE, CAMBIOS, PREP, BATCH, NORMAS, NOTA_COMPRA, CICLO, total_dia
+from plan import R, SEMANAS, DIAS, TIPO, FUERA, LIBRE, CAMBIOS, PREP, BATCH, NORMAS, NOTA_COMPRA, CICLO, total_dia, con_yogur
 from batch import tandas
 from shop import lista, opcional_bigmac
 from lib import texto, macros_receta
+from yo import YOGUR
 
 REPO = Path(__file__).resolve().parent.parent   # el repositorio Diet_plan
 MESES = {"01": "ene", "02": "feb", "03": "mar", "04": "abr", "05": "may", "06": "jun", "07": "jul", "08": "ago", "09": "sep", "10": "oct", "11": "nov", "12": "dic"}
@@ -54,7 +55,7 @@ def recetas_file():
     cab = ["# Recetas de Vídeos e Internet (Otoño)", "",
            "*Nota: cantidades para **2 personas** (los dos coméis lo mismo). Las kcal y los macros son por persona, aproximados, calculados con valores medios por 100 g y etiquetas de Mercadona.*", "",
            "*Todas vienen de vídeos de YouTube o recetas de internet (enlace en cada una) y están adaptadas a `PERFIL.md` y a tus normas: solomillos en vez de contramuslos, merluza siempre rebozada, nada de lechuga, espinacas, pepinillos ni quesos curados.*", "",
-           "*Las 6 cenas de tus vídeos (tacos, crispy, fajitas, kebab, fingers y Big Mac) siguen en `fast_food_saludable.md`. Cada receta dice qué se adelanta en el batch cooking del domingo (paso a paso en `batch_cooking.md`); el pescado se cocina siempre el día que se come.*", "", "---", "", "## Comidas", ""]
+           "*Las 6 cenas de tus vídeos (tacos, crispy, fajitas, kebab, fingers y Big Mac) siguen en `fast_food_saludable.md`. Cada receta dice qué se adelanta en el batch cooking del domingo (paso a paso en `batch_cooking.md`); el pescado se cocina siempre el día que se come, y el que va al horno, los lunes.*", "", "---", "", "## Comidas", ""]
     cuerpo = []
     for k in COMIDAS: cuerpo += [receta_md(k), "", "---", ""]
     cuerpo += ["## Cenas", ""]
@@ -82,9 +83,10 @@ def menu_md(s):
            "| Día | Desayuno | Comida | Merienda | Cena | Total del día |", "| :--- | :--- | :--- | :--- | :--- | :--- |"]
     for i, fila in enumerate(s["filas"]):
         d, c, m, ce = fila
-        kc, p = total_dia(fila)
+        kc, p = total_dia(fila); yogur = con_yogur(s, i)
+        if yogur: kc += YOGUR[0]; p += YOGUR[1]
         nom = lambda k: "**Libre**" if k == LIBRE else ("🎬 " if R[k].get("url") else "🤖 " if R[k].get("robot") else "🎬 " if R[k].get("url2") else "") + R[k]["nombre"]
-        cena = "**Cena fuera** + *cervezas*" + (" — o en casa: 🎬 Big Mac Fit" if i == 5 and bigmac else "") if ce == FUERA else nom(ce)
+        cena = "**Cena fuera** + *cervezas*" + (" — o en casa: 🎬 Big Mac Fit" if i == 5 and bigmac else "") if ce == FUERA else nom(ce) + (" + yogur +Proteínas natural" if yogur else "")
         tot = f"≈{kc:.0f} kcal · {p:.0f} g prot." + (" + cena fuera" if ce == FUERA else (" + comida y cena libres" if c == LIBRE else " + cena libre") if ce == LIBRE else "")
         out.append(f"| **{DIAS[i]} {fecha(s['fechas'][i])} ({TIPO[i]})** | {nom(d)} | {nom(c)} | {nom(m)} | {cena} | {tot} |")
     b = BATCH[s["num"]]
@@ -103,7 +105,7 @@ def menu_md(s):
 def lista_md(s):
     out = [f"# Lista de la Compra - Semana {s['num']} ({s['titulo']})", "",
            "*Nota: cantidades para los dos (x2), calculadas sumando las recetas del menú de esta semana. La merienda también va para los dos: si un día merienda solo uno, sobra la mitad de natillas, plátanos y kiwis.*", "",
-           "*Truco: compra el pescado congelado. Casi todo el pollo se cocina o se marina en el batch del domingo; el del fin de semana va crudo al congelador y se pasa a la nevera la noche antes (ver «Recordatorios de la semana» en el menú).*", ""]
+           "*Truco: compra el pescado congelado, menos el de horno del lunes, que puede ser fresco. Casi todo el pollo se cocina o se marina en el batch del domingo; el del fin de semana va crudo al congelador y se pasa a la nevera la noche antes (ver «Recordatorios de la semana» en el menú).*", ""]
     if s["num"] in NOTA_COMPRA: out += [f"> **Ojo:** {NOTA_COMPRA[s['num']]}", ""]
     for sec, items in lista(s).items():
         out.append(f"## {sec}")
@@ -156,9 +158,9 @@ def plan_personal_md():
         for i, fila in enumerate(s["filas"]):
             if fila[1] in (FUERA, LIBRE) and fila[3] in (FUERA, LIBRE):
                 out.append(f"| {DIAS[i]} {fecha(s['fechas'][i])} | Libre | Libre | — | — | — |"); continue
-            d = dia_yo(fila)
+            d = dia_yo(fila, con_yogur(s, i))
             com = f"{R[fila[1]]['nombre']} (≈{d['partes']['Comida']} kcal)"
-            cen = "Fuera" if fila[3] == FUERA else "Libre" if fila[3] == LIBRE else f"{R[fila[3]]['nombre']} (≈{d['partes']['Cena']} kcal)"
+            cen = "Fuera" if fila[3] == FUERA else "Libre" if fila[3] == LIBRE else f"{R[fila[3]]['nombre']}{' y yogur' if con_yogur(s, i) else ''} (≈{d['partes']['Cena']} kcal)"
             out.append(f"| {DIAS[i]} {fecha(s['fechas'][i])} | {com} | {cen} | ≈{miles(d['sin'])} kcal · {d['sin_p']} g | ≈{miles(d['padel'])} kcal · {d['padel_p']} g | ≈{miles(d['gym'])} kcal · {d['gym_p']} g |")
         out.append("")
     return "\n".join(out)

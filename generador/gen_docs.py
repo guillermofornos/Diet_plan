@@ -13,7 +13,7 @@ def fecha(f): _, m, d = f.split("-"); return f"{int(d)} {MESES[m]}"
 
 def doc_lista(s):
     b = [f"<h1>Lista de la compra · semana del {e(s['titulo'])}</h1>", ENLACE,
-         "<p><i>Para los dos. Pescado congelado. Casi todo el pollo se cocina o se marina en el batch del domingo; el del fin de semana va crudo al congelador y se pasa a la nevera la noche antes.</i></p>"]
+         "<p><i>Para los dos. Pescado congelado, menos el de horno del lunes, que puede ser fresco. Casi todo el pollo se cocina o se marina en el batch del domingo; el del fin de semana va crudo al congelador y se pasa a la nevera la noche antes.</i></p>"]
     if s["num"] in NOTA_COMPRA: b.append(f"<p>⚠️ <b>Ojo:</b> {e(NOTA_COMPRA[s['num']])}</p>")
     for sec, items in lista(s).items():
         b.append(f"<h2>{e(sec)}</h2>")

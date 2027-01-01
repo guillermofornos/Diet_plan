@@ -7,6 +7,7 @@ from recetas_cecotec import R as R5
 from recetas_ciclo import R as R6
 from datetime import date, timedelta
 from lib import macros_receta
+from batch import TOFU_HOY, CERSAL_HOY, BROCOLI_HOY
 R = {**R0, **R1, **R2, **R3, **R4, **R5, **R6}
 DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
 TIPO = ["E", "E", "D", "E", "E", "D", "D"]
@@ -49,22 +50,25 @@ CICLO_SEMANA, CICLO_LUNES = 9, date(2026, 12, 7)
 ULTIMA_SEMANA = 16
 # 5 semanas de 7 filas (desayuno, comida, merienda, cena), de lunes a domingo. Desde el 27 de diciembre, el día que la
 # comida lleva pollo, ternera o cerdo, la cena es la avena con leche y cacao (comprobar_avena, más abajo).
-# 1 de enero de 2027: las tortitas de tofu de Guillermo (TOFUTOR) entran por una comida de carne en las semanas 2 (jueves, albóndigas) y
-# 5 (martes, solomillo al piquillo). El kebab, que se les parece mucho, pasa a la semana 4 y el crispy, a la 2 (PARECIDOS, más abajo).
+# 1 de enero de 2027 (por la noche), a petición de Guillermo: su kebab de tofu (TOFUTOR) va los viernes a mediodía, que esa noche cenan
+# fuera, y sustituye también al arroz tres delicias con tofu, que sale del ciclo; y todo el pescado que va al horno (a la sal, en
+# papillote o con patatas), los lunes (comprobar_dias_fijos, más abajo). Los viernes de la semana 4 siguen con el magro, porque esa semana
+# el martes ya hay kebab de pollo (PARECIDOS). Lo que había esos días pasa al martes, al jueves o al fin de semana.
 CICLO = [
- [("D4", "LENTJ", "ME_E", "TAC"), ("D1", "BOLO", "ME_E", "CENAC"), ("D2", "ESTOF", "ME_D", "CENAC"), ("D1", "ARR3D", "ME_E", "ENSHUEVO"),
-  ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "SALM2", "ME_D", FUERA), ("D4S", "LUBSAL", "ME_D", "FIN")],
- [("D1", "CARRI", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "ENSHUEVO"), ("D4S", "POTG", "ME_D", "CRI"), ("D1", "TOFUTOR", "ME_E", "CENAC"),
-  ("D4", "ARRPOL", "ME_E", FUERA), ("D4S", "ARRSEC", "ME_D", FUERA), ("D2", "RAPE", "ME_D", "CREMZAN2")],
- [("D1", "LENTJ", "ME_E", "FAJ"), ("D4", "BBQ", "ME_E", "CENAC"), ("D4S", "TERESC", "ME_D", "CENAC"), ("D1", "ARR3D", "ME_E", "CREMCAL"),
-  ("D4", "PASTEL", "ME_E", FUERA), ("D4S", "SALM1", "ME_D", FUERA), ("D2", "SEPIA", "ME_D", "ENSHUEVO")],
- [("D1", "RISOT", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "KEB"), ("D4S", "ESTOF", "ME_D", "CENAC"), ("D1", "BOLO", "ME_E", "CENAC"),
-  ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "DORSAL", "ME_D", FUERA), ("D2", "GCAL", "ME_D", "ENSHUEVO")],
- [("D1", "CURRY", "ME_E", "CENAC"), ("D1", "TOFUTOR", "ME_E", "CENAC"), ("D2", "MISO", "ME_D", "CENAC"), ("D1", "POTG", "ME_E", "ENSHUEVO"),
-  ("D4", "ALBON", "ME_E", FUERA), ("D4S", "LENG", "ME_D", FUERA), ("D2", "ARRGAMB", "ME_D", "CASTA")],
+ [("D4", "LUBSAL", "ME_E", "ENSHUEVO"), ("D1", "LENTJ", "ME_E", "TAC"), ("D2", "ESTOF", "ME_D", "CENAC"), ("D1", "BOLO", "ME_E", "CENAC"),
+  ("D4", "TOFUTOR", "ME_E", FUERA), ("D4S", "CERSAL", "ME_D", FUERA), ("D4S", "SALM1", "ME_D", "FIN")],
+ [("D1", "CARRI", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "ENSHUEVO"), ("D4S", "POTG", "ME_D", "CRI"), ("D1", "ARRPOL", "ME_E", "CENAC"),
+  ("D4", "TOFUTOR", "ME_E", FUERA), ("D4S", "ARRSEC", "ME_D", FUERA), ("D2", "RAPE", "ME_D", "CREMZAN2")],
+ [("D1", "SALM2", "ME_E", "CREMCAL"), ("D4", "LENTJ", "ME_E", "FAJ"), ("D4S", "TERESC", "ME_D", "CENAC"), ("D1", "PASTEL", "ME_E", "CENAC"),
+  ("D4", "TOFUTOR", "ME_E", FUERA), ("D4S", "BBQ", "ME_D", FUERA), ("D2", "SEPIA", "ME_D", "ENSHUEVO")],
+ [("D1", "DORSAL", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "KEB"), ("D4S", "ESTOF", "ME_D", "CENAC"), ("D1", "BOLO", "ME_E", "CENAC"),
+  ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "RISOT", "ME_D", FUERA), ("D2", "GCAL", "ME_D", "ENSHUEVO")],
+ [("D1", "LENG", "ME_E", "CENAC"), ("D1", "ALBON", "ME_E", "CENAC"), ("D2", "MISO", "ME_D", "CENAC"), ("D1", "POTG", "ME_E", "ENSHUEVO"),
+  ("D4", "TOFUTOR", "ME_E", FUERA), ("D4S", "CURRY", "ME_D", FUERA), ("D2", "ARRGAMB", "ME_D", "CASTA")],
 ]
 # Las semanas 9 a 11 (7 a 27 de diciembre) ya pasaron cuando llegó la norma de la avena (27 de diciembre): se quedan con
-# las cenas que tuvieron, las del ciclo de entonces.
+# las cenas que tuvieron, las del ciclo de entonces. Y la 12 (28 de diciembre a 3 de enero) estaba en marcha cuando llegaron el
+# kebab de tofu de los viernes y el pescado de horno de los lunes (1 de enero): se queda como se compró.
 CICLO_ANTES = {
  9: [("D4", "LENTJ", "ME_E", "TAC"), ("D1", "BOLO", "ME_E", "FIN"), ("D2", "ESTOF", "ME_D", "CREMCAL"), ("D1", "ARR3D", "ME_E", "ENSHUEVO"),
       ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "SALM2", "ME_D", FUERA), ("D4S", "LUBSAL", "ME_D", "CREMVER")],
@@ -72,10 +76,11 @@ CICLO_ANTES = {
       ("D4", "ARRPOL", "ME_E", FUERA), ("D4S", "ARRSEC", "ME_D", FUERA), ("D2", "RAPE", "ME_D", "CREMZAN2")],
  11: [("D1", "LENTJ", "ME_E", "FAJ"), ("D4", "PASTAF", "ME_E", "FF2"), ("D4S", "TERESC", "ME_D", "SOPA"), ("D1", "ARR3D", "ME_E", "CREMCAL"),
       ("D4", "PASTEL", "ME_E", FUERA), ("D4S", "SALM1", "ME_D", FUERA), ("D2", "SEPIA", "ME_D", "ENSHUEVO")],
+ 12: [("D1", "RISOT", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "CRI"), ("D4S", "ESTOF", "ME_D", "CENAC"), ("D1", "BOLO", "ME_E", "CENAC"),
+      ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "DORSAL", "ME_D", FUERA), ("D2", "GCAL", "ME_D", "ENSHUEVO")],
 }
-# Días sueltos que fueron distintos de lo que dice ahora su semana del ciclo: {semana: {día (0 = lunes): fila}}. La 12 ya estaba en marcha
-# cuando el kebab y el crispy se cambiaron de semana (1 de enero).
-COMO_FUE = {12: {1: ("D1", "PULPO", "ME_E", "CRI")}}
+# Días sueltos que fueron distintos de lo que dice ahora su semana del ciclo: {semana: {día (0 = lunes): fila}}
+COMO_FUE = {}
 # Festivos: comida o cena que quedan libres, aviso para ese día y si cierran las tiendas (las compras pasan a la víspera)
 FESTIVOS = {
  date(2026, 12, 24): dict(cena=LIBRE, aviso="Nochebuena: cena libre."),
@@ -90,16 +95,17 @@ FESTIVOS = {
 # semana. `filas` cambia días enteros (0 = lunes); `fuera_batch` son los platos que no entran en las tandas del domingo;
 # `sin_aviso`, los que pierden los recordatorios de su plantilla porque van otro día; `avisos`, los que los sustituyen.
 PARTIDAS = {
- 14: dict(filas={2: ("D2", "ARR3D", "ME_D", "ENSHUEVO"), 3: ("D1", "ESTOF", "ME_E", "CENAC")},
-          fuera_batch={"ESTOF", "ARR3D", "CERSAL", "ENSHUEVO", "FIN"}, sin_aviso={"ARR3D", "ENSHUEVO", "CERSAL"},
-          duracion=["1 h 20 min, aproximadamente, para los dos táperes; después, el arroz meloso con gambones de la comida (unos 50 minutos)", None],
+ 14: dict(filas={1: ("D1", "BOLO", "ME_E", "CENAC"), 2: ("D2", "LENTJ", "ME_D", "ENSHUEVO"), 3: ("D1", "ESTOF", "ME_E", "CENAC")},
+          fuera_batch={"LENTJ", "ESTOF", "TOFUTOR", "CERSAL", "ENSHUEVO", "FIN"}, sin_aviso={"BOLO", "ENSHUEVO", "TOFUTOR", "CERSAL"},
+          duracion=["1 h 10 min, aproximadamente, para la boloñesa; después, el arroz meloso con gambones de la comida (unos 50 minutos)", None],
           avisos=[
    (2, "mañana", "Compra a las 9:00: todo lo que queda de la lista (de hoy al domingo). Los solomillos de los fingers del domingo, al congelador al llegar; las gambas cocidas, a la nevera."),
-   (2, "", "Comida: arroz tres delicias con tofu, al momento (40 minutos): lava el arroz 2 o 3 veces y cuécelo en mucha agua, con la zanahoria y los guisantes los últimos 2 minutos; escúrrelo, tuesta el tofu y saltéalo todo. El brócoli, 3 minutos de microondas con dos cucharadas de agua, y la mostaza al servir. Los pasos, en su receta."),
-   (2, "", "Por la tarde, cocina para jueves y viernes: el estofado en la Le Creuset (2 h 30 min, casi solo) y el magro en salsa en el robot (1 hora). Los dos, a la nevera. De paso, cuece los 6 huevos de la ensalada de esta noche."),
+   (2, "", "Comida: lentejas con jamón, al momento (45 minutos): el sofrito en la olla a presión 8–10 minutos; las lentejas, el jamón, la patata, el caldo y las especias, 12–15 minutos desde que suba la válvula. De paso, cuece 8 huevos: 2 para las lentejas y 6 para la ensalada de esta noche. Antes de comer, deja el tofu del viernes en su adobo."),
+   (2, "", "Por la tarde, cocina para el resto de la semana: el estofado del jueves en la Le Creuset (2 h 30 min, casi solo), el tofu del kebab del viernes en el horno (20 minutos a 200 °C) y el magro del sábado en el robot (1 hora). Todo, a la nevera."),
    (2, "", "Cena: ensalada de huevo y gambas (10 minutos): pela los huevos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado."),
-   (3, "noche", "Haz las patatas del magro de mañana (500 g en dados, tapadas con un poco de agua y sal, 8–10 minutos de microondas)."),
-   (4, "", "Comida: el brócoli (240 g), al momento: 3 minutos de microondas, tapado y con dos cucharadas de agua. La mostaza, al servir."),
+   (4, "", TOFU_HOY),
+   (5, "", CERSAL_HOY),
+   (5, "", BROCOLI_HOY),
   ]),
 }
 MES_CORTO = ["", "ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
@@ -137,7 +143,9 @@ PLATOS = ("comida", "cena")
 SEMANALES = {"ENSHUEVO"}
 # Tampoco cuenta para no repetir la cena por defecto (la avena con leche y cacao): desde el 27 de diciembre va todos
 # los días de carne a mediodía, varias veces por semana
-REPETIBLES = SEMANALES | {CENA_POR_DEFECTO}
+# Y tampoco el kebab de tofu de los viernes: lo pidió así el 1 de enero de 2027 (4 de cada 5 viernes)
+VIERNES = "TOFUTOR"
+REPETIBLES = SEMANALES | {CENA_POR_DEFECTO, VIERNES}
 def pescados_semana(s, sin=()):
     out = set()
     for fila in s["filas"]:
@@ -171,7 +179,7 @@ FAMILIAS = {
  "guisantes con jamón": {"GUIS", "GUIS_D", "GUIS_T"},
  "bacalao a la vizcaína": {"VIZCA", "VIZCA_A"},
 }
-# Platos que no son el mismo pero se parecen tanto que no van en la misma semana (1 de enero): las tortitas de tofu y el kebab llevan el
+# Platos que no son el mismo pero se parecen tanto que no van en la misma semana (1 de enero): el kebab de tofu y el de pollo llevan el
 # mismo adobo, la misma salsa de yogur y el mismo relleno.
 PARECIDOS = [{"TOFUTOR", "KEB"}]
 def familia(c):
@@ -244,7 +252,7 @@ PROPIAS = {"CRI", "FF2", "TAC", "FAJ", "FIN", "KEB",                        # v�
            "SOPA", "CASTA", "ARRSEC", "ESTOF", "ENSHUEVO",                  # 15 a 25 de noviembre
            "SOPAV", "CENAC", "MISO",                                        # 28 de noviembre: sopa casera, su cena por defecto y la ternera al miso
            "CARRI",                                                         # 3 de diciembre: carrilleras al Pedro Ximénez (de ternera)
-           "TOFUTOR"}                                                       # 1 de enero de 2027: tortitas de tofu especiado con salsa de yogur
+           "TOFUTOR"}                                                       # 1 de enero de 2027: kebab de tofu especiado con salsa de yogur
 # Guisos largos que van en la Le Creuset a fuego mínimo durante el batch: como solo hay una, nunca dos la misma semana.
 # No son de la misma familia (no cuentan para no repetir tipo de plato de una semana a otra): son platos distintos.
 LE_CREUSET = {"ESTOF", "MISO", "CARRI"}
@@ -258,13 +266,12 @@ PROPIAS_FUERA = {
  "SOPA": "con la avena de cena los días de carne a mediodía (27 de diciembre) quedaban 15 cenas por vuelta para 16: sus 11 cenas y la "
          "ensalada de huevo de cada semana. Salió esta por ser de la misma familia que su sopa casera (SOPAV)",
  # 29 de diciembre: no quiso la ensaladilla de pasta (PASTAF) y, al preguntarle, eligió platos con carne en su sitio (BBQ y CURRY)
- # sabiendo que esos dos días la cena pasaba a ser la avena y que salían del ciclo estas dos cenas suyas
- # 1 de enero: con las tortitas de tofu a mediodía, el jueves de la semana 2 y el martes de la 5 ya no obligan a cenar avena, pero siguen con ella: las
- # dos sopas llevan pollo y esas semanas ya tienen sus 2 platos, y la Big Mac devolvería la carne que se acaba de quitar
- "FF2": "el martes de la semana 3 hay solomillos a la barbacoa en vez de la ensaladilla de pasta, y con carne a mediodía la cena es "
-        "la avena (lo eligió él el 29 de diciembre). Sigue como opción para los sábados que cenen en casa",
- "SOPAV": "el lunes de la semana 5 hay gratinado de pollo al curry en vez de la ensaladilla de pasta, y con carne a mediodía la cena "
-          "es la avena (lo eligió él el 29 de diciembre)",
+ # sabiendo que salían del ciclo estas dos cenas suyas. Desde el 1 de enero esos dos platos van en sábado, pero las cenas de diario
+ # que quedan sin receta (los lunes de dorada y de lenguado) siguen con la avena: las dos sopas llevan pollo y esas semanas ya tienen sus
+ # 2 platos, y la Big Mac sumaría otra ración de carne roja en la semana que más lleva (albóndigas y ternera al miso)
+ "FF2": "es carne roja y la única semana con sitio (la 5) ya lleva albóndigas y ternera al miso. Sigue como opción para los sábados que "
+        "cenen en casa",
+ "SOPAV": "lleva pollo, y las semanas con una cena libre (la 4 y la 5) ya tienen sus 2 platos de pollo",
 }
 POLLO = {"pechuga", "solomillo"}
 def lleva_pollo(c):
@@ -296,6 +303,23 @@ def comprobar_avena(desde=AVENA_SEMANA):
             if lleva_carne(f[1]) and f[3] not in NO_PLATO and f[3] != CENA_POR_DEFECTO:
                 errores.append(f"{nombre}, {DIAS[i].lower()}: {R[f[1]]['nombre']} a mediodía y {R[f[3]]['nombre']} de cena (con carne a mediodía, la cena es la avena con leche y cacao)")
     return errores
+# Días fijos, pedidos el 1 de enero de 2027: el pescado que va al horno, los lunes; el kebab de tofu, los viernes. Desde la semana 13.
+DIAS_FIJOS_SEMANA = 13
+PESCADO_HORNO = {"LUBSAL", "DORSAL", "LENG", "SALM2", "DORADA", "RODA", "FISHCHIPS"}
+def comprobar_dias_fijos():
+    errores = []
+    semanas = [(f"Semana {s['num']}", s["filas"]) for s in SEMANAS if s["num"] >= DIAS_FIJOS_SEMANA] + [(f"Ciclo, semana {i + 1}", f) for i, f in enumerate(CICLO)]
+    for nombre, filas in semanas:
+        for i, f in enumerate(filas):
+            if f[1] in PESCADO_HORNO and i != 0: errores.append(f"{nombre}, {DIAS[i].lower()}: {R[f[1]]['nombre']} (el pescado de horno va los lunes)")
+            if f[1] == VIERNES and i != 4: errores.append(f"{nombre}, {DIAS[i].lower()}: {R[f[1]]['nombre']} (va los viernes)")
+    return errores
+# El yogur de la avena (1 de enero de 2027): los días de gimnasio (lunes, martes, jueves y viernes) que la cena es la avena, un yogur
+# +Proteínas natural, sin sabor, para cada uno: eran los días con menos proteína. Los miércoles no: ese día el segundo cazo va de postre.
+YOGUR_SEMANA, YOGUR_DIAS = 13, {0, 1, 3, 4}
+def con_yogur(s, i):
+    """¿Lleva yogur la cena del día `i` (0 = lunes) de la semana `s`?"""
+    return s["num"] >= YOGUR_SEMANA and i in YOGUR_DIAS and s["filas"][i][3] == CENA_POR_DEFECTO
 def comprobar_ciclo():
     """La vuelta del ciclo: de la semana 5 a la 1 no se repite ningún plato (ni otro de su familia) ni ningún pescado, y
        merluza y bacalao guardan su semana de por medio. En cada vuelta entran el arroz con secreto, la dorada y la lubina a
@@ -335,7 +359,7 @@ def comprobar_ciclo():
 def comprobar_todo():
     from batch import comprobar_fuegos
     from consejos import comprobar as comprobar_salud
-    return comprobar_pescados() + comprobar_repeticiones() + comprobar_pollo() + comprobar_avena() + comprobar_ciclo() + comprobar_brocoli() + comprobar_fuegos(BATCH) + comprobar_salud({c for s in CICLO for f in s for c in f if c not in NO_PLATO})
+    return comprobar_pescados() + comprobar_repeticiones() + comprobar_pollo() + comprobar_avena() + comprobar_ciclo() + comprobar_dias_fijos() + comprobar_brocoli() + comprobar_fuegos(BATCH) + comprobar_salud({c for s in CICLO for f in s for c in f if c not in NO_PLATO})
 CAMBIOS = {
  "LENT1": "Solomillos en vez de contramuslo, mucho menos aceite y sin chorizo; pimiento rojo en vez de calabacín; la patata es el extra para días de entreno.",
  "LENT2": "Huevo cocido añadido para la proteína (la original es vegana) y 80 g de lentejas en vez de 150; el arroz es el extra para días de entreno.",
@@ -404,23 +428,23 @@ CAMBIOS = {
 }
 # 1 de enero de 2027, tras los vídeos del canal «Dr. Veller» (`veller/SINTESIS.md`): brócoli en dos comidas de cada semana del ciclo
 # (ya se aconsejaba y ningún plato lo llevaba), la mitad de jamón, y arándanos y canela en la avena de la cena.
-CON_BROCOLI = ["ARR3D", "CERSAL", "PULPO", "CARRI", "SALM1", "SOLPIQ", "LENG", "ALBON"]
+CON_BROCOLI = ["ARR3D", "CERSAL", "PULPO", "CARRI", "SALM1", "SALM2", "SOLPIQ", "LENG", "ALBON", "PASTEL"]
 MITAD_JAMON = ["LENTJ", "ARR3D", "CREMCAL", "CREMZAN2"]
-CAMBIOS.setdefault("CENAC", "Desde el 1 de enero lleva arándanos (fibra y polifenoles) y canela de Ceilán. El cacao, puro y el mismo de siempre.")
+CAMBIOS.setdefault("CENAC", "Desde el 1 de enero lleva arándanos (fibra y polifenoles) y canela de Ceilán. El cacao, puro y el mismo de siempre. Los días de gimnasio, además, un yogur +Proteínas natural, sin sabor, para llegar a la proteína.")
 for _k in MITAD_JAMON: CAMBIOS[_k] = (CAMBIOS.get(_k, "") + " Desde el 1 de enero, la mitad de jamón: es carne curada.").strip()
 for _k in CON_BROCOLI: CAMBIOS[_k] = (CAMBIOS.get(_k, "") + " El brócoli con mostaza lo he puesto yo el 1 de enero; no es de la receta." + (" A cambio, menos pan, para que las calorías no suban." if _k in ("PULPO", "SOLPIQ", "CERSAL") else "")).strip()
 def comprobar_brocoli():
     """Brócoli en dos comidas de cada semana del ciclo, como mínimo."""
     return [f"Ciclo, semana {i + 1}: brócoli en {n} comida(s)" for i, s in enumerate(CICLO) if (n := sum(f[1] in CON_BROCOLI for f in s)) < 2]
-from batch import BATCH as _BATCH_FIJOS, CICLO_BATCH, NORMAS, instanciar, AVENA_HOY
-from batch_antes import CICLO_BATCH_ANTES   # las semanas 9 a 11, como fueron
+from batch import BATCH as _BATCH_FIJOS, CICLO_BATCH, NORMAS, instanciar, AVENA_HOY, AVENA_YOGUR
+from batch_antes import CICLO_BATCH_ANTES   # las semanas 9 a 12, como fueron
 def _batch_ciclo(s):
     """El batch de una semana del ciclo: la plantilla de su semana, con fechas, sin lo que un festivo deja libre."""
     ant = SEMANAS[SEMANAS.index(s) - 1]; lunes = date.fromisoformat(s["fechas"][0])
     presentes = {c for f in s["filas"] for c in (f[1], f[3])} | {ant["filas"][6][1], ant["filas"][6][3]}
     dias = [lunes + timedelta(days=i) for i in range(-1, 7)]
     avisos = [(d, FESTIVOS[d]["aviso"]) for d in dias if d in FESTIVOS]
-    avisos += [(lunes + timedelta(days=i), AVENA_HOY) for i, f in enumerate(s["filas"]) if f[3] == CENA_POR_DEFECTO]
+    avisos += [(lunes + timedelta(days=i), AVENA_YOGUR if con_yogur(s, i) else AVENA_HOY) for i, f in enumerate(s["filas"]) if f[3] == CENA_POR_DEFECTO]
     tpl = (CICLO_BATCH_ANTES if s["num"] in CICLO_ANTES else CICLO_BATCH)[s["ciclo"]]
     cerrado = {d for d in dias if FESTIVOS.get(d, {}).get("cerrado")}
     partida = PARTIDAS.get(s["num"])
@@ -435,15 +459,18 @@ def _batch_ciclo(s):
 BATCH = {**{n: b for n, b in _BATCH_FIJOS.items() if n < CICLO_SEMANA}, **{s["num"]: _batch_ciclo(s) for s in SEMANAS if "ciclo" in s}}
 # Notas de la compra: las de cada semana del ciclo y, delante, las de las semanas con festivos
 NOTA_CICLO = {
+ 1: "Las 2 lubinas de la comida del lunes se hacen a la sal: enteras y sin escamar. Frescas, a la parte más fría de la nevera (dos días como mucho); congeladas, a la nevera el domingo por la noche. El salmón de la comida del domingo no lo compréis hoy, sino el sábado que viene, con la compra de la semana siguiente (o congelado).",
+ 2: "Las carrilleras de ternera (carrillada de vacuno) son para el batch de mañana: si las compráis congeladas, a la nevera en cuanto lleguéis a casa. El secreto ibérico del arroz del sábado va al congelador en el batch de mañana. El pulpo del martes viene cocido y envasado: mirad la fecha.",
+ 3: "El salmón del lunes va al horno, en papillote: fresco, a la parte más fría de la nevera; congelado, a la nevera el domingo por la noche. La carne picada del pastel se cocina en el batch de mañana, y los solomillos de la barbacoa del sábado van al congelador, ya en su adobo. La granada de la ensalada del sábado, entera (se desgrana al momento). La sepia del domingo, congelada.",
+ 4: "Las 2 doradas de la comida del lunes se hacen a la sal: enteras y sin escamar. Frescas, a la parte más fría de la nevera (dos días como mucho); congeladas, a la nevera el domingo por la noche. El pulpo del martes viene cocido y envasado: mirad la fecha. La pechuga del risotto del sábado va al congelador en el batch de mañana. El calamar del domingo, congelado.",
+ 5: "Los lenguados o gallos son para la comida del lunes: frescos, el que haya hoy, y a la parte más fría de la nevera (dos días como mucho); congelados, a la nevera el domingo por la noche. Los gambones del arroz del domingo, congelados. Los solomillos del gratinado del sábado y la pechuga de la crema del domingo van al congelador en el batch de mañana.",
+}
+# Las notas de las semanas 9 a 12, las que tuvieron
+NOTA_CICLO_ANTES = {
  1: "Las 2 lubinas de la comida del domingo se hacen a la sal: enteras y sin escamar. Mejor frescas: no las compréis hoy, sino el sábado que viene, con la compra de la semana siguiente. El salmón de la comida del sábado, fresco el viernes (o congelado, y a la nevera la noche antes).",
  2: "Las carrilleras de ternera (carrillada de vacuno) son para el batch de mañana: si las compráis congeladas, a la nevera en cuanto lleguéis a casa. El secreto ibérico del arroz del sábado va al congelador en el batch de mañana. El pulpo del martes viene cocido y envasado: mirad la fecha.",
- 3: "La carne picada del pastel se cocina en el batch de mañana. La granada de la ensalada del martes, entera (se desgrana al momento). El salmón de la comida del sábado, fresco el viernes (o congelado, y a la nevera la noche antes). La sepia del domingo, congelada.",
- 4: "Las 2 doradas de la comida del sábado se hacen a la sal: enteras y sin escamar. Mejor frescas, compradas el viernes o el mismo sábado; si no, congeladas enteras, y a la nevera la noche antes. El pulpo del martes viene cocido y envasado: mirad la fecha. El calamar del domingo, congelado.",
- 5: "Los lenguados o gallos de la comida del sábado no los compréis hoy: frescos, el viernes o el mismo sábado (están en la lista para que no se olviden). Los gambones del arroz del domingo, congelados. La pechuga de la crema del domingo va al congelador en el batch de mañana.",
-}
-# Las notas de las semanas 9 a 11 (ya pasadas), donde eran distintas de las de ahora
-NOTA_CICLO_ANTES = {
  3: "La carne picada de la Big Mac del martes va al congelador en el batch de mañana, y la del pastel se cocina ese día. El salmón de la comida del sábado, fresco el viernes (o congelado, y a la nevera la noche antes). La sepia del domingo, congelada.",
+ 4: "Las 2 doradas de la comida del sábado se hacen a la sal: enteras y sin escamar. Mejor frescas, compradas el viernes o el mismo sábado; si no, congeladas enteras, y a la nevera la noche antes. El pulpo del martes viene cocido y envasado: mirad la fecha. El calamar del domingo, congelado.",
 }
 # Lo que añade a esas notas el ciclo del 27 de diciembre (las semanas de antes no lo llevan)
 NOTA_AVENA = {
@@ -451,7 +478,7 @@ NOTA_AVENA = {
 }
 NOTA_FESTIVOS = {
  11: "Semana de Navidad: la cena del jueves 24 (Nochebuena) y la comida y la cena del viernes 25 quedan libres y no están en la lista. El salmón de la comida del sábado 26, compradlo el jueves 24 (el 25 cierran las tiendas), o congelado y a la nevera la noche antes.",
- 14: "Semana partida: el sábado 9 comprad solo lo de las lentejas y la boloñesa (comidas del lunes y del martes) y, en el batch del domingo 10, cocinad solo esos dos platos. El resto de la lista, el miércoles 13 a las 9:00; ese día se cocina lo de jueves y viernes. La cena del lunes 11 es libre y no está en la lista.",
+ 14: "Semana partida: el sábado 9 comprad solo las 2 lubinas (comida del lunes), lo de la boloñesa (comida del martes) y el pisto y la patata de las lubinas; en el batch del domingo 10, solo la boloñesa. El resto de la lista, el miércoles 13 a las 9:00; ese día se hacen las lentejas al momento y se cocina lo de jueves, viernes y sábado. La cena del lunes 11 es libre y no está en la lista.",
  12: "Semana de Año Nuevo: la cena del jueves 31 (Nochevieja) y la comida y la cena del viernes 1 quedan libres y no están en la lista. Las doradas de la comida del sábado 2, compradlas el jueves 31 (el 1 cierran las tiendas), o congeladas y a la nevera la noche antes.",
 }
 NOTA_COMPRA = {

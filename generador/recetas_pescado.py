@@ -229,7 +229,7 @@ R["LUBSAL"] = dict(tipo="comida", nombre="Lubina a la sal con pisto y patata", f
           "Pisto: pocha a fuego medio el pimiento verde en dados con el aceite 5 minutos; añade el pimiento rojo pelado y la cebolla, también en dados, 10 minutos; sala y añade el tomate pelado en dados, 10 minutos más, hasta que esté hecho.",
           "Patata: en dados, en un bol tapado con un poco de agua, 6–7 minutos de microondas.",
           "Rompe la costra de sal, quita la piel y saca los lomos. Unas gotas de aceite por encima y sirve con el pisto, la patata y perejil."])
-R["LUBSAL"]["batch"] = "Pescado: se hace el mismo día (unos 30 minutos; el pisto, mientras la lubina está en el horno)."
+R["LUBSAL"]["batch"] = "Pescado de horno: el lunes a mediodía, al momento (unos 30 minutos; el pisto, mientras la lubina está en el horno). Se compra el sábado: a la parte más fría de la nevera, dos días como mucho."
 
 R["DORSAL"] = dict(tipo="comida", nombre="Dorada a la sal con patatas y ensalada de tomate", fuente="Joseba y Karlos Arguiñano", url=YT + "HgsVRio4OC8",
    url2="https://www.hogarmania.com/cocina/recetas/pescados-mariscos/dorada-a-la-sal.html",
@@ -244,7 +244,7 @@ R["DORSAL"] = dict(tipo="comida", nombre="Dorada a la sal con patatas y ensalada
           "Hornea unos 20 minutos (la receta calcula 25–30 minutos por kilo).",
           "Mientras, la patata en dados en un bol tapado con un poco de agua, 7–8 minutos de microondas, con la mitad del aceite, pimentón y sal. La ensalada: tomate y canónigos con el resto del aceite.",
           "Rompe la costra con una espátula, quita la sal que quede, abre la dorada de la cola a la cabeza, quita la piel y saca los lomos. Perejil por encima y a la mesa."])
-R["DORSAL"]["batch"] = "Pescado: se hace el mismo día (unos 30 minutos, casi todo de horno)."
+R["DORSAL"]["batch"] = "Pescado de horno: el lunes a mediodía, al momento (unos 30 minutos, casi todo de horno). Se compra el sábado: a la parte más fría de la nevera, dos días como mucho."
 
 R["SALM1"] = dict(tipo="comida", nombre="Salmón a la plancha con patatas al ajo y limón", fuente=ARG, url=YT + "bA3E2HxbvZ0",
    url2="https://www.hogarmania.com/cocina/recetas/pescados-mariscos/salmon-a-la-plancha-con-patatas-al-ajo-y-limon.html",
@@ -266,12 +266,14 @@ R["SALM2"] = dict(tipo="comida", nombre="Salmón en papillote con verduras y pat
    grupos=[("Ingredientes", [("salmon", 150, "{1|lomo de salmón|lomos de salmón} (unos {150} g)"), ("patata", 150, "{150} g de patata en láminas finas"),
        ("zanahoria", 60, "{60} g de zanahoria en tiras finas (en vez del calabacín)"), ("pimiento", 60, "{60} g de pimiento rojo en tiras finas"),
        ("cebolla", 60, "{60} g de cebolla en juliana"), ("aove", 8, "{8} ml de AOVE"),
-       ("x:Ajo", 0, "{1/2|diente|dientes} de ajo laminado, sal y pimienta")])],
+       ("x:Ajo", 0, "{1/2|diente|dientes} de ajo laminado, sal y pimienta")]),
+     ("Verdura al lado", [("brocoli", 120, "{120} g de brócoli en ramilletes"), ("mostaza", 3, "{1/2|cucharadita|cucharaditas} de mostaza, para servir")])],
    pasos=["Horno a 200 °C. Si quieres la patata más tierna, dale antes 3 minutos de microondas en un bol tapado.",
           "Para cada papillote, pon sobre papel de horno o de aluminio un poco del aceite, la patata, la zanahoria, el pimiento, la cebolla y el ajo, con sal y pimienta.",
           "Pon el salmón encima, salpimiéntalo, riega con el resto del aceite y cierra el papel en un paquete bien sellado.",
+          "Brócoli: en ramilletes, 3–5 minutos al vapor, o 3 en el microondas, tapado y con dos cucharadas de agua. Que quede verde y firme. La mostaza, al servir, y se come lo primero.",
           "Hornea en una bandeja 12–15 minutos y ábrelo en la mesa."])
-R["SALM2"]["batch"] = "Pescado: se hace al momento (unos 20 minutos). El salmón, a la nevera la noche antes si es congelado."
+R["SALM2"]["batch"] = "Pescado de horno: el lunes a mediodía, al momento (unos 20 minutos). El salmón se compra el sábado: a la parte más fría de la nevera o, si es congelado, a la nevera el domingo por la noche."
 
 R["RODA"] = dict(tipo="comida", nombre="Rodaballo al horno con patatas y refrito", fuente="Karlos Arguiñano, en Directo al Paladar, y vídeo de YouTube",
    url=YT + "qhfH2eRg_rE",
@@ -299,6 +301,6 @@ R["LENG"] = dict(tipo="comida", nombre="Lenguado o gallos al horno con patata pa
           "Refrito: en una sartén, el resto del aceite con el ajo en láminas; cuando empiece a dorarse, añade la ralladura del limón y el perejil picado, un minuto, y aparta.",
           "Brócoli: en ramilletes, 3–5 minutos al vapor, o 3 en el microondas, tapado y con dos cucharadas de agua. Que quede verde y firme. La mostaza, al servir, y se come lo primero.",
           "Reparte el refrito por encima del pescado y sirve enseguida, con unas gotas de limón."])
-R["LENG"]["batch"] = "Pescado: se hace el mismo día (unos 50 minutos, casi todo de horno). Compradlo fresco el viernes o el mismo sábado: lenguado o gallos, el que haya."
+R["LENG"]["batch"] = "Pescado: se hace el mismo día (unos 50 minutos, casi todo de horno). Es de horno: va el lunes a mediodía. Compradlo fresco el sábado, lenguado o gallos, el que haya, y a la parte más fría de la nevera, dos días como mucho. Si vais justos, las patatas se pueden hornear antes."
 
 R["RODA"]["batch"] = "Pescado: se hace el mismo día (unos 50 minutos, casi todo de horno). Cómpralo fresco el viernes o el mismo sábado."

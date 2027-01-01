@@ -72,7 +72,7 @@ R = {
           "Para el táper, corta la carne en filetes finos y cúbrelos con la salsa. Si la comes en casa, márcalos antes 1 minuto por lado en una sartén muy caliente con el aceite.",
           "Patata en rodajas en un bol tapado, con un poco de agua, 7–8 minutos de microondas (o al vapor). Sirve la carne con la salsa, la patata y los canónigos."]),
  "RISOT": dict(tipo="comida", nombre="Risotto ligero de pollo, puerro y setas", fuente=LIBRO, robot=True,
-   tupper="Recién hecho está mejor: aguanta 1 día en la nevera, por eso va de comida el lunes (al recalentar, un chorrito de caldo o de agua)",
+   tupper="Recién hecho está mejor: aguanta 1 día en la nevera, por eso se hace al momento, el sábado (si sobra, al recalentar, un chorrito de caldo o de agua)",
    grupos=[("Ingredientes", [("pechuga", 140, "{140} g de pechuga de pollo en dados"),
        ("puerro", 60, "{60} g de puerro (la parte blanca)"), ("setas", 60, "{60} g de setas de cardo u ostra (no champiñón)"),
        ("jamon_serrano", 10, "{10} g de taquitos de jamón serrano"), ("aove", 6, "{6} ml de AOVE"),
@@ -91,7 +91,7 @@ R["POTG"]["batch"] = "Entero en el batch (35 minutos, en el robot o en una olla)
 R["JARD"]["batch"] = "Entero en el batch, en el robot (1 hora): 3 días en la nevera."
 R["ARRPOL"]["batch"] = "En el batch, en cazuela si el robot está ocupado (35 minutos); enfríalo extendido en una fuente y congélalo. A la nevera la noche antes."
 R["TERESC"]["batch"] = "Entera en el batch: la ternera escalfada (1 hora en el robot, casi sola), fileteada y cubierta con su salsa, con la patata al lado; 3 días en la nevera. Los canónigos, al servir."
-R["RISOT"]["batch"] = "Lo último de la tanda de mediodía del domingo (30 minutos en el robot): es el táper del lunes, y no aguanta más de un día."
+R["RISOT"]["batch"] = "Al momento, el sábado (30 minutos en el robot): no aguanta más de un día. En el batch solo se corta la pechuga en dados, y al congelador."
 
 R["ALBON"] = dict(tipo="comida", nombre="Albóndigas caseras en salsa de tomate con arroz integral", fuente=LIBRO, robot=True,
    tupper="3 días en la nevera; se congelan muy bien en su salsa",

@@ -147,12 +147,12 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 | Ternera melosa al miso y ajo con arroz | Tensión | La soja y el miso ya son la sal del plato: no añadas más. Las judías verdes, lo primero; el arroz, al final: va lavado, cocido en mucha agua y escurrido. |
 | Ternera escalfada con salsa de sus verduras y patata | Colesterol | Carne cocida en su caldo, sin freír: la grasa que suba al enfriarse, fuera. Empieza por los canónigos y deja la patata para el final. |
 | Magro de cerdo en salsa con patatas | Tensión | Prueba antes de echar sal: el caldo y el pan ya la llevan. El brócoli con mostaza, lo primero, y la patata, al final. |
-| Tortitas de tofu especiado al horno con salsa de yogur | Colesterol | Tofu en lugar de carne: cambiar proteína animal por soja baja un poco el LDL. Al horno y sin freír, con la salsa de yogur y no de mayonesa. Dorado, no marrón. |
+| Kebab de tofu especiado al horno con salsa de yogur | Colesterol | Tofu en lugar de carne: cambiar proteína animal por soja baja un poco el LDL. Al horno y sin freír, con la salsa de yogur y no de mayonesa. Dorado, no marrón. |
 | Albóndigas caseras en salsa de tomate con arroz integral | Colesterol | Albóndigas a la freidora de aire o al horno, nunca fritas, y doradas, no marrones. El brócoli con mostaza, lo primero; el arroz, al final: va lavado, cocido en mucha agua y escurrido. |
-| Pastel de carne con puré de boniato | Colesterol | Puré sin mantequilla y gratinado con mozzarella light. Dorado por arriba, no marrón. |
+| Pastel de carne con puré de boniato | Colesterol | Puré sin mantequilla y gratinado con mozzarella light. Dorado por arriba, no marrón. El brócoli con mostaza, lo primero. |
 | Pulpo a la gallega con cachelos | Tensión | De sal gruesa, una pizca, y que el sabor lo ponga el pimentón. El brócoli con mostaza, lo primero: se absorbe mucho mejor su compuesto bueno. |
 | Risotto ligero de pollo, puerro y setas | Colesterol | La crema la da el arroz al removerlo: ni mantequilla ni parmesano. |
-| Gratinado de patata y pollo al curry | Colesterol | Gratinado en la freidora de aire y sin nata. Dorado, no marrón, y con la campana encendida. La ensalada, lo primero. |
+| Gratinado de patata y pollo al curry | Colesterol | Gratinado al horno o en la freidora de aire, y sin nata. Dorado, no marrón, y con la campana encendida. La ensalada, lo primero. |
 | Solomillos al adobo barbacoa con patatas y ensalada de granada | Colesterol | Pollo a la freidora de aire, sin freír ni echarle aceite, y con la campana encendida. Y la granada, en granos: con su fibra, no en zumo. |
 | Arroz caldoso con pollo y judías verdes | Grasa | Sirve el plato y guarda la olla: repetir es por donde se escapa la semana. |
 | Arroz meloso con secreto ibérico | Colesterol | El secreto es el corte más graso del ciclo, y solo sale una vez en cinco semanas. Deja en la olla la grasa que suelte de más y, después, un paseo largo. |
@@ -164,7 +164,7 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 | Dorada a la sal con patatas y ensalada de tomate | Tensión | Quita la costra y la piel enteras antes de servir: así el pescado casi no coge sal. |
 | Lubina a la sal con pisto y patata | Tensión | Quita la costra y la piel enteras antes de servir: así el pescado casi no coge sal. |
 | Salmón a la plancha con patatas al ajo y limón | Colesterol | El omega 3 de la semana, en el plato. A la plancha, 1–2 minutos por lado: hecho, no chamuscado. El brócoli con mostaza, lo primero. |
-| Salmón en papillote con verduras y patata | Colesterol | El omega 3 de la semana, en el plato. El papillote es de lo que mejor guarda el omega 3, y no se quema nada. |
+| Salmón en papillote con verduras y patata | Colesterol | El omega 3 de la semana, en el plato. El papillote es de lo que mejor guarda el omega 3, y no se quema nada. El brócoli con mostaza, lo primero. |
 | Avena con leche y cacao | Colesterol | La avena lleva betaglucano, la fibra que baja el LDL: con unos 3 g al día ya funciona, y esta cena casi los pone sola. |
 | Avena con leche y cacao | Dormir | Los hidratos de la cena ayudan a dormirse. Al acabar, 15 minutos andando, y a las 21:00, ducha caliente. |
 | Avena con leche y cacao | Grasa | Después de esto, hilo dental y cocina cerrada hasta mañana: el intestino descansa 11 horas o más. |

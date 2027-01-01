@@ -6,6 +6,7 @@ Repositorio personal de dieta, deporte y sueño de Guillermo. Es público: aquí
 - **14 % de grasa a finales de marzo de 2027** (unos 79–80 kg), sin perder músculo.
 - **Ritmo:** unos 0,75 kg por semana durante 12 semanas, del 4 de enero al 29 de marzo.
 - **Entreno:** gimnasio lunes (pecho), martes, jueves y viernes (8:40, con Indi); pádel, 2 clases y 1 partido.
+- **Después:** desde el 30 de marzo se sale del déficit, 200 kcal más al día cada semana hasta que el peso se quede quieto.
 - El plan, con sus hitos y sus señales de freno: **[`RUTINA_SEMANAL.md`](RUTINA_SEMANAL.md)**.
 
 *El plan original (octubre de 2026) era bajar de 91 a 81 kg en 8 semanas; de ahí vienen `MACROS_Y_CALORIAS.md` y las primeras semanas de menús.*
@@ -25,6 +26,7 @@ Repositorio personal de dieta, deporte y sueño de Guillermo. Es público: aquí
 - **`RUTINA_SEMANAL.md`**: tu rutina de comida, deporte y sueño para el 14 % de marzo: objetivo e hitos, el día en 100 puntos, las listas de «sí, no y con tope», la semana, el día hora a hora, las cuatro sesiones de gimnasio, los planes de colesterol e intestino, suplementos y analíticas. La genera `generador/gen_md.py` desde `generador/rutina.py`; es la pestaña «Rutina» de la página del mes.
 - **`endocrino/`**: los 64 vídeos del endocrino (Dr. Borja Bandera), 61 del 29 de diciembre de 2026 y 3 del 1 de enero de 2027: una ficha por vídeo (`VIDEOS.md`) y la síntesis por temas con lo que se adopta, se adapta o se deja fuera (`SINTESIS.md`).
 - **`veller/`**: los 21 vídeos del canal «Dr. Veller» (1 de enero de 2027), con el mismo esquema: fichas (`VIDEOS.md`), síntesis con lo que se adopta y lo que no (`SINTESIS.md`) y quién habla en el canal y con qué cautelas (`README.md`).
+- **`TESTOSTERONA.md`**: los dos vídeos de testosterona de otros canales (1 de enero de 2027), con lo que se ha cogido de ellos: cuándo y cómo salir del déficit, cuándo hacer la analítica y los intervalos 4 × 4.
 - **`PLAN_PERSONAL.md`**: tu parte del menú (el 60 %), los cazos de proteína y los suplementos de cada día. Es la pestaña «Tú».
 - **`SEGUIMIENTO.md`**: la tabla de las 12 semanas, con el peso objetivo de cada lunes.
 - **`SUPLEMENTACION.md`**: Recomendaciones opcionales para complementar tu dieta.

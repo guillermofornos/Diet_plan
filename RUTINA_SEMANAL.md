@@ -6,6 +6,8 @@
 >
 > El 1 de enero he sumado los 21 vídeos del canal «Dr. Veller». Coinciden con el endocrino en casi todo lo importante y añaden detalles de cocina y dos hábitos: están juntos en «Lo que suma el segundo canal» y repartidos por el horario, las recetas y los eventos.
 >
+> Y tres cambios que aprobaste ese mismo día, a partir de dos vídeos sobre testosterona de otros canales: desde el 30 de marzo se sale del déficit poco a poco, la analítica se hace un jueves a primera hora (ahora y en junio) y, desde abril, la cinta de los jueves pasa a ser intervalos 4 × 4.
+>
 > Gimnasio: lunes, pecho por tu cuenta; martes, jueves y viernes a las 8:40 con Indi, sin pecho. Pádel: clase el viernes a las 13:30 y el sábado a las 10:00 con Indi, y el partido, el domingo. Te levantas a las 7:00 (el miércoles, a las 8:30) y la mañana va siempre igual: estudio, desayuno, Duolingo y gimnasio. La comida, de 13:00 a 14:00. De 16:45 a 17:30, el segundo bloque de estudio, y ahí se acaba la jornada: 25 minutos de casa y 45 de lectura. Por la noche, 15 minutos para dejar listo el día siguiente y una serie de 22:00 a 23:00. He supuesto que el lunes entrenas a la misma hora que los demás días. Si no es así, dímelo y lo muevo.
 >
 > Los suplementos nuevos y cualquier cambio de dosis son propuestas para hablar con tu médico. Los vídeos son divulgación, no una consulta.
@@ -24,7 +26,7 @@ Los pesos de la tabla salen de tu último dato (88,7 kg el 23 de noviembre). Pé
 
 El déficit se encoge solo: el cuerpo compensa de media un 28 % de lo que gastas entrenando (de 300 kcal quedan unas 216) y, cuanto menos pesas, menos gastas. Si acabas marzo cerca de 80 kg, vas bien: no es motivo para añadir cinta.
 
-Después del 29 de marzo, la comida se sube poco a poco (esto es mío). Un invitado suyo lo resume así: hacer las cosas bien el 80 % del tiempo es para una temporada con un objetivo grande, como esta; el resto del año basta con el 70 %.
+Desde el 30 de marzo la comida se sube poco a poco: 200 kcal más al día cada semana, hasta que el peso se quede quieto. Está en «Desde el 30 de marzo: salir del déficit». Un invitado suyo lo resume así: hacer las cosas bien el 80 % del tiempo es para una temporada con un objetivo grande, como esta; el resto del año basta con el 70 %.
 
 | Lunes | Peso (media de la semana) | Grasa |
 | :--- | :--- | :--- |
@@ -70,7 +72,7 @@ Lo que más pesa para llegar al 14 %, ordenado y puntuado según lo que dice el 
 | ---: | :--- | :--- |
 | **20** | Dormir | Luz apagada a las 23:00 y 7 horas y media de sueño. Es donde más margen tienes. |
 | **20** | Comer lo del plan | Tu 60 %, la merienda y los cazos. Nada líquido con azúcar y nada fuera del plato. |
-| **15** | Proteína | 170 g, repartidos en 3 o 4 tomas de 30 g o más. Ningún día por debajo de 155: el miércoles se queda en 157–158. |
+| **15** | Proteína | 170 g, repartidos en 3 o 4 tomas de 30 g o más. Ningún día en casa por debajo de 155: los más justos se quedan en 157–159. |
 | **15** | El entreno del día | La sesión de fuerza o el pádel. Los días sin entreno, 45 minutos andando. |
 | **10** | Moverte | 10.000 pasos y 8 de las 9 horas de trabajo con 250 pasos. |
 | **8** | Fibra y fermentados | Avena o legumbre, 2–3 piezas de fruta, verdura en comida y cena, y kéfir o yogur. |
@@ -116,7 +118,7 @@ Lo que sale de los vídeos, pasado por tu test y ordenado por peso. A: decide el
 | :---: | :--- |
 | **A** | 4 sesiones de fuerza, con 10 series o más por grupo muscular. |
 | **A** | Pádel: 2 clases y 1 partido. La semana sin pádel (Vigo, viajes), 3 ratos de 5 repeticiones de 1 minuto fuerte y 2 suaves, en cuesta (no en escaleras). |
-| **A** | 2 ratos de 25 minutos de cinta con cuesta, a un ritmo al que puedas hablar. En total, hasta 300 minutos en zona activa. |
+| **A** | 2 ratos de 25 minutos de cinta con cuesta, a un ritmo al que puedas hablar; desde abril, el del jueves son intervalos 4 × 4. En total, hasta 300 minutos en zona activa. |
 | **A** | Peso cada mañana y cintura el lunes. |
 | **B** | Legumbre 4 días y avena 4 días o más. |
 | **B** | Pescado 3 veces. Las semanas sin salmón, 2 cápsulas de omega 3 al día. |
@@ -141,7 +143,7 @@ Lo que sale de los vídeos, pasado por tu test y ordenado por peso. A: decide el
 | **A** | Compensar: si un día te pasas, al siguiente ni ayuno ni doble sesión. Se vuelve al plan en la comida que toque y sin reñirte: castigarse hace abandonar antes. |
 | **A** | Pantallas en la cama, y series más allá de las 23:00 entre semana. El fútbol del martes es la excepción. |
 | **A** | Cambiar una sesión de fuerza por más pádel. |
-| **B** | Entrenar al fallo, y añadir más alta intensidad a los tres días de pádel. |
+| **B** | Entrenar al fallo, y añadir más alta intensidad a los tres días de pádel. El 4 × 4 de los jueves empieza en abril, ya sin déficit. |
 | **B** | Entrenar a tope o pesado tras una noche de menos de 6 horas: ese día, técnica, poco peso o andar. El límite de 6 horas es mío. |
 | **B** | Agua fría (ducha o baño) en las 4–6 horas siguientes a la fuerza. |
 | **B** | Ibuprofeno «por si acaso», antes o después de jugar. |
@@ -177,8 +179,8 @@ Lo que sale de los vídeos, pasado por tu test y ordenado por peso. A: decide el
 | ---: | :--- |
 | **3** | Cervezas a la semana, con comida y repartidas en dos días. El endocrino diría cero; tú decidiste tres. |
 | **10 %** | De las calorías, en caprichos: unas 1.400 kcal a la semana, y dentro van las 3 cervezas (unas 450). Lo demás son las dos cenas fuera. |
-| **500 g** | Carne roja a la semana, ya cocinada, y el cerdo cuenta. Son unos 700–750 g en crudo, y con tu 60 % las semanas del ciclo salen a 588, 528, 384, 588 y 600 g: entras en todas. Antes comparaba tu peso en crudo con el límite en cocinado y me salían tres semanas pasadas: era un error mío. Las cenas fuera también cuentan. |
-| **60 g** | Jamón a la semana, serrano y cocido: es carne procesada, y los dos canales piden acercarse a cero. Desde el 1 de enero el menú lleva la mitad y la tostada del pádel va sin él: con tu 60 %, 42, 18, 66, 12 y 0 g según la semana. |
+| **500 g** | Carne roja a la semana, ya cocinada, y el cerdo cuenta. Son unos 700–750 g en crudo, y con tu 60 % las semanas del ciclo salen a 588, 336, 384, 588 y 396 g: entras en todas. Antes comparaba tu peso en crudo con el límite en cocinado y me salían tres semanas pasadas: era un error mío. Las cenas fuera también cuentan. |
+| **60 g** | Jamón a la semana, serrano y cocido: es carne procesada, y los dos canales piden acercarse a cero. Desde el 1 de enero el menú lleva la mitad y la tostada del pádel va sin él: con tu 60 %, 24, 18, 48, 12 y 0 g según la semana. |
 | **5 g** | Sal al día, contando la que ya trae la comida, que es el 70–80 % (el pan, el primero; luego embutido, queso, conservas, encurtidos y caldos). Para cocinar queda, como mucho, media cucharadita, con la soja y el miso dentro. |
 | **1** | Huevo al día de media: con uno, casi nadie cambia la analítica. Los 2 que puse antes eran cosa mía. El menú lleva entre 6 y 11 por semana; si el LDL sale alto, se bajan 6 semanas y se repite la analítica. |
 | **8 g** | Cacao al día: el de la avena. |
@@ -198,15 +200,15 @@ Lo que sale de los vídeos, pasado por tu test y ordenado por peso. A: decide el
 
 | Día | Toca | Qué | Además |
 | :--- | :--- | :--- | :--- |
-| **Lunes** | Pecho (tú solo) | Estudio a las 7:15, desayuno a las 7:45 y Duolingo a las 8:15. 08:40, potencia, press pesado y volumen de pecho y tríceps. | Paseo de 15 minutos después de comer y otro después de cenar. |
+| **Lunes** | Pecho (tú solo) | Estudio a las 7:15, desayuno a las 7:45 y Duolingo a las 8:15. 08:40, potencia, press pesado y volumen de pecho y tríceps. | A mediodía, el pescado de horno de la semana, hecho al momento. Paseo de 15 minutos después de comer y otro después de cenar. |
 | **Martes** | Gimnasio con Indi · Pierna | Estudio a las 7:15, desayuno a las 7:45 y Duolingo a las 8:15. 08:40, cuádriceps y core, y 25 minutos de cinta con cuesta. | Noche de fútbol: a la cama al acabar, como tarde a las 00:30. |
 | **Miércoles** | Sin gimnasio | Sin madrugar: arriba a las 8:30, estudio a las 8:45, Duolingo a las 9:15 y 20 minutos andando a paso vivo. | Sin desayuno: lo primero, a las 10:30, un cazo de proteína con el kiwi de la merienda. Por la tarde, los pasos que falten hasta 10.000. |
-| **Jueves** | Gimnasio con Indi · Espalda y hombro | Estudio a las 7:15, desayuno a las 7:45 y Duolingo a las 8:15. 08:40, dominadas, remos, press militar y brazos, y 25 minutos de cinta con cuesta. | Cena ligera: mañana tocan pierna y pádel. |
+| **Jueves** | Gimnasio con Indi · Espalda y hombro | Estudio a las 7:15, desayuno a las 7:45 y Duolingo a las 8:15. 08:40, dominadas, remos, press militar y brazos, y 25 minutos de cinta con cuesta. Desde abril, intervalos 4 × 4 en lugar de la cinta. | Cena ligera: mañana tocan pierna y pádel. |
 | **Viernes** | Gimnasio con Indi y clase de pádel | Estudio a las 7:15, desayuno a las 7:45 y Duolingo a las 8:15. 08:40, peso muerto rumano, hip thrust y core, sin cinta. 13:30, clase de pádel de una hora. | A las 12:30, la fruta de la merienda; la comida, a las 15:00. Cena fuera, en la mesa a las 20:30 como tarde: proteína con verdura. A dormir, como mucho una hora más tarde. |
-| **Sábado** | Clase de pádel con Indi | Arriba a las 8:00 como tarde, sin estudio, y Duolingo. A las 8:30, la tostada con el cazo de proteína; a las 10:00, la clase. | Compra en Mercadona al salir de la clase. Cena fuera, a la misma hora que el viernes. |
+| **Sábado** | Clase de pádel con Indi | Arriba a las 8:00 como tarde, sin estudio, y Duolingo. A las 8:30, la tostada con el cazo de proteína; a las 10:00, la clase. | Compra en Mercadona al salir de la clase, con el pescado de horno del lunes. Cena fuera, a la misma hora que el viernes. |
 | **Domingo** | Partido de pádel o descanso activo | El partido, si sale, con la tostada y el cazo 1–2 horas antes. Si no, un cazo de proteína y un kiwi a las 10:30 y paseo largo de 45–60 minutos por un sitio verde, mejor acompañado. Batch cooking en dos tandas. | Pescado a mediodía y cena ligera. A las 21:45, 15 minutos para dejar lista la semana: bolsa del gimnasio, bolsa de pádel, táperes. |
 
-De lunes a viernes, además: la comida, de 13:00 a 14:00 (el viernes, de 15:00 a 16:00); estudio de 16:45 a 17:30; 25 minutos de casa, y 45 de lectura a las 18:00. Los días con Indi nunca llevan pecho: todo el pecho de la semana va el lunes. La cinta va martes y jueves: el viernes ya hay pierna por la mañana y pádel a mediodía. El estudio, de lunes a viernes; el Duolingo, los siete días.
+De lunes a viernes, además: la comida, de 13:00 a 14:00 (el viernes, de 15:00 a 16:00); estudio de 16:45 a 17:30; 25 minutos de casa, y 45 de lectura a las 18:00. Los días con Indi nunca llevan pecho: todo el pecho de la semana va el lunes. La cinta va martes y jueves (desde abril, el jueves, 4 × 4): el viernes ya hay pierna por la mañana y pádel a mediodía. El estudio, de lunes a viernes; el Duolingo, los siete días.
 
 ## Tus mañanas y tus tardes
 
@@ -244,7 +246,7 @@ De lunes a viernes, además: la comida, de 13:00 a 14:00 (el viernes, de 15:00 a
 | 07:15 | **Estudio** | De lunes a viernes, 30 minutos con temporizador: un solo curso, en la mesa, sin correo ni mensajes. El miércoles, a las 8:45. |
 | 07:45 | **Desayuno** | Solo los días de gimnasio: el del menú con el cazo de proteína, sentado y sin pantalla. El café, con filtro de papel y mejor descafeinado. Han pasado 11 horas desde la cena. Los días sin gimnasio, agua; el miércoles y el domingo sin partido, hasta las 10:30. |
 | 08:15 | **Duolingo** | 20 minutos, los siete días. Es lo único del móvil antes de salir de casa, con el «no molestar» puesto. El miércoles, a las 9:15. |
-| 08:40 | **Gimnasio** | Lunes, pecho; martes, jueves y viernes, con Indi. Sesión de 50–55 minutos, y 25 de cinta martes y jueves. Los días sin gimnasio, 20 minutos andando a paso vivo, con luz de día. |
+| 08:40 | **Gimnasio** | Lunes, pecho; martes, jueves y viernes, con Indi. Sesión de 50–55 minutos, y 25 de cinta martes y jueves; desde abril, los jueves, 4 × 4 en vez de cinta. Los días sin gimnasio, 20 minutos andando a paso vivo, con luz de día. |
 | 10:15 | **Trabajo** | Alarma cada 45 minutos: 2–3 minutos de pie, con 15–20 sentadillas, un tramo de escaleras o un paseo por casa. Son los 250 pasos por hora que mide Google Health. Botella de agua a la vista. |
 | 10:30 | **Cazo y kiwi** | Solo el miércoles y el domingo sin partido, que no hay desayuno: uno de tus dos cazos de proteína con el kiwi de la merienda. El otro cazo, de postre en la cena. |
 | 13:00 | **Comida** | Una hora. Tu 60 %, sentado, sin móvil y en no menos de 20 minutos. La verdura, lo primero, y el arroz, la patata o el pan, al final. Con ella: la creatina (5 g en un vaso grande de agua, 300–375 ml), la vitamina D y el omega 3. El viernes, de 15:00 a 16:00, después de la clase de pádel. |
@@ -254,7 +256,7 @@ De lunes a viernes, además: la comida, de 13:00 a 14:00 (el viernes, de 15:00 a
 | 17:30 | **Fin de la jornada y casa** | Ni correo ni mensajes de trabajo a partir de ahí. 25 minutos de ordenar y tareas de casa, de lunes a viernes: también suman pasos. Un lunes sí y otro no, la freidora de aire por dentro. |
 | 18:00 | **Lectura** | 45 minutos, de lunes a viernes, en papel y con el móvil en otra habitación. Es tu único rato de lectura del día: que no se lo coma nada. |
 | 18:45 | **Tarde libre** | Recados andando, los pasos que falten hasta 10.000 y vida social. El pádel no va por la tarde: viernes a las 13:30, sábado a las 10:00 y el partido, el domingo. |
-| 20:00 | **Cena** | Ligera y a la misma hora. Un minuto de respiración lenta antes de empezar. De postre, los 2 kiwis de la prueba de sueño. Con ella, el último vaso de agua. Es lo último del día: nada de picar después. |
+| 20:00 | **Cena** | Ligera y a la misma hora. Si es la avena y ha sido día de gimnasio, con un yogur +Proteínas natural, sin sabor. Un minuto de respiración lenta antes de empezar. De postre, los 2 kiwis de la prueba de sueño. Con ella, el último vaso de agua. Es lo último del día: nada de picar después. |
 | 20:45 | **Paseo** | 15 minutos después de cenar. |
 | 21:00 | **Ducha caliente** | 15 minutos, unas dos horas antes de apagar la luz: al salir baja la temperatura del cuerpo, y esa bajada es la señal de sueño. Solo agua: el jabón, en la ducha de después de entrenar. |
 | 21:45 | **Preparar lo de mañana** | Lo primero, el hilo dental (viernes y sábado, al llegar a casa). Después, 15 minutos de domingo a jueves: apuntar en papel lo pendiente, ropa, bolsa del gimnasio o de pádel, táper y el curso que toca. El móvil, a cargar fuera del dormitorio. El magnesio, si lo tomas. El martes de fútbol, en el descanso. |
@@ -298,7 +300,9 @@ Cuatro sesiones de 50–55 minutos, siempre en este orden: lo rápido primero, l
 - Potencia: lanzamiento de balón medicinal contra el suelo o remo explosivo con poco peso, 3 × 5.
 - Fuerza: dominadas con lastre (o jalón pesado) 3 × 4–6 y press militar 3 × 5–6.
 - Volumen: remo con barra o con mancuerna 3 × 8–10; remo en polea baja 3 × 10–12; elevaciones laterales 3 × 12–15; face pull 2 × 15; curl de bíceps 2 × 10–12.
-- Al acabar: 25 minutos de cinta con cuesta, como el martes.
+- Al acabar: 25 minutos de cinta con cuesta, como el martes. Es hasta el 29 de marzo.
+- Desde el jueves 1 de abril, intervalos 4 × 4: 8 minutos suaves, 4 bloques de 4 minutos fuertes (85–95 % de tu pulso máximo: solo salen frases cortas) con 3 minutos suaves entre ellos, y 3 de vuelta a la calma. Unos 35 minutos, en cinta con cuesta, bici o remo. Las dos primeras semanas, 2 y 3 bloques.
+- Si el viernes llegas a la pierna o al pádel con las piernas cargadas, un bloque menos. Y con menos de 6 horas de sueño, cinta suave.
 
 ### Viernes · Glúteo, femoral y core
 
@@ -319,14 +323,15 @@ Cuatro sesiones de 50–55 minutos, siempre en este orden: lo rápido primero, l
 
 ## Cardio suave: la base de todo lo demás
 
-- Martes y jueves, 25 minutos de cinta con cuesta al acabar el gimnasio: 6–8 % a 5 km/h, a un ritmo al que puedas hablar. Con el 11–12 % que usa él se gasta más por minuto, pero ya no es suave, y la intensidad te la pone el pádel.
+- Martes y jueves (desde abril, solo el martes), 25 minutos de cinta con cuesta al acabar el gimnasio: 6–8 % a 5 km/h, a un ritmo al que puedas hablar. Con el 11–12 % que usa él se gasta más por minuto, pero ya no es suave, y la intensidad te la pone el pádel.
+- Desde abril, el jueves cambia a intervalos 4 × 4: es lo que mejor sube el VO2 máx. En un ensayo con 40 hombres, tres veces por semana durante 8 semanas, subió un 7 %, bastante más que con cardio suave. Espera a abril porque en déficit ya tienes bastante con la fuerza y el pádel, y con uno a la semana basta: el vídeo pide dos, pero tus partidos ya son intensos.
 - Domingo sin partido: el paseo largo, o 40–50 minutos de carrera suave, a un ritmo al que puedas hablar.
 - El pádel hace de trabajo de intensidad. Andar en cuesta usa más grasa como combustible, pero eso no es perder más grasa al cabo del mes: lo decide lo que comes y gastas en todo el día.
 - Si llueve: 30 minutos andando, alternando 3 minutos rápido y 3 despacio, cinco veces.
-- Para la grasa visceral pide alta intensidad 3 días por semana (5 veces 1 minuto por encima del 80 % de tu pulso máximo, con 2 minutos suaves). Tus tres días de pádel ya lo son: no añadas más. Solo las semanas sin pádel, ese esquema en cuesta.
+- Para la grasa visceral pide alta intensidad 3 días por semana (5 veces 1 minuto por encima del 80 % de tu pulso máximo, con 2 minutos suaves). Tus tres días de pádel ya lo son: hasta abril no añadas más. Solo las semanas sin pádel, ese esquema en cuesta.
 - Lo suave no genera deuda: andar deprisa se puede hacer a diario, también después de una sesión dura. De sus cinco errores, el primero fue entrenar siempre a tope sin esa base.
 
-*Vídeos: [grasa abdominal](https://www.youtube.com/watch?v=P04Ilq92aDw) · [autofagia](https://www.youtube.com/watch?v=y7_qy76qVms) · [10.000 pasos](https://www.youtube.com/watch?v=i24pOqZbVUw) · [hígado graso](https://www.youtube.com/watch?v=DJ0wgkmRISQ) · [grasa visceral](https://www.youtube.com/watch?v=sQWhdpdV5YQ) · [sus 5 errores](https://www.youtube.com/watch?v=ClUrWefSs6c) · [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y).*
+*Vídeos: [grasa abdominal](https://www.youtube.com/watch?v=P04Ilq92aDw) · [autofagia](https://www.youtube.com/watch?v=y7_qy76qVms) · [10.000 pasos](https://www.youtube.com/watch?v=i24pOqZbVUw) · [hígado graso](https://www.youtube.com/watch?v=DJ0wgkmRISQ) · [grasa visceral](https://www.youtube.com/watch?v=sQWhdpdV5YQ) · [sus 5 errores](https://www.youtube.com/watch?v=ClUrWefSs6c) · [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y) · [testosterona paso a paso](https://www.youtube.com/watch?v=xPzPz4cc7OA) · [intervalos 4 × 4 (ensayo)](https://pubmed.ncbi.nlm.nih.gov/17414804/).*
 
 ## Pádel
 
@@ -420,7 +425,7 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 ## Lo que suma el segundo canal
 
 - Son los 21 vídeos del canal «Dr. Veller». Los títulos prometen de más (ninguna bebida destapa arterias y ningún alimento mata el cáncer) y no he podido comprobar quién habla en cada uno: he cogido solo lo que se sostiene al mirarlo en los estudios.
-- En el plato: brócoli con mostaza en dos comidas de cada semana, arándanos y canela de Ceilán en la avena de la cena, la mitad de jamón y el arroz suelto lavado, cocido en mucha agua y escurrido. Y, desde el 1 de enero, tus tortitas de tofu en lugar de una comida de carne las semanas 2 y 5.
+- En el plato: brócoli con mostaza en dos comidas de cada semana, arándanos y canela de Ceilán en la avena de la cena, la mitad de jamón y el arroz suelto lavado, cocido en mucha agua y escurrido. Y tu kebab de tofu, los viernes a mediodía: en cuatro de cada cinco semanas, una comida menos de carne.
 - En la mesa: primero la verdura, luego la proteína y, al final, el arroz, la patata o el pan. En personas con prediabetes la glucosa subió un 39 % menos; a la larga, en diabéticos, no se ha visto que mejore a los consejos de siempre. No cuesta nada y ayuda a comer despacio.
 - En la compra: pan con «harina integral» como primer ingrediente, listas cortas y nada «parcialmente hidrogenado».
 - En el cuerpo: hilo dental cada noche, talones arriba y abajo cuando toca estar sentado, dos minutos de respiración antes del móvil y el pulso a mano el día de la tensión.
@@ -441,6 +446,18 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 - 7. Fármacos (semaglutida y similares): los pone como último escalón y con receta. No es tu caso; se habla con el médico.
 
 *Vídeos: [grasa visceral](https://www.youtube.com/watch?v=sQWhdpdV5YQ) · [estrés y envejecimiento](https://www.youtube.com/watch?v=gJbuSRykwmk) · [hormonas después de los 35](https://www.youtube.com/watch?v=wMIlL824Ses).*
+
+## Desde el 30 de marzo: salir del déficit
+
+- Por qué: un déficit largo baja la testosterona, y a quien ya está delgado, entrena mucho y come poco se la baja más. Ahora te toca perder grasa, que es lo que la sube; cerca del 14 % pasas a ser el otro caso. Lo decidiste el 1 de enero.
+- Cómo: 200 kcal más al día cada semana, hasta que la media del peso lleve dos semanas quieta. Calculo que te quedarás cerca de 2.600 kcal al día de media. Es una estimación mía: manda la báscula.
+- Primera subida, la grasa buena: una cucharada de aceite de oliva en crudo (10 ml) y medio aguacate pequeño (70 g). Ahora la grasa ronda el 23 % de tus calorías, y en los vídeos piden cerca del 30 %.
+- Segunda subida: 30 g de pistachos o de cacahuetes naturales. Tercera: más arroz, patata, avena o pan en la comida de los días de gimnasio y de pádel.
+- La proteína no baja: 160–170 g. El menú de los dos tampoco cambia: lo que se añade es solo tuyo.
+- Los primeros 7–10 días la báscula puede subir 1 kg: es agua y comida en camino. Si la cintura no sube, vas bien. Si sube dos semanas seguidas, te quedas en la cantidad de la semana anterior.
+- Si llegas al 14 % antes, se empieza antes. Si el 29 de marzo te falta poco, también se empieza: no alargues el déficit.
+
+*Vídeos: [testosterona paso a paso](https://www.youtube.com/watch?v=xPzPz4cc7OA) · [testosterona a los 62](https://www.youtube.com/watch?v=amKp_yhOzDM) · [7 expertos en obesidad](https://www.youtube.com/watch?v=DNps3U9TiW4) · [hormonas después de los 35](https://www.youtube.com/watch?v=wMIlL824Ses) · [testosterona y pérdida de peso (metaanálisis)](https://pubmed.ncbi.nlm.nih.gov/24092765/) · [dietas bajas en grasa y testosterona (6 ensayos)](https://arxiv.org/pdf/2204.00007).*
 
 ## Matices en tus recetas
 
@@ -513,11 +530,13 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 
 - Solo el 2 % de los hombres de 40 a 79 años tiene la testosterona baja de verdad. Lo que la baja en el resto se arregla: grasa visceral, poco sueño y estrés. Tu plan va justo a las tres.
 - Lo que la sube: perder esa grasa, dormir 7 horas y media y la parte pesada de las sesiones (3 series de 4–6 repeticiones).
+- Lo que la baja y ya evitas: comer muy por debajo de lo que gastas durante meses (por eso se sale del déficit el 30 de marzo), muy poca grasa en la dieta y dormir 5 horas. En un estudio con 10 hombres jóvenes, una semana así la bajó entre un 10 y un 15 %.
+- Zinc, magnesio, vitamina D y omega 3 solo la mueven si te faltan. El zinc te sale 54 en tu test: ni probarlo sin una analítica.
 - El deseo es un marcador de salud. Si baja mientras pierdes peso, es señal de freno, no de suplemento.
 - Calor fuera: ni portátil sobre las piernas ni ropa interior muy ajustada. La sauna a 80–90 °C dos veces por semana baja el recuento de espermatozoides; al dejarla, se recupera.
 - Maca, arginina, ginseng, fenogreco y tribulus: él mismo dice que ayudan «un poco» y solo sobre una buena base. Fuera.
 
-*Vídeos: [hormonas después de los 35](https://www.youtube.com/watch?v=wMIlL824Ses) · [libido](https://www.youtube.com/watch?v=WCp7vPK7nDI) · [salud testicular](https://www.youtube.com/watch?v=dhnYDJ4Vz8g) · [erección](https://www.youtube.com/watch?v=o-pKuh8To8Q).*
+*Vídeos: [hormonas después de los 35](https://www.youtube.com/watch?v=wMIlL824Ses) · [libido](https://www.youtube.com/watch?v=WCp7vPK7nDI) · [salud testicular](https://www.youtube.com/watch?v=dhnYDJ4Vz8g) · [erección](https://www.youtube.com/watch?v=o-pKuh8To8Q) · [testosterona paso a paso](https://www.youtube.com/watch?v=xPzPz4cc7OA) · [testosterona a los 62](https://www.youtube.com/watch?v=amKp_yhOzDM) · [dormir 5 horas y testosterona (ensayo)](https://pubmed.ncbi.nlm.nih.gov/21632481/).*
 
 ## Para que decidas tú
 
@@ -537,7 +556,7 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 | :--- | :--- | :--- |
 | **Creatina** | Misma dosis (5 g), nueva pauta: todos los días con la comida de mediodía, disuelta en 300–375 ml de agua y recién hecha. Si te cuesta tanta agua, en 150–200 ml de agua templada (50–60 °C, nunca hirviendo) también se disuelve. Ni en zumo ni preparada de antes. | Cambio de pauta |
 | **Proteína whey** | Durante el mes del intestino, sin edulcorantes ni lecitina de soja (sabor neutro, o aislada si la leche te sienta regular). | Cambio de producto |
-| **Vitamina D3** | Sigue con 1.000–2.000 UI a mediodía y pide la 25-OH vitamina D y el calcio. El endocrino apunta a 40–60 ng/mL, que suele pedir 2.000–4.000 UI al día; las guías oficiales se conforman con 20–30. No subas de 2.000 sin analítica; por encima de 80 ng/mL no hay más beneficio y sí más riesgo. No la cortes en marzo por calendario: sigue hasta la analítica de finales de marzo, porque al perder grasa el nivel puede caer. Si no sube, antes de aumentar la dosis se miran el magnesio y el intestino. | Con tu médico |
+| **Vitamina D3** | Sigue con 1.000–2.000 UI a mediodía y pide la 25-OH vitamina D y el calcio. El endocrino apunta a 40–60 ng/mL, que suele pedir 2.000–4.000 UI al día; las guías oficiales se conforman con 20–30. No subas de 2.000 sin analítica; por encima de 80 ng/mL no hay más beneficio y sí más riesgo. No la cortes en marzo por calendario: sigue hasta que la analítica diga cuánta te hace falta, porque al perder grasa el nivel puede caer. Si no sube, antes de aumentar la dosis se miran el magnesio y el intestino. | Con tu médico |
 | **Psyllium** | 5 g antes de la comida; a las dos semanas, 5 g también antes de la cena. Siempre con un vaso grande de agua y separado 2 horas de cualquier medicamento. | Propuesta nueva, con tu médico |
 | **Omega 3 y magnesio** | Como están. En el omega 3 cuenta la suma de EPA y DHA: 300 mg por cápsula, 600 al día con dos, lejos de los 1.500 a partir de los que se ha visto más arritmia en personas de riesgo. En el magnesio, la cifra de «elemental»: 250 mg al día como mucho, nunca con enfermedad de riñón y no el día que juntes mucho sudor e ibuprofeno. El magnesio hace falta para activar la vitamina D, pero con legumbres, pipas de calabaza y cacao no te falta. | Sin cambios |
 | **Melatonina** | Solo si hay que recolocar el horario: 1 mg una hora antes de acostarte, unas semanas. Más de 2 mg es medicamento con receta. | Opcional |
@@ -566,8 +585,10 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 
 ### Cuándo repetir
 
-- Colesterol, a las 8 semanas del plan. Hígado y vitamina D, a finales de marzo, al acabar las 12 semanas; la vitamina D, también a los 3 meses de cualquier cambio de dosis. Riñón y dentista, una vez al año: las encías inflamadas suben el riesgo de ictus.
-- Testosterona, solo si hay síntomas (menos deseo, menos erecciones matutinas): en ayunas y antes de las 10:00. Lo que la sube de verdad es perder grasa visceral, dormir y la fuerza pesada.
+- Dos veces este año: ahora y en junio, no a finales de marzo. Al acabar el déficit las hormonas salen más bajas de lo que son; en junio llevarás dos meses comiendo normal.
+- El día: un jueves a primera hora, en ayunas. El miércoles no hay gimnasio, y una sesión dura del día antes mueve la testosterona y las transaminasas. El desayuno y el gimnasio de ese jueves, después de la extracción.
+- Si el LDL de ahora sale alto, el colesterol se repite a las 8 semanas del plan, sin esperar a junio. La vitamina D, a los 3 meses de cualquier cambio de dosis. Riñón y dentista, una vez al año: las encías inflamadas suben el riesgo de ictus.
+- Testosterona, opcional, y se habla con tu médico: si la pides, total y libre, en ayunas y antes de las 10:00. Con síntomas (menos deseo, menos erecciones al despertar) deja de ser opcional. Una cifra baja se repite otro día antes de darla por buena.
 
 ### Cuándo no esperar
 
@@ -591,7 +612,7 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 | Baños de hielo, mazas, estimulador del nervio vago, colchón | No hacen falta para tu objetivo, y todos llegan con patrocinio o código de descuento. |
 | Bicarbonato antes de entrenar | Mucho sodio y muchos problemas digestivos para un beneficio que el pádel no aprovecha. |
 | Tadalafilo, estatinas, testosterona, semaglutida | Son medicamentos: los cuenta bien, pero se hablan con tu médico, no se sacan de un vídeo. |
-| Más alta intensidad (HIIT 3 días) y 2 horas de cardio suave | Tus tres días de pádel ya son la intensidad, y lo suave lo ponen la cinta y los paseos. Con 800 kcal de déficit, añadir más es lo que él mismo llama su peor error. |
+| Más alta intensidad hasta finales de marzo (HIIT 3 días) y 2 horas de cardio suave | Tus tres días de pádel ya son la intensidad, y lo suave lo ponen la cinta y los paseos. Con 800 kcal de déficit, añadir más es lo que él mismo llama su peor error. En abril entra un día, el 4 × 4 del jueves. |
 | Brotes de brócoli crudos casi a diario; té verde o mate entre horas | Brócoli al vapor con mostaza dos veces por semana; el té y el mate, fuera por tu test. |
 | Suplementos para la piel y para el deseo | Colágeno, niacinamida, Polypodium, silicio, maca, arginina, ginseng: efectos pequeños según él mismo, y varios llegan con su marca o su máster detrás. |
 | El chupito de ajo y limón en ayunas | Tres dientes de ajo crudos, con el ajo en 43 en tu test. Las cifras que da salen de extractos, y ninguna bebida destapa arterias. |

@@ -1,10 +1,10 @@
 """Exporta los datos del plan a JSON y genera la página del mes."""
 import json, re
 from pathlib import Path
-from plan import R, SEMANAS, DIAS, TIPO, FUERA, LIBRE, NO_PLATO, CAMBIOS, PREP, BATCH, NORMAS, NOTA_COMPRA, total_dia
+from plan import R, SEMANAS, DIAS, TIPO, FUERA, LIBRE, NO_PLATO, CAMBIOS, PREP, BATCH, NORMAS, NOTA_COMPRA, total_dia, con_yogur
 from shop import lista, opcional_bigmac
 from lib import macros_receta
-from yo import dia_yo, plan_yo, miles, reglas, BATIDO, PREPADEL
+from yo import dia_yo, plan_yo, miles, reglas, BATIDO, PREPADEL, YOGUR
 from rutina import rutina
 from consejos import PLATOS, salud, comprobar as comprobar_salud
 from plan import pescados_semana, UMBRAL_PROTEINA
@@ -45,18 +45,20 @@ for s in SEMANAS:
     dias = []
     for i, fila in enumerate(s["filas"]):
         kc, p = total_dia(fila); _, m, d = s["fechas"][i].split("-")
+        yogur = con_yogur(s, i)      # la avena de los días de gimnasio, con su yogur para cada uno
+        if yogur: kc += YOGUR[0]; p += YOGUR[1]
         yo = None
         if not (fila[1] in NO_PLATO and fila[3] in NO_PLATO):
-            y = dia_yo(fila)
+            y = dia_yo(fila, con_yogur(s, i))
             yo = {k: y[k] for k in ("base", "base_p", "des", "des_p", "indi", "indi_p", "wm")}
         dias.append(dict(nombre=DIAS[i], fecha=s["fechas"][i], n=int(d), mes=MESES[m], tipo=TIPO[i], kcal=round(kc), prot=round(p),
-                         fuera=fila[3] == FUERA, libre=("comida y cena libres" if fila[1] == LIBRE else "cena libre") if fila[3] == LIBRE else "", comidas=[["Desayuno", fila[0]], ["Comida", fila[1]], ["Merienda", fila[2]], ["Cena", fila[3]]],
+                         fuera=fila[3] == FUERA, libre=("comida y cena libres" if fila[1] == LIBRE else "cena libre") if fila[3] == LIBRE else "", yogur=yogur, comidas=[["Desayuno", fila[0]], ["Comida", fila[1]], ["Merienda", fila[2]], ["Cena", fila[3]]],
                          prep=prep_dia[i], yo=yo))
     compra = [dict(h=sec, items=items) for sec, items in lista(s).items()]
     bigmac = not any("FF2" in fila for fila in s["filas"])      # si la Big Mac ya está en el menú de la semana, no se ofrece el sábado
     semanas.append(dict(num=s["num"], ciclo=s.get("ciclo"), bigmac=bigmac, titulo=s["titulo"], corto=f"{dias[0]['n']} {dias[0]['mes']}", inicio=s["fechas"][0], fin=s["fechas"][-1],
                         antes=antes, dias=dias, compra=compra, salmon="salmón" in pescados_semana(s), opcional=opcional_bigmac(), batch=BATCH[s["num"]], nota_compra=NOTA_COMPRA.get(s["num"])))
-yo_plan = plan_yo([s for s in SEMANAS if s["num"] >= 8]); yo_plan.update(batido=list(BATIDO), pre=list(PREPADEL), umbral=UMBRAL_PROTEINA)
+yo_plan = plan_yo([s for s in SEMANAS if s["num"] >= 8]); yo_plan.update(batido=list(BATIDO), pre=list(PREPADEL), yogur=list(YOGUR), umbral=UMBRAL_PROTEINA)
 data = dict(recetas=recetas, semanas=semanas, normas=NORMAS, yo=yo_plan, reglas=reglas(), rutina=rutina(), salud=salud())
 AQUI = Path(__file__).resolve().parent
 plantilla = (AQUI / "plantilla.html").read_text()

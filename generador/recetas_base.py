@@ -132,7 +132,7 @@ R.update({
 R["TAC"]["batch"] = "El pollo, asado y desmenuzado en el batch del domingo (y la zanahoria, rallada). El día que los comas, solo haces las bases y montas."
 R["CRI"]["batch"] = "En el batch, los solomillos en la leche con el pimentón, al congelador; pásalos a la nevera la noche antes y haz entonces la mayonesa. El rebozado y la airfryer, al momento."
 R["FAJ"]["batch"] = "El pollo, asado y desmenuzado en el batch del domingo, y la juliana, cortada. El día que las comas: pocha las verduras, calienta el pollo con ellas y haz el pan nube."
-R["KEB"]["batch"] = "En el batch, el pollo en su marinado (al congelador si es para el jueves o el viernes; a la nevera si es para el lunes) y la salsa blanca. Las patatas y la plancha, al momento."
+R["KEB"]["batch"] = "En el batch, el pollo en su marinado (al congelador si es para el jueves o el viernes; a la nevera si es para el lunes o el martes) y la salsa blanca. Las patatas y la plancha, al momento."
 R["FIN"]["batch"] = "Se marinan la noche antes; el rebozado y la airfryer, al momento."
 R["FF2"]["batch"] = "Al momento, con la carne picada comprada el mismo día."
 
@@ -190,6 +190,7 @@ R["CENAC"] = dict(tipo="cena", nombre="Avena con leche y cacao", fuente="Tu cena
        ("cacao", 8, "{1|cucharada rasa|cucharadas rasas} de cacao puro en polvo, sin azúcar (unos {8} g)"),
        ("arandanos", 80, "{80} g de arándanos (congelados valen igual)"),
        ("x:Canela de Ceilán", 0, "{1/4|cucharadita|cucharaditas} de canela de Ceilán (no la cassia, que es la normal del súper)")])],
+   nota="Los días de gimnasio (lunes, martes y jueves), además, un yogur +Proteínas natural, sin sabor, para cada uno: encima o de postre. Son 12 g de proteína y unas 60 kcal más, que no están en las cifras de la receta y sí en las del día.",
    pasos=["Pon la avena en un bol con la leche, el cacao y la canela y remueve bien. Añade los arándanos, sin descongelar.",
           "Caliente: 2–3 minutos de microondas, removiendo a mitad. Fría: déjala reposar unos minutos para que la avena se ablande y los arándanos se descongelen."])
 R["CENAV"] = dict(tipo="cena", nombre="Bol de avena con leche, cereal y plátano", fuente="Cena sencilla, sin receta de internet",
@@ -214,8 +215,8 @@ R["MISO"] = dict(tipo="comida", nombre="Ternera melosa al miso y ajo con arroz",
           "Desmenúzala con dos tenedores dentro de su salsa. Si queda muy líquida, destapa y deja que reduzca unos minutos.",
           "Lava el arroz 2 o 3 veces en agua fría, removiéndolo con la mano, hasta que el agua salga casi clara. Cuécelo el tiempo del paquete en mucha agua (al menos 6 partes por una de arroz) y escúrrelo. Las judías verdes, 6–8 minutos al vapor o salteadas.",
           "Sirve la carne con su salsa sobre el arroz, las judías al lado y la cebolleta y el sésamo por encima."])
-# La receta que escribió Guillermo el 1 de enero de 2027: va en las semanas 2 y 5 del ciclo, en el sitio de una comida de carne
-R["TOFUTOR"] = dict(tipo="comida", nombre="Tortitas de tofu especiado al horno con salsa de yogur", fuente="Receta que pasaste (1 de enero)",
+# La receta que escribió Guillermo el 1 de enero de 2027: va los viernes a mediodía (menos el de la semana 4, que ya lleva el kebab de pollo)
+R["TOFUTOR"] = dict(tipo="comida", nombre="Kebab de tofu especiado al horno con salsa de yogur", fuente="Receta que pasaste (1 de enero)",
    tupper="El tofu, ya horneado: 3 días en la nevera o congelado. Las tortitas, la salsa, el tomate y los canónigos, al momento",
    grupos=[("Tofu especiado", [("tofu", 200, "{200} g de tofu firme, en láminas finas"), ("yogur_prot", 30, "{1|cucharada grande|cucharadas grandes} de yogur +Proteínas natural"),
        ("x:Pimentón dulce", 0, "{1/4|cucharadita|cucharaditas} de pimentón"), ("x:Comino", 0, "{1/4|cucharadita pequeña|cucharaditas pequeñas} de comino"),
@@ -231,7 +232,7 @@ R["TOFUTOR"] = dict(tipo="comida", nombre="Tortitas de tofu especiado al horno c
           "Calienta las tortitas, unos segundos por lado en una sartén sin aceite.",
           "Monta: canónigos, un poco del tomate y el tofu con su salsa. El tomate, en poca cantidad, para que la tortita no se ablande.",
           "Con pollo en lugar de tofu: {170} g de solomillos en tiras, con el mismo adobo y el mismo horno, hasta que no queden rosas por dentro. Ese día cuenta como plato de pollo (como mucho, 2 a la semana)."])
-R["TOFUTOR"]["batch"] = "En el batch: el tofu, en su adobo desde el principio y 15–20 minutos de horno al final. A la nevera si es para el martes; al congelador si es para el jueves. El día que se come: tofu recalentado 3–4 minutos en la airfryer, salsa, tomate rallado y montar (10 minutos)."
+R["TOFUTOR"]["batch"] = "En el batch: el tofu, en su adobo desde el principio y 15–20 minutos de horno al final. Como es para el viernes, al congelador, y a la nevera el jueves por la noche. El día que se come: tofu recalentado 3–4 minutos en la airfryer, salsa, tomate rallado y montar (10 minutos)."
 R["MISO"]["batch"] = "En el batch, en la Le Creuset a fuego mínimo desde el principio de la tanda de mediodía (2 h 30 a 3 horas, casi sola): 4 días en la nevera o congelada. Nunca la misma semana que el estofado, que usa la misma olla."
 R["CARRI"] = dict(tipo="comida", nombre="Carrilleras de ternera al estilo Pedro Ximénez con puré",
    fuente="Tu receta (captura del 3 de diciembre); en vídeo, Las Recetas de MJ, y con los tiempos para ternera, Food and Glory",

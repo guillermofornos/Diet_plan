@@ -5,11 +5,12 @@ Entrena 4 días de gimnasio (lunes, pecho por su cuenta; martes, jueves y vierne
 pádel 2 clases y 1 partido a la semana. Su plan de comida va por tipo de día (gimnasio, pádel o sin entreno); la semana, las
 sesiones y el sueño están en `rutina.py` (pestaña «Rutina» y `RUTINA_SEMANAL.md`).
 """
-from plan import R, NO_PLATO, macros_receta
+from plan import R, NO_PLATO, macros_receta, con_yogur, CICLO, CENA_POR_DEFECTO, SEMANALES
 
 REPARTO = 0.6                 # su parte de la comida y la cena
 FACTOR = REPARTO * 2          # las recetas tienen las kcal por persona (el 50 %)
 BATIDO = (120, 24)            # 1 cazo de proteína whey (30 g)
+YOGUR = (62, 12)              # 1 yogur +Proteínas natural (120 g): con la avena de la cena los días de gimnasio, uno para cada uno (plan.con_yogur)
 PREPADEL = (178, 6)           # 1 tostada integral (50 g) con medio plátano, antes del pádel (hasta el 1 de enero de 2027, con jamón serrano)
 
 
@@ -18,9 +19,10 @@ def _m(k):
     return kc, p
 
 
-def dia_yo(fila):
+def dia_yo(fila, yogur=False):
     """Kcal y proteína de Guillermo un día del menú, según lo que entrene.
-    Sin entreno y con pádel: sin desayuno y 2 cazos de proteína (el miércoles y el domingo sin partido, uno a las 10:30). Con gimnasio: el desayuno del menú y 1 cazo."""
+    Sin entreno y con pádel: sin desayuno y 2 cazos de proteína (el miércoles y el domingo sin partido, uno a las 10:30). Con gimnasio: el desayuno del menú y 1 cazo.
+    `yogur`: la cena es la avena y ese día lleva su yogur (va entero, uno para cada uno, no al 60 %)."""
     d, c, me, ce = fila
     k = p = 0.0
     partes = {}
@@ -30,6 +32,7 @@ def dia_yo(fila):
             partes[slot] = round(FACTOR * kc)
             k += FACTOR * kc; p += FACTOR * pr
     kc, pr = _m(me); k += kc; p += pr
+    if yogur: k += YOGUR[0]; p += YOGUR[1]; partes["Cena"] += YOGUR[0]
     wm = int(any(i == "whey" for _, ings in R[me]["grupos"] for i, _q, _t in ings))   # merienda de batido: va aparte de sus cazos
     dk, dp = _m(d)
     base, base_p = k, p                      # su 60 % de comida y cena + la merienda, sin desayuno ni batidos
@@ -38,6 +41,7 @@ def dia_yo(fila):
         if key not in NO_PLATO:
             kc2, pr2 = _m(key); indi += (2 - FACTOR) * kc2; indi_p += (2 - FACTOR) * pr2
     kc2, pr2 = _m(me); indi += kc2 + dk; indi_p += pr2 + dp
+    if yogur: indi += YOGUR[0]; indi_p += YOGUR[1]
     sin = (k + 2 * BATIDO[0], p + 2 * BATIDO[1])
     padel = (sin[0] + PREPADEL[0], sin[1] + PREPADEL[1])
     gym = (k + BATIDO[0] + dk, p + BATIDO[1] + dp)
@@ -49,8 +53,7 @@ def dia_yo(fila):
 
 def medias(semanas):
     """Media de kcal y proteína por tipo de día (solo días con comida y cena en casa)."""
-    filas = [f for s in semanas for f in s["filas"] if f[1] not in NO_PLATO and f[3] not in NO_PLATO]
-    ds = [dia_yo(f) for f in filas]
+    ds = [dia_yo(f, con_yogur(s, i)) for s in semanas for i, f in enumerate(s["filas"]) if f[1] not in NO_PLATO and f[3] not in NO_PLATO]
     med = lambda k: round(sum(d[k] for d in ds) / len(ds))
     return {k: med(k) for k in ("sin", "sin_p", "padel", "padel_p", "gym", "gym_p")}
 
@@ -83,6 +86,7 @@ def plan_yo(semanas):
             ("Días de gimnasio (lunes, martes, jueves y viernes)", [
                 "El desayuno del menú, a las 7:45: después del estudio y antes del Duolingo y del gimnasio (8:40). Si te pesa al entrenar, deja la tostada para la vuelta.",
                 "Con él, 1 cazo de proteína (con agua, con leche o dentro del batido del desayuno).",
+                "Si la cena es la avena, con ella un yogur +Proteínas natural, sin sabor: eran los días con menos proteína. Ya está sumado en tus kcal del día y en la lista de la compra, que lo pone en packs de 4.",
                 "El viernes hay, además, clase de pádel a las 13:30: a las 12:30, la fruta de la merienda; la comida, al acabar (15:00), y el resto de la merienda, a media tarde. El segundo cazo no hace falta.",
             ]),
             ("Días de pádel sin gimnasio (la clase del sábado y el partido del domingo)", [
@@ -107,7 +111,7 @@ def plan_yo(semanas):
             ]),
             ("Fin de semana", [
                 "Viernes y sábado, cena fuera: en la mesa a las 20:30 como tarde, un plato de proteína con verdura, sin pan ni fritos, y las 3 cervezas de la semana, con un vaso de agua entre una y otra.",
-                "Domingo, vuelta al plan: pescado a mediodía y cena ligera.",
+                "Domingo, vuelta al plan: pescado a mediodía y cena ligera. Y el lunes, a mediodía, el pescado de horno.",
             ]),
             ("Cómo saber si funciona", [
                 "Pésate cada mañana en ayunas y mira la media de la semana, no el dato de un día.",
@@ -130,8 +134,8 @@ def plan_yo(semanas):
              "Con la comida de mediodía, todos los días a la misma hora, disuelta en un vaso grande de agua (300–375 ml) y recién hecha: con poca agua da gases y molestias. En agua templada (50–60 °C) bastan 150–200 ml. Sin fase de carga."),
             ("Omega 3 (MyProtein)", "2 cápsulas al día; 1 las semanas con salmón (la 1 y la 3 del ciclo).",
              "Con la comida, que lleva algo de grasa. En la etiqueta cuenta la suma de EPA y DHA: 300 mg por cápsula, 600 al día. El riesgo de arritmia del que avisan los vídeos empieza por encima de 1.500 mg en personas con riesgo del corazón: no subas de tus 2 cápsulas por tu cuenta."),
-            ("Vitamina D3", "1.000–2.000 UI al día, desde octubre y hasta la analítica de finales de marzo.",
-             "Con la comida, nunca por la noche. Pide en la próxima analítica la vitamina D (25-OH) y el calcio, y ajusta la dosis con tu médico: por encima de 80 ng/mL hay más riesgo y ningún beneficio."),
+            ("Vitamina D3", "1.000–2.000 UI al día, desde octubre y hasta que la próxima analítica diga cuánta te hace falta.",
+             "Con la comida, nunca por la noche. Pide en la analítica (ahora y en junio) la vitamina D (25-OH) y el calcio, y ajusta la dosis con tu médico: por encima de 80 ng/mL hay más riesgo y ningún beneficio."),
             ("Magnesio (bisglicinato), opcional", "200–250 mg de magnesio «elemental»: es la cifra pequeña de la etiqueta, no la del bisglicinato.",
              "30 minutos antes de dormir, si duermes mal o te dan calambres después del pádel. El tope europeo para suplementos son 250 mg al día. Con enfermedad de riñón, no sin tu médico; y tampoco el día que tomes ibuprofeno después de sudar mucho."),
             ("Nada de", "Pre-entrenos ni bebidas energéticas (la cafeína sale 50 en tu test), quemagrasas ni BCAA.",
@@ -142,12 +146,13 @@ def plan_yo(semanas):
 
 def reglas():
     """Todo lo acordado para el menú, para la pestaña «Tú» de la página."""
+    cenas = [f[3] for s in CICLO for f in s if f[3] not in NO_PLATO]; avena = cenas.count(CENA_POR_DEFECTO)
     return [
         ("Normas por defecto", [
             "Cuando al día le falta proteína (no llega a 120 g por persona, lo que pone cada día del menú), la merienda de los dos es un batido de proteínas con leche y fruta en vez de las natillas.",
-            "El día que a mediodía hay pollo o carne de ternera o de cerdo, la cena es avena con leche y una cucharada de cacao (desde el 28 de diciembre). Cuenta la carne como tal, también la picada; el jamón de las lentejas o del arroz tres delicias, no. Las cenas fuera no cambian.",
-            "Esos días la merienda es casi siempre el batido, y aun así quedan algo por debajo de los demás: unos 160 g de proteína para ti y unos 100–110 g para Indi.",
-            "Con eso, y con los dos platos de pollo que entraron el 29 de diciembre en el sitio de la ensaladilla de pasta (lo elegiste tú), quedan 13 cenas en casa por vuelta: 8 de tus recetas de cena y la ensalada de huevo de cada semana. Salen las dos sopas de pollo (la cremosa y la casera) y la Big Mac Fit, que sigue como opción para los sábados que cenéis en casa.",
+            "El día que a mediodía hay pollo o carne de ternera o de cerdo, la cena es avena con leche y una cucharada de cacao (desde el 28 de diciembre). Cuenta la carne como tal, también la picada; el jamón de las lentejas, no. Las cenas fuera no cambian.",
+            "Los días de gimnasio que la cena es la avena (lunes, martes y jueves), un yogur +Proteínas natural, sin sabor, para cada uno (desde el 4 de enero): 12 g de proteína más. El miércoles no hace falta: el segundo cazo va de postre.",
+            f"Con eso quedan, en cada vuelta, {avena} cenas de avena y {len(cenas) - avena} con receta: {len(set(cenas) - {CENA_POR_DEFECTO} - SEMANALES)} tuyas y la ensalada de huevo de cada semana. Salen las dos sopas de pollo (la cremosa y la casera) y la Big Mac Fit, que sigue como opción para los sábados que cenéis en casa.",
             "Cuando falta una receta de cena, la cena es también la avena con leche y cacao.",
             "Si me pasas una receta que ya está, te lo digo y la trato como favorita: entra tan a menudo como dejan las normas (la ensalada de huevo y gambas ya va cada semana).",
         ]),
@@ -158,13 +163,13 @@ def reglas():
         ]),
         ("Tus recetas", [
             "Las que pasas tú (enlace, foto, captura o texto) quedan apuntadas como tuyas y tienen prioridad sobre las demás: entran todas en el ciclo, y si hay que hacer sitio o elegir, se quedan las tuyas.",
-            "Fuera del ciclo quedan la ternera a la jardinera, porque es el mismo guiso que tu estofado, y las tres cenas que cedieron su día a la avena: la sopa cremosa, la sopa casera y la Big Mac Fit. La crema de zanahoria entra con una tosta de jamón y mozzarella en vez del calamar, porque el pescado no va de cena.",
-            "El 1 de enero entraron tus tortitas de tofu en el sitio de una comida de carne: el jueves de la semana 2 (había albóndigas, que siguen en la 5) y el martes de la semana 5 (había solomillo al piquillo, que no era tuyo y sale del ciclo). Tu kebab se les parece mucho, así que pasa a la semana 4, y tu crispy, a la 2.",
-            "Las comidas de táper que ha buscado Claude (magro en salsa, arroz tres delicias, pastel de carne, solomillos a la barbacoa y gratinado de pollo al curry) no son tuyas: cualquier receta que pases les quita el sitio.",
-            "El 29 de diciembre salieron la ensaladilla de pasta y el fish & chips, que no te convencían: en su sitio van los solomillos a la barbacoa (semana 3), el gratinado de pollo al curry (semana 5) y, el sábado de la semana 5, lenguado o gallos al horno (el que haya en la pescadería).",
+            "Fuera del ciclo quedan la ternera a la jardinera, porque es el mismo guiso que tu estofado, y tres cenas: las dos sopas, porque llevan pollo y las semanas con sitio ya tienen sus 2 platos, y la Big Mac Fit, porque es carne roja y la semana con sitio ya lleva dos platos. La crema de zanahoria entra con una tosta de jamón y mozzarella en vez del calamar, porque el pescado no va de cena.",
+            "Tu kebab de tofu (1 de enero) va los viernes a mediodía, que esa noche cenáis fuera, y ha quitado el sitio al arroz tres delicias con tofu y al solomillo al piquillo, que no eran tuyos y salen del ciclo. El viernes de la semana 4 hay magro: esa semana ya toca tu kebab de pollo, el martes, y se parecen mucho. Es la tercera excepción a no repetir plato de una semana a otra, con la ensalada de huevo y la avena.",
+            "Las comidas de táper que ha buscado Claude (magro en salsa, pastel de carne, solomillos a la barbacoa y gratinado de pollo al curry) no son tuyas: cualquier receta que pases les quita el sitio.",
+            "El 29 de diciembre salieron la ensaladilla de pasta y el fish & chips, que no te convencían: en su sitio van los solomillos a la barbacoa (sábado de la semana 3), el gratinado de pollo al curry (sábado de la semana 5) y el lenguado o los gallos al horno (lunes de la semana 5; el que haya en la pescadería).",
         ]),
         ("Comidas", [
-            "Ningún plato se repite dentro de la semana ni de una semana a la siguiente, y tampoco el mismo tipo de plato aunque sea otra receta: entre unas lentejas y las siguientes, una semana sin lentejas; igual con los garbanzos y con los guisos de ternera. Lentejas, como mucho un día por semana.",
+            "Menos el kebab de tofu de los viernes, ningún plato se repite dentro de la semana ni de una semana a la siguiente, y tampoco el mismo tipo de plato aunque sea otra receta: entre unas lentejas y las siguientes, una semana sin lentejas; igual con los garbanzos y con los guisos de ternera. Lentejas, como mucho un día por semana.",
             "El estofado de ternera (tu receta) es el guiso de carne habitual: dos veces en cada vuelta del ciclo (semanas 1 y 4), a fuego suave en la Le Creuset (nunca en la olla a presión).",
             "Una vez en cada vuelta, el arroz meloso con secreto ibérico en la Le Creuset.",
             "Pasta boloñesa con carne picada, dos veces en cada vuelta: cada 2 o 3 semanas (con 5 semanas no cuadra cada 2 exactas sin repetirla de la semana 5 a la 1).",
@@ -178,7 +183,7 @@ def reglas():
             "Viernes y sábado, cena fuera: ahí van las 3 cervezas de la semana.",
         ]),
         ("Pescado", [
-            "Siempre a mediodía del fin de semana, porque se cocina el mismo día que se come. Lo que ya viene cocido (el pulpo de los martes y las gambas de la ensalada) sí puede ir entre semana.",
+            "Siempre a mediodía y cocinado el mismo día. El que va al horno (lubina y dorada a la sal, salmón en papillote, lenguado o gallos), los lunes; se compra el sábado y se guarda en la parte más fría de la nevera, dos días como mucho, o congelado y a la nevera el domingo por la noche. Los guisos, el arroz con gambones y el salmón a la plancha, los domingos. Lo que ya viene cocido (el pulpo de los martes y las gambas de la ensalada), cualquier día.",
             "En cada vuelta de 5 semanas: salmón 2 semanas, y dorada a la sal y lubina a la sal, una vez cada una. Los guisos y marmitakos se quedan.",
             "Merluza, siempre rebozada. Entre merluza y bacalao, una semana sin ninguno; y ningún pescado dos semanas seguidas.",
         ]),

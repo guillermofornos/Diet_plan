@@ -2,7 +2,7 @@
 
 *Nota: cantidades para los dos (x2), calculadas sumando las recetas del menú de esta semana. La merienda también va para los dos: si un día merienda solo uno, sobra la mitad de natillas, plátanos y kiwis.*
 
-*Truco: compra el pescado congelado. Casi todo el pollo se cocina o se marina en el batch del domingo; el del fin de semana va crudo al congelador y se pasa a la nevera la noche antes (ver «Recordatorios de la semana» en el menú).*
+*Truco: compra el pescado congelado, menos el de horno del lunes, que puede ser fresco. Casi todo el pollo se cocina o se marina en el batch del domingo; el del fin de semana va crudo al congelador y se pasa a la nevera la noche antes (ver «Recordatorios de la semana» en el menú).*
 
 > **Ojo:** Las carrilleras de ternera (carrillada de vacuno) son para el batch de mañana: si las compráis congeladas, a la nevera en cuanto lleguéis a casa. El secreto ibérico del arroz del sábado va al congelador en el batch de mañana. El pulpo del martes viene cocido y envasado: mirad la fecha.
 
@@ -41,8 +41,8 @@
 
 ## Lácteos
 - 9 Yogures naturales sin azúcar (de 125 g)
-- 5 Yogur +Proteínas natural (vasitos de 120 g, en packs de 4)
-- 6 Natillas +Proteínas (2 packs de 4)
+- 3 packs de 4 Yogur +Proteínas natural neutro, sin sabor (vasitos de 120 g; se usan 9, sobran 3)
+- 2 packs de 4 Natillas +Proteínas (vasitos de 120 g; se usan 6, sobran 2)
 - 1 bola Mozzarella fresca light (se usan 100 g)
 - 2,99 L Leche o bebida de soja sin azúcar
 

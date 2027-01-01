@@ -222,8 +222,8 @@
 4. Cuando falten 2 minutos, añade la mozzarella para que quede cremoso. Deja reposar 2 minutos y sirve con pimienta y perejil.
 5. Sin robot: en una sartén honda, el sofrito con el pollo 6 minutos, el arroz 1 minuto y el caldo caliente poco a poco, removiendo, 16–18 minutos.
 
-*Tupper:* Recién hecho está mejor: aguanta 1 día en la nevera, por eso va de comida el lunes (al recalentar, un chorrito de caldo o de agua).
-*Batch cooking:* Lo último de la tanda de mediodía del domingo (30 minutos en el robot): es el táper del lunes, y no aguanta más de un día.
+*Tupper:* Recién hecho está mejor: aguanta 1 día en la nevera, por eso se hace al momento, el sábado (si sobra, al recalentar, un chorrito de caldo o de agua).
+*Batch cooking:* Al momento, el sábado (30 minutos en el robot): no aguanta más de un día. En el batch solo se corta la pechuga en dados, y al congelador.
 *Cambios respecto a la fuente:* Con pollo; sin mantequilla (45) ni parmesano (queso curado 55): un poco de mozzarella fresca al final; sin vino; más puerro y setas (no champiñón, 43 en tu test); menos jamón y caldo bajo en sal.
 
 ---

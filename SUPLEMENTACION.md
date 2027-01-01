@@ -7,7 +7,7 @@ Objetivo (29/12/2026): bajar del 23,1 % al 14 % de grasa a finales de marzo sin 
 | Proteína whey | 1 cazo (30 g) los días de gimnasio; 2 los demás | Con gimnasio, en el desayuno; con pádel y sin gimnasio, antes de jugar y en la merienda; el miércoles, a las 10:30 y de postre en la cena |
 | Creatina monohidrato | 5 g al día, todos los días | Con la comida de mediodía, en un vaso grande de agua (300–375 ml; templada, bastan 150–200) y recién hecha |
 | Omega 3 (MyProtein) | 2 cápsulas (1 las semanas con salmón) | Con la comida |
-| Vitamina D3 | 1.000–2.000 UI, desde octubre y hasta la analítica de finales de marzo | Con la comida de mediodía, nunca por la noche; la dosis, con analítica (25-OH y calcio) y tu médico |
+| Vitamina D3 | 1.000–2.000 UI, desde octubre y hasta que la analítica diga cuánta te hace falta | Con la comida de mediodía, nunca por la noche; la dosis, con analítica (25-OH y calcio) y tu médico |
 | Psyllium, propuesta para tu médico | 5 g; a las dos semanas, 5 g más | Antes de la comida (y de la cena), con un vaso grande de agua y a 2 horas de cualquier medicamento |
 | Magnesio (bisglicinato), opcional | 200–250 mg de magnesio elemental | 30 minutos antes de dormir |
 
@@ -27,7 +27,7 @@ Objetivo (29/12/2026): bajar del 23,1 % al 14 % de grasa a finales de marzo sin 
 ### 3. Vitamina D3
 *   **Por qué:** de octubre a marzo casi nadie llega con el sol, y la falta se nota en el músculo, el ánimo y las defensas.
 *   **Dosis:** 1.000–2.000 UI al día con la comida de mediodía (por la noche puede estorbar al sueño). Pide la vitamina D (25-OH) y el calcio en la próxima analítica y ajusta con tu médico: el endocrino apunta a 40–60 ng/mL y las guías oficiales a 20–30. No subas de 2.000 UI sin analítica, y repítela a los 3 meses de cualquier cambio. Por encima de 80 ng/mL no hay más beneficio y sí más riesgo.
-*   **Hasta cuándo:** no la cortes en marzo por calendario. Al perder grasa el nivel puede caer: espera a la analítica de finales de marzo y a lo que diga tu médico. Si no sube, antes de aumentar la dosis se miran el magnesio y el intestino.
+*   **Hasta cuándo:** no la cortes en marzo por calendario. Al perder grasa el nivel puede caer: espera a la próxima analítica (ahora o en junio) y a lo que diga tu médico. Si no sube, antes de aumentar la dosis se miran el magnesio y el intestino.
 
 ### 4. Omega 3
 *   **Por qué:** Antiinflamatorio natural, bueno para el corazón y los triglicéridos (no ayuda a perder grasa ni a ganar músculo por sí solo). Lo que cuenta es el EPA + DHA: se recomiendan unos 250–500 mg al día, lo que darían 1–2 raciones de pescado azul a la semana. Comes salmón una vez cada dos semanas (desde el 15/11/2026; sale 45 en tu test y lo tomas con moderación), y sardinas y caballa no, así que con la dieta te quedas en unos 150–200 mg al día.

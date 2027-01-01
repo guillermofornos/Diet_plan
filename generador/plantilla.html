@@ -307,7 +307,7 @@ main{padding-block:16px 40px}
   <section id="panel-compra" role="tabpanel" aria-labelledby="tab-compra" hidden>
     <div class="tips">
       <p>Haz la compra el sábado: el domingo toca el batch cooking y muchos súper cierran.</p>
-      <p>Pescado congelado. El pollo del fin de semana va crudo al congelador en el batch y se pasa a la nevera la noche antes.</p>
+      <p>Pescado congelado, menos el de horno del lunes, que puede ser fresco: a la parte más fría de la nevera, dos días como mucho. El pollo del fin de semana va crudo al congelador en el batch y se pasa a la nevera la noche antes.</p>
       <p>Cantidades para los dos. Si un día merienda solo uno, sobra la mitad de natillas, plátanos y kiwis.</p>
       <p>La proteína whey de los batidos de merienda (los días que van cortos de proteína) sale en la lista. La de Guillermo para cada día (un bote de 1 kg le dura unas 3 semanas), la creatina y el omega 3, fuera del súper.</p>
     </div>
@@ -541,6 +541,7 @@ main{padding-block:16px 40px}
       if (r.corto.length) dish2.append(el("small", { class: "qlist", text: r.corto.map(function (t) { return scale(t, k); }).join(" · ") }));
     }
     if (slot === "Merienda" && /^Batido de proteínas/.test(r.nombre)) dish2.append(el("small", { class: "yo", text: "Hoy toca batido: el día no llega a " + DATA.yo.umbral + " g de proteína por persona." }));
+    if (slot === "Cena" && d.yogur) dish2.append(el("small", { class: "yo", text: "Hoy, con un yogur +Proteínas natural, sin sabor, para cada uno: encima o de postre. Son " + DATA.yo.yogur[1] + " g de proteína y " + DATA.yo.yogur[0] + " kcal más, ya sumados en el día." }));
     if (slot === "Comida" || slot === "Cena") {
       var sa = r.salud[lunes0(d.fecha) % r.salud.length];
       dish2.append(el("small", { class: "salud" }, el("b", { text: sa[0] + ": " }), sa[1]));

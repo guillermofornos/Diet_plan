@@ -34,4 +34,5 @@ El peso objetivo parte de tu último dato (88,7 kg el 23 de noviembre). Si el lu
 - **Más de 1 kg por semana durante dos semanas, pesos que bajan dos sesiones seguidas, pulso en reposo 5 pulsaciones por encima de tu media, peor sueño, un tendón que molesta más de una semana o resfriados seguidos:** semana de freno. 200 kcal más los días de pádel, sin partido (45 minutos andando) y los mismos pesos con una serie menos por ejercicio.
 - **Báscula parada y alguna de esas señales a la vez:** se frena, no se recorta. Con una lesión, el déficit se para hasta que cure.
 - **Semana del 15 de febrero:** semana de freno aunque no haya señales.
+- **Desde el martes 30 de marzo:** 200 kcal más al día cada semana, hasta que la media lleve dos semanas quieta. Que la báscula suba 1 kg los primeros 7–10 días es agua: manda la cintura. El detalle, en `RUTINA_SEMANAL.md`.
 - **Al llegar a marzo:** cuanto menos pesas, menos gastas. Acabar cerca de 80 kg es ir bien; no hace falta añadir cinta.

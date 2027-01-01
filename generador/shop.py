@@ -1,7 +1,7 @@
 """Lista de la compra semanal (x2) a partir del plan."""
 import math
 from collections import defaultdict, OrderedDict
-from plan import R, SEMANAS, FUERA, NO_PLATO
+from plan import R, SEMANAS, FUERA, NO_PLATO, con_yogur
 from nutri import T
 
 SECS = ["Fruta y verdura", "Carne, huevos y tofu", "Pescado", "Lácteos", "Pan y tortillas", "Despensa", "Congelados", "Especias y condimentos"]
@@ -12,6 +12,9 @@ def ml(v):
     v = round(v / 10) * 10
     return f"{str(round(v/1000, 2)).rstrip('0').rstrip('.').replace('.', ',')} L" if v >= 1000 else f"{int(v)} ml"
 def ud(v, n): return math.ceil(v / n - 1e-9)
+def packs4(n):
+    """Lo que viene en packs de 4 vasitos de 120 g: los que se usan, redondeados a packs enteros."""
+    p = ud(n, 4); return f"{p} pack{'s' if p > 1 else ''} de 4", f"vasitos de 120 g; se usan {n}" + (f", sobra{'n' if 4 * p - n > 1 else ''} {4 * p - n}" if 4 * p > n else "")
 def docenas(n):   # medias docenas, con al menos 1 huevo de margen
     medias = math.ceil((n + 1) / 6)
     return {2: "1 docena", 3: "docena y media"}.get(medias) or (f"{medias // 2} docenas" + (" y media" if medias % 2 else ""))
@@ -74,8 +77,8 @@ M = {
  "atun_fresco": ("Pescado", "Tacos de atún congelados", lambda v: (g(v), "")),
  "atun": ("Pescado", "Latas de atún al natural", lambda v: (f"{ud(v,60)}", f"{g(v)} escurrido")),
  "yogur": ("Lácteos", "Yogures naturales sin azúcar", lambda v: (f"{ud(v,125)}", "de 125 g")),
- "yogur_prot": ("Lácteos", "Yogur +Proteínas natural", lambda v: (f"{ud(v,120)}", "vasitos de 120 g, en packs de 4")),
- "natillas": ("Lácteos", "Natillas +Proteínas", lambda v: (f"{ud(v,120)}", f"{ud(ud(v,120),4)} packs de 4")),
+ "yogur_prot": ("Lácteos", "Yogur +Proteínas natural neutro, sin sabor", lambda v: packs4(ud(v, 120))),
+ "natillas": ("Lácteos", "Natillas +Proteínas", lambda v: packs4(ud(v, 120))),
  "mozzarella": ("Lácteos", "Mozzarella fresca", lambda v: (f"{ud(v,125)} {'bola' if ud(v,125)==1 else 'bolas'}", f"se usan {g(v)}")),
  "mozza_light": ("Lácteos", "Mozzarella fresca light", lambda v: (f"{ud(v,125)} {'bola' if ud(v,125)==1 else 'bolas'}", f"se usan {g(v)}")),
  "leche": ("Lácteos", "Leche o bebida de soja sin azúcar", lambda v: (ml(v), "")),
@@ -142,6 +145,9 @@ def lista(semana, claves=None):
                     if c.startswith("x:"): extras.add(c[2:]); continue
                     tot[c] += q * 2
                     if c in ("platano", "kiwi"): cuenta[c] += 2
+    if claves is None:   # el yogur de la avena de los días de gimnasio: uno para cada uno
+        tot["yogur_prot"] += 240 * sum(con_yogur(semana, i) for i in range(len(semana["filas"])))
+        if not tot["yogur_prot"]: del tot["yogur_prot"]
     out = OrderedDict((s, []) for s in SECS)
     for c, v in tot.items():
         sec, nombre, f = M[c]
