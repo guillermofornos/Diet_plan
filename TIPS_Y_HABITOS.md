@@ -1,6 +1,6 @@
 # Hábitos
 
-*Puesto al día el 29 de diciembre de 2026 con los 61 vídeos del endocrino, y el 30 con el horario de todo el año, el pádel en su sitio y lo que faltaba de los vídeos. El detalle, con horario y fuentes, está en [`RUTINA_SEMANAL.md`](RUTINA_SEMANAL.md); aquí queda el resumen.*
+*Puesto al día el 29 de diciembre de 2026 con los 61 vídeos del endocrino, y el 30 con el horario de todo el año, el pádel en su sitio y lo que faltaba de los vídeos. El 1 de enero de 2027, la freidora de aire. El detalle, con horario y fuentes, está en [`RUTINA_SEMANAL.md`](RUTINA_SEMANAL.md); aquí queda el resumen.*
 
 <!-- consejos.py: empieza -->
 ## Para vivir más: lo de cada día, por objetivo
@@ -30,7 +30,7 @@ La que más pesa es la de dentro del abdomen, la que mide la cintura. Baja con l
 - **15 minutos andando después de comer.** Y otros 15 después de cenar: el azúcar en sangre sube mucho menos.
 - **Comer en 20 minutos y sin móvil.** Sentado y dejando el tenedor entre bocado y bocado. Se come hasta un 10 % menos sin notarlo.
 - **Servir el plato y guardar la olla.** Lo que se queda en la mesa se acaba comiendo.
-- **Después de cenar, cocina cerrada.** Nada hasta la primera toma del día siguiente: son 11 horas o más de descanso para el intestino.
+- **Después de cenar, cocina cerrada.** Nada hasta la primera toma del día siguiente: son 11 horas o más sin comer. Ese es el ayuno que cuenta, y no hace falta alargarlo.
 - **Proteína en cada comida.** Unos 30 g por toma: es lo que más sacia y lo que protege el músculo mientras se pierde grasa.
 - **Cerveza, con comida y agua al lado.** Las 3 de la semana, repartidas en dos días. Mientras el hígado elimina el alcohol, no quema grasa.
 - **Antes de picar: ¿me comería un brócoli?.** Si la respuesta es que no, no es hambre: es aburrimiento, sed o sueño.
@@ -56,7 +56,10 @@ Es lo primero de la lista: durmiendo 2 horas menos se pierde músculo en vez de 
 
 La tensión alta no avisa y es el primer factor del ictus. Casi toda la sal del día viene ya dentro de la comida.
 
-- **Dorado, no marrón.** Patatas, pan y rebozados: lo tostado de más forma acrilamida, también en la freidora de aire. Las patatas, en remojo y bien secas antes de cocinarlas.
+- **Dorado, no marrón.** Patatas, pan y rebozados: lo tostado de más forma acrilamida, también en la freidora de aire. Patata o boniato, 15–30 minutos en remojo y bien secos. Hervidos no la forman.
+- **Freidora de aire: media cesta y dos sacudidas.** Llena y sin mover, unas esquinas se queman y otras quedan blancas. El boniato, un par de minutos menos: tiene más azúcar y se tuesta antes.
+- **Campana encendida siempre que se cocine.** También con la freidora de aire, o la ventana abierta: en la cocina quedan más de 10 veces menos partículas en el aire.
+- **Freidora de aire por dentro, una vez al mes.** Fría y desenchufada, dale la vuelta y limpia la resistencia de arriba con un paño húmedo bien escurrido. Con más de 70 usos, la grasa pegada ahí soltaba más del triple de partículas que de nueva, y eso vacía.
 - **Especias antes que sal.** Pimentón, laurel, limón, orégano o mostaza. Para cocinar queda media cucharadita de sal por persona y día: el 70–80 % ya viene en el pan, el jamón, los caldos y las salsas.
 - **La legumbre de bote, bien enjuagada.** Bajo el grifo hasta que deje de hacer espuma: se va buena parte de la sal.
 - **El táper, a un plato antes de calentar.** Nada de plástico en el microondas: plato o vidrio.
@@ -65,7 +68,7 @@ La tensión alta no avisa y es el primer factor del ictus. Casi toda la sal del 
 - **Brócoli al vapor, 3–5 minutos.** Y una cucharadita de mostaza al servir: así conserva su compuesto bueno. Dos veces por semana.
 - **Verdura en la comida y en la cena.** Cuantas más plantas distintas, mejor: la meta son 30 a la semana, y cuentan especias, legumbres y semillas.
 
-*Vídeos: [prevenir el ictus](https://www.youtube.com/watch?v=5ZT418KIGcA) · [riñón](https://www.youtube.com/watch?v=JIbl3pQpHgI) · [intestino y ansiedad](https://www.youtube.com/watch?v=SR0BMLd87QI) · [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y) · [salud testicular](https://www.youtube.com/watch?v=dhnYDJ4Vz8g) · [alimentos y cáncer](https://www.youtube.com/watch?v=8ESeboDxslc).*
+*Vídeos: [prevenir el ictus](https://www.youtube.com/watch?v=5ZT418KIGcA) · [riñón](https://www.youtube.com/watch?v=JIbl3pQpHgI) · [intestino y ansiedad](https://www.youtube.com/watch?v=SR0BMLd87QI) · [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y) · [salud testicular](https://www.youtube.com/watch?v=dhnYDJ4Vz8g) · [alimentos y cáncer](https://www.youtube.com/watch?v=8ESeboDxslc) · [freidora de aire](https://www.youtube.com/watch?v=28o-5mfDP2s).*
 
 ### Moverse todo el día
 
@@ -105,7 +108,8 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 
 ### Mientras se cocina
 
-- Nada frito: freidora de aire u horno, y dorado, no marrón.
+- Nada frito: freidora de aire u horno, sin amontonar, y dorado, no marrón.
+- Campana encendida mientras se cocina, también con la freidora de aire.
 - El aceite, con cuchara. La sal, al final y después de probar.
 - Los guisos, a la nevera en cuanto templen (menos de 2 horas). Al día siguiente, la grasa blanca de arriba se quita con una cuchara.
 - Arroz, pasta y patata, cocidos hoy y fríos: mejor para el intestino que recién hechos.
@@ -132,12 +136,12 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 | Ternera escalfada con salsa de sus verduras y patata | Colesterol | Carne cocida en su caldo, sin freír: casi sin grasa añadida. La que suba al enfriarse, fuera. |
 | Magro de cerdo en salsa con patatas | Tensión | Prueba antes de echar sal: el caldo y el pan ya la llevan. Pimentón o laurel si le falta algo. |
 | Solomillo de cerdo en salsa de pimientos del piquillo con patatas | Grasa | El solomillo es el corte más magro del cerdo. En 20 minutos, sin móvil, y después 15 andando. |
-| Albóndigas caseras en salsa de tomate con arroz integral | Colesterol | Albóndigas a la freidora de aire o al horno, nunca fritas: doradas sin el aceite de la sartén. |
+| Albóndigas caseras en salsa de tomate con arroz integral | Colesterol | Albóndigas a la freidora de aire o al horno, nunca fritas: en una sola capa, vuelta a mitad y fuera cuando estén doradas, no marrones. |
 | Pastel de carne con puré de boniato | Colesterol | Puré sin mantequilla y gratinado con mozzarella light. Dorado por arriba, no marrón. |
 | Pulpo a la gallega con cachelos | Tensión | De sal gruesa, una pizca, y que el sabor lo ponga el pimentón. El aceite de oliva, en crudo y con cuchara. |
 | Risotto ligero de pollo, puerro y setas | Colesterol | La crema la da el arroz al removerlo: ni mantequilla ni parmesano. |
-| Gratinado de patata y pollo al curry | Colesterol | Gratinado en la freidora de aire y sin nata. Dorado, no marrón: lo tostado de más forma acrilamida. |
-| Solomillos al adobo barbacoa con patatas y ensalada de granada | Colesterol | Pollo a la freidora de aire, sin freír. Y la granada, en granos: con su fibra, no en zumo. |
+| Gratinado de patata y pollo al curry | Colesterol | Gratinado en la freidora de aire y sin nata. Dorado, no marrón: lo tostado de más forma acrilamida. Con la campana encendida. |
+| Solomillos al adobo barbacoa con patatas y ensalada de granada | Colesterol | Pollo a la freidora de aire, sin freír ni echarle aceite, y con la campana encendida. Y la granada, en granos: con su fibra, no en zumo. |
 | Arroz caldoso con pollo y judías verdes | Grasa | Sirve el plato y guarda la olla: repetir es por donde se escapa la semana. |
 | Arroz meloso con secreto ibérico | Colesterol | El secreto es el corte más graso del ciclo, y solo sale una vez en cinco semanas. Deja en la olla la grasa que suelte de más y, después, un paseo largo. |
 | Arroz meloso con gambones | Tensión | El caldo sale de las cabezas y las cáscaras: sabor sin pastilla, que es casi todo sal. |
@@ -148,7 +152,7 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 | Dorada a la sal con patatas y ensalada de tomate | Tensión | Quita la costra y la piel enteras antes de servir: así el pescado casi no coge sal. |
 | Lubina a la sal con pisto y patata | Tensión | Quita la costra y la piel enteras antes de servir: así el pescado casi no coge sal. |
 | Salmón a la plancha con patatas al ajo y limón | Colesterol | El omega 3 de la semana, en el plato. A la plancha, 1–2 minutos por lado: hecho, no chamuscado. |
-| Salmón en papillote con verduras y patata | Colesterol | El omega 3 de la semana, en el plato. En papillote no se quema nada ni hace falta más aceite. |
+| Salmón en papillote con verduras y patata | Colesterol | El omega 3 de la semana, en el plato. El papillote es de lo que mejor guarda el omega 3, y no se quema nada. |
 | Avena con leche y cacao | Colesterol | La avena lleva betaglucano, la fibra que baja el LDL: con unos 3 g al día ya funciona, y esta cena casi los pone sola. |
 | Avena con leche y cacao | Dormir | Los hidratos de la cena ayudan a dormirse. Al acabar, 15 minutos andando, y a las 21:00, ducha caliente. |
 | Avena con leche y cacao | Grasa | Después de esto, cocina cerrada hasta mañana: el intestino descansa 11 horas o más. |
@@ -159,9 +163,9 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 | Ensalada cremosa de huevo y gambas | Colesterol | La mayonesa es de yogur, no de aceite. Ya lleva los huevos de media semana: el resto, los del menú y ninguno más. |
 | Tacos de zanahoria con pollo | Colesterol | La zanahoria hace de tortilla y el pollo va al horno: nada frito y una verdura más en el día. |
 | Fajitas de pollo con pan nube | Grasa | El pan es de huevo y claras: mucha proteína. La grasa buena la pone el aguacate, no hace falta más aceite. |
-| Kebab de pollo con patatas y salsa blanca | Colesterol | Patatas en la freidora de aire: 30 minutos de remojo, bien secas y poco aceite. Doradas, no marrones. |
-| Crispy chicken burger con mayonesa proteica | Colesterol | Rebozado en la freidora de aire: crujiente con una cucharadita de aceite en vez de una sartén llena. |
-| Fingers de pollo crujientes con ensalada | Colesterol | Fingers en la freidora de aire: crujientes con una cucharadita de aceite en vez de una sartén llena. |
+| Kebab de pollo con patatas y salsa blanca | Colesterol | Patatas en la freidora de aire: 30 minutos de remojo, bien secas, media cesta y dos sacudidas. Doradas, no marrones. |
+| Crispy chicken burger con mayonesa proteica | Colesterol | Rebozado en la freidora de aire, con una cucharadita de aceite en vez de una sartén llena. Sin amontonar y fuera en cuanto esté dorado. |
+| Fingers de pollo crujientes con ensalada | Colesterol | Fingers en la freidora de aire, con una cucharadita de aceite en vez de una sartén llena. Sin amontonar y fuera en cuanto estén dorados. |
 | Big Mac Fit con patatas al horno | Colesterol | Patatas al horno y carne magra: mucha menos grasa que la de fuera. |
 | Crema de calabaza con pipas y tortilla de claras con jamón | Colesterol | Cremosa sin nata ni mantequilla: la textura la da la patata. Las pipas, al natural. |
 | Crema de zanahoria con tosta de jamón y mozzarella | Colesterol | Cremosa sin nata: la textura la da la patata. El jamón, lo justo, que es carne curada. |
@@ -169,7 +173,7 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 
 *La freidora de aire gana por la grasa, no por la acrilamida: en eso los estudios no coinciden, y por eso lo de dorado y no marrón. Quitar la grasa de los guisos fríos, enjuagar la legumbre y mirar la sal en las etiquetas no sale de los vídeos: es recomendación general. Son hábitos, no un tratamiento: si una analítica o la tensión salen altas, manda el médico.*
 
-*Fuentes aparte de los vídeos: [Café hervido, con y sin filtro de papel (ensayo)](https://pubmed.ncbi.nlm.nih.gov/2029499/) · [Cafestol según cómo se hace el café, también en el descafeinado](https://doi.org/10.1021/jf00056a039) · [Café de las máquinas de oficina](https://research.chalmers.se/publication/545621/file/545621_Fulltext.pdf) · [Patatas en freidora de aire, horno y sartén](https://pmc.ncbi.nlm.nih.gov/articles/PMC10808661/) · [Acrilamida: «Elige dorado, elige salud» (AESAN)](https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/campanyas/acrilamida.htm).*
+*Fuentes aparte de los vídeos: [Café hervido, con y sin filtro de papel (ensayo)](https://pubmed.ncbi.nlm.nih.gov/2029499/) · [Cafestol según cómo se hace el café, también en el descafeinado](https://doi.org/10.1021/jf00056a039) · [Café de las máquinas de oficina](https://research.chalmers.se/publication/545621/file/545621_Fulltext.pdf) · [Lo que suelta al aire una freidora de aire, nueva y con 70 usos](https://doi.org/10.1021/acsestair.5c00363) · [Patatas en freidora de aire, horno y sartén](https://pmc.ncbi.nlm.nih.gov/articles/PMC10808661/) · [Acrilamida: «Elige dorado, elige salud» (AESAN)](https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/campanyas/acrilamida.htm).*
 <!-- consejos.py: termina -->
 
 ## 1. Sueño: lo primero

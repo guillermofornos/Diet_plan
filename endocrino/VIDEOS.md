@@ -1,6 +1,6 @@
-# Los 61 vídeos, uno a uno
+# Los 64 vídeos, uno a uno
 
-*Fichas de los vídeos del Dr. Borja Bandera (endocrino) que pasó Guillermo el 29 de diciembre de 2026 (49 primero y 12 después). Cada ficha resume con palabras propias qué defiende el vídeo, qué se puede hacer con ello y qué hay que leer con cautela (calidad de la evidencia, medicamentos con receta, patrocinios). Los minutos enlazan con ese punto del vídeo.*
+*Fichas de los vídeos del Dr. Borja Bandera (endocrino) que pasó Guillermo: 61 el 29 de diciembre de 2026 (49 primero y 12 después) y 2 nuevos el 1 de enero de 2027. El que falta hasta 64, el de su experiencia con el ayuno, está buscado aparte. Cada ficha resume con palabras propias qué defiende el vídeo, qué se puede hacer con ello y qué hay que leer con cautela (calidad de la evidencia, medicamentos con receta, patrocinios). Los minutos enlazan con ese punto del vídeo.*
 
 *Qué se ha hecho con cada consejo (adoptarlo, adaptarlo o dejarlo fuera, y por qué): [`SINTESIS.md`](SINTESIS.md). La rutina que sale de todo esto: [`../RUTINA_SEMANAL.md`](../RUTINA_SEMANAL.md).*
 
@@ -13,13 +13,14 @@
 - **Colesterol, arterias e hígado** (3)
 - **Intestino** (4)
 - **Perder grasa y metabolismo** (7)
-- **Desayuno, ayuno y autofagia** (4)
+- **Desayuno, ayuno y autofagia** (6)
 - **Entrenamiento y movimiento** (6)
 - **Suplementos** (8)
 - **Sueño, estrés y cabeza** (12)
 - **Hormonas y salud sexual** (5)
 - **Piel y colágeno** (7)
 - **Riñón, cáncer e ictus** (5)
+- **En la cocina** (1)
 
 ## Colesterol, arterias e hígado
 
@@ -288,6 +289,34 @@
 - Otro estudio sitúa el óptimo en 11 horas y media de ayuno, y una revisión de 2026, en 8–10 horas de ventana [5:43](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=343s).
 
 **Ojo.** Los datos de mortalidad son observacionales y el propio vídeo da ventanas óptimas que no coinciden del todo (8–10 frente a 11–12 horas). Lo contraindica en embarazo, lactancia, mayores con sarcopenia e insulina sin protocolo de ajuste. Ofrece seguimiento personal.
+
+### AYUNO INTERMITENTE: ¿Duplica el RIESGO de INFARTO o ICTUS? Nuevo ESTUDIO explicado
+[Ver en YouTube](https://www.youtube.com/watch?v=5kU6iqg-ZOQ) · 11 min · 5 abr 2024
+
+**Qué dice.** Responde al titular del 91 % más de muerte cardiovascular con ventanas de menos de 8 horas: es un póster de congreso sin revisar, hecho con encuestas de lo que la gente recordaba haber comido. Cuenta que lo ha practicado en los últimos años y lo defiende como herramienta segura, sin venderlo como superior a otras dietas.
+
+**Lo accionable.**
+- No cambiar de costumbres por un titular: mirar si es un ensayo o una encuesta [3:16](https://www.youtube.com/watch?v=5kU6iqg-ZOQ&t=196s) [9:15](https://www.youtube.com/watch?v=5kU6iqg-ZOQ&t=555s).
+- Lo que se come y cuánto importa más que a qué hora [10:21](https://www.youtube.com/watch?v=5kU6iqg-ZOQ&t=621s).
+- Si se ayuna, mejor la ventana temprana: los ensayos que cita son comiendo de 7:00 a 15:00, al menos 5 días por semana [7:05](https://www.youtube.com/watch?v=5kU6iqg-ZOQ&t=425s) [7:37](https://www.youtube.com/watch?v=5kU6iqg-ZOQ&t=457s).
+- Solo si cuesta poco mantenerlo: no es para todo el mundo [8:10](https://www.youtube.com/watch?v=5kU6iqg-ZOQ&t=490s) [10:00](https://www.youtube.com/watch?v=5kU6iqg-ZOQ&t=600s).
+
+**Ojo.** Es el más antiguo de los dos y él mismo lo ha corregido: en agosto de 2026 cuenta que ya no ayuna y que comer en menos de 8 horas, como costumbre, sale mal en el reanálisis de esos mismos datos. La revisión que atribuye a The Lancet es de eClinicalMedicine, del mismo grupo editorial. Aquí dice que el ayuno baja el LDL; en 2026, que puede subirlo de mediana edad en adelante. Promociona su lista de correo.
+
+### Así Me Ha Ayudado El Ayuno Intermitente. Mi Experiencia Detallada!
+[Ver en YouTube](https://www.youtube.com/watch?v=tnLqDx9Cd18) · 23 min · 6 ago 2019
+
+*Este no lo pasó Guillermo: está buscado el 1 de enero de 2027 para saber qué ayuno hacía él.*
+
+**Qué dice.** Su propio protocolo: 16/8 a diario o casi, saltándose el desayuno porque se levantaba sin hambre. Por entonces probaba a saltarse la cena. Avisa de que es opinión y experiencia, no evidencia.
+
+**Lo accionable.**
+- 16 horas de ayuno y 8 de comida, a diario o casi [3:25](https://www.youtube.com/watch?v=tnLqDx9Cd18&t=205s).
+- Saltarse la comida que menos se echa de menos: en su caso, el desayuno, sin hambre hasta las 11:00 o las 12:00 [4:00](https://www.youtube.com/watch?v=tnLqDx9Cd18&t=240s).
+- Cada una o dos semanas, uno de 18–20 horas, alguna vez de 24, en días de descanso y si se encontraba bien [5:06](https://www.youtube.com/watch?v=tnLqDx9Cd18&t=306s).
+- Sus motivos: no vivir pendiente de la comida [5:39](https://www.youtube.com/watch?v=tnLqDx9Cd18&t=339s), entrenar la voluntad [9:30](https://www.youtube.com/watch?v=tnLqDx9Cd18&t=570s), digestiones mejores [11:13](https://www.youtube.com/watch?v=tnLqDx9Cd18&t=673s), una o dos horas más al día [15:10](https://www.youtube.com/watch?v=tnLqDx9Cd18&t=910s), llegar al déficit con menos esfuerzo [15:45](https://www.youtube.com/watch?v=tnLqDx9Cd18&t=945s) y trabajar más concentrado [21:22](https://www.youtube.com/watch?v=tnLqDx9Cd18&t=1282s).
+
+**Ojo.** Es de 2019 y ya no lo hace. Lo dice él: no adelgaza más que otra dieta con las mismas calorías. La mejoría digestiva es la suya, sin estudio.
 
 ### Haz Esto y tu cuerpo "se comerá" sus propias enfermedades
 [Ver en YouTube](https://www.youtube.com/watch?v=y7_qy76qVms) · 13 min · 23 ago 2026
@@ -1014,3 +1043,23 @@
 - La inflamación de las encías suma riesgo durante décadas [7:19](https://www.youtube.com/watch?v=5ZT418KIGcA&t=439s).
 
 **Ojo.** Sin valores objetivo de tensión, lípidos ni sodio, ni estudios citados. Hay causas no modificables (aneurismas, foramen oval permeable en el 20–25 % de la población) y otras que piden médico, como la fibrilación auricular. Cierra anunciando su academia de pago.
+
+## En la cocina
+
+### Esto es lo que le PASA a tu comida en la FREIDORA de AIRE (y el peor ERROR NO es el aceite)
+[Ver en YouTube](https://www.youtube.com/watch?v=28o-5mfDP2s) · 23 min · 22 dic 2026
+
+**Qué dice.** La freidora de aire es buena compra por la grasa (un 70 % menos que friendo), pero no siempre forma menos acrilamida: depende del tiempo, del alimento y de mover la cesta. Corrige así su vídeo de hace cuatro años. Con las dosis de una dieta normal ve el riesgo muy bajo, no nulo.
+
+**Lo accionable.**
+- Dorado, nunca marrón: el color avisa de la acrilamida. Hervido no se forma [7:39](https://www.youtube.com/watch?v=28o-5mfDP2s&t=459s) [8:11](https://www.youtube.com/watch?v=28o-5mfDP2s&t=491s).
+- Patata o boniato en remojo 15–20 minutos y bien secos [15:46](https://www.youtube.com/watch?v=28o-5mfDP2s&t=946s).
+- La cesta sin llenar y dos sacudidas fuertes a mitad [16:18](https://www.youtube.com/watch?v=28o-5mfDP2s&t=978s).
+- El boniato, un par de minutos menos: tiene más azúcares y se quema antes. En una cesta fija pasó de 683 a 9.087 µg/kg entre los 15 y los 30 minutos; la referencia europea son 500 [13:04](https://www.youtube.com/watch?v=28o-5mfDP2s&t=784s) [16:18](https://www.youtube.com/watch?v=28o-5mfDP2s&t=978s).
+- La carne, marinada con cúrcuma, ajo o romero, y sin aceite añadido si ya lleva grasa [17:23](https://www.youtube.com/watch?v=28o-5mfDP2s&t=1043s).
+- El pescado azul, poco tiempo, a temperatura moderada y cubierto de hierbas frescas; para guardar el omega 3, mejor vapor o papillote [17:56](https://www.youtube.com/watch?v=28o-5mfDP2s&t=1076s).
+- Campana encendida o ventana abierta: más de 10 veces menos partículas en la cocina [21:15](https://www.youtube.com/watch?v=28o-5mfDP2s&t=1275s).
+- Una vez al mes, fría y desenchufada, limpiar la resistencia de arriba con un paño húmedo bien escurrido [21:15](https://www.youtube.com/watch?v=28o-5mfDP2s&t=1275s).
+- Cambiar la cesta si el antiadherente está levantado o rayado [21:48](https://www.youtube.com/watch?v=28o-5mfDP2s&t=1308s).
+
+**Ojo.** Lo de los fritos y el corazón (28 % más de eventos) es observacional. Lo del pescado sale de un solo estudio con sardinas, y todavía no se sabe si las partículas de la freidora hacen daño. De la freidora vacía tras más de 70 usos dice «más del doble» de partículas; el resumen del estudio habla de un aumento del 236 %, más del triple. Los nombres de los autores vienen mal en los subtítulos. Sin patrocinio.

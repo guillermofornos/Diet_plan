@@ -1,8 +1,8 @@
 # Síntesis: qué dice el endocrino y qué hago con cada cosa
 
-*Los 61 vídeos del Dr. Borja Bandera que pasó Guillermo el 29 de diciembre de 2026, ordenados por temas. Cada fila es un consejo, con el vídeo y el minuto donde lo dice, y lo que se ha hecho con él en el plan. Las fichas de cada vídeo: [`VIDEOS.md`](VIDEOS.md). La rutina que sale de aquí: [`../RUTINA_SEMANAL.md`](../RUTINA_SEMANAL.md) y la pestaña «Rutina» de la página del mes.*
+*Los vídeos del Dr. Borja Bandera que pasó Guillermo (61 el 29 de diciembre de 2026 y 2 más el 1 de enero de 2027) y uno buscado aparte, ordenados por temas. Cada fila es un consejo, con el vídeo y el minuto donde lo dice, y lo que se ha hecho con él en el plan. Las fichas de cada vídeo: [`VIDEOS.md`](VIDEOS.md). La rutina que sale de aquí: [`../RUTINA_SEMANAL.md`](../RUTINA_SEMANAL.md) y la pestaña «Rutina» de la página del mes.*
 
-*Revisada el 30 de diciembre de 2026 contra las transcripciones completas: 45 puntos faltaban, estaban mal resumidos o no cuadraban con el menú. Ya están corregidos aquí, en las fichas y en la rutina. El mismo día cambió el horario de todo el año.*
+*Revisada el 30 de diciembre de 2026 contra las transcripciones completas: 45 puntos faltaban, estaban mal resumidos o no cuadraban con el menú. Ya están corregidos aquí, en las fichas y en la rutina. El mismo día cambió el horario de todo el año. El 1 de enero de 2027, lo del ayuno (sección 5) y la freidora de aire (sección 13).*
 
 *Los vídeos son divulgación, no una consulta. Los suplementos nuevos, los cambios de dosis y todo lo que lleva receta van como «con tu médico».*
 
@@ -148,12 +148,18 @@ El otro vídeo que marcaste. Para gases y heces sueltas sin un diagnóstico detr
 
 Ha cambiado de opinión sobre el ayuno: ya no lo ve especial, solo otra forma de comer menos, con el riesgo de perder músculo si la ventana es corta y faltan fuerza y proteína. Del desayuno dice que no adelgaza ni engorda, pero que, si se hace, lleve 25–35 g de proteína. Tú desayunas solo los días de gimnasio; el miércoles, desde el 30 de diciembre, empiezas a las 10:30 con un cazo de proteína y un kiwi.
 
+En resumen, tu ayuno es el de la noche: 11 horas los días de gimnasio y 14 el miércoles.
+
 | Qué dice | Dónde | Qué hago | Cómo queda en tu plan |
 | :--- | :--- | :--- | :--- |
+| Qué hacía él: 16/8 a diario o casi, sin desayuno, y cada una o dos semanas uno de 18–20 horas, alguna vez de 24 | [su experiencia · 3:25](https://www.youtube.com/watch?v=tnLqDx9Cd18&t=205s)<br>[su experiencia · 5:06](https://www.youtube.com/watch?v=tnLqDx9Cd18&t=306s) | Dato | Es de 2019. Lo hacía porque se levantaba sin hambre y así comía menos sin contar calorías. |
+| Por qué lo dejó: necesita comer más para entrenar, y los estudios nuevos miden músculo perdido y, de mediana edad en adelante, más LDL | [ayuno · 9:12](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=552s)<br>[ayuno · 9:45](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=585s)<br>[ayuno · 10:20](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=620s) | **Adopto** | Son tus dos mismos motivos: guardar músculo en déficit y cuidar el colesterol. |
+| El ayuno no adelgaza más que otra dieta con las mismas calorías: sirve si a ti te cuesta menos | [ayuno · 7:02](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=422s)<br>[ayuno y corazón · 10:21](https://www.youtube.com/watch?v=5kU6iqg-ZOQ&t=621s) | **Ya lo haces** | Tu déficit ya sale de pesar la comida. Dato a favor que él no cita: en 11 ensayos con gente con sobrepeso que además entrenaba, recortar el horario sumó 1,3 kg menos de grasa sin perder músculo ([metaanálisis de 2026](https://doi.org/10.1093/nutrit/nuag137)). |
+| El titular del 91 % más de muerte cardiovascular sale de un póster hecho con encuestas: no asustarse | [ayuno y corazón · 3:16](https://www.youtube.com/watch?v=5kU6iqg-ZOQ&t=196s)<br>[ayuno · 2:08](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=128s) | Dato | Los mismos datos, mejor analizados, son los de la curva de más abajo. |
 | Sin patologías, empezar por 10–12 horas de ventana de comida | [ayuno · 13:50](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=830s) | **Adopto** | El miércoles, 10 horas: de las 10:30 (un cazo de proteína y el kiwi de la merienda) a las 20:45. Lo decidiste el 30 de diciembre. Los días de gimnasio son 13. |
-| El riesgo más bajo, con 11–12 horas de ventana. Comer en menos de 8, como costumbre, se asocia a un 30 % más de mortalidad; en más de 15, a un 25 % más | [ayuno · 4:40](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=280s)<br>[ayuno · 5:11](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=311s) | **Adopto** | Faltaba aquí hasta el 30 de diciembre. El miércoles era tu único día fijo por debajo de 8 horas y ya no lo es. Es un estudio de observación (33.000 personas): no prueba la causa. |
+| El riesgo más bajo, con 11–12 horas de ventana. Comer en menos de 8, como costumbre, se asocia a un 30 % más de mortalidad; en más de 15, a un 25 % más | [ayuno · 4:40](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=280s)<br>[ayuno · 5:11](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=311s) | **Adopto** | Faltaba aquí hasta el 30 de diciembre. El miércoles ya no baja de 8 horas. El domingo sin partido, sí: se me pasó el 30 de diciembre y hay propuesta (sección 17). Es un [estudio de observación](https://doi.org/10.1111/acel.70230) (33.000 personas): no prueba la causa. |
 | En horario español: la primera comida hacia las 10:00 y la última a las 20:00–21:00 | [ayuno · 5:11](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=311s) | **Adopto** | Es el miércoles, casi clavado. |
-| Si el ayuno te marea, te debilita, te nubla la vista o te da dolor de cabeza, se corta: no es una carrera | [daño digestivo · 43:42](https://www.youtube.com/watch?v=IU47_6mH41E&t=2622s) | **Adopto** | En la sección del miércoles. |
+| Si el ayuno te marea, te debilita, te nubla la vista o te da dolor de cabeza, se corta: no es una carrera | [daño digestivo · 43:42](https://www.youtube.com/watch?v=IU47_6mH41E&t=2622s) | **Adopto** | En la sección «Tu ayuno» de la rutina. |
 | Otro estudio da 11 horas y media de ayuno, y una revisión de 2026, 8–10 horas de ventana | [ayuno · 5:43](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=343s) | Dato | Las cifras bailan; tu miércoles (14 de ayuno y 10 de ventana) queda lejos de los dos extremos. |
 | Ventanas de 8 horas, solo con proteína suficiente y 3–4 estímulos de fuerza | [ayuno · 14:10](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=850s)<br>[ayuno · 11:10](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=670s) | **Ya lo haces** | 4 días de fuerza y 1,9 g por kilo: cumples sus condiciones para un día suelto de 16 horas. Como costumbre, mejor no. |
 | Mejor ventana temprana: las calorías en las primeras 8–10 horas del día | [ayuno · 14:20](https://www.youtube.com/watch?v=iEbWjTQ_O4M&t=860s) | **Adapto** | Cenas a las 20:00 con Indi, y eso no se mueve. Lo que sí: comida fuerte a mediodía y cena ligera. |
@@ -358,6 +364,12 @@ Cinco vídeos de prevención, tres con especialistas invitados. Coinciden en lo 
 | Tratar el ejercicio como un tratamiento y conservar el músculo | [cáncer · 49:00](https://www.youtube.com/watch?v=qpRLnXQ4G90&t=2940s) | **Ya lo haces** |  |
 | Ictus: no esperar a ver si se pasa; nada por la boca, tampoco aspirina; decir la hora de inicio | [ictus · 14:00](https://www.youtube.com/watch?v=l_mCZ4oQvYA&t=840s)<br>[ictus · 14:30](https://www.youtube.com/watch?v=l_mCZ4oQvYA&t=870s)<br>[ictus · 21:20](https://www.youtube.com/watch?v=l_mCZ4oQvYA&t=1280s)<br>[ictus · 20:40](https://www.youtube.com/watch?v=l_mCZ4oQvYA&t=1240s)<br>[ictus · 21:43](https://www.youtube.com/watch?v=l_mCZ4oQvYA&t=1303s)<br>[ictus · 22:45](https://www.youtube.com/watch?v=l_mCZ4oQvYA&t=1365s) | **Adopto** | En «cuándo no esperar». Corregido: la hora que piden es la última en que se vio bien a la persona (si se despierta así, la de acostarse), y qué lado falla. Tumbada de lado. |
 | El peor dolor de cabeza de la vida, de golpe: puede ser un ictus hemorrágico | [prevenir el ictus · 0:32](https://www.youtube.com/watch?v=5ZT418KIGcA&t=32s) | **Adopto** | 112. |
+| Freidora de aire: un 70 % menos de grasa que friendo | [freidora de aire · 10:54](https://www.youtube.com/watch?v=28o-5mfDP2s&t=654s) | **Ya lo haces** | Nada frito en todo el menú. |
+| Dorado y nunca marrón; patata o boniato, 15–20 minutos en remojo y bien secos | [freidora de aire · 8:11](https://www.youtube.com/watch?v=28o-5mfDP2s&t=491s)<br>[freidora de aire · 15:46](https://www.youtube.com/watch?v=28o-5mfDP2s&t=946s) | **Ya lo haces** | Las patatas del kebab llevan 30 minutos. El boniato va cocido, en puré y en crema: hervido no forma acrilamida. |
+| La cesta sin llenar y dos sacudidas; el boniato, un par de minutos menos | [freidora de aire · 16:18](https://www.youtube.com/watch?v=28o-5mfDP2s&t=978s) | **Adopto** | En la pestaña «Salud» y en los platos que pasan por la freidora. |
+| Carne marinada con cúrcuma, ajo o romero, y sin aceite añadido | [freidora de aire · 17:23](https://www.youtube.com/watch?v=28o-5mfDP2s&t=1043s) | **Adapto** | Los solomillos ya van marinados. El ajo, con moderación, por tu test. |
+| Pescado azul, poco tiempo y con hierbas; mejor al vapor o en papillote | [freidora de aire · 17:56](https://www.youtube.com/watch?v=28o-5mfDP2s&t=1076s) | **Ya lo haces** | El salmón va a la plancha o en papillote, nunca en la freidora. |
+| Campana o ventana al cocinar, y la resistencia limpia una vez al mes | [freidora de aire · 21:15](https://www.youtube.com/watch?v=28o-5mfDP2s&t=1275s) | **Adopto** | En la pestaña «Salud». La cifra de las partículas es del [estudio original](https://doi.org/10.1021/acsestair.5c00363). |
 | Cuidar las encías | [prevenir el ictus · 7:35](https://www.youtube.com/watch?v=5ZT418KIGcA&t=455s) | **Adopto** | Dentista una vez al año: la frecuencia la pongo yo. |
 
 ## 14. Donde manda tu test, y no el endocrino
@@ -378,6 +390,8 @@ Cinco vídeos de prevención, tres con especialistas invitados. Coinciden en lo 
 ## 15. Donde los vídeos se contradicen
 
 - **Ventana de comida.** En el vídeo del ayuno da 8–10 horas como mejor ventana en un momento y 11–12 en otro; en el de la grasa visceral, 12 como máximo; en el del «escudo antiedad», ayuno nocturno de 12–14. Me quedo con lo común: 12 horas o más sin comer por la noche. Desde el 30 de diciembre, los días de gimnasio son 11, porque decidiste desayunar antes de entrenar, y el miércoles unas 14.
+- **El ayuno, según el año.** En 2019 lo hacía a diario (16/8); en 2024 lo defendía frente al titular del 91 %, y en agosto de 2026 ya no lo hace. En 2024 decía que baja el LDL; en 2026, que puede subirlo de mediana edad en adelante. Me quedo con lo último, que es lo que lleva los estudios nuevos.
+- **Freidora de aire.** Hace cuatro años dijo que forma menos acrilamida que la sartén; ahora, que depende de cómo se use. Por eso lo de dorado, media cesta y dos sacudidas.
 - **Ritmo de pérdida.** Su invitado da 1–2 kg de grasa al mes y él pide no comer muy por debajo del gasto. Tu fecha pide más. Está dicho en el objetivo.
 - **Cuesta.** En el vídeo de los pasos camina al 11–12 % y lo cuenta como esfuerzo moderado; en el de sus errores pide que la base sea suave. Tu cinta va al 6–8 %: lo fuerte ya lo pone el pádel.
 - **Intensidad.** Un vídeo pide alta intensidad 3 días por semana y otro cuenta como su peor error haber abusado de ella. Con pádel 3 días, no se añade más.
@@ -412,6 +426,7 @@ No invalidan lo que dice, pero conviene saberlo al leer sus recomendaciones de p
 
 **Para que decidas tú**
 
+- El domingo sin partido, un cazo de proteína y un kiwi a las 10:30, como el miércoles.
 - La prueba de los 2 kiwis de postre en la cena.
 - La proteína sin edulcorantes durante el mes del intestino.
 - Menos jamón: huevo cocido en la tostada de antes del pádel y la mitad en lentejas, arroz tres delicias y cremas.

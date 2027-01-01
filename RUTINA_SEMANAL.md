@@ -2,7 +2,7 @@
 
 *Lo genera `generador/gen_md.py` a partir de `generador/rutina.py`. Lo mismo, en la pestaña «Rutina» de la página del mes. De dónde sale cada cosa: [`endocrino/SINTESIS.md`](endocrino/SINTESIS.md) y [`endocrino/VIDEOS.md`](endocrino/VIDEOS.md).*
 
-> Sale de los 61 vídeos del Dr. Borja Bandera que me pasaste (49 y 12 más), cruzados con tu test de intolerancias, tu plan de comidas y lo que marca tu Google Health de cada semana. El 30 de diciembre los he vuelto a contrastar con las transcripciones completas: 45 puntos faltaban o estaban mal resumidos, y ya están dentro. Lo que es tuyo no cambia: el menú, el 60 %, las 3 cervezas y el desayuno solo los días de gimnasio.
+> Sale de 64 vídeos del Dr. Borja Bandera: los 61 que me pasaste en diciembre, 2 más del 1 de enero y el de su experiencia con el ayuno, que he buscado yo. Están cruzados con tu test de intolerancias, tu plan de comidas y lo que marca tu Google Health de cada semana. El 30 de diciembre los he vuelto a contrastar con las transcripciones completas: 45 puntos faltaban o estaban mal resumidos, y ya están dentro. Lo que es tuyo no cambia: el menú, el 60 %, las 3 cervezas y el desayuno solo los días de gimnasio.
 >
 > Gimnasio: lunes, pecho por tu cuenta; martes, jueves y viernes a las 8:40 con Indi, sin pecho. Pádel: clase el viernes a las 13:30 y el sábado a las 10:00 con Indi, y el partido, el domingo. Te levantas a las 7:00 (el miércoles, a las 8:30) y la mañana va siempre igual: estudio, desayuno, Duolingo y gimnasio. La comida, de 13:00 a 14:00. De 16:45 a 17:30, el segundo bloque de estudio, y ahí se acaba la jornada: 25 minutos de casa y 45 de lectura. Por la noche, 15 minutos para dejar listo el día siguiente y una serie de 22:00 a 23:00. He supuesto que el lunes entrenas a la misma hora que los demás días. Si no es así, dímelo y lo muevo.
 >
@@ -78,7 +78,7 @@ Lo que más pesa para llegar al 14 %, ordenado y puntuado según lo que dice el 
 
 ## Sí, no y con tope
 
-Lo que sale de los 61 vídeos, pasado por tu test y ordenado por peso. A: decide el 14 % de marzo. B: salud a largo plazo (arterias, hígado, intestino, cabeza). C: suma poco, pero no cuesta. El día que solo puedas con una parte, cumple las A.
+Lo que sale de los vídeos, pasado por tu test y ordenado por peso. A: decide el 14 % de marzo. B: salud a largo plazo (arterias, hígado, intestino, cabeza). C: suma poco, pero no cuesta. El día que solo puedas con una parte, cumple las A.
 
 ### Cada día, sí o sí
 
@@ -447,18 +447,21 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 - Proteína whey de sabor neutro, sin edulcorantes ni lecitina de soja, para el mes del intestino.
 - No lo he metido en la lista de la compra compartida con Indi: es solo tuyo.
 
-## El miércoles, lo primero a las 10:30
+## Tu ayuno: el de la noche, de 11 a 14 horas
 
-- Desde el 30 de diciembre, el miércoles tomas a las 10:30 uno de tus dos cazos de proteína con el kiwi de la merienda. El otro cazo, de postre en la cena. No suma calorías: solo cambia la hora.
-- Por qué: sin desayuno pasabas 16 horas y media sin comer y lo hacías todo en 7 horas y media. En el estudio en el que se apoya para dejar el ayuno (33.000 personas), el riesgo más bajo está en 11–12 horas de ventana; comer en menos de 8, como costumbre, se asocia a un 30 % más de mortalidad, y en más de 15, a un 25 % más. Es un estudio de observación: no demuestra que la causa sea el horario, pero mover un cazo no cuesta nada.
-- Ahora son unas 14 horas de ayuno y 10 de ventana, con tres tomas de proteína en vez de dos. Es el horario que él ve realista para España: la primera comida hacia las 10:00 y la última a las 20:00–21:00.
-- Si algún día te mareas, te notas débil, ves borroso o te duele la cabeza, come: no es una carrera. Lo dicen en su entrevista sobre el intestino.
-- Las cifras bailan: 11–12 horas de ventana en el estudio grande, 11 horas y media de ayuno en otro y 8–10 de ventana en una revisión de 2026. Tus 14 y 10 quedan cerca de las tres y lejos de los extremos.
-- Él prefiere, además, que la primera comida sea siempre a la misma hora. La tuya cambia según el día (7:45, 8:30 o 10:30) porque solo desayunas si hay gimnasio: es lo que cuesta esa decisión.
-- Su tope son 16 horas de ayuno, y con condiciones: sin patologías, con la proteína cubierta y 3–4 días de fuerza por semana.
-- La nutricionista a la que entrevista va más lejos: tres comidas al día sin saltarse ninguna, y no tener hambre por la mañana lo lee como señal de estrés. Es experiencia de consulta, sin estudios, pero va en la misma dirección.
+- Tu ayuno es el de la noche, no el 16/8. Lunes, martes, jueves y viernes, 11 horas sin comer (de las 20:45 a las 7:45) y 13 de ventana. El sábado, más o menos igual. El miércoles, 14 y 10.
+- Es casi lo que él recomienda hoy a quien no tiene ninguna enfermedad: 10–12 horas de ventana. Los días de gimnasio te pasas una hora por desayunar antes de entrenar, lejos de las 15 en las que el riesgo sube.
+- El miércoles, lo primero es a las 10:30: uno de tus dos cazos de proteína con el kiwi de la merienda. El otro cazo, de postre en la cena. No suma calorías. Antes pasabas 16 horas y media sin comer y lo hacías todo en 7 y media.
+- El domingo sin partido es el que falla: si lo primero es la comida, son unas 16 horas sin comer y menos de 8 de ventana. La propuesta, sin aplicar, está en «Para que decidas tú». Con partido no pasa: la tostada y el cazo van antes de jugar.
+- Qué hacía él: 16/8 a diario o casi, sin desayunar porque se levantaba sin hambre, y cada una o dos semanas uno de 18–20 horas, alguna vez de 24. Lo contó en 2019. Le servía para comer menos sin contar calorías, hacer mejor la digestión y ganar tiempo.
+- Por qué lo dejó (lo cuenta en agosto de 2026): necesita comer más para entrenar fuerza y resistencia, y los estudios nuevos miden algo de músculo perdido y, de mediana edad en adelante, más LDL. Son tus dos mismos motivos.
+- El número: en un estudio de 33.000 personas, el riesgo más bajo está en 11–12 horas de ventana. Comer en menos de 8, como costumbre, se asocia a un 30 % más de mortalidad, y en más de 15, a un 25 % más. Es de observación: no demuestra que la causa sea el horario.
+- Lo que hay a favor, y él no cita: en 11 ensayos con gente con sobrepeso que además entrenaba, recortar el horario sumó 1,3 kg menos de grasa sin perder músculo. Tú ya pesas la comida, que es de donde sale casi todo el efecto. Si un día quieres probar, 8–10 horas de ventana, no menos, y la misma proteína.
+- Su tope son 16 horas de ayuno, y con condiciones: sin patologías, con la proteína cubierta y 3–4 días de fuerza por semana. Si te mareas, te notas débil, ves borroso o te duele la cabeza, come: no es una carrera.
+- Qué lo rompe, según él: cualquier cosa que pase de unas 50 kcal, y el batido de proteína siempre. El agua, las infusiones y el café solo, no.
+- Él prefiere que la primera comida sea siempre a la misma hora. La tuya cambia (7:45, 8:30 o 10:30) porque solo desayunas si hay deporte: es lo que cuesta esa decisión. La nutricionista a la que entrevista va más lejos: tres comidas al día sin saltarse ninguna. Es experiencia de consulta, sin estudios.
 
-*Vídeos: [ayuno](https://www.youtube.com/watch?v=iEbWjTQ_O4M) · [desayuno](https://www.youtube.com/watch?v=rIlxckCluXc) · [hábitos antiestrés](https://www.youtube.com/watch?v=gQ687j1SB_8) · [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y).*
+*Vídeos: [ayuno](https://www.youtube.com/watch?v=iEbWjTQ_O4M) · [ayuno y corazón (2024)](https://www.youtube.com/watch?v=5kU6iqg-ZOQ) · [su experiencia con el ayuno (2019)](https://www.youtube.com/watch?v=tnLqDx9Cd18) · [desayuno](https://www.youtube.com/watch?v=rIlxckCluXc) · [hábitos antiestrés](https://www.youtube.com/watch?v=gQ687j1SB_8) · [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y) · [daño digestivo](https://www.youtube.com/watch?v=IU47_6mH41E) · [qué rompe el ayuno (2020)](https://www.youtube.com/watch?v=a6tXEnnbiZ4) · [estudio de la ventana de comida](https://doi.org/10.1111/acel.70230) · [ayuno más ejercicio, 11 ensayos](https://doi.org/10.1093/nutrit/nuag137).*
 
 ## Estrés y cabeza
 
@@ -497,6 +500,7 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 
 ## Para que decidas tú
 
+- El domingo sin partido, un cazo de proteína y un kiwi a las 10:30, como el miércoles: pasarías de unas 16 horas sin comer a 13. No suma calorías, porque es uno de tus dos cazos de ese día y el kiwi de la merienda.
 - Esto cambia la comida o la compra de los dos, o es cosa de tu médico. No lo he tocado: dime qué quieres y lo cambio.
 - Proteína whey de sabor neutro siempre, no solo el mes del intestino, y las natillas +Proteínas y las salsas «sin azúcar», 2–3 días por semana en vez de casi a diario.
 - Menos jamón: huevo cocido en la tostada de antes del pádel y la mitad de jamón en las lentejas, el arroz tres delicias y las cremas. Con eso, la semana que más lleva se queda en 66 g y las demás, por debajo de 45.
@@ -562,7 +566,7 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 | Café sin filtrar, té verde, matcha y L-teanina con cafeína | La cafeína te sale 50 y la teína 44. El café que sí entra: con filtro de papel, que retiene lo que sube el colesterol, mejor descafeinado y solo por la mañana. |
 | Nueces, almendras y chucrut | Fuera por tu test. En su lugar: pistachos, cacahuetes y pipas de calabaza; kéfir y yogur. |
 | Reducir la proteína 1–2 días por semana | Lo propone para la autofagia, pero choca con ganar músculo en déficit. Para cuando estés en mantenimiento. |
-| Ayuno 16/8 más estricto | Él mismo lo ha dejado, y comer en menos de 8 horas, como costumbre, sale asociado a más mortalidad. Tus 11 horas de noche los días de gimnasio y 14 el miércoles ya dan casi todo lo que busca para el intestino. |
+| Ayuno 16/8 más estricto | Lo hizo años y lo ha dejado, y comer en menos de 8 horas, como costumbre, sale asociado a más mortalidad. Tus 11 horas de noche los días de gimnasio y 14 el miércoles ya dan casi todo lo que busca para el intestino. El detalle, en «Tu ayuno». |
 | Sauna 3–5 veces por semana | No tienes; la ducha caliente de antes de dormir hace el papel para el sueño. |
 | Baños de hielo, mazas, estimulador del nervio vago, colchón | No hacen falta para tu objetivo, y todos llegan con patrocinio o código de descuento. |
 | Bicarbonato antes de entrenar | Mucho sodio y muchos problemas digestivos para un beneficio que el pádel no aprovecha. |
