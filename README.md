@@ -24,6 +24,7 @@ Repositorio personal de dieta, deporte y sueño de Guillermo. Es público: aquí
 - **`generador/`**: el programa que genera los menús, las listas, las recetas y el batch cooking de las semanas 3 a 11, la página del mes y los Google Docs para Indi. Cómo se usa, en `generador/README.md`.
 - **`RUTINA_SEMANAL.md`**: tu rutina de comida, deporte y sueño para el 14 % de marzo: objetivo e hitos, el día en 100 puntos, las listas de «sí, no y con tope», la semana, el día hora a hora, las cuatro sesiones de gimnasio, los planes de colesterol e intestino, suplementos y analíticas. La genera `generador/gen_md.py` desde `generador/rutina.py`; es la pestaña «Rutina» de la página del mes.
 - **`endocrino/`**: los 64 vídeos del endocrino (Dr. Borja Bandera), 61 del 29 de diciembre de 2026 y 3 del 1 de enero de 2027: una ficha por vídeo (`VIDEOS.md`) y la síntesis por temas con lo que se adopta, se adapta o se deja fuera (`SINTESIS.md`).
+- **`veller/`**: los 21 vídeos del canal «Dr. Veller» (1 de enero de 2027), con el mismo esquema: fichas (`VIDEOS.md`), síntesis con lo que se adopta y lo que no (`SINTESIS.md`) y quién habla en el canal y con qué cautelas (`README.md`).
 - **`PLAN_PERSONAL.md`**: tu parte del menú (el 60 %), los cazos de proteína y los suplementos de cada día. Es la pestaña «Tú».
 - **`SEGUIMIENTO.md`**: la tabla de las 12 semanas, con el peso objetivo de cada lunes.
 - **`SUPLEMENTACION.md`**: Recomendaciones opcionales para complementar tu dieta.

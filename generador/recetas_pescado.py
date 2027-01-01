@@ -157,11 +157,13 @@ R["PULPO"] = dict(tipo="comida", nombre="Pulpo a la gallega con cachelos", fuent
    grupos=[("Ingredientes", [("pulpo", 200, "{200} g de patas de pulpo ya cocido (envasadas)"),
        ("patata", 250, "{250} g de patata, mejor gallega o para cocer"), ("aove", 10, "{10} ml de AOVE"),
        ("x:Pimentón dulce", 0, "Pimentón dulce y picante, y sal gruesa (o Maldon)")]),
-     ("Para acompañar", [("pan_int", 50, "{50} g de pan integral")])],
+     ("Para acompañar", [("pan_int", 30, "{30} g de pan integral")]),
+     ("Verdura al lado", [("brocoli", 120, "{120} g de brócoli en ramilletes"), ("mostaza", 3, "{1/2|cucharadita|cucharaditas} de mostaza, para servir")])],
    pasos=["Lava las patatas, córtalas por la mitad y cuécelas con piel en agua con sal unos 20 minutos, hasta que se pinchen bien. Pélalas y córtalas en 4 (son los cachelos).",
           "El pulpo ya viene cocido: los últimos 2 minutos, mete las patas en el agua de las patatas para templarlas (o 1 minuto de microondas, tapadas). Si compras pulpo crudo, la receta lo «asusta» 3 veces en agua hirviendo y lo cuece 40 minutos.",
           "Corta el pulpo con unas tijeras en rodajas de 1–2 cm.",
-          "Pon los cachelos en una tabla o en el plato, el pulpo encima, el aceite, el pimentón y la sal gruesa. Sírvelo templado."])
+          "Pon los cachelos en una tabla o en el plato, el pulpo encima, el aceite, el pimentón y la sal gruesa. Sírvelo templado.",
+          "Brócoli: en ramilletes, 3–5 minutos al vapor, o 3 en el microondas, tapado y con dos cucharadas de agua. Que quede verde y firme. La mostaza, al servir, y se come lo primero."])
 R["PULPO"]["batch"] = "Se hace el mismo día, en 25 minutos (el pulpo ya viene cocido)."
 
 R["SEPIA"] = dict(tipo="comida", nombre="Guiso de sepia con patatas y guisantes", fuente=ARG, url=YT + "IasO0oBQUFU",
@@ -248,11 +250,13 @@ R["SALM1"] = dict(tipo="comida", nombre="Salmón a la plancha con patatas al ajo
    url2="https://www.hogarmania.com/cocina/recetas/pescados-mariscos/salmon-a-la-plancha-con-patatas-al-ajo-y-limon.html",
    tupper="Al momento",
    grupos=[("Ingredientes", [("salmon", 150, "{150} g de salmón (lomo o rodajas)"), ("patata", 200, "{200} g de patatas pequeñas (unas {3})"),
-       ("aove", 11, "{11} ml de AOVE"), ("x:Limones", 0, "{1/2|limón|limones}, {1/2|diente|dientes} de ajo con piel, tomillo, perejil, sal y pimienta")])],
+       ("aove", 11, "{11} ml de AOVE"), ("x:Limones", 0, "{1/2|limón|limones}, {1/2|diente|dientes} de ajo con piel, tomillo, perejil, sal y pimienta")]),
+     ("Verdura al lado", [("brocoli", 120, "{120} g de brócoli en ramilletes"), ("mostaza", 3, "{1/2|cucharadita|cucharaditas} de mostaza, para servir")])],
    pasos=["Cuece las patatas con piel en agua con sal 15–20 minutos y escúrrelas.",
           "En una sartén grande, con casi todo el aceite, saltea el ajo con su piel 1–2 minutos. Añade las patatas en mitades, salpimienta y saltéalas a fuego fuerte 4–5 minutos.",
           "Añade el zumo de limón y deja que se evapore. Espolvorea el tomillo picado y saltea un momento.",
           "Calienta una plancha con el resto del aceite. Corta el salmón en trozos, salpimiéntalo y hazlo 1–2 minutos por lado.",
+          "Brócoli: en ramilletes, 3–5 minutos al vapor, o 3 en el microondas, tapado y con dos cucharadas de agua. Que quede verde y firme. La mostaza, al servir, y se come lo primero.",
           "Sirve el salmón con las patatas y perejil picado."])
 R["SALM1"]["batch"] = "Pescado: se hace al momento (unos 25 minutos). El salmón, a la nevera la noche antes si es congelado."
 
@@ -287,11 +291,13 @@ R["LENG"] = dict(tipo="comida", nombre="Lenguado o gallos al horno con patata pa
    grupos=[("Ingredientes", [("lenguado", 400, "{1|lenguado o gallo (rapante) de ración|lenguados o gallos (rapantes) de ración} de unos 350–400 g cada uno, limpios: sin cabeza, aletas ni tripas"),
        ("patata", 250, "{250} g de patata"), ("cebolla", 60, "{60} g de cebolla"), ("pim_verde", 40, "{40} g de pimiento verde"),
        ("aove", 12, "{12} ml de AOVE (la mitad, para el refrito)"),
-       ("x:Limones", 0, "{1/2|limón|limones}, {1/2|diente|dientes} de ajo, perejil fresco, pimienta y sal")])],
+       ("x:Limones", 0, "{1/2|limón|limones}, {1/2|diente|dientes} de ajo, perejil fresco, pimienta y sal")]),
+     ("Verdura al lado", [("brocoli", 120, "{120} g de brócoli en ramilletes"), ("mostaza", 3, "{1/2|cucharadita|cucharaditas} de mostaza, para servir")])],
    pasos=["Horno a 200 °C. Pela la patata y córtala en rodajas finas; la cebolla y el pimiento verde, en juliana. Mézclalo todo en una fuente con la mitad del aceite y sal, tápalo con papel de aluminio y hornéalo 25 minutos, hasta que la patata esté casi hecha.",
           "Seca el pescado con papel, hazle un corte a lo largo de la espina central por el lado oscuro (para que le entre el aliño) y salpimiéntalo.",
           "Destapa la fuente, pon el pescado sobre las patatas con unas rodajas de limón debajo y baja el horno a 180–190 °C: los gallos, más finos, están en unos 15 minutos; un lenguado grueso, en 20. Está cuando la carne se separa de la espina sin esfuerzo.",
           "Refrito: en una sartén, el resto del aceite con el ajo en láminas; cuando empiece a dorarse, añade la ralladura del limón y el perejil picado, un minuto, y aparta.",
+          "Brócoli: en ramilletes, 3–5 minutos al vapor, o 3 en el microondas, tapado y con dos cucharadas de agua. Que quede verde y firme. La mostaza, al servir, y se come lo primero.",
           "Reparte el refrito por encima del pescado y sirve enseguida, con unas gotas de limón."])
 R["LENG"]["batch"] = "Pescado: se hace el mismo día (unos 50 minutos, casi todo de horno). Compradlo fresco el viernes o el mismo sábado: lenguado o gallos, el que haya."
 

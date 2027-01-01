@@ -138,7 +138,7 @@ El otro vídeo que marcaste. Para gases y heces sueltas sin un diagnóstico detr
 | Patata, arroz y cereales cocidos y enfriados un día (almidón resistente) | [intestino y ansiedad · 16:10](https://www.youtube.com/watch?v=SR0BMLd87QI&t=970s)<br>[daño digestivo · 29:40](https://www.youtube.com/watch?v=IU47_6mH41E&t=1780s) | **Ya lo haces** | Es tu batch cooking del domingo. |
 | Paseo de 15 minutos después de cenar | [intestino y ansiedad · 18:50](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1130s) | **Adopto** | En el horario, a las 20:45. |
 | Probióticos: solo uno con cepa y ensayo publicado, 8 semanas y evaluar | [intestino y ansiedad · 19:20](https://www.youtube.com/watch?v=SR0BMLd87QI&t=1160s) | **Fuera** | Primero el plan de 4 semanas. Él mismo cuenta que una cepa que calmaba a ratones no hizo nada en personas. |
-| Carne roja: unos 500 g a la semana; las procesadas, cuanto menos | [daño digestivo · 16:10](https://www.youtube.com/watch?v=IU47_6mH41E&t=970s) | **Adapto** | El cerdo cuenta. Con tu 60 %, en crudo, el ciclo sale a 588, 528, 384, 384 y 600 g: en las semanas 1, 2 y 5, las cenas fuera, de pescado. El jamón pasa de 60 g tres semanas de cinco (124, 76, 172, 52 y 40 g): propuesta en «Para que decidas tú». |
+| Carne roja: unos 500 g a la semana; las procesadas, cuanto menos | [daño digestivo · 16:10](https://www.youtube.com/watch?v=IU47_6mH41E&t=970s) | **Adapto** | El cerdo cuenta. Con tu 60 %, en crudo, el ciclo sale a 588, 528, 384, 588 y 600 g. *Corregido el 1 de enero:* la semana 4 estaba mal sumada (ponía 384 g) y el límite de 500 g es de carne cocinada (unos 700–750 g en crudo), así que las cinco semanas entran; antes comparaba crudo con cocinado. El jamón pasaba de 60 g tres semanas de cinco: desde el 1 de enero el menú lleva la mitad y queda en 42, 18, 66, 12 y 0 g según la semana. |
 | Café: una taza, como mucho dos, y por la mañana | [daño digestivo · 47:50](https://www.youtube.com/watch?v=IU47_6mH41E&t=2870s) | **Adopto** | Una taza, dos como mucho, con filtro de papel y mejor descafeinado. |
 | Subir la fibra poco a poco; con mucho gas o distensión, consultar | [daño digestivo · 20:45](https://www.youtube.com/watch?v=IU47_6mH41E&t=1245s) | **Adopto** | Si un escalón te hincha, una semana más en él. Cuándo ir al médico lo añado yo: el vídeo principal no lo dice. |
 | Granada: en granos mejor que en zumo si sobra grasa; con proteína y grasa | [granada · 7:10](https://www.youtube.com/watch?v=Xz-X4rd_Tf4&t=430s)<br>[granada · 8:25](https://www.youtube.com/watch?v=Xz-X4rd_Tf4&t=505s) | **Adopto** | Dos veces por semana, en granos, con yogur y pipas. Es de tus prioritarios. |
@@ -170,7 +170,7 @@ En resumen, tu ayuno es el de la noche: 11 horas los días de gimnasio, 14 el mi
 | Tres comidas al día sin saltarse ninguna | [hábitos antiestrés · 1:24:00](https://www.youtube.com/watch?v=gQ687j1SB_8&t=5040s) | **Tú decides** | Es experiencia de consulta de la nutricionista invitada, sin estudios. El cazo de las 10:30 del miércoles y del domingo sin partido va en esa dirección. |
 | Ayuno nocturno de 12–14 horas casi a diario | [escudo antiedad · 8:45](https://www.youtube.com/watch?v=35YX6Pq8e6Y&t=525s) | **Adapto** | Unas 14 el miércoles y 11 los días de gimnasio, por desayunar antes de entrenar. |
 | Evitar el superávit de calorías crónico | [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y)<br>[alimentos y cáncer · 4:20](https://www.youtube.com/watch?v=8ESeboDxslc&t=260s) | **Ya lo haces** | Estás en déficit. |
-| Brotes de brócoli crudos 4–5 días, o brócoli al vapor 3–5 minutos con mostaza o rábano | [escudo antiedad · 5:35](https://www.youtube.com/watch?v=35YX6Pq8e6Y&t=335s) | **Adapto** | Brócoli al vapor con mostaza, 2 veces por semana. El rábano te sale 43. |
+| Brotes de brócoli crudos 4–5 días, o brócoli al vapor 3–5 minutos con mostaza o rábano | [escudo antiedad · 5:35](https://www.youtube.com/watch?v=35YX6Pq8e6Y&t=335s) | **Adapto** | Brócoli al vapor con mostaza, 2 veces por semana: desde el 1 de enero va en el menú. El rábano te sale 43. |
 | Cebolla, manzana, romero, orégano, aceite de oliva y cúrcuma con pimienta | [escudo antiedad · 6:20](https://www.youtube.com/watch?v=35YX6Pq8e6Y&t=380s) | **Adopto** | Sin medida, en la cocina de siempre. |
 | Té verde, mate o café entre horas | [escudo antiedad · 6:50](https://www.youtube.com/watch?v=35YX6Pq8e6Y&t=410s) | **Fuera** | Cafeína 50 y teína 44 en tu test. |
 | Reducir la proteína 1–2 días a la semana para activar la autofagia | [autofagia · 6:00](https://www.youtube.com/watch?v=y7_qy76qVms&t=360s) | **Fuera** | Choca con conservar músculo en déficit. Para cuando estés en mantenimiento. |
@@ -428,14 +428,13 @@ No invalidan lo que dice, pero conviene saberlo al leer sus recomendaciones de p
 
 - La prueba de los 2 kiwis de postre en la cena.
 - La proteína sin edulcorantes durante el mes del intestino.
-- Menos jamón: huevo cocido en la tostada de antes del pádel y la mitad en lentejas, arroz tres delicias y cremas.
 - Whey neutra siempre, y productos con edulcorante 2–3 días por semana.
 - La ensalada de huevo con 2 huevos enteros y claras.
 - Legumbre o tofu en lugar de una comida de carne las semanas 2 y 5.
 - Sal con potasio.
 - Dejar las 3 cervezas en cero si el hígado, los triglicéridos o la glucosa salen mal, hasta repetir.
 - La semana más suelta del 15 de febrero.
-- Pasar los matices de recetas y los añadidos de compra a las recetas y a la lista que compartes con Indi. Ahora están solo en tu rutina.
+- Pasar los matices de recetas y los añadidos de compra a las recetas y a la lista que compartes con Indi. Desde el 1 de enero ya están el brócoli con mostaza, los arándanos y la canela de la avena y la mitad de jamón; el kéfir, el lino y los pistachos siguen solo en tu rutina.
 
 ## 18. Lo que he puesto yo
 

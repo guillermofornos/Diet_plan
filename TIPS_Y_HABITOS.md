@@ -1,6 +1,6 @@
 # Hábitos
 
-*Puesto al día el 29 de diciembre de 2026 con los 61 vídeos del endocrino, y el 30 con el horario de todo el año, el pádel en su sitio y lo que faltaba de los vídeos. El 1 de enero de 2027, la freidora de aire. El detalle, con horario y fuentes, está en [`RUTINA_SEMANAL.md`](RUTINA_SEMANAL.md); aquí queda el resumen.*
+*Puesto al día el 29 de diciembre de 2026 con los 61 vídeos del endocrino, y el 30 con el horario de todo el año, el pádel en su sitio y lo que faltaba de los vídeos. El 1 de enero de 2027, la freidora de aire y lo que suman los 21 vídeos del canal «Dr. Veller» (`veller/SINTESIS.md`). El detalle, con horario y fuentes, está en [`RUTINA_SEMANAL.md`](RUTINA_SEMANAL.md); aquí queda el resumen.*
 
 <!-- consejos.py: empieza -->
 ## Para vivir más: lo de cada día, por objetivo
@@ -16,11 +16,13 @@ El LDL baja con fibra soluble, menos grasa saturada y perdiendo peso. Cocinando 
 - **Avena o legumbre, todos los días.** Llevan la fibra que ayuda al hígado a retirar LDL. El día que el menú no ponga ninguna, una manzana con piel.
 - **Aceite de oliva, medido con cuchara.** Virgen extra y como única grasa de cocina: ni mantequilla, ni nata, ni aceite de coco. Medido, porque cada cucharada son unas 90 kcal.
 - **Guiso frío: fuera la grasa de arriba.** En la nevera, el estofado, las carrilleras y los caldos sueltan una capa blanca. Es la grasa saturada: se quita con una cuchara antes de calentar.
-- **Jamón y embutido, solo de vez en cuando.** Es carne curada: sal y grasa saturada. Mejor huevo, pollo, pescado o legumbre.
+- **Jamón y embutido, solo de vez en cuando.** Es carne curada: cada 50 g al día se asocian a un 18 % más de cáncer de colon. En el menú queda la mitad que antes. Mejor huevo, pollo, pescado o legumbre.
+- **El pan: lo primero, «harina integral».** Es la primera palabra que tiene que salir en los ingredientes. Si pone «harina de trigo», es pan blanco con salvado, aunque sea oscuro.
+- **Tomate, cocinado y con aceite de oliva.** Así se aprovecha su licopeno mucho mejor que en crudo: la boloñesa, las albóndigas y el pisto ya van así.
 - **Un puñado de pistachos o cacahuetes.** Naturales, sin freír y sin sal, unos 20 g. Nueces, almendras y avellanas no, por el test de Guillermo.
 - **Cena fuera: ni fritos ni quesos.** Proteína a la plancha o al horno, con verdura. Los fritos y la tabla de quesos, para compartir o para otro día.
 
-*Vídeos: [colesterol](https://www.youtube.com/watch?v=6vy9dPQYcFY) · [placa en las arterias](https://www.youtube.com/watch?v=O9f8i9H5gzE) · [grasa visceral](https://www.youtube.com/watch?v=sQWhdpdV5YQ).*
+*Vídeos: [colesterol](https://www.youtube.com/watch?v=6vy9dPQYcFY) · [placa en las arterias](https://www.youtube.com/watch?v=O9f8i9H5gzE) · [grasa visceral](https://www.youtube.com/watch?v=sQWhdpdV5YQ) · [colesterol sin medicamentos](https://www.youtube.com/watch?v=75rfVTXeeJY) · [bajar el colesterol](https://www.youtube.com/watch?v=n-2rkycFjLw) · [inflamación](https://www.youtube.com/watch?v=MVU4uS77qNc) · [5 alimentos y cáncer](https://www.youtube.com/watch?v=HoKQz96fBN8).*
 
 ### Menos grasa
 
@@ -28,6 +30,8 @@ La que más pesa es la de dentro del abdomen, la que mide la cintura. Baja con l
 
 - **Cero azúcar líquido.** Refrescos, zumos (también los naturales) y batidos comprados: es lo que más grasa mete en el hígado. La fruta, entera.
 - **15 minutos andando después de comer.** Y otros 15 después de cenar: el azúcar en sangre sube mucho menos.
+- **Primero la verdura; el pan, al final.** Ensalada o verdura, luego la proteína, y el arroz, la patata o el pan para acabar: el azúcar en sangre sube menos. Son estudios pequeños, pero no cuesta nada.
+- **Fuera de casa, medio plato de verdura.** Un cuarto de proteína y otro cuarto de patata, arroz o pan. Es la regla para cuando no hay nada pesado.
 - **Comer en 20 minutos y sin móvil.** Sentado y dejando el tenedor entre bocado y bocado. Se come hasta un 10 % menos sin notarlo.
 - **Servir el plato y guardar la olla.** Lo que se queda en la mesa se acaba comiendo.
 - **Después de cenar, cocina cerrada.** Nada hasta la primera toma del día siguiente: son 11 horas o más sin comer. Ese es el ayuno que cuenta, y no hace falta alargarlo.
@@ -35,7 +39,7 @@ La que más pesa es la de dentro del abdomen, la que mide la cintura. Baja con l
 - **Cerveza, con comida y agua al lado.** Las 3 de la semana, repartidas en dos días. Mientras el hígado elimina el alcohol, no quema grasa.
 - **Antes de picar: ¿me comería un brócoli?.** Si la respuesta es que no, no es hambre: es aburrimiento, sed o sueño.
 
-*Vídeos: [grasa visceral](https://www.youtube.com/watch?v=sQWhdpdV5YQ) · [hígado graso](https://www.youtube.com/watch?v=DJ0wgkmRISQ) · [déficit invisible](https://www.youtube.com/watch?v=SnBzC_kcT60) · [intestino y ansiedad](https://www.youtube.com/watch?v=SR0BMLd87QI) · [7 expertos en obesidad](https://www.youtube.com/watch?v=DNps3U9TiW4).*
+*Vídeos: [grasa visceral](https://www.youtube.com/watch?v=sQWhdpdV5YQ) · [hígado graso](https://www.youtube.com/watch?v=DJ0wgkmRISQ) · [déficit invisible](https://www.youtube.com/watch?v=SnBzC_kcT60) · [intestino y ansiedad](https://www.youtube.com/watch?v=SR0BMLd87QI) · [7 expertos en obesidad](https://www.youtube.com/watch?v=DNps3U9TiW4) · [grasa abdominal, 7 hábitos](https://www.youtube.com/watch?v=oXQXUpMoPF8) · [cenas con hidratos](https://www.youtube.com/watch?v=XvafFTOKGOk) · [cómo comer el arroz](https://www.youtube.com/watch?v=L6m3pKudhoU).*
 
 ### Dormir mejor
 
@@ -64,17 +68,20 @@ La tensión alta no avisa y es el primer factor del ictus. Casi toda la sal del 
 - **La legumbre de bote, bien enjuagada.** Bajo el grifo hasta que deje de hacer espuma: se va buena parte de la sal.
 - **El táper, a un plato antes de calentar.** Nada de plástico en el microondas: plato o vidrio.
 - **Arroz, pasta y patata, del día antes.** Cocidos y enfriados en la nevera forman almidón resistente, que alimenta a la flora intestinal. Recalentados siguen valiendo.
+- **Arroz suelto: mucha agua y escurrir.** Como la pasta, con 6 partes de agua o más por una de arroz: se va entre un tercio y la mitad del arsénico. Los melosos y caldosos, no: ahí el caldo se come.
+- **Ajo picado, 10 minutos de reposo.** Antes de que toque la sartén: así se forma su compuesto bueno y aguanta mejor el calor. La cantidad, la de siempre.
 - **La carne, sin partes negras.** Plancha caliente pero sin quemar, y lo chamuscado se quita.
-- **Brócoli al vapor, 3–5 minutos.** Y una cucharadita de mostaza al servir: así conserva su compuesto bueno. Dos veces por semana.
+- **Brócoli al vapor, 3–5 minutos.** Y mostaza al servir: con ella se absorbe unas cuatro veces más de su compuesto bueno. Ya va en dos comidas de cada semana.
 - **Verdura en la comida y en la cena.** Cuantas más plantas distintas, mejor: la meta son 30 a la semana, y cuentan especias, legumbres y semillas.
 
-*Vídeos: [prevenir el ictus](https://www.youtube.com/watch?v=5ZT418KIGcA) · [riñón](https://www.youtube.com/watch?v=JIbl3pQpHgI) · [intestino y ansiedad](https://www.youtube.com/watch?v=SR0BMLd87QI) · [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y) · [salud testicular](https://www.youtube.com/watch?v=dhnYDJ4Vz8g) · [alimentos y cáncer](https://www.youtube.com/watch?v=8ESeboDxslc) · [freidora de aire](https://www.youtube.com/watch?v=28o-5mfDP2s).*
+*Vídeos: [prevenir el ictus](https://www.youtube.com/watch?v=5ZT418KIGcA) · [riñón](https://www.youtube.com/watch?v=JIbl3pQpHgI) · [intestino y ansiedad](https://www.youtube.com/watch?v=SR0BMLd87QI) · [escudo antiedad](https://www.youtube.com/watch?v=35YX6Pq8e6Y) · [salud testicular](https://www.youtube.com/watch?v=dhnYDJ4Vz8g) · [alimentos y cáncer](https://www.youtube.com/watch?v=8ESeboDxslc) · [freidora de aire](https://www.youtube.com/watch?v=28o-5mfDP2s) · [5 alimentos y cáncer](https://www.youtube.com/watch?v=HoKQz96fBN8) · [cómo comer el arroz](https://www.youtube.com/watch?v=L6m3pKudhoU) · [10 verduras](https://www.youtube.com/watch?v=d2b7ysfPt8k) · [falsos sanos](https://www.youtube.com/watch?v=d7drqKYmlR8).*
 
 ### Moverse todo el día
 
 Una hora de gimnasio no compensa ocho sentado. Y el músculo es el seguro para los 80 años.
 
 - **De pie cada 45 minutos.** Dos o tres minutos: 15 sentadillas, un tramo de escaleras o un paseo por casa.
+- **Sentado, talones arriba y abajo.** Con la punta en el suelo y las rodillas dobladas, 5–10 minutos mientras estudias, trabajas o ves la serie. Ayuda a la circulación y algo al azúcar; no sustituye al paseo.
 - **Escaleras en vez de ascensor.** Entre 3 y 6 pisos al día. Más de 150 escalones diarios ya no suman: las rodillas también cuentan.
 - **La fuerza no se salta.** Es lo que mantiene músculo y hueso con los años. Si un día vas justo, la mitad de series, pero vas.
 - **Tres paseos cortos valen por uno largo.** Al levantarte, después de comer y después de cenar. Con 7.000 pasos ya se gana casi todo; los 10.000 de Guillermo son por gastar más.
@@ -82,28 +89,32 @@ Una hora de gimnasio no compensa ocho sentado. Y el músculo es el seguro para l
 - **El paseo, mejor entre árboles.** Veinte minutos por un sitio verde bajan más el estrés que los mismos veinte por una avenida.
 - **Tras una mala noche, nada a tope.** Con menos de 6 horas de sueño: técnica, poco peso o andar.
 
-*Vídeos: [10.000 pasos](https://www.youtube.com/watch?v=i24pOqZbVUw) · [escaleras](https://www.youtube.com/watch?v=74Sl_6IlrZ4) · [entrenar después de los 40](https://www.youtube.com/watch?v=r_qn1LmtffY) · [engordar después de los 40](https://www.youtube.com/watch?v=tNwmrucgCVI) · [12 terapias contra el estrés](https://www.youtube.com/watch?v=Jnuc7E_xCvU).*
+*Vídeos: [10.000 pasos](https://www.youtube.com/watch?v=i24pOqZbVUw) · [escaleras](https://www.youtube.com/watch?v=74Sl_6IlrZ4) · [entrenar después de los 40](https://www.youtube.com/watch?v=r_qn1LmtffY) · [engordar después de los 40](https://www.youtube.com/watch?v=tNwmrucgCVI) · [12 terapias contra el estrés](https://www.youtube.com/watch?v=Jnuc7E_xCvU) · [talones y azúcar](https://www.youtube.com/watch?v=C0fIEiYo2MA).*
 
 ### Cabeza y años por delante
 
 Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueño y gente, en ese orden.
 
 - **Un plan con gente esta semana.** Además del pádel. En su lista contra el estrés va por delante de cualquier suplemento.
+- **Hilo dental todas las noches.** Quien lo usa tiene menos ictus por coágulos del corazón. Es un estudio de observación, sin publicar: no lo prueba. Las encías lo agradecen igual.
+- **Dos minutos en la cama, antes del móvil.** Mueve tobillos y pantorrillas y respira: 4 segundos al coger aire, 2 de pausa y 6 al soltarlo. El móvil, después.
 - **Un minuto de respiración lenta antes de comer.** Cinco segundos al coger aire y cinco al soltarlo. Baja las revoluciones y se come más despacio.
 - **Leer en papel, sin móvil cerca.** Es el gimnasio de la concentración: de 10 minutos a una hora.
 - **Una sola cosa cada vez.** Sin atención no se graba el recuerdo. Cierra las pestañas que no toquen.
 - **Hoy, algo de memoria.** Una ruta sin GPS o la compra sin mirar la lista hasta el final. Lo que no se usa se desentrena.
-- **La tensión, una mañana a la semana.** Sentado y tranquilo; la primera toma no se apunta. Por debajo de 130/80 es la meta; con 140/90 o más, al médico.
+- **La tensión, una mañana a la semana.** Sentado y tranquilo; la primera toma no se apunta. Por debajo de 130/80 es la meta; con 140/90 o más, al médico. De paso, el pulso en la muñeca durante un minuto: si va a saltos, también.
 - **Crema solar si hay más de media hora de sol.** Dos dedos de crema para cara, cuello y orejas. También en el pádel de mediodía.
 - **Dentista y analítica, una vez al año.** Las encías inflamadas suben el riesgo de ictus, y el colesterol y la tensión no dan síntomas.
 
-*Vídeos: [12 terapias contra el estrés](https://www.youtube.com/watch?v=Jnuc7E_xCvU) · [hábitos antiestrés](https://www.youtube.com/watch?v=gQ687j1SB_8) · [capacidad lectora](https://www.youtube.com/watch?v=lanLeBjaF8w) · [memoria](https://www.youtube.com/watch?v=e_hP7lkrag8) · [prevenir el ictus](https://www.youtube.com/watch?v=5ZT418KIGcA) · [verano y piel](https://www.youtube.com/watch?v=oHdxRoq3lws).*
+*Vídeos: [12 terapias contra el estrés](https://www.youtube.com/watch?v=Jnuc7E_xCvU) · [hábitos antiestrés](https://www.youtube.com/watch?v=gQ687j1SB_8) · [capacidad lectora](https://www.youtube.com/watch?v=lanLeBjaF8w) · [memoria](https://www.youtube.com/watch?v=e_hP7lkrag8) · [prevenir el ictus](https://www.youtube.com/watch?v=5ZT418KIGcA) · [verano y piel](https://www.youtube.com/watch?v=oHdxRoq3lws) · [7 hábitos de la mañana](https://www.youtube.com/watch?v=tpr0OqT68Pc) · [omega 3 y arritmia](https://www.youtube.com/watch?v=JYV4ZWtaf3I).*
 
 ### En la compra
 
 - Café molido para filtro, mejor descafeinado, y filtros de papel. Si no hay cafetera de goteo, basta un cono (V60) o el soluble.
 - Compara la sal en la etiqueta del pan, los caldos, el jamón cocido y las salsas: con 1,25 g o más por cada 100 g ya es mucha.
-- Fruta entera, no zumo; yogur natural sin azúcar; pan 100 % integral.
+- Fruta entera, no zumo; yogur natural sin azúcar; pan con «harina integral» como primer ingrediente.
+- Canela de Ceilán («Cinnamomum verum» en la etiqueta), no cassia. Arándanos congelados sin azúcar: valen igual que los frescos y cuestan menos.
+- Lista de ingredientes corta. Si lleva E-466 (carboximetilcelulosa) o E-433 (polisorbato 80), mejor otro.
 - Lo que no entra en casa no se pica: ni bollería, ni patatas fritas, ni refrescos.
 
 ### Mientras se cocina
@@ -112,7 +123,8 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 - Campana encendida mientras se cocina, también con la freidora de aire.
 - El aceite, con cuchara. La sal, al final y después de probar.
 - Los guisos, a la nevera en cuanto templen (menos de 2 horas). Al día siguiente, la grasa blanca de arriba se quita con una cuchara.
-- Arroz, pasta y patata, cocidos hoy y fríos: mejor para el intestino que recién hechos.
+- Arroz, pasta y patata, cocidos hoy y fríos: mejor para el intestino que recién hechos. El arroz suelto, en mucha agua y escurrido.
+- El ajo, lo primero que se pica: 10 minutos de reposo antes de la sartén. También el que se trocea en el robot.
 
 ### Plato a plato
 
@@ -126,21 +138,21 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 | Natillas +Proteínas con kiwi y pipas | Colesterol | Las pipas, al natural: ni fritas ni saladas. El kiwi, entero. |
 | Batido de proteínas con leche y plátano | Grasa | Proteína a media tarde para llegar a la cena con menos hambre. |
 | Batido de proteínas con leche y kiwi | Grasa | Proteína a media tarde para llegar a la cena con menos hambre. El kiwi, entero. |
-| Lentejas con jamón y huevo duro | Colesterol | Legumbre: la fibra que ayuda a bajar el LDL. Si queda soso, pimentón y laurel antes que sal; el jamón ya la pone. |
+| Lentejas con jamón y huevo duro | Colesterol | Legumbre: la fibra que ayuda a bajar el LDL. Si queda soso, pimentón y laurel antes que sal: el jamón, la mitad que antes, ya pone la suya. |
 | Potaje de garbanzos con acelgas y huevo | Colesterol | Garbanzos: la fibra que ayuda a bajar el LDL. Enjuágalos bien y se va buena parte de la sal del bote. |
-| Arroz tres delicias con tofu sabroso | Colesterol | Día de tofu: cambiar carne por soja o legumbre baja un poco el LDL. Si el arroz es del día antes, mejor para el intestino. |
-| Macarrones a la boloñesa con carne picada | Colesterol | Carne magra y tomate casero, sin nata ni queso curado, que es donde va la grasa saturada. |
+| Arroz tres delicias con tofu sabroso | Colesterol | Día de tofu: cambiar carne por soja baja un poco el LDL. Empieza por el brócoli con mostaza y deja el arroz para el final: el azúcar sube menos. |
+| Macarrones a la boloñesa con carne picada | Colesterol | Carne magra, sin nata ni queso curado. Y tomate cocinado con aceite de oliva, que es como mejor se aprovecha su licopeno. |
 | Estofado de ternera con patatas y guisantes | Colesterol | Del táper frío, quita con una cuchara la grasa blanca de arriba antes de calentarlo: es la saturada. |
-| Carrilleras de ternera al estilo Pedro Ximénez con puré | Colesterol | Al enfriarse, la salsa suelta una capa de grasa: fuera con una cuchara antes de calentar. La gelatina se queda: es la parte buena. |
-| Ternera melosa al miso y ajo con arroz | Tensión | La soja y el miso ya son la sal del plato: no añadas más. |
-| Ternera escalfada con salsa de sus verduras y patata | Colesterol | Carne cocida en su caldo, sin freír: casi sin grasa añadida. La que suba al enfriarse, fuera. |
-| Magro de cerdo en salsa con patatas | Tensión | Prueba antes de echar sal: el caldo y el pan ya la llevan. Pimentón o laurel si le falta algo. |
-| Solomillo de cerdo en salsa de pimientos del piquillo con patatas | Grasa | El solomillo es el corte más magro del cerdo. En 20 minutos, sin móvil, y después 15 andando. |
+| Carrilleras de ternera al estilo Pedro Ximénez con puré | Colesterol | Al enfriarse, la salsa suelta una capa de grasa: fuera con una cuchara antes de calentar. La gelatina se queda. Empieza por el brócoli; el puré y el pan, al final. |
+| Ternera melosa al miso y ajo con arroz | Tensión | La soja y el miso ya son la sal del plato: no añadas más. Las judías verdes, lo primero; el arroz, al final. |
+| Ternera escalfada con salsa de sus verduras y patata | Colesterol | Carne cocida en su caldo, sin freír: la grasa que suba al enfriarse, fuera. Empieza por los canónigos y deja la patata para el final. |
+| Magro de cerdo en salsa con patatas | Tensión | Prueba antes de echar sal: el caldo y el pan ya la llevan. El brócoli con mostaza, lo primero, y la patata, al final. |
+| Solomillo de cerdo en salsa de pimientos del piquillo con patatas | Grasa | El solomillo es el corte más magro del cerdo. Empieza por el brócoli, deja la patata para el final y, después, 15 minutos andando. |
 | Albóndigas caseras en salsa de tomate con arroz integral | Colesterol | Albóndigas a la freidora de aire o al horno, nunca fritas: en una sola capa, vuelta a mitad y fuera cuando estén doradas, no marrones. |
 | Pastel de carne con puré de boniato | Colesterol | Puré sin mantequilla y gratinado con mozzarella light. Dorado por arriba, no marrón. |
-| Pulpo a la gallega con cachelos | Tensión | De sal gruesa, una pizca, y que el sabor lo ponga el pimentón. El aceite de oliva, en crudo y con cuchara. |
+| Pulpo a la gallega con cachelos | Tensión | De sal gruesa, una pizca, y que el sabor lo ponga el pimentón. El brócoli con mostaza, lo primero: se absorbe mucho mejor su compuesto bueno. |
 | Risotto ligero de pollo, puerro y setas | Colesterol | La crema la da el arroz al removerlo: ni mantequilla ni parmesano. |
-| Gratinado de patata y pollo al curry | Colesterol | Gratinado en la freidora de aire y sin nata. Dorado, no marrón: lo tostado de más forma acrilamida. Con la campana encendida. |
+| Gratinado de patata y pollo al curry | Colesterol | Gratinado en la freidora de aire y sin nata. Dorado, no marrón, y con la campana encendida. La ensalada, lo primero. |
 | Solomillos al adobo barbacoa con patatas y ensalada de granada | Colesterol | Pollo a la freidora de aire, sin freír ni echarle aceite, y con la campana encendida. Y la granada, en granos: con su fibra, no en zumo. |
 | Arroz caldoso con pollo y judías verdes | Grasa | Sirve el plato y guarda la olla: repetir es por donde se escapa la semana. |
 | Arroz meloso con secreto ibérico | Colesterol | El secreto es el corte más graso del ciclo, y solo sale una vez en cinco semanas. Deja en la olla la grasa que suelte de más y, después, un paseo largo. |
@@ -148,16 +160,16 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 | Marmitako de rape (guiso de rape y patata) | Colesterol | Pescado blanco con aceite de oliva, de lo más ligero del ciclo. Caldo bajo en sal. |
 | Guiso de sepia con patatas y guisantes | Grasa | Mucha proteína y muy poca grasa: sacia con pocas calorías. |
 | Guiso de calamares con patatas y ajos frescos | Grasa | Mucha proteína y muy poca grasa: sacia con pocas calorías. El calamar, guisado y no a la romana. |
-| Lenguado o gallos al horno con patata panadera y refrito de ajo y limón | Colesterol | Pescado al horno en vez de frito, y el refrito de ajo con el aceite medido. |
+| Lenguado o gallos al horno con patata panadera y refrito de ajo y limón | Colesterol | Pescado al horno en vez de frito, con el aceite medido. El brócoli con mostaza, lo primero, y la patata, al final. |
 | Dorada a la sal con patatas y ensalada de tomate | Tensión | Quita la costra y la piel enteras antes de servir: así el pescado casi no coge sal. |
 | Lubina a la sal con pisto y patata | Tensión | Quita la costra y la piel enteras antes de servir: así el pescado casi no coge sal. |
-| Salmón a la plancha con patatas al ajo y limón | Colesterol | El omega 3 de la semana, en el plato. A la plancha, 1–2 minutos por lado: hecho, no chamuscado. |
+| Salmón a la plancha con patatas al ajo y limón | Colesterol | El omega 3 de la semana, en el plato. A la plancha, 1–2 minutos por lado: hecho, no chamuscado. El brócoli con mostaza, lo primero. |
 | Salmón en papillote con verduras y patata | Colesterol | El omega 3 de la semana, en el plato. El papillote es de lo que mejor guarda el omega 3, y no se quema nada. |
 | Avena con leche y cacao | Colesterol | La avena lleva betaglucano, la fibra que baja el LDL: con unos 3 g al día ya funciona, y esta cena casi los pone sola. |
 | Avena con leche y cacao | Dormir | Los hidratos de la cena ayudan a dormirse. Al acabar, 15 minutos andando, y a las 21:00, ducha caliente. |
-| Avena con leche y cacao | Grasa | Después de esto, cocina cerrada hasta mañana: el intestino descansa 11 horas o más. |
+| Avena con leche y cacao | Grasa | Después de esto, hilo dental y cocina cerrada hasta mañana: el intestino descansa 11 horas o más. |
 | Avena con leche y cacao | Dormir | El último vaso de agua, con la cena: levantarse al baño es de lo que más corta el sueño. |
-| Avena con leche y cacao | Colesterol | Cacao puro y sin azúcar. Si quieres más fibra de la que baja el LDL, una cucharada de lino molido. |
+| Avena con leche y cacao | Colesterol | La canela, de Ceilán: la normal (cassia) lleva cumarina, que a diario no le va bien al hígado. Y el cacao, puro y sin azúcar. |
 | Avena con leche y cacao | Dormir | Cenar a las 20:00 todos los días: la hora fija también pone en hora el sueño. |
 | Avena con leche y cacao | Grasa | Come despacio, sentado y sin móvil. Luego, 15 minutos andando: el azúcar en sangre sube menos. |
 | Ensalada cremosa de huevo y gambas | Colesterol | La mayonesa es de yogur, no de aceite. Ya lleva los huevos de media semana: el resto, los del menú y ninguno más. |
@@ -168,12 +180,12 @@ Contra el estrés crónico, lo que mejor funciona no se compra: ejercicio, sueñ
 | Fingers de pollo crujientes con ensalada | Colesterol | Fingers en la freidora de aire, con una cucharadita de aceite en vez de una sartén llena. Sin amontonar y fuera en cuanto estén dorados. |
 | Big Mac Fit con patatas al horno | Colesterol | Patatas al horno y carne magra: mucha menos grasa que la de fuera. |
 | Crema de calabaza con pipas y tortilla de claras con jamón | Colesterol | Cremosa sin nata ni mantequilla: la textura la da la patata. Las pipas, al natural. |
-| Crema de zanahoria con tosta de jamón y mozzarella | Colesterol | Cremosa sin nata: la textura la da la patata. El jamón, lo justo, que es carne curada. |
+| Crema de zanahoria con tosta de jamón y mozzarella | Colesterol | Cremosa sin nata: la textura la da la patata. El jamón, la mitad que antes: es carne curada. |
 | Crema de boniato y puerro con pollo y huevo pochado | Grasa | Mucha proteína y poca grasa. El huevo, pochado y no frito. |
 
 *La freidora de aire gana por la grasa, no por la acrilamida: en eso los estudios no coinciden, y por eso lo de dorado y no marrón. Quitar la grasa de los guisos fríos, enjuagar la legumbre y mirar la sal en las etiquetas no sale de los vídeos: es recomendación general. Son hábitos, no un tratamiento: si una analítica o la tensión salen altas, manda el médico.*
 
-*Fuentes aparte de los vídeos: [Café hervido, con y sin filtro de papel (ensayo)](https://pubmed.ncbi.nlm.nih.gov/2029499/) · [Cafestol según cómo se hace el café, también en el descafeinado](https://doi.org/10.1021/jf00056a039) · [Café de las máquinas de oficina](https://research.chalmers.se/publication/545621/file/545621_Fulltext.pdf) · [Lo que suelta al aire una freidora de aire, nueva y con 70 usos](https://doi.org/10.1021/acsestair.5c00363) · [Patatas en freidora de aire, horno y sartén](https://pmc.ncbi.nlm.nih.gov/articles/PMC10808661/) · [Acrilamida: «Elige dorado, elige salud» (AESAN)](https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/campanyas/acrilamida.htm).*
+*Fuentes aparte de los vídeos: [Café hervido, con y sin filtro de papel (ensayo)](https://pubmed.ncbi.nlm.nih.gov/2029499/) · [Cafestol según cómo se hace el café, también en el descafeinado](https://doi.org/10.1021/jf00056a039) · [Café de las máquinas de oficina](https://research.chalmers.se/publication/545621/file/545621_Fulltext.pdf) · [Lo que suelta al aire una freidora de aire, nueva y con 70 usos](https://doi.org/10.1021/acsestair.5c00363) · [Patatas en freidora de aire, horno y sartén](https://pmc.ncbi.nlm.nih.gov/articles/PMC10808661/) · [Brócoli cocinado con mostaza, en personas (ensayo)](https://doi.org/10.1002/mnfr.201700980) · [Arsénico del arroz según el agua de cocción](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6025416/) · [Ajo: machacarlo antes de cocinarlo (laboratorio)](https://pubmed.ncbi.nlm.nih.gov/17256959/) · [Orden de la comida y azúcar en sangre (ensayo en prediabetes)](https://doi.org/10.1111/dom.13503) · [Carne procesada y cáncer de colon (metaanálisis)](https://doi.org/10.1371/journal.pone.0020456) · [Sóleo sentado: el estudio original](https://pmc.ncbi.nlm.nih.gov/articles/PMC9404652) · [Hilo dental e ictus (resumen de congreso)](https://newsroom.heart.org/news/regular-dental-flossing-may-lower-risk-of-stroke-from-blood-clots-irregular-heartbeats) · [Acrilamida: «Elige dorado, elige salud» (AESAN)](https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/campanyas/acrilamida.htm).*
 <!-- consejos.py: termina -->
 
 ## 1. Sueño: lo primero

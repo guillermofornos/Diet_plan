@@ -1,4 +1,5 @@
 """Genera los Markdown del repo a partir del plan."""
+from datetime import date
 from pathlib import Path
 from plan import R, SEMANAS, DIAS, TIPO, FUERA, LIBRE, CAMBIOS, PREP, BATCH, NORMAS, NOTA_COMPRA, CICLO, total_dia
 from batch import tandas
@@ -177,7 +178,9 @@ if __name__ == "__main__":
     (REPO / "recetas" / "batch_cooking.md").write_text(batch_md())
     (REPO / "recetas" / "recetas_videos_internet.md").write_text(recetas_file())
     (REPO / "recetas" / "recetas_robot_cecotec.md").write_text(robot_file())
+    hoy = date.today().isoformat()
     for s in SEMANAS:
-        (REPO / "menus" / f"semana_{s['num']:02d}.md").write_text(menu_md(s))
-        (REPO / "listas_compra" / f"lista_semana_{s['num']:02d}.md").write_text(lista_md(s))
+        menu, compra = REPO / "menus" / f"semana_{s['num']:02d}.md", REPO / "listas_compra" / f"lista_semana_{s['num']:02d}.md"
+        if s["fechas"][-1] < hoy and menu.exists() and compra.exists(): continue      # las semanas ya pasadas se quedan como se comieron
+        menu.write_text(menu_md(s)); compra.write_text(lista_md(s))
     print(f"Escritos: batch_cooking.md, recetas_videos_internet.md, recetas_robot_cecotec.md y el menú y la lista de las semanas {SEMANAS[0]['num']} a {SEMANAS[-1]['num']}")

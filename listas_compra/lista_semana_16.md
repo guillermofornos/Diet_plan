@@ -14,6 +14,7 @@
 - 200 g Pimientos rojos o de colores
 - 180 g Pimientos verdes italianos
 - 680 g Cebollas (incluye cebolleta y morada)
+- 480 g Brócoli (en ramilletes; congelado vale igual)
 - 380 g Zanahorias
 - 280 g Tomates (incluye cherrys)
 - 2,02 kg Patatas
@@ -29,8 +30,8 @@
 - 640 ml Claras de huevo pasteurizadas
 - 300 g Pechuga de pollo
 - 360 g Solomillos de pollo
-- 140 g Taquitos de jamón serrano
-- 80 g Jamón cocido extra
+- 70 g Taquitos de jamón serrano
+- 40 g Jamón cocido extra
 - 300 g Tofu firme (1 bloque de 400 g)
 - 300 g Carne picada magra, mitad ternera y mitad cerdo (pídela en la carnicería y cocínala en 24 horas)
 - 340 g Ternera en una pieza para escalfar (redondo, tapa o contra)
@@ -69,10 +70,11 @@
 - Salsa picante (opcional)
 
 ## Congelados
+- 320 g Arándanos congelados (sin azúcar, para la avena de la cena)
 - 240 g Guisantes finos congelados
 
 ## Especias y condimentos
-- Comino, Laurel, Orégano, Pimentón de la Vera, Pimentón dulce (revisa lo que tienes)
+- Canela de Ceilán, Comino, Laurel, Orégano, Pimentón de la Vera, Pimentón dulce (revisa lo que tienes)
 - Sal, pimienta, ajo en polvo y cebolla en polvo (básicos)
 
 ## Opcional: Big Mac en casa el sábado (x2)

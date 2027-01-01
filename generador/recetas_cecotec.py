@@ -5,7 +5,7 @@ R = {
  "LENTJ": dict(tipo="comida", nombre="Lentejas con jamón y huevo duro", fuente=LIBRO, libro="pág. 57", robot=True,
    tupper="3 días en la nevera; se congelan bien (el huevo, cocido aparte y con cáscara)",
    grupos=[("Ingredientes", [("lentejas", 90, "{90} g de lenteja pardina (en seco), en remojo 2–4 horas"),
-       ("jamon_serrano", 40, "{40} g de taquitos de jamón serrano"),
+       ("jamon_serrano", 20, "{20} g de taquitos de jamón serrano"),
        ("cebolla", 40, "{40} g de cebolla"), ("zanahoria", 50, "{50} g de zanahoria"), ("pim_verde", 40, "{40} g de pimiento verde"),
        ("tomate", 60, "{60} g de tomate"), ("aove", 8, "{8} ml de AOVE"),
        ("x:Laurel", 0, "{1/2|diente|dientes} de ajo, {1/2|cucharadita|cucharaditas} de pimentón dulce, {1/2|hoja|hojas} de laurel y sal"),
@@ -108,6 +108,7 @@ R["ALBON"] = dict(tipo="comida", nombre="Albóndigas caseras en salsa de tomate 
           "Añade la carne picada y la sal: 15–20 segundos a velocidad 5.",
           "Haz bolitas del tamaño de una nuez (salen unas {6}). En vez de rebozarlas en harina y freírlas: airfryer a 190 °C 8–10 minutos, u horno a 200 °C 15 minutos.",
           "Salsa: trocea en el robot la cebolla, la zanahoria y el pimiento (5 segundos a velocidad 5), sofríe con el aceite 8 minutos a 120 °C y velocidad 1 y añade el tomate, el laurel y la sal, 10 minutos a 100 °C. Si la quieres fina, quita el laurel y tritura 30 segundos a velocidad 7.",
+          "Arroz: el tiempo del paquete, en mucha agua (al menos 6 partes por una de arroz), y escurrido.",
           "Mete las albóndigas en la salsa, en una cazuela, y cuécelas 10 minutos a fuego suave. Sirve con el arroz integral."])
 R["ALBON"]["batch"] = "En el batch: la mezcla en el robot, las bolitas a la airfryer y la salsa en la sartén; con la salsa y el arroz, al congelador."
 
@@ -119,7 +120,7 @@ R["CREMCAL"] = dict(tipo="cena", nombre="Crema de calabaza con pipas y tortilla 
        ("cebolla", 25, "{25} g de cebolla"), ("patata", 60, "{60} g de patata"), ("aove", 5, "{5} ml de AOVE (en vez de mantequilla)"),
        (None, 0, "{190} ml de agua"), ("x:Sal", 0, "Sal y pimienta"), ("pipas", 10, "{10} g de pipas de calabaza para servir")]),
      ("Tortilla de claras con jamón", [("huevo", 55, "{1|huevo|huevos}"), ("clara", 150, "{150} ml de claras"),
-       ("jamon_cocido", 40, "{40} g de jamón cocido extra, en tiras"), ("aove", 1, "Un poco de AOVE en spray")])],
+       ("jamon_cocido", 20, "{20} g de jamón cocido extra, en tiras"), ("aove", 1, "Un poco de AOVE en spray")])],
    pasos=["Trocea en el robot el puerro y la cebolla: 6 segundos a velocidad 6.",
           "Añade el aceite y sofríe 4 minutos a 120 °C y velocidad 1 (en el Cecotec, potencia de calor 7).",
           "Añade la calabaza y la patata en trozos, el agua, la sal y la pimienta: 20 minutos a 110 °C, sin movimiento (velocidad 0).",
@@ -146,7 +147,7 @@ R["CREMZAN2"] = dict(R["CREMZAN"], nombre="Crema de zanahoria con tosta de jamó
    tupper="La crema, 3 días en la nevera (se congela bien); la tosta, al momento",
    grupos=[R["CREMZAN"]["grupos"][0],
      ("Tosta y postre", [("pan_int", 50, "{50} g de pan integral, tostado"), ("mozza_light", 50, "{50} g de mozzarella fresca light en lonchas"),
-       ("jamon_serrano", 30, "{30} g de jamón serrano"), ("yogur_prot", 120, "{1|yogur|yogures} +Proteínas natural, de postre")])],
+       ("jamon_serrano", 15, "{15} g de jamón serrano"), ("yogur_prot", 120, "{1|yogur|yogures} +Proteínas natural, de postre")])],
    pasos=R["CREMZAN"]["pasos"][:4] + ["Tosta: tuesta el pan y pon encima la mozzarella y el jamón (1 minuto de airfryer a 200 °C si quieres la mozzarella fundida).",
           "Sirve la crema bien caliente con la tosta; de postre, el yogur."])
 R["CREMZAN2"]["batch"] = "La crema, en el robot (30 minutos) en la tanda de cenas del batch; la tosta, al momento."

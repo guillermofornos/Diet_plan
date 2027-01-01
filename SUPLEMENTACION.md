@@ -9,7 +9,7 @@ Objetivo (29/12/2026): bajar del 23,1 % al 14 % de grasa a finales de marzo sin 
 | Omega 3 (MyProtein) | 2 cápsulas (1 las semanas con salmón) | Con la comida |
 | Vitamina D3 | 1.000–2.000 UI, desde octubre y hasta la analítica de finales de marzo | Con la comida de mediodía, nunca por la noche; la dosis, con analítica (25-OH y calcio) y tu médico |
 | Psyllium, propuesta para tu médico | 5 g; a las dos semanas, 5 g más | Antes de la comida (y de la cena), con un vaso grande de agua y a 2 horas de cualquier medicamento |
-| Magnesio (bisglicinato), opcional | 200–300 mg | 30 minutos antes de dormir |
+| Magnesio (bisglicinato), opcional | 200–250 mg de magnesio elemental | 30 minutos antes de dormir |
 
 ### 1. Proteína de suero (whey)
 *   **Por qué:** con tu parte del menú (el 60 %) llegas a unos 140–150 g de proteína; con el batido, a los 170–180 g que necesitas para no perder músculo en déficit y ganar algo.
@@ -34,12 +34,15 @@ Objetivo (29/12/2026): bajar del 23,1 % al 14 % de grasa a finales de marzo sin 
 *   **Cuál:** Omega 3 de MyProtein: cada cápsula blanda lleva 300 mg de omega 3 (180 mg de EPA y 120 mg de DHA). Si un día notas que te sienta mal (el aceite sale de pescados como la sardina o la anchoa, aunque refinado apenas lleva proteína), existe omega 3 de algas.
 *   **Dosis:** 1 cápsula al día las semanas que comes salmón y 2 las semanas que no (o 2 siempre: son 600 mg, muy por debajo de cualquier límite).
 *   **Cuándo:** con la comida o la cena (algo de grasa ayuda a absorberlo y repite menos). Si te repite, guarda el bote en la nevera.
+*   **Cómo leer la etiqueta:** cuenta la suma de EPA y DHA, no los «1.000 mg de aceite de pescado».
+*   **¿Y la arritmia?** El [vídeo del omega 3](https://www.youtube.com/watch?v=JYV4ZWtaf3I) avisa de más fibrilación auricular con dosis altas. El [metaanálisis de 2026](https://doi.org/10.1161/circep.125.014785) (35 ensayos, 114.592 personas) solo la ve con dosis altas y en personas con riesgo del corazón alto. Tus 600 mg quedan lejos de los 1.500; no subas por tu cuenta.
 *   **Ojo:** si tomas aspirina o anticoagulantes, coméntalo antes con tu médico.
 
 ### 5. Magnesio (opcional)
 *   **Por qué:** si duermes mal o te dan calambres después del pádel. Dormir 7–8 horas es parte del plan: el músculo se construye descansando.
 *   **Cuándo:** 30 minutos antes de dormir.
-*   **Tipo:** bisglicinato de magnesio, 200–300 mg (el óxido de magnesio hace de laxante).
+*   **Tipo:** bisglicinato de magnesio, 200–250 mg de magnesio «elemental» (el óxido de magnesio hace de laxante). En la etiqueta hay dos cifras: la del bisglicinato entero y la del magnesio que lleva dentro; cuenta la pequeña. El tope europeo para suplementos son [250 mg al día](https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf).
+*   **Ojo:** con enfermedad de riñón se acumula: no sin tu médico. Y no lo juntes con ibuprofeno un día de mucho sudor. Antes que la pastilla, comida: pipas de calabaza, legumbre y cacao ([vídeo del magnesio](https://www.youtube.com/watch?v=SpvjaIAPOEg)).
 
 ### 6. Psyllium (propuesta, para hablar con tu médico)
 *   **Por qué:** es fibra soluble, lo que más abre los receptores de LDL del hígado con comida (unos 13 puntos menos de LDL con 10 g al día, según el vídeo del colesterol), y ayuda a llegar a los 20 g de fibra soluble del plan de grasa visceral.

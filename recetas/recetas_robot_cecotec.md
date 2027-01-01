@@ -11,13 +11,13 @@
 ## Comidas
 
 ### Lentejas con jamón y huevo duro
-*Fuente: Libro de recetas del robot Cecotec · ≈ 682 kcal · 45 g proteína · 72 g HC · 19 g grasa · por persona*
+*Fuente: Libro de recetas del robot Cecotec · ≈ 634 kcal · 39 g proteína · 72 g HC · 17 g grasa · por persona*
 
 📖 Libro del robot Cecotec, pág. 57
 
 **Ingredientes:**
 - 180 g de lenteja pardina (en seco), en remojo 2–4 horas.
-- 80 g de taquitos de jamón serrano.
+- 40 g de taquitos de jamón serrano.
 - 80 g de cebolla.
 - 100 g de zanahoria.
 - 80 g de pimiento verde.
@@ -38,7 +38,7 @@
 
 *Tupper:* 3 días en la nevera; se congelan bien (el huevo, cocido aparte y con cáscara).
 *Batch cooking:* En el batch, las 4 raciones en la olla a presión (en el robot no caben): 3 días en la nevera. Los huevos, cocidos y con cáscara.
-*Cambios respecto a la fuente:* Más lenteja y verdura por persona y la mitad de ajo; caldo bajo en sal en vez de la pastilla; huevo duro y patata para que sea un plato completo. El libro es para 6, y en la foto no se ve la temperatura del sofrito: 120 °C.
+*Cambios respecto a la fuente:* Más lenteja y verdura por persona y la mitad de ajo; caldo bajo en sal en vez de la pastilla; huevo duro y patata para que sea un plato completo. El libro es para 6, y en la foto no se ve la temperatura del sofrito: 120 °C. Desde el 1 de enero, la mitad de jamón: es carne curada.
 
 ---
 
@@ -156,7 +156,8 @@
 3. Añade la carne picada y la sal: 15–20 segundos a velocidad 5.
 4. Haz bolitas del tamaño de una nuez (salen unas 12). En vez de rebozarlas en harina y freírlas: airfryer a 190 °C 8–10 minutos, u horno a 200 °C 15 minutos.
 5. Salsa: trocea en el robot la cebolla, la zanahoria y el pimiento (5 segundos a velocidad 5), sofríe con el aceite 8 minutos a 120 °C y velocidad 1 y añade el tomate, el laurel y la sal, 10 minutos a 100 °C. Si la quieres fina, quita el laurel y tritura 30 segundos a velocidad 7.
-6. Mete las albóndigas en la salsa, en una cazuela, y cuécelas 10 minutos a fuego suave. Sirve con el arroz integral.
+6. Arroz: el tiempo del paquete, en mucha agua (al menos 6 partes por una de arroz), y escurrido.
+7. Mete las albóndigas en la salsa, en una cazuela, y cuécelas 10 minutos a fuego suave. Sirve con el arroz integral.
 
 *Tupper:* 3 días en la nevera; se congelan muy bien en su salsa.
 *Batch cooking:* En el batch: la mezcla en el robot, las bolitas a la airfryer y la salsa en la sartén; con la salsa y el arroz, al congelador.
@@ -225,7 +226,7 @@
 ## Cenas
 
 ### Crema de calabaza con pipas y tortilla de claras con jamón
-*Fuente: Recetas Cecotec (web) · ≈ 423 kcal · 37 g proteína · 27 g HC · 17 g grasa · por persona*
+*Fuente: Recetas Cecotec (web) · ≈ 402 kcal · 34 g proteína · 26 g HC · 17 g grasa · por persona*
 
 📄 **Receta escrita:** <https://cecotec.es/recetas/cremas-y-sopas/crema-de-calabaza-2>
 
@@ -242,7 +243,7 @@
 **Ingredientes (Tortilla de claras con jamón):**
 - 2 huevos.
 - 300 ml de claras.
-- 80 g de jamón cocido extra, en tiras.
+- 40 g de jamón cocido extra, en tiras.
 - Un poco de AOVE en spray.
 
 **Instrucciones:**
@@ -255,7 +256,7 @@
 
 *Tupper:* La crema, 3 días en la nevera (se congela bien); la tortilla, al momento.
 *Batch cooking:* La crema puede hacerse en el robot al terminar el batch (25 minutos); la tortilla, al momento.
-*Cambios respecto a la fuente:* AOVE en vez de mantequilla (45 en tu test); pipas de calabaza por encima y una tortilla de claras con jamón cocido de segundo para llegar a la proteína. La web no dice raciones: cantidades calculadas para 4 y pasadas a 2.
+*Cambios respecto a la fuente:* AOVE en vez de mantequilla (45 en tu test); pipas de calabaza por encima y una tortilla de claras con jamón cocido de segundo para llegar a la proteína. La web no dice raciones: cantidades calculadas para 4 y pasadas a 2. Desde el 1 de enero, la mitad de jamón: es carne curada.
 
 ---
 
@@ -295,7 +296,7 @@
 ---
 
 ### Crema de zanahoria con tosta de jamón y mozzarella
-*Fuente: Recetas Cecotec (web) · ≈ 503 kcal · 38 g proteína · 47 g HC · 16 g grasa · por persona*
+*Fuente: Recetas Cecotec (web) · ≈ 467 kcal · 34 g proteína · 47 g HC · 14 g grasa · por persona*
 
 📄 **Receta escrita:** <https://cecotec.es/recetas/cremas-y-sopas/crema-de-zanahoria>
 
@@ -312,7 +313,7 @@
 **Ingredientes (Tosta y postre):**
 - 100 g de pan integral, tostado.
 - 100 g de mozzarella fresca light en lonchas.
-- 60 g de jamón serrano.
+- 30 g de jamón serrano.
 - 2 yogures +Proteínas natural, de postre.
 
 **Instrucciones:**
@@ -325,7 +326,7 @@
 
 *Tupper:* La crema, 3 días en la nevera (se congela bien); la tosta, al momento.
 *Batch cooking:* La crema, en el robot (30 minutos) en la tanda de cenas del batch; la tosta, al momento.
-*Cambios respecto a la fuente:* Leche normal en vez de evaporada; caldo bajo en sal; tosta de jamón y mozzarella y un yogur +Proteínas para llegar a la proteína (antes llevaba calamar a la plancha, pero el pescado no va de cena). La web no dice raciones: cantidades calculadas para 4 y pasadas a 2.
+*Cambios respecto a la fuente:* Leche normal en vez de evaporada; caldo bajo en sal; tosta de jamón y mozzarella y un yogur +Proteínas para llegar a la proteína (antes llevaba calamar a la plancha, pero el pescado no va de cena). La web no dice raciones: cantidades calculadas para 4 y pasadas a 2. Desde el 1 de enero, la mitad de jamón: es carne curada.
 
 ---
 

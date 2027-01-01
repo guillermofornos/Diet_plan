@@ -10,7 +10,7 @@ from plan import R, NO_PLATO, macros_receta
 REPARTO = 0.6                 # su parte de la comida y la cena
 FACTOR = REPARTO * 2          # las recetas tienen las kcal por persona (el 50 %)
 BATIDO = (120, 24)            # 1 cazo de proteína whey (30 g)
-PREPADEL = (173, 11)          # 1 tostada integral (50 g) con 20 g de jamón serrano, antes del pádel
+PREPADEL = (178, 6)           # 1 tostada integral (50 g) con medio plátano, antes del pádel (hasta el 1 de enero de 2027, con jamón serrano)
 
 
 def _m(k):
@@ -87,7 +87,7 @@ def plan_yo(semanas):
             ]),
             ("Días de pádel sin gimnasio (la clase del sábado y el partido del domingo)", [
                 "Sin desayuno.",
-                "Antes de jugar (el sábado, a las 8:30, para la clase de las 10:00; el domingo, 1–2 horas antes del partido), 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano (o un plátano).",
+                "Antes de jugar (el sábado, a las 8:30, para la clase de las 10:00; el domingo, 1–2 horas antes del partido), 1 cazo de proteína y 1 tostada integral con medio plátano en rodajas. Antes llevaba jamón serrano: la proteína ya la pone el cazo.",
                 "La merienda del menú, a su hora, con el segundo cazo.",
                 "Agua: medio litro antes y otro medio por cada hora de partido.",
             ]),
@@ -120,11 +120,11 @@ def plan_yo(semanas):
             ("Creatina monohidrato", "5 g al día, también los días que no entrenas.",
              "Con la comida de mediodía, todos los días a la misma hora, disuelta en un vaso grande de agua (300–375 ml) y recién hecha: con poca agua da gases y molestias. En agua templada (50–60 °C) bastan 150–200 ml. Sin fase de carga."),
             ("Omega 3 (MyProtein)", "2 cápsulas al día; 1 las semanas con salmón (la 1 y la 3 del ciclo).",
-             "Con la comida, que lleva algo de grasa."),
+             "Con la comida, que lleva algo de grasa. En la etiqueta cuenta la suma de EPA y DHA: 300 mg por cápsula, 600 al día. El riesgo de arritmia del que avisan los vídeos empieza por encima de 1.500 mg en personas con riesgo del corazón: no subas de tus 2 cápsulas por tu cuenta."),
             ("Vitamina D3", "1.000–2.000 UI al día, desde octubre y hasta la analítica de finales de marzo.",
              "Con la comida, nunca por la noche. Pide en la próxima analítica la vitamina D (25-OH) y el calcio, y ajusta la dosis con tu médico: por encima de 80 ng/mL hay más riesgo y ningún beneficio."),
-            ("Magnesio (bisglicinato), opcional", "200–300 mg.",
-             "30 minutos antes de dormir, si duermes mal o te dan calambres después del pádel."),
+            ("Magnesio (bisglicinato), opcional", "200–250 mg de magnesio «elemental»: es la cifra pequeña de la etiqueta, no la del bisglicinato.",
+             "30 minutos antes de dormir, si duermes mal o te dan calambres después del pádel. El tope europeo para suplementos son 250 mg al día. Con enfermedad de riñón, no sin tu médico; y tampoco el día que tomes ibuprofeno después de sudar mucho."),
             ("Nada de", "Pre-entrenos ni bebidas energéticas (la cafeína sale 50 en tu test), quemagrasas ni BCAA.",
              "Con 170 g de proteína al día, los BCAA no aportan nada."),
         ],

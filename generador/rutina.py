@@ -1,5 +1,6 @@
 """Rutina semanal de Guillermo: comida, deporte y sueño (29 de diciembre de 2026; el 30: el horario de todo el año —estudio, desayuno,
-Duolingo y gimnasio a las 8:40—, el pádel en su sitio, los días de Vigo y los 45 puntos de los vídeos que faltaban).
+Duolingo y gimnasio a las 8:40—, el pádel en su sitio, los días de Vigo y los 45 puntos de los vídeos que faltaban; el 1 de enero
+de 2027, lo que suman los 21 vídeos del canal «Dr. Veller»: `veller/SINTESIS.md` y `veller/VIDEOS.md`).
 
 Sale de los vídeos del Dr. Borja Bandera (endocrino) que pasó Guillermo (49, 12 y 2 más, y uno buscado aparte: 64), cruzados con su test de intolerancias
 (`PERFIL.md`), su objetivo y su plan (`yo.py`). Qué dice cada vídeo y por qué se adopta, se adapta o se deja fuera
@@ -37,6 +38,12 @@ VID = {
     "ClUrWefSs6c": "sus 5 errores", "WCp7vPK7nDI": "libido", "DTSOMB-PqOo": "kiwi y sueño",
     # 1 de enero de 2027: dos que pasó al preguntar por el ayuno y uno buscado aparte (el de su experiencia)
     "28o-5mfDP2s": "freidora de aire", "5kU6iqg-ZOQ": "ayuno y corazón (2024)", "tnLqDx9Cd18": "su experiencia con el ayuno (2019)",
+    # 1 de enero de 2027: los 21 del canal «Dr. Veller»
+    "75rfVTXeeJY": "colesterol sin medicamentos", "n-2rkycFjLw": "bajar el colesterol", "pxF5vr2UH7A": "ajo con limón", "d7drqKYmlR8": "falsos sanos",
+    "XvafFTOKGOk": "cenas con hidratos", "oXQXUpMoPF8": "grasa abdominal, 7 hábitos", "L6m3pKudhoU": "cómo comer el arroz", "C0fIEiYo2MA": "talones y azúcar",
+    "BEpwlLRiczw": "leche sin lactosa", "wwS90cLBkJk": "café y colesterol", "6eWprww1dyE": "café y memoria", "IGWyrxmiuqU": "5 bebidas y riñón",
+    "HoKQz96fBN8": "5 alimentos y cáncer", "WFZ6u6VYi_A": "Akkermansia", "MVU4uS77qNc": "inflamación", "d2b7ysfPt8k": "10 verduras",
+    "JYV4ZWtaf3I": "omega 3 y arritmia", "SpvjaIAPOEg": "magnesio", "7GlKizUU2Cw": "glicina", "tpr0OqT68Pc": "7 hábitos de la mañana", "6g2y671hj3E": "autofagia (2026)",
 }
 
 
@@ -50,6 +57,7 @@ def rutina():
         eyebrow="14 % de grasa en marzo · comida, deporte y sueño",
         intro=[
             "Sale de 64 vídeos del Dr. Borja Bandera: los 61 que me pasaste en diciembre, 2 más del 1 de enero y el de su experiencia con el ayuno, que he buscado yo. Están cruzados con tu test de intolerancias, tu plan de comidas y lo que marca tu Google Health de cada semana. El 30 de diciembre los he vuelto a contrastar con las transcripciones completas: 45 puntos faltaban o estaban mal resumidos, y ya están dentro. Lo que es tuyo no cambia: el menú, el 60 %, las 3 cervezas y el desayuno solo los días de gimnasio.",
+            "El 1 de enero he sumado los 21 vídeos del canal «Dr. Veller». Coinciden con el endocrino en casi todo lo importante y añaden detalles de cocina y dos hábitos: están juntos en «Lo que suma el segundo canal» y repartidos por el horario, las recetas y los eventos.",
             "Gimnasio: lunes, pecho por tu cuenta; martes, jueves y viernes a las 8:40 con Indi, sin pecho. Pádel: clase el viernes a las 13:30 y el sábado a las 10:00 con Indi, y el partido, el domingo. Te levantas a las 7:00 (el miércoles, a las 8:30) y la mañana va siempre igual: estudio, desayuno, Duolingo y gimnasio. La comida, de 13:00 a 14:00. De 16:45 a 17:30, el segundo bloque de estudio, y ahí se acaba la jornada: 25 minutos de casa y 45 de lectura. Por la noche, 15 minutos para dejar listo el día siguiente y una serie de 22:00 a 23:00. He supuesto que el lunes entrenas a la misma hora que los demás días. Si no es así, dímelo y lo muevo.",
             "Los suplementos nuevos y cualquier cambio de dosis son propuestas para hablar con tu médico. Los vídeos son divulgación, no una consulta.",
         ],
@@ -116,7 +124,8 @@ def rutina():
                     ("B", "Fibra soluble: avena, legumbre o las dos. El día sin ninguna, el psyllium, cuando lo hayas hablado con tu médico."),
                     ("B", "Un fermentado: 200 g de kéfir o de yogur natural."),
                     ("B", "Fruta entera, 2–3 piezas contando las del menú; una de ellas, kiwi o naranja."),
-                    ("B", "Verdura en la comida y en la cena."),
+                    ("B", "Verdura en la comida y en la cena, y es lo primero que se come: después, la proteína, y al final el arroz, la patata o el pan."),
+                    ("B", "Hilo dental por la noche, a las 21:45."),
                     ("B", "Luz de día antes de las 9:00 y 15 minutos andando después de comer y de cenar."),
                     ("B", "Agua: 2–2,5 litros, y el último vaso, con la cena."),
                     ("B", "Comer sentado, sin móvil, masticando bien y en 20 minutos o más. Antes de empezar, un minuto respirando despacio."),
@@ -127,6 +136,8 @@ def rutina():
                     ("C", "En el trabajo, una cosa cada vez: dos bloques de 90 minutos sin correo ni mensajes."),
                     ("C", "Aceite de oliva virgen extra como única grasa de cocina; orégano, romero, cebolla y cúrcuma con pimienta, sin medida."),
                     ("C", "Los táperes, calentados en plato o en vidrio, no en plástico."),
+                    ("C", "Talones arriba y abajo, sentado, 5–10 minutos mientras estudias, trabajas o ves la serie. No sustituye al paseo de después de comer."),
+                    ("C", "Al despertar, dos minutos en la cama moviendo tobillos y pantorrillas y respirando (4 segundos al coger aire, 2 de pausa y 6 al soltarlo). El móvil, después."),
                     ("C", "Crema solar si vas a estar más de media hora al sol (el pádel de mediodía): dos dedos de crema para cara, cuello y orejas, más el dorso de las manos; gorra y gafas. Se repite cada 2 horas."),
                 ]),
                 dict(h="Cada semana, sí o sí", items=[
@@ -137,9 +148,9 @@ def rutina():
                     ("B", "Legumbre 4 días y avena 4 días o más."),
                     ("B", "Pescado 3 veces. Las semanas sin salmón, 2 cápsulas de omega 3 al día."),
                     ("B", "30 plantas distintas: cuentan fruta, verdura, legumbre, cereal integral, frutos secos, semillas y especias."),
-                    ("B", "Brócoli 2 veces, al vapor 3–5 minutos y con una cucharadita de mostaza al servir (el rábano que propone él te sale 43)."),
+                    ("B", "Brócoli 2 veces, al vapor 3–5 minutos y con mostaza al servir. Desde el 1 de enero ya va en el menú, en dos comidas de cada semana."),
                     ("B", "Remolacha y granada, en granos y no en zumo, 2 veces cada una: son de tus prioritarios."),
-                    ("B", "Tensión en casa, una mañana a la semana: es el primer factor del ictus y no avisa."),
+                    ("B", "Tensión en casa, una mañana a la semana: es el primer factor del ictus y no avisa. Y el pulso en la muñeca, un minuto: si va a saltos, al médico."),
                     ("B", "Un plan con gente además del pádel y un paseo de 45 minutos por un sitio verde."),
                     ("C", "Zanahoria, calabaza o boniato 3 veces: la vitamina A de la piel, sin espinacas."),
                     ("C", "Una vez a la semana, algo de memoria sin ayuda: una ruta sin GPS o la compra sin mirar la lista hasta el final."),
@@ -162,7 +173,7 @@ def rutina():
                     ("B", "Reels, TikTok y Shorts, salvo lo que sea trabajo: compiten por la misma recompensa que el estudio y la lectura."),
                     ("B", "Pastillas para dormir sin receta (doxilamina, difenhidramina): en cuatro días dejan de hacer efecto y por la mañana queda niebla mental. Los antihistamínicos antiguos, también los de la alergia, estorban a la memoria: pregunta en la farmacia por uno moderno."),
                     ("B", "Embutidos, salchichas y beicon, y la carne quemada en la plancha."),
-                    ("B", "Mantequilla, nata y aceite de coco."),
+                    ("B", "Mantequilla, nata y aceite de coco; cualquier producto que ponga «parcialmente hidrogenado», y reutilizar el aceite de freír."),
                     ("B", "Edulcorantes y emulsionantes durante el mes del intestino: refrescos zero, salsas «sin azúcar», natillas +Proteínas y proteína con sucralosa."),
                     ("B", "Cualquier suplemento que no esté en tu lista: ni quemagrasas, ni berberina, ni «boosters» de testosterona."),
                     ("C", "Enjuague con clorhexidina a diario, salvo que lo mande el dentista."),
@@ -185,11 +196,13 @@ def rutina():
             topes=[
                 ("3", "Cervezas a la semana, con comida y repartidas en dos días. El endocrino diría cero; tú decidiste tres."),
                 ("10 %", "De las calorías, en caprichos: unas 1.400 kcal a la semana, y dentro van las 3 cervezas (unas 450). Lo demás son las dos cenas fuera."),
-                ("500 g", "Carne roja a la semana, y el cerdo cuenta. Con tu 60 %, en crudo, las semanas del ciclo salen a 588, 528, 384, 384 y 600 g: en la 1, la 2 y la 5, las cenas fuera, de pescado. Él no aclara si son en crudo o ya cocinados; cocinados, entras."),
-                ("60 g", "Jamón serrano a la semana: es carne procesada y, para él, lo mejor es acercarse a cero. Hoy el menú se pasa tres semanas de cinco (124, 76, 172, 52 y 40 g): hay una propuesta en «Para que decidas tú»."),
+                ("500 g", "Carne roja a la semana, ya cocinada, y el cerdo cuenta. Son unos 700–750 g en crudo, y con tu 60 % las semanas del ciclo salen a 588, 528, 384, 588 y 600 g: entras en todas. Antes comparaba tu peso en crudo con el límite en cocinado y me salían tres semanas pasadas: era un error mío. Las cenas fuera también cuentan."),
+                ("60 g", "Jamón a la semana, serrano y cocido: es carne procesada, y los dos canales piden acercarse a cero. Desde el 1 de enero el menú lleva la mitad y la tostada del pádel va sin él: con tu 60 %, 42, 18, 66, 12 y 0 g según la semana."),
                 ("5 g", "Sal al día, contando la que ya trae la comida, que es el 70–80 % (el pan, el primero; luego embutido, queso, conservas, encurtidos y caldos). Para cocinar queda, como mucho, media cucharadita, con la soja y el miso dentro."),
                 ("1", "Huevo al día de media: con uno, casi nadie cambia la analítica. Los 2 que puse antes eran cosa mía. El menú lleva entre 6 y 11 por semana; si el LDL sale alto, se bajan 6 semanas y se repite la analítica."),
                 ("8 g", "Cacao al día: el de la avena."),
+                ("600 mg", "EPA y DHA al día, tus 2 cápsulas de omega 3. El riesgo de arritmia se ha visto por encima de 1.500 mg y en personas con riesgo del corazón."),
+                ("250 mg", "Magnesio «elemental» en suplemento: es el tope europeo. Con enfermedad de riñón, solo si lo manda el médico."),
                 ("20 min", "De siesta, y antes de las 16:00."),
                 ("1 h", "De diferencia en la hora de levantarte entre el diario y el fin de semana. El miércoles es hora y media: lo elegiste tú, por el fútbol."),
                 ("17:30", "Fin del trabajo y del estudio."),
@@ -252,25 +265,25 @@ def rutina():
             ],
         ),
         horario=[
-            ("07:00", "Arriba", "Lunes, martes, jueves y viernes; el miércoles, a las 8:30, y el fin de semana, a las 8:00 como tarde. Luz fuerte encendida, agua fría en la cara, un vaso grande de agua y unas sentadillas. El móvil, que duerme fuera del dormitorio, todavía no se mira."),
+            ("07:00", "Arriba", "Lunes, martes, jueves y viernes; el miércoles, a las 8:30, y el fin de semana, a las 8:00 como tarde. Antes de salir de la cama, dos minutos: tobillos y pantorrillas, y respirar 4 segundos al coger aire, 2 de pausa y 6 al soltarlo. Luz fuerte encendida, agua fría en la cara, un vaso grande de agua y unas sentadillas. El móvil, que duerme fuera del dormitorio, todavía no se mira."),
             ("07:15", "Estudio", "De lunes a viernes, 30 minutos con temporizador: un solo curso, en la mesa, sin correo ni mensajes. El miércoles, a las 8:45."),
             ("07:45", "Desayuno", "Solo los días de gimnasio: el del menú con el cazo de proteína, sentado y sin pantalla. El café, con filtro de papel y mejor descafeinado. Han pasado 11 horas desde la cena. Los días sin gimnasio, agua; el miércoles y el domingo sin partido, hasta las 10:30."),
             ("08:15", "Duolingo", "20 minutos, los siete días. Es lo único del móvil antes de salir de casa, con el «no molestar» puesto. El miércoles, a las 9:15."),
             ("08:40", "Gimnasio", "Lunes, pecho; martes, jueves y viernes, con Indi. Sesión de 50–55 minutos, y 25 de cinta martes y jueves. Los días sin gimnasio, 20 minutos andando a paso vivo, con luz de día."),
             ("10:15", "Trabajo", "Alarma cada 45 minutos: 2–3 minutos de pie, con 15–20 sentadillas, un tramo de escaleras o un paseo por casa. Son los 250 pasos por hora que mide Google Health. Botella de agua a la vista."),
             ("10:30", "Cazo y kiwi", "Solo el miércoles y el domingo sin partido, que no hay desayuno: uno de tus dos cazos de proteína con el kiwi de la merienda. El otro cazo, de postre en la cena."),
-            ("13:00", "Comida", "Una hora. Tu 60 %, sentado, sin móvil y en no menos de 20 minutos. Con ella: la creatina (5 g en un vaso grande de agua, 300–375 ml), la vitamina D y el omega 3. El viernes, de 15:00 a 16:00, después de la clase de pádel."),
+            ("13:00", "Comida", "Una hora. Tu 60 %, sentado, sin móvil y en no menos de 20 minutos. La verdura, lo primero, y el arroz, la patata o el pan, al final. Con ella: la creatina (5 g en un vaso grande de agua, 300–375 ml), la vitamina D y el omega 3. El viernes, de 15:00 a 16:00, después de la clase de pádel."),
             ("13:45", "Paseo", "15 minutos andando nada más comer, dentro de esa hora: unos 2.000 pasos y la glucosa de la comida mucho más plana."),
             ("16:30", "Merienda", "La del menú. El miércoles y el domingo sin partido, sin su kiwi, que ya va a las 10:30. El viernes, su fruta a las 12:30, una hora antes de la clase de pádel, y el resto a media tarde."),
-            ("16:45", "Estudio", "Segundo bloque, de lunes a viernes: 45 minutos con temporizador, sin correo ni mensajes. La misma lista, por donde la dejaste por la mañana."),
+            ("16:45", "Estudio", "Segundo bloque, de lunes a viernes: 45 minutos con temporizador, sin correo ni mensajes. La misma lista, por donde la dejaste por la mañana. De paso, talones arriba y abajo 5–10 minutos, con la punta en el suelo."),
             ("17:30", "Fin de la jornada y casa", "Ni correo ni mensajes de trabajo a partir de ahí. 25 minutos de ordenar y tareas de casa, de lunes a viernes: también suman pasos. Un lunes sí y otro no, la freidora de aire por dentro."),
             ("18:00", "Lectura", "45 minutos, de lunes a viernes, en papel y con el móvil en otra habitación. Es tu único rato de lectura del día: que no se lo coma nada."),
             ("18:45", "Tarde libre", "Recados andando, los pasos que falten hasta 10.000 y vida social. El pádel no va por la tarde: viernes a las 13:30, sábado a las 10:00 y el partido, el domingo."),
             ("20:00", "Cena", "Ligera y a la misma hora. Un minuto de respiración lenta antes de empezar. De postre, los 2 kiwis de la prueba de sueño. Con ella, el último vaso de agua. Es lo último del día: nada de picar después."),
             ("20:45", "Paseo", "15 minutos después de cenar."),
             ("21:00", "Ducha caliente", "15 minutos, unas dos horas antes de apagar la luz: al salir baja la temperatura del cuerpo, y esa bajada es la señal de sueño. Solo agua: el jabón, en la ducha de después de entrenar."),
-            ("21:45", "Preparar lo de mañana", "15 minutos, de domingo a jueves: apuntar en papel lo pendiente, ropa, bolsa del gimnasio o de pádel, táper y el curso que toca. El móvil, a cargar fuera del dormitorio. El magnesio, si lo tomas. El martes de fútbol, en el descanso."),
-            ("22:00", "Ver una serie", "Una hora, en la tele del salón, con luz baja y sin móvil. A las 23:00 se apaga, aunque el capítulo no haya acabado. El martes, si hay fútbol, el partido en su lugar."),
+            ("21:45", "Preparar lo de mañana", "Lo primero, el hilo dental (viernes y sábado, al llegar a casa). Después, 15 minutos de domingo a jueves: apuntar en papel lo pendiente, ropa, bolsa del gimnasio o de pádel, táper y el curso que toca. El móvil, a cargar fuera del dormitorio. El magnesio, si lo tomas. El martes de fútbol, en el descanso."),
+            ("22:00", "Ver una serie", "Una hora, en la tele del salón, con luz baja, sin móvil y con las piernas en alto. A las 23:00 se apaga, aunque el capítulo no haya acabado. El martes, si hay fútbol, el partido en su lugar."),
             ("23:00", "Luz apagada", "Habitación fresca (18–19 °C) y a oscuras, y tapones todas las noches. Ocho horas en la cama para dormir siete y media."),
         ],
         fuerza=dict(
@@ -333,7 +346,7 @@ def rutina():
             ], fuentes=_f("P04Ilq92aDw", "y7_qy76qVms", "i24pOqZbVUw", "DJ0wgkmRISQ", "sQWhdpdV5YQ", "ClUrWefSs6c", "35YX6Pq8e6Y")),
             dict(h="Pádel", items=[
                 "Dos clases y un partido: viernes a las 13:30, sábado a las 10:00 con Indi y, el domingo, el partido. Es tu cardio de intensidad y, además, tu vida social, que en la lista del endocrino contra el estrés va la tercera, por delante de cualquier suplemento.",
-                "Antes de jugar: el viernes, la fruta de la merienda a las 12:30 y la comida al acabar, a las 15:00; el sábado, la tostada con el cazo de proteína a las 8:30. La tostada lleva 20 g de jamón serrano y va antes del partido y antes de la clase del sábado. No se quita aunque haya que recortar: con varias sesiones fuertes por semana se bajan las grasas y los caprichos, no los hidratos buenos.",
+                "Antes de jugar: el viernes, la fruta de la merienda a las 12:30 y la comida al acabar, a las 15:00; el sábado, la tostada con el cazo de proteína a las 8:30. La tostada lleva medio plátano en rodajas (hasta el 1 de enero, jamón serrano: la proteína ya la pone el cazo) y va antes del partido y antes de la clase del sábado. No se quita aunque haya que recortar: con varias sesiones fuertes por semana se bajan las grasas y los caprichos, no los hidratos buenos.",
                 "Lo ideal es terminar 4 horas antes de acostarte: con las clases a mediodía y por la mañana, de sobra. El partido del domingo, por la mañana o a primera hora de la tarde: el lunes se madruga.",
                 "Agua: medio litro antes y otro medio por cada hora de partido.",
                 "Si un día duele algo, paracetamol antes que ibuprofeno, y nunca ibuprofeno «por si acaso» antes de jugar ni justo después de sudar mucho: lo dicen el vídeo del riñón y el del colágeno.",
@@ -371,6 +384,17 @@ def rutina():
                 "Cada plato, montado sobre lo que más sacia: patata cocida, pescado blanco, avena, legumbre, huevo, carne magra, manzana y naranja. Tu menú ya está hecho así; es la regla para cuando comes fuera.",
                 "Más potasio y menos sodio: fruta y verdura en cada comida y poca sal añadida. Es la pareja que más pesa en la tensión. El 70–80 % de la sal ya viene en la comida, y el pan es lo que más aporta: ahí se gana más que quitando el salero.",
             ], fuentes=_f("tNwmrucgCVI", "rIlxckCluXc", "SnBzC_kcT60", "DJ0wgkmRISQ", "ok7-K5p1TDQ", "HuqlaRRQgGs", "JIbl3pQpHgI", "ClUrWefSs6c", "5ZT418KIGcA")),
+            dict(h="Lo que suma el segundo canal", items=[
+                "Son los 21 vídeos del canal «Dr. Veller». Los títulos prometen de más (ninguna bebida destapa arterias y ningún alimento mata el cáncer) y no he podido comprobar quién habla en cada uno: he cogido solo lo que se sostiene al mirarlo en los estudios.",
+                "En el plato: brócoli con mostaza en dos comidas de cada semana, arándanos y canela de Ceilán en la avena de la cena, la mitad de jamón y el arroz suelto cocido en mucha agua.",
+                "En la mesa: primero la verdura, luego la proteína y, al final, el arroz, la patata o el pan. En personas con prediabetes la glucosa subió un 39 % menos; a la larga, en diabéticos, no se ha visto que mejore a los consejos de siempre. No cuesta nada y ayuda a comer despacio.",
+                "En la compra: pan con «harina integral» como primer ingrediente, listas cortas y nada «parcialmente hidrogenado».",
+                "En el cuerpo: hilo dental cada noche, talones arriba y abajo cuando toca estar sentado, dos minutos de respiración antes del móvil y el pulso a mano el día de la tensión.",
+                "Lo que confirman los dos canales: café con filtro de papel, andar después de comer, cero azúcar líquido, avena y legumbre, fuerza, y dormir siete horas o más a hora fija.",
+                "Donde se contradicen manda lo que ya tenías: el ayuno se queda en 11–14 horas aunque aquí lleguen a 16, y el aceite de oliva sirve para cocinar aunque en un vídeo digan que solo en crudo.",
+            ], fuentes=_f("75rfVTXeeJY", "n-2rkycFjLw", "XvafFTOKGOk", "oXQXUpMoPF8", "L6m3pKudhoU", "C0fIEiYo2MA", "HoKQz96fBN8", "MVU4uS77qNc", "d2b7ysfPt8k", "wwS90cLBkJk", "JYV4ZWtaf3I", "SpvjaIAPOEg", "tpr0OqT68Pc") + [
+                ("orden de la comida (ensayo)", "https://doi.org/10.1111/dom.13503"), ("orden de la comida en diabetes (metaanálisis)", "https://doi.org/10.1136/bmjdrc-2021-002534"),
+                ("carne roja: límite en cocinado", "https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat")]),
             dict(h="Grasa visceral: sus 7 pasos y cómo los cumples", items=[
                 "Es la grasa de dentro del abdomen, la que más pesa en el riesgo del corazón y la que mide la cintura. Su plan es de 8 semanas como mínimo; el tuyo, de 12.",
                 "1. Azúcar fuera y proteína arriba (pide 1,3 g por kilo): hecho, vas a 1,9.",
@@ -382,21 +406,24 @@ def rutina():
                 "7. Fármacos (semaglutida y similares): los pone como último escalón y con receta. No es tu caso; se habla con el médico.",
             ], fuentes=_f("sQWhdpdV5YQ", "gJbuSRykwmk", "wMIlL824Ses")),
             dict(h="Matices en tus recetas", items=[
-                "Avena de cena: añade una cucharada de lino molido (10 g) y, si hay, un puñado de arándanos o frambuesas. Con sus 70 g de avena ya tienes el betaglucano del día.",
+                "Avena de cena: desde el 1 de enero lleva 80 g de arándanos y canela de Ceilán. Por tu cuenta, una cucharada de lino molido (10 g). Con sus 70 g de avena ya tienes el betaglucano del día.",
                 "Batido de la merienda: con kéfir en vez de leche y 150 g de arándanos congelados en vez del plátano, es tu fermentado y tus polifenoles del día, con las mismas calorías.",
                 "Meriendas de natillas +Proteínas: durante el mes del intestino, yogur natural o kéfir con la misma fruta y las pipas.",
                 "Platos con salsa barbacoa o ketchup «sin azúcar» (solomillos a la barbacoa, crispy chicken): llevan edulcorantes. Durante ese mes, tomate triturado con pimentón ahumado y un chorrito de vinagre.",
-                "Táperes de arroz, pasta y patata: no cambies nada. Cocinados el domingo y enfriados en la nevera, ya llevan almidón resistente.",
+                "Táperes de arroz, pasta y patata: no cambies nada. Cocinados el domingo y enfriados en la nevera, ya llevan almidón resistente. El arroz suelto se cuece en mucha agua y se escurre, para que lleve menos arsénico, y el menú alterna blanco e integral.",
+                "Ajo: la cantidad de siempre, picado lo primero y con 10 minutos de reposo antes de la sartén.",
+                "Guisos de sepia y de calamares: una punta de guindilla, si te apetece. Lo de que el picante alimenta a la Akkermansia está visto en ratones.",
                 "Media ración de legumbre dos días más por semana, como guarnición: 100 g de garbanzos o lentejas de bote en lugar de la mitad del arroz, la pasta o el pan. Si no quieres tocar tu norma de no repetir legumbre, guisantes o edamame hacen el mismo papel.",
                 "Carrilleras, estofado y caldos: son tu glicina para tendones y piel. No hace falta colágeno en polvo.",
-                "Cenas fuera: proteína con verdura; los fritos y los quesos, para compartir.",
+                "Cenas fuera: medio plato de verdura, un cuarto de proteína y un cuarto de patata, arroz o pan. Los fritos y los quesos, para compartir.",
             ], fuentes=_f("6vy9dPQYcFY", "3yznvI3c7jI", "SR0BMLd87QI", "IU47_6mH41E", "HuqlaRRQgGs")),
             dict(h="Para añadir a tu compra", items=[
                 "Kéfir de leche natural, sin azúcar: 1,4 kg a la semana (200 g al día).",
-                "Arándanos congelados: 1 kg a la semana.",
+                "Arándanos congelados: 1 kg a la semana para tus batidos, si haces el cambio. Los de la avena de la cena ya van en la lista compartida.",
                 "Pistachos o cacahuetes naturales, sin freír y sin sal: 140 g a la semana.",
                 "Lino molido: un paquete dura un mes. Guárdalo en la nevera.",
                 "Manzanas y kiwis o naranjas: una pieza de cada al día.",
+                "Hilo dental. Y, si quieres algo caliente sin teína ni cafeína, flor de hibisco: una cucharada por taza, 10 minutos. Con pastillas para la tensión, pregunta antes.",
                 "Psyllium (cáscara de ispágula) en polvo, sin sabor ni edulcorante: en farmacia o herbolario, cuando lo hayas hablado con tu médico.",
                 "Proteína whey de sabor neutro, sin edulcorantes ni lecitina de soja, para el mes del intestino.",
                 "No lo he metido en la lista de la compra compartida con Indi: es solo tuyo.",
@@ -444,9 +471,10 @@ def rutina():
             dict(h="Para que decidas tú", items=[
                 "Esto cambia la comida o la compra de los dos, o es cosa de tu médico. No lo he tocado: dime qué quieres y lo cambio.",
                 "Proteína whey de sabor neutro siempre, no solo el mes del intestino, y las natillas +Proteínas y las salsas «sin azúcar», 2–3 días por semana en vez de casi a diario.",
-                "Menos jamón: huevo cocido en la tostada de antes del pádel y la mitad de jamón en las lentejas, el arroz tres delicias y las cremas. Con eso, la semana que más lleva se queda en 66 g y las demás, por debajo de 45.",
                 "Ensalada de huevo y gambas con 2 huevos enteros y el resto claras: es la que más huevos suma.",
-                "Una comida de legumbre o de tofu en lugar de una de carne las semanas 2 y 5 del ciclo. Cambiar algunas comidas de proteína animal por vegetal baja unos 6 puntos el LDL.",
+                "Una comida de legumbre o de tofu en lugar de una de carne las semanas 2 y 5 del ciclo. Cambiar algunas comidas de proteína animal por vegetal baja unos 6 puntos el LDL, y los dos canales lo piden.",
+                "Cebada perlada, edamame o quinoa, para variar del arroz. La cebada lleva la misma fibra que la avena. La cebada y la soja salen negativas en tu test; la quinoa no está entre lo analizado: poca cantidad la primera vez.",
+                "Glicina, 3 g antes de dormir: barata y segura, pero los estudios son de una decena de personas. Yo esperaría a ver qué hacen el horario y los kiwis.",
                 "Sal con potasio en vez de la normal: el nefrólogo la recomienda y sabe casi igual. Con una enfermedad de riñón o medicación para la tensión, antes pregunta a tu médico.",
                 "Esteroles vegetales, 2 g al día, solo si el LDL sale alto y tu médico lo ve bien: lo bajan entre un 6 y un 12 %, pero no hay ensayos que demuestren que eviten infartos.",
                 "Las 3 cervezas se quedan: en el vídeo de la piel, él pone el límite en menos de 5 a la semana y repartidas. Pero si en la analítica salen altos el FIB-4, los triglicéridos o la glucosa, sin alcohol hasta repetirla: sobre un hígado así, multiplica el daño.",
@@ -482,7 +510,7 @@ def rutina():
             ("Proteína whey", "Durante el mes del intestino, sin edulcorantes ni lecitina de soja (sabor neutro, o aislada si la leche te sienta regular).", "Cambio de producto"),
             ("Vitamina D3", "Sigue con 1.000–2.000 UI a mediodía y pide la 25-OH vitamina D y el calcio. El endocrino apunta a 40–60 ng/mL, que suele pedir 2.000–4.000 UI al día; las guías oficiales se conforman con 20–30. No subas de 2.000 sin analítica; por encima de 80 ng/mL no hay más beneficio y sí más riesgo. No la cortes en marzo por calendario: sigue hasta la analítica de finales de marzo, porque al perder grasa el nivel puede caer. Si no sube, antes de aumentar la dosis se miran el magnesio y el intestino.", "Con tu médico"),
             ("Psyllium", "5 g antes de la comida; a las dos semanas, 5 g también antes de la cena. Siempre con un vaso grande de agua y separado 2 horas de cualquier medicamento.", "Propuesta nueva, con tu médico"),
-            ("Omega 3 y magnesio", "Como están. El magnesio hace falta para activar la vitamina D, pero con legumbres, pipas de calabaza y cacao no te falta.", "Sin cambios"),
+            ("Omega 3 y magnesio", "Como están. En el omega 3 cuenta la suma de EPA y DHA: 300 mg por cápsula, 600 al día con dos, lejos de los 1.500 a partir de los que se ha visto más arritmia en personas de riesgo. En el magnesio, la cifra de «elemental»: 250 mg al día como mucho, nunca con enfermedad de riñón y no el día que juntes mucho sudor e ibuprofeno. El magnesio hace falta para activar la vitamina D, pero con legumbres, pipas de calabaza y cacao no te falta.", "Sin cambios"),
             ("Melatonina", "Solo si hay que recolocar el horario: 1 mg una hora antes de acostarte, unas semanas. Más de 2 mg es medicamento con receta.", "Opcional"),
             ("No", "Zinc (54 en tu test) ni vitamina K2 «para acompañar» la vitamina D; L-teanina con cafeína, matcha o té verde (cafeína 50, teína 44); ashwagandha, rodiola y otros adaptógenos; NAC; berberina; bicarbonato; espermidina o urolitina; levadura roja de arroz; goteros de NAD; cereza ácida; colágeno, niacinamida, Polypodium y silicio para la piel; maca, arginina, ginseng, fenogreco y tribulus; selenio y yodo aparte (bastan la sal yodada y el pescado).", "Fuera, con su motivo en la documentación"),
         ],
@@ -498,6 +526,7 @@ def rutina():
             ]),
             ("En casa", [
                 "Tensión, una mañana a la semana: sentado y tranquilo. La primera toma no se apunta; a los 5 minutos, otras dos separadas 2 minutos, y vale la media de esas dos. Objetivo, por debajo de 130/80; con 140/90 o más, al médico.",
+                "Pulso a mano, después de la tensión: dos dedos en la muñeca durante un minuto. Si va a saltos o sin ritmo, al médico: puede ser una fibrilación auricular.",
                 "Pulso en reposo (lo da el reloj): si sube 5–10 pulsaciones sobre tu media varios días, estás recuperando mal.",
                 "Cintura, los lunes: por debajo de 102 cm es lo mínimo; cuanto más baje, menos grasa visceral.",
                 "Test de los 4 pisos y sentadillas en 30 segundos, cada dos meses.",
@@ -529,9 +558,13 @@ def rutina():
             ("Más alta intensidad (HIIT 3 días) y 2 horas de cardio suave", "Tus tres días de pádel ya son la intensidad, y lo suave lo ponen la cinta y los paseos. Con 800 kcal de déficit, añadir más es lo que él mismo llama su peor error."),
             ("Brotes de brócoli crudos casi a diario; té verde o mate entre horas", "Brócoli al vapor con mostaza dos veces por semana; el té y el mate, fuera por tu test."),
             ("Suplementos para la piel y para el deseo", "Colágeno, niacinamida, Polypodium, silicio, maca, arginina, ginseng: efectos pequeños según él mismo, y varios llegan con su marca o su máster detrás."),
+            ("El chupito de ajo y limón en ayunas", "Tres dientes de ajo crudos, con el ajo en 43 en tu test. Las cifras que da salen de extractos, y ninguna bebida destapa arterias."),
+            ("Probiótico de Akkermansia", "Caro y con ensayos pequeños. Lo que la alimenta ya lo comes: arándanos, granada y uva con piel."),
+            ("Ducha fría, sauna y un día con poca proteína, por la autofagia", "Casi todo viene de animales y de células. El frío lo descartaste, sauna no tienes y bajar la proteína va contra conservar músculo."),
             ("Berberina y NAC", "Las nombra sin dosis. La primera actúa como un medicamento para el azúcar: si un día hiciera falta, lo decide tu médico."),
         ],
-        doc=[("Síntesis por temas", REPO + "endocrino/SINTESIS.md"), ("Los 64 vídeos, uno a uno", REPO + "endocrino/VIDEOS.md")],
+        doc=[("Síntesis por temas", REPO + "endocrino/SINTESIS.md"), ("Los 64 vídeos, uno a uno", REPO + "endocrino/VIDEOS.md"),
+             ("Segundo canal: síntesis", REPO + "veller/SINTESIS.md"), ("Segundo canal: los 21 vídeos", REPO + "veller/VIDEOS.md")],
     )
 
 
@@ -540,8 +573,8 @@ def rutina_md():
     enl = lambda fs: "*Vídeos: " + " · ".join(f"[{n}]({u})" for n, u in fs) + ".*"
     out = [f"# {r['titulo']}", "",
            "*Lo genera `generador/gen_md.py` a partir de `generador/rutina.py`. Lo mismo, en la pestaña «Rutina» de la página del mes. "
-           "De dónde sale cada cosa: [`endocrino/SINTESIS.md`](endocrino/SINTESIS.md) y [`endocrino/VIDEOS.md`](endocrino/VIDEOS.md).*", ""]
-    out += [f"> {t}" for t in r["intro"][:1]] + [">"] + [f"> {t}" for t in r["intro"][1:2]] + [">"] + [f"> {t}" for t in r["intro"][2:]] + [""]
+           "De dónde sale cada cosa: [`endocrino/SINTESIS.md`](endocrino/SINTESIS.md) y [`endocrino/VIDEOS.md`](endocrino/VIDEOS.md); del segundo canal, [`veller/SINTESIS.md`](veller/SINTESIS.md) y [`veller/VIDEOS.md`](veller/VIDEOS.md).*", ""]
+    out += ["> " + "\n>\n> ".join(r["intro"]), ""]
     o = r["objetivo"]
     out += ["## El objetivo: 14 % de grasa en marzo", "", "| " + " | ".join(c[0] for c in o["cifras"]) + " |", "| " + " | ".join(":---" for _ in o["cifras"]) + " |",
             "| " + " | ".join(c[1] for c in o["cifras"]) + " |", ""]

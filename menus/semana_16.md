@@ -6,12 +6,12 @@
 
 | Día | Desayuno | Comida | Merienda | Cena | Total del día |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Lunes 25 ene (E)** | Batido proteico + tostada integral y kiwi | 🤖 Lentejas con jamón y huevo duro | Natillas +Proteínas con plátano y pipas | 🎬 Fajitas de pollo con pan nube | ≈1946 kcal · 131 g prot. |
-| **Martes 26 ene (E)** | Tostada integral con aguacate y huevo + batido de yogur y kiwi | 🎬 Solomillos al adobo barbacoa con patatas y ensalada de granada | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1772 kcal · 128 g prot. |
-| **Miércoles 27 ene (D)** | Tostada integral con aguacate y huevo | 🤖 Ternera escalfada con salsa de sus verduras y patata | Batido de proteínas con leche y kiwi | Avena con leche y cacao | ≈1457 kcal · 109 g prot. |
-| **Jueves 28 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Arroz tres delicias con tofu sabroso | Batido de proteínas con leche y plátano | 🤖 Crema de calabaza con pipas y tortilla de claras con jamón | ≈1894 kcal · 128 g prot. |
+| **Lunes 25 ene (E)** | Batido proteico + tostada integral y kiwi | 🤖 Lentejas con jamón y huevo duro | Natillas +Proteínas con plátano y pipas | 🎬 Fajitas de pollo con pan nube | ≈1898 kcal · 125 g prot. |
+| **Martes 26 ene (E)** | Tostada integral con aguacate y huevo + batido de yogur y kiwi | 🎬 Solomillos al adobo barbacoa con patatas y ensalada de granada | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1818 kcal · 128 g prot. |
+| **Miércoles 27 ene (D)** | Tostada integral con aguacate y huevo | 🤖 Ternera escalfada con salsa de sus verduras y patata | Batido de proteínas con leche y kiwi | Avena con leche y cacao | ≈1503 kcal · 109 g prot. |
+| **Jueves 28 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Arroz tres delicias con tofu sabroso | Batido de proteínas con leche y plátano | 🤖 Crema de calabaza con pipas y tortilla de claras con jamón | ≈1879 kcal · 123 g prot. |
 | **Viernes 29 ene (E)** | Tostada integral con aguacate y huevo + batido de yogur y kiwi | 🎬 Pastel de carne con puré de boniato | Natillas +Proteínas con plátano y pipas | **Cena fuera** + *cervezas* | ≈1271 kcal · 81 g prot. + cena fuera |
-| **Sábado 30 ene (D)** | Tostada integral con aguacate y huevo | 🎬 Salmón a la plancha con patatas al ajo y limón | Natillas +Proteínas con kiwi y pipas | **Cena fuera** + *cervezas* — o en casa: 🎬 Big Mac Fit | ≈1050 kcal · 63 g prot. + cena fuera |
+| **Sábado 30 ene (D)** | Tostada integral con aguacate y huevo | 🎬 Salmón a la plancha con patatas al ajo y limón | Natillas +Proteínas con kiwi y pipas | **Cena fuera** + *cervezas* — o en casa: 🎬 Big Mac Fit | ≈1093 kcal · 66 g prot. + cena fuera |
 | **Domingo 31 ene (D)** | Tortilla de claras con cebolla y pimiento + tostada | 🎬 Guiso de sepia con patatas y guisantes | Natillas +Proteínas con kiwi y pipas | Ensalada cremosa de huevo y gambas | ≈1530 kcal · 131 g prot. |
 
 **Batch cooking del domingo 24 de enero** (paso a paso en `recetas/batch_cooking.md`):
@@ -29,6 +29,7 @@
 - **Miércoles 27:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 27 por la noche:** Pasa a la nevera el arroz tres delicias (comida del jueves).
 - **Miércoles 27 por la noche:** Pasa a la nevera la crema de calabaza (cena del jueves).
+- **Jueves 28:** Comida: el brócoli (240 g), al momento: 3 minutos de microondas, tapado y con dos cucharadas de agua. La mostaza, al servir.
 - **Jueves 28:** Cena: calienta la crema de calabaza y haz la tortilla de claras con jamón al momento.
 - **Jueves 28 por la noche:** Pasa el pastel de carne del viernes a la nevera.
 - **Viernes 29:** Compra el salmón para la comida del sábado: fresco, o congelado y a la nevera la noche antes.

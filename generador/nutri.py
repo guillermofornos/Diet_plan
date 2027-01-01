@@ -71,6 +71,7 @@ T = {
  "puerro":       dict(n=(61, 1.5, 0.3, 12.0)),
  "apio":         dict(n=(16, 0.7, 0.2, 1.4)),
  "guisantes":    dict(n=(81, 5.4, 0.4, 9.5)),
+ "brocoli":      dict(n=(34, 2.8, 0.4, 4.0)),
  "acelgas":      dict(n=(19, 1.8, 0.2, 2.0)),
  "hojas":        dict(n=(25, 2.6, 0.7, 2.0)),   # rúcula / canónigos
  "remolacha":    dict(n=(43, 1.6, 0.2, 7.0)),

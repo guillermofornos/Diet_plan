@@ -13,6 +13,7 @@
 - 420 g Pimientos rojos o de colores
 - 200 g Pimientos verdes italianos
 - 770 g Cebollas (incluye cebolleta y morada)
+- 480 g Brócoli (en ramilletes; congelado vale igual)
 - 620 g Zanahorias
 - 560 g Tomates (incluye cherrys)
 - 1,8 kg Patatas
@@ -26,7 +27,7 @@
 - 2 docenas Huevos (se usan 21)
 - 200 ml Claras de huevo pasteurizadas
 - 400 g Solomillos de pollo
-- 140 g Taquitos de jamón serrano
+- 70 g Taquitos de jamón serrano
 - 300 g Tofu firme (1 bloque de 400 g)
 - 340 g Magro de cerdo en dados (de lomo o de jamón fresco, sin grasa visible)
 - 340 g Ternera para guisar en tacos (jarrete (morcillo), aguja o llana, sin grasa visible)
@@ -45,7 +46,7 @@
 - 2 L Leche o bebida de soja sin azúcar
 
 ## Pan y tortillas
-- 960 g Pan integral (100% integral)
+- 930 g Pan integral (100% integral)
 
 ## Despensa
 - 180 g Lenteja pardina
@@ -66,10 +67,11 @@
 - Sal gruesa (unos 2 kg para la costra; si no os queda)
 
 ## Congelados
+- 320 g Arándanos congelados (sin azúcar, para la avena de la cena)
 - 220 g Guisantes finos congelados
 
 ## Especias y condimentos
-- Ajo, Laurel, Orégano, Pimentón de la Vera, Pimentón dulce, Romero (revisa lo que tienes)
+- Ajo, Canela de Ceilán, Laurel, Orégano, Pimentón de la Vera, Pimentón dulce, Romero (revisa lo que tienes)
 - Sal, pimienta, ajo en polvo y cebolla en polvo (básicos)
 
 ## Opcional: Big Mac en casa el sábado (x2)

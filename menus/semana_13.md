@@ -6,12 +6,12 @@
 
 | Día | Desayuno | Comida | Merienda | Cena | Total del día |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Lunes 4 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Gratinado de patata y pollo al curry | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1907 kcal · 135 g prot. |
-| **Martes 5 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Solomillo de cerdo en salsa de pimientos del piquillo con patatas | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1923 kcal · 118 g prot. |
-| **Miércoles 6 ene (D)** | Tortilla de claras con cebolla y pimiento + tostada | Ternera melosa al miso y ajo con arroz | Batido de proteínas con leche y kiwi | Avena con leche y cacao | ≈1606 kcal · 122 g prot. |
+| **Lunes 4 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Gratinado de patata y pollo al curry | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1953 kcal · 135 g prot. |
+| **Martes 5 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Solomillo de cerdo en salsa de pimientos del piquillo con patatas | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1961 kcal · 120 g prot. |
+| **Miércoles 6 ene (D)** | Tortilla de claras con cebolla y pimiento + tostada | Ternera melosa al miso y ajo con arroz | Batido de proteínas con leche y kiwi | Avena con leche y cacao | ≈1651 kcal · 122 g prot. |
 | **Jueves 7 ene (E)** | Batido proteico + tostada integral y kiwi | 🤖 Potaje de garbanzos con acelgas y huevo | Batido de proteínas con leche y plátano | Ensalada cremosa de huevo y gambas | ≈1836 kcal · 125 g prot. |
 | **Viernes 8 ene (E)** | Tostada integral con aguacate y huevo + batido de yogur y kiwi | 🤖 Albóndigas caseras en salsa de tomate con arroz integral | Natillas +Proteínas con plátano y pipas | **Cena fuera** + *cervezas* | ≈1338 kcal · 81 g prot. + cena fuera |
-| **Sábado 9 ene (D)** | Tostada integral con aguacate y huevo | 🎬 Lenguado o gallos al horno con patata panadera y refrito de ajo y limón | Natillas +Proteínas con kiwi y pipas | **Cena fuera** + *cervezas* — o en casa: 🎬 Big Mac Fit | ≈961 kcal · 64 g prot. + cena fuera |
+| **Sábado 9 ene (D)** | Tostada integral con aguacate y huevo | 🎬 Lenguado o gallos al horno con patata panadera y refrito de ajo y limón | Natillas +Proteínas con kiwi y pipas | **Cena fuera** + *cervezas* — o en casa: 🎬 Big Mac Fit | ≈1004 kcal · 67 g prot. + cena fuera |
 | **Domingo 10 ene (D)** | Tortilla de claras con cebolla y pimiento + tostada | 🎬 Arroz meloso con gambones | Natillas +Proteínas con kiwi y pipas | 🤖 Crema de boniato y puerro con pollo y huevo pochado | ≈1634 kcal · 127 g prot. |
 
 **Batch cooking del domingo 3 de enero** (paso a paso en `recetas/batch_cooking.md`):
@@ -26,6 +26,7 @@
 **Recordatorios de la semana:**
 - **Lunes 4:** Comida: la ensalada del gratinado (canónigos y tomate), al momento.
 - **Lunes 4:** Cena: avena con leche y cacao, al momento (2–3 minutos).
+- **Martes 5:** Comida: el brócoli (240 g), al momento: 3 minutos de microondas, tapado y con dos cucharadas de agua. La mostaza, al servir.
 - **Martes 5:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 6:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 6 por la noche:** Pasa el potaje del jueves a la nevera.

@@ -90,10 +90,11 @@ PARTIDAS = {
           duracion=["1 h 20 min, aproximadamente, para los dos táperes; después, el arroz meloso con gambones de la comida (unos 50 minutos)", None],
           avisos=[
    (2, "mañana", "Compra a las 9:00: todo lo que queda de la lista (de hoy al domingo). Los solomillos de los fingers del domingo, al congelador al llegar; las gambas cocidas, a la nevera."),
-   (2, "", "Comida: arroz tres delicias con tofu, al momento (35 minutos): cuece el arroz con la zanahoria y los guisantes, tuesta el tofu y saltéalo todo. Los pasos, en su receta."),
+   (2, "", "Comida: arroz tres delicias con tofu, al momento (35 minutos): cuece el arroz con la zanahoria y los guisantes, tuesta el tofu y saltéalo todo. El brócoli, 3 minutos de microondas con dos cucharadas de agua, y la mostaza al servir. Los pasos, en su receta."),
    (2, "", "Por la tarde, cocina para jueves y viernes: el estofado en la Le Creuset (2 h 30 min, casi solo) y el magro en salsa en el robot (1 hora). Los dos, a la nevera. De paso, cuece los 6 huevos de la ensalada de esta noche."),
    (2, "", "Cena: ensalada de huevo y gambas (10 minutos): pela los huevos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado."),
    (3, "noche", "Haz las patatas del magro de mañana (500 g en dados, tapadas con un poco de agua y sal, 8–10 minutos de microondas)."),
+   (4, "", "Comida: el brócoli (240 g), al momento: 3 minutos de microondas, tapado y con dos cucharadas de agua. La mostaza, al servir."),
   ]),
 }
 MES_CORTO = ["", "ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
@@ -321,7 +322,7 @@ def comprobar_ciclo():
 def comprobar_todo():
     from batch import comprobar_fuegos
     from consejos import comprobar as comprobar_salud
-    return comprobar_pescados() + comprobar_repeticiones() + comprobar_pollo() + comprobar_avena() + comprobar_ciclo() + comprobar_fuegos(BATCH) + comprobar_salud({c for s in CICLO for f in s for c in f if c not in NO_PLATO})
+    return comprobar_pescados() + comprobar_repeticiones() + comprobar_pollo() + comprobar_avena() + comprobar_ciclo() + comprobar_brocoli() + comprobar_fuegos(BATCH) + comprobar_salud({c for s in CICLO for f in s for c in f if c not in NO_PLATO})
 CAMBIOS = {
  "LENT1": "Solomillos en vez de contramuslo, mucho menos aceite y sin chorizo; pimiento rojo en vez de calabacín; la patata es el extra para días de entreno.",
  "LENT2": "Huevo cocido añadido para la proteína (la original es vegana) y 80 g de lentejas en vez de 150; el arroz es el extra para días de entreno.",
@@ -387,6 +388,16 @@ CAMBIOS = {
  "CARRI": "De ternera, como dijiste; sin Pedro Ximénez (alcohol 51 en tu test): dos cucharaditas de balsámico y una de miel por persona le dan el punto dulce, y la cocción es igual de lenta; 180 g de carne por persona (la receta pone 1 kg sin decir para cuántos); el aceite, medido; el pimentón y el tomate, que salen en los pasos pero no en los ingredientes, van en la lista; con puré de patata y pan para mojar, para que sea un plato completo de táper.",
  "PASTAF": "Con huevo duro (la original no lleva) y mahonesa proteica de huevo cocido y yogur en vez de la de huevo crudo, que no aguanta 3 días en el táper; 80 g de jamón por persona y algo menos de pasta; carne de choricero de bote en vez de cocer los pimientos.",
 }
+# 1 de enero de 2027, tras los vídeos del canal «Dr. Veller» (`veller/SINTESIS.md`): brócoli en dos comidas de cada semana del ciclo
+# (ya se aconsejaba y ningún plato lo llevaba), la mitad de jamón, y arándanos y canela en la avena de la cena.
+CON_BROCOLI = ["ARR3D", "CERSAL", "PULPO", "CARRI", "SALM1", "SOLPIQ", "LENG"]
+MITAD_JAMON = ["LENTJ", "ARR3D", "CREMCAL", "CREMZAN2"]
+CAMBIOS.setdefault("CENAC", "Desde el 1 de enero lleva arándanos (fibra y polifenoles) y canela de Ceilán. El cacao, puro y el mismo de siempre.")
+for _k in MITAD_JAMON: CAMBIOS[_k] = (CAMBIOS.get(_k, "") + " Desde el 1 de enero, la mitad de jamón: es carne curada.").strip()
+for _k in CON_BROCOLI: CAMBIOS[_k] = (CAMBIOS.get(_k, "") + " El brócoli con mostaza lo he puesto yo el 1 de enero; no es de la receta." + (" A cambio, menos pan, para que las calorías no suban." if _k in ("PULPO", "SOLPIQ", "CERSAL") else "")).strip()
+def comprobar_brocoli():
+    """Brócoli en dos comidas de cada semana del ciclo, como mínimo."""
+    return [f"Ciclo, semana {i + 1}: brócoli en {n} comida(s)" for i, s in enumerate(CICLO) if (n := sum(f[1] in CON_BROCOLI for f in s)) < 2]
 from batch import BATCH as _BATCH_FIJOS, CICLO_BATCH, NORMAS, instanciar, AVENA_HOY
 from batch_antes import CICLO_BATCH_ANTES   # las semanas 9 a 11, como fueron
 def _batch_ciclo(s):

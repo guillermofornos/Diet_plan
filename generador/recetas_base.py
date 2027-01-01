@@ -187,9 +187,11 @@ R["TERI"]["batch"] = "En el batch, en la sartén grande (unos 20 minutos, con el
 R["CENAC"] = dict(tipo="cena", nombre="Avena con leche y cacao", fuente="Tu cena por defecto, para cuando falte una receta de cena (28 de noviembre)",
    tupper="Al momento (2–3 minutos)",
    grupos=[("Ingredientes", [("leche", 300, "{300} ml de leche semidesnatada (o bebida de soja sin azúcar)"), ("avena", 70, "{70} g de copos de avena"),
-       ("cacao", 8, "{1|cucharada rasa|cucharadas rasas} de cacao puro en polvo, sin azúcar (unos {8} g)")])],
-   pasos=["Pon la avena en un bol con la leche y el cacao y remueve bien.",
-          "Caliente: 2 minutos de microondas, removiendo a mitad. Fría: déjala reposar unos minutos para que la avena se ablande."])
+       ("cacao", 8, "{1|cucharada rasa|cucharadas rasas} de cacao puro en polvo, sin azúcar (unos {8} g)"),
+       ("arandanos", 80, "{80} g de arándanos (congelados valen igual)"),
+       ("x:Canela de Ceilán", 0, "{1/4|cucharadita|cucharaditas} de canela de Ceilán (no la cassia, que es la normal del súper)")])],
+   pasos=["Pon la avena en un bol con la leche, el cacao y la canela y remueve bien. Añade los arándanos, sin descongelar.",
+          "Caliente: 2–3 minutos de microondas, removiendo a mitad. Fría: déjala reposar unos minutos para que la avena se ablande y los arándanos se descongelen."])
 R["CENAV"] = dict(tipo="cena", nombre="Bol de avena con leche, cereal y plátano", fuente="Cena sencilla, sin receta de internet",
    tupper="Al momento (2 minutos)",
    grupos=[("Ingredientes", [("avena", 80, "{80} g de copos de avena"), ("leche", 300, "{300} ml de leche semidesnatada (o bebida de soja sin azúcar)"),
@@ -210,7 +212,7 @@ R["MISO"] = dict(tipo="comida", nombre="Ternera melosa al miso y ajo con arroz",
    pasos=["Pon la carne en la Le Creuset y echa por encima la soja, el miso, la miel, el ajo, el jengibre y la guindilla, mezclados; repártelo bien. Añade el caldo: tiene que llegar a un tercio de la altura de la carne.",
           "Tapa y cuece a fuego mínimo 2 h 30 a 3 horas, dándole la vuelta a la pieza cada hora, hasta que se deshaga al pincharla. La receta la hace 6 horas en olla lenta («LOW»); en el horno también vale: tapada, a 150 °C, unas 3 horas.",
           "Desmenúzala con dos tenedores dentro de su salsa. Si queda muy líquida, destapa y deja que reduzca unos minutos.",
-          "Cuece el arroz el tiempo del paquete y escúrrelo. Las judías verdes, 6–8 minutos al vapor o salteadas.",
+          "Cuece el arroz el tiempo del paquete en mucha agua (al menos 6 partes por una de arroz) y escúrrelo. Las judías verdes, 6–8 minutos al vapor o salteadas.",
           "Sirve la carne con su salsa sobre el arroz, las judías al lado y la cebolleta y el sésamo por encima."])
 R["MISO"]["batch"] = "En el batch, en la Le Creuset a fuego mínimo desde el principio de la tanda de mediodía (2 h 30 a 3 horas, casi sola): 4 días en la nevera o congelada. Nunca la misma semana que el estofado, que usa la misma olla."
 R["CARRI"] = dict(tipo="comida", nombre="Carrilleras de ternera al estilo Pedro Ximénez con puré",
@@ -224,6 +226,7 @@ R["CARRI"] = dict(tipo="comida", nombre="Carrilleras de ternera al estilo Pedro 
        ("caldo_carne", 250, "{250} ml de caldo de carne bajo en sal (lo justo para cubrir)"),
        ("x:Pimentón de la Vera", 0, "Pimentón de la Vera, una hoja de laurel, sal y pimienta negra")]),
      ("Puré", [("patata", 180, "{180} g de patata"), ("leche", 40, "{40} ml de leche"), ("x:Nuez moscada", 0, "Sal y una pizca de nuez moscada")]),
+     ("Verdura al lado", [("brocoli", 120, "{120} g de brócoli en ramilletes"), ("mostaza", 3, "{1/2|cucharadita|cucharaditas} de mostaza, para servir")]),
      ("Para mojar", [("pan_int", 30, "{30} g de pan integral")])],
    pasos=["Limpia las carrilleras retirando el exceso de grasa y las telillas. Salpiméntalas y pásalas ligeramente por la harina.",
           "En la Le Creuset, con el aceite bien caliente, dóralas por los dos lados y resérvalas.",
@@ -234,6 +237,7 @@ R["CARRI"] = dict(tipo="comida", nombre="Carrilleras de ternera al estilo Pedro 
           "Saca las carrilleras y el laurel y cuela la salsa (si la quieres con más cuerpo, tritura antes las verduras con el caldo). Redúcela a fuego medio 10–15 minutos, hasta que quede brillante y untuosa.",
           "Vuelve a meter las carrilleras en la salsa unos minutos antes de servir.",
           "Puré: cuece la patata en dados en agua con sal 15–20 minutos (o 8–10 minutos de microondas, tapada con un poco de agua) y aplástala con la leche caliente, sal y nuez moscada.",
+          "Brócoli: en ramilletes, 3–5 minutos al vapor, o 3 en el microondas, tapado y con dos cucharadas de agua. Que quede verde y firme. La mostaza, al servir, y se come lo primero.",
           "Sirve las carrilleras con su salsa, el puré y el pan para mojar."])
 R["CARRI"]["batch"] = "En el batch, en la Le Creuset a fuego mínimo desde el principio de la tanda de mediodía (unas 3 horas en total, casi solas): 4 días en la nevera o congeladas. Nunca la misma semana que el estofado ni que la ternera al miso, que usan la misma olla."
 R["BOLO"] = dict(tipo="comida", nombre="Macarrones a la boloñesa con carne picada", fuente="Karlos Arguiñano (Hogarmania)",
@@ -277,12 +281,14 @@ R["SOLPIQ"] = dict(tipo="comida", nombre="Solomillo de cerdo en salsa de pimient
        ("piquillo", 80, "{4|pimiento del piquillo|pimientos del piquillo} (unos {80} g, de bote)"), ("cebolla", 60, "{60} g de cebolla en juliana"),
        ("aove", 10, "{10} ml de AOVE"), ("caldo_pollo", 100, "{100} ml de caldo de pollo bajo en sal"),
        ("x:Ajo", 0, "{1/2|diente|dientes} de ajo, sal y pimienta")]),
-     ("Guarnición", [("patata", 300, "{300} g de patata"), ("pan_int", 40, "{40} g de pan integral")])],
+     ("Guarnición", [("patata", 300, "{300} g de patata"), ("pan_int", 20, "{20} g de pan integral")]),
+     ("Verdura al lado", [("brocoli", 120, "{120} g de brócoli en ramilletes"), ("mostaza", 3, "{1/2|cucharadita|cucharaditas} de mostaza, para servir")])],
    pasos=["Salpimienta los medallones y dóralos en una sartén con la mitad del aceite, 2 minutos por lado; sácalos (por dentro, aún rosados).",
           "En la misma sartén, con el resto del aceite, pocha la cebolla y el ajo 8–10 minutos a fuego medio.",
           "Añade los pimientos del piquillo y el caldo, 5 minutos, y tritúralo todo (batidora, o el robot 30 s/vel 7) hasta tener una salsa fina. Rectifica de sal y pimienta.",
           "Vuelve a meter los medallones en la salsa y cuécelos 4–5 minutos a fuego suave, no más, para que no se sequen.",
-          "Patatas: pélalas, córtalas en rodajas o dados y hazlas 8–10 minutos en el microondas, tapadas con un poco de agua y sal (o cocidas). Sirve con la salsa y el pan."])
+          "Patatas: pélalas, córtalas en rodajas o dados y hazlas 8–10 minutos en el microondas, tapadas con un poco de agua y sal (o cocidas). Sirve con la salsa y el pan.",
+          "Brócoli: en ramilletes, 3–5 minutos al vapor, o 3 en el microondas, tapado y con dos cucharadas de agua. Que quede verde y firme. La mostaza, al servir, y se come lo primero."])
 R["SOLPIQ"]["batch"] = "En el batch (unos 25 minutos): la salsa en el robot (sofrito, piquillos y triturado en el mismo vaso) y los medallones en la sartén; las patatas aparte, y a la nevera."
 
 SAND_FUENTE = "Cena ligera sencilla, sin receta de internet"

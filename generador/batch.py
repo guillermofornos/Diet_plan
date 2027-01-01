@@ -1,6 +1,7 @@
 """Batch cooking de cada domingo (comidas de lunes a viernes en táper + preparación de cenas).
    Normas: lunes-miércoles en la nevera; jueves y viernes al congelador (se pasan a la nevera la noche antes);
    el pescado cocinado se hace el mismo día que se come. Programas del robot aproximados: ajústalos a tu modelo."""
+from datetime import date
 NORMAS = [
  "Equipo: olla a presión, olla, la Le Creuset, sartén, horno, airfryer y robot de cocina (vuestra Mambo de Cecotec).",
  "En los fuegos, como mucho 2 ollas y 1 sartén a la vez: en los pasos, los fuegos 1 y 2 son de las ollas y el 3, de la sartén. El horno, la airfryer y el robot van en paralelo.",
@@ -274,7 +275,7 @@ CERSAL_ROBOT = ("Trocea el ajo, la cebolla, el pimiento rojo y la zanahoria del 
 CERSAL_FIN = "El magro ya está: comprueba que la carne está tierna (si no, 10 minutos más), rectifica de sal y pásalo a un táper."
 CERSAL_JUEVES = "Pasa el magro en salsa del viernes a la nevera y haz sus patatas (500 g en dados, tapadas con un poco de agua y sal, 8–10 minutos de microondas)."
 ARR3D_PREP = "Lava el basmati; quítale el agua al tofu apretándolo entre papel de cocina con un peso encima."
-ARR3D_ARROZ = ("Arroz del tres delicias: 120 g de basmati, 10–12 minutos; los últimos 2, añade la zanahoria en daditos (80 g) y los guisantes (120 g). "
+ARR3D_ARROZ = ("Arroz del tres delicias: 120 g de basmati en 1,2 litros de agua, 10–12 minutos; los últimos 2, añade la zanahoria en daditos (80 g) y los guisantes (120 g). "
                "Escúrrelo todo y extiéndelo en una fuente para que se enfríe.")
 ARR3D_TOFU = "Corta el tofu del tres delicias (300 g) en filetes y úntalos con el aceite, la cebolla en polvo, el pimentón, la pimienta y la sal."
 ARR3D_SARTEN = ("Arroz tres delicias: tuesta los filetes de tofu por los dos lados y sácalos; tuesta el jamón 1 minuto, añade el arroz frío con la zanahoria y "
@@ -283,6 +284,8 @@ TERESC_OLLA = ("Ternera escalfada: la pieza con la zanahoria y la cebolla en cua
                "tapa y baja al mínimo, 1 hora, dándole la vuelta a la media hora (en el libro va en el robot: 95 °C, 1 hora, sin velocidad).")
 TERESC_SALSA = "Saca la ternera y el laurel y tritura las verduras con su jugo (batidora): es la salsa. Corta la carne en filetes finos y cúbrelos con la salsa."
 CACHELOS = "Cachelos del pulpo del martes: 500 g de patata con piel, en agua con sal, unos 20 minutos, hasta que se pinchen bien; pélalos en caliente y córtalos en 4."
+BROCOLI_DESDE = date(2027, 1, 4)
+BROCOLI_HOY = "Comida: el brócoli (240 g), al momento: 3 minutos de microondas, tapado y con dos cucharadas de agua. La mostaza, al servir."
 PULPO_HOY = "Comida: abre el pulpo y témplalo con los cachelos (1–2 minutos de microondas, tapado); aceite, pimentón y sal gruesa al servir."
 ARRPOL_CAZUELA = ("Arroz con pollo (2 raciones): dora el pollo 4–5 minutos, añade los pimientos y el tomate 5 minutos y luego las judías y el caldo; "
                   "cuando hierva, el arroz redondo (140 g) 15–17 minutos, sin remover.")
@@ -303,7 +306,7 @@ CREMCAL_HOY = "Cena: calienta la crema de calabaza y haz la tortilla de claras c
 SALMON_COMPRA = "Compra el salmón para la comida del sábado: fresco, o congelado y a la nevera la noche antes."
 ARRPOL_PREP = "Lava el arroz redondo; trocea en el robot los pimientos y el tomate del arroz con pollo (4–5 s/vel 5) y guárdalos; el pollo, en dados."
 ALBON_ROBOT = "Mezcla de las albóndigas en el robot: cebolla, ajo, pan, leche, huevo y perejil 6 s/vel 6, y la carne con la sal 15–20 s/vel 5; a la nevera."
-ARROZ_ALBON = "Arroz integral de las albóndigas: 120 g, el tiempo del paquete; escúrrelo y resérvalo."
+ARROZ_ALBON = "Arroz integral de las albóndigas: 120 g en 1,2 litros de agua, el tiempo del paquete; escúrrelo y resérvalo."
 HUEVOS_POTG = "Cuece 2 huevos 10 minutos para el potaje y guárdalos con cáscara."
 BOLO_VERDURA = "Trocea en el robot el ajo, la cebolleta y la zanahoria de la boloñesa (5 s/vel 5)."
 BOLO_SALSA = ("Salsa boloñesa (2 raciones): rehoga la verdura troceada con el aceite a fuego suave 15 minutos; añade la carne picada (300 g), "
@@ -314,7 +317,7 @@ MISO_INICIO = ("Ternera al miso (2 raciones): la pieza (340 g) en la Le Creuset,
                "a fuego mínimo 2 h 30, dándole la vuelta cada hora.")
 MISO_FINAL = ("Ternera al miso: desmenúzala dentro de su salsa con dos tenedores (si sigue dura, 15 minutos más; si está muy líquida, destapa y reduce). "
               "Repártela con el arroz y las judías verdes; la cebolleta y el sésamo, al servir.")
-MISO_ARROZ = "Arroz de la ternera al miso: 150 g de basmati, el tiempo del paquete. Las judías verdes (160 g), 6–8 minutos en el microondas con un poco de agua."
+MISO_ARROZ = "Arroz de la ternera al miso: 150 g de basmati en 1,5 litros de agua, el tiempo del paquete, y escurrido. Las judías verdes (160 g), 6–8 minutos en el microondas con un poco de agua."
 SOPAV_ROBOT = ("Sopa casera de pollo y verduras (2 raciones), con la mariposa: las verduras en trozos, las pechugas enteras (300 g), el aceite, el ajo, "
                "las especias y el agua (900 ml), 30 min/100 °C/vel 1/giro inverso. Saca las pechugas, tritura 1 minuto subiendo de vel 5 a 10, "
                "desmiga el pollo y vuelve a echarlo, 2 min/90 °C/vel 1/giro inverso.")
@@ -380,8 +383,10 @@ CICLO_BATCH = {
    recordatorios=[
     (2, "noche", "ARR3D", "Pasa a la nevera el arroz tres delicias (comida del jueves)."),
     (2, "noche", "ENSHUEVO", GAMBAS_NOCHE),
+    (3, "", "ARR3D", BROCOLI_HOY),
     (3, "", "ENSHUEVO", ENSALADA_HOY),
     (3, "noche", "CERSAL", CERSAL_JUEVES),
+    (4, "", "CERSAL", BROCOLI_HOY),
     (4, "", "SALM2", SALMON_COMPRA, "compra"),
     (4, "noche", "FIN", "Pasa los solomillos de los fingers del congelador a la nevera (cena del domingo)."),
     (5, "", "LUBSAL", "Con la compra de la semana siguiente, coge las 2 lubinas frescas, enteras y sin escamar, para la comida del domingo.", "compra"),
@@ -434,8 +439,10 @@ CICLO_BATCH = {
      ]),
    ],
    recordatorios=[
+    (0, "", "CARRI", BROCOLI_HOY),
     (0, "noche", "ENSHUEVO", GAMBAS_NOCHE),
     (1, "", "PULPO", PULPO_HOY),
+    (1, "", "PULPO", BROCOLI_HOY),
     (1, "", "ENSHUEVO", ENSALADA_HOY),
     (1, "noche", "KEB", "Pasa el pollo del kebab del congelador a la nevera (cena de mañana)."),
     (2, "", "KEB", "Kebab: pon las patatas en remojo al llegar a casa y haz la salsa blanca (yogur, especias y limón)."),
@@ -490,6 +497,7 @@ CICLO_BATCH = {
     (1, "", "BBQ", ENSALADA_BBQ),
     (2, "noche", "ARR3D", "Pasa a la nevera el arroz tres delicias (comida del jueves)."),
     (2, "noche", "CREMCAL", "Pasa a la nevera la crema de calabaza (cena del jueves)."),
+    (3, "", "ARR3D", BROCOLI_HOY),
     (3, "", "CREMCAL", CREMCAL_HOY),
     (3, "noche", "PASTEL", "Pasa el pastel de carne del viernes a la nevera."),
     (4, "", "SALM1", SALMON_COMPRA, "compra"),
@@ -536,9 +544,11 @@ CICLO_BATCH = {
    recordatorios=[
     (0, "noche", "CRI", CRI_MAYO),
     (1, "", "PULPO", PULPO_HOY),
+    (1, "", "PULPO", BROCOLI_HOY),
     (1, "", "CRI", CRI_HOY),
     (2, "noche", "BOLO", "Pasa los macarrones a la boloñesa del jueves a la nevera."),
     (3, "noche", "CERSAL", CERSAL_JUEVES),
+    (4, "", "CERSAL", BROCOLI_HOY),
     (4, "", "DORSAL", "Compra las 2 doradas frescas, enteras y sin escamar, para la comida del sábado (a la sal). Si son congeladas, a la nevera la noche antes.", "compra"),
     (5, "noche", "GCAL", "Pasa el calamar del congelador a la nevera (guiso del domingo)."),
     (5, "noche", "ENSHUEVO", "Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena del domingo)."),
@@ -588,6 +598,7 @@ CICLO_BATCH = {
    ],
    recordatorios=[
     (0, "", "CURRY", "Comida: la ensalada del gratinado (canónigos y tomate), al momento."),
+    (1, "", "SOLPIQ", BROCOLI_HOY),
     (2, "noche", "POTG", "Pasa el potaje del jueves a la nevera."),
     (2, "noche", "ENSHUEVO", GAMBAS_NOCHE),
     (3, "", "ENSHUEVO", ENSALADA_HOY),
@@ -644,6 +655,7 @@ def instanciar(tpl, lunes, presentes, avisos=(), cerrado=(), extra=()):
     rec = []
     for dia, momento, plato, txt, *tipo in tpl["recordatorios"]:
         if plato is not None and plato not in presentes: continue
+        if txt is BROCOLI_HOY and lunes < BROCOLI_DESDE: continue      # las semanas de antes no lo llevaban
         txt = _trozos(txt, presentes)
         if not txt: continue
         f = lunes + timedelta(days=dia)

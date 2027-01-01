@@ -473,17 +473,17 @@ main{padding-block:16px 40px}
   }
   var MERIENDA = {
     gym: "Tú: la merienda tal cual. El cazo de proteína va con el desayuno.",
-    padel: "Tú: antes de jugar (el sábado, a las 8:30), 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano. Con la merienda, el otro cazo.",
+    padel: "Tú: antes de jugar (el sábado, a las 8:30), 1 cazo de proteína y 1 tostada integral con medio plátano. Con la merienda, el otro cazo.",
     carrera: "Tú: + 1 cazo de proteína (y un plátano antes si corres más de 45 minutos). Al terminar, otro cazo.",
     descanso: "Tú: + 1 cazo de proteína. Otro de postre en la cena.",
-    "": "Tú: + 1 cazo de proteína (2 los días sin gimnasio). Antes del pádel, + 1 tostada integral con jamón."
+    "": "Tú: + 1 cazo de proteína (2 los días sin gimnasio). Antes del pádel, + 1 tostada integral con medio plátano."
   };
   var MERIENDA_B = {
     gym: "Tú: el batido tal cual. Tu cazo de siempre va con el desayuno.",
-    padel: "Tú: antes de jugar (el sábado, a las 8:30), 1 cazo de proteína y 1 tostada integral con 20 g de jamón serrano. A la hora de la merienda, el batido y el otro cazo.",
+    padel: "Tú: antes de jugar (el sábado, a las 8:30), 1 cazo de proteína y 1 tostada integral con medio plátano. A la hora de la merienda, el batido y el otro cazo.",
     carrera: "Tú: el batido y tu cazo de siempre (y un plátano antes si corres más de 45 minutos). Al terminar, otro cazo.",
     descanso: "Tú: el batido y, aparte, tus 2 cazos de siempre (uno con la merienda y otro de postre en la cena).",
-    "": "Tú: el batido y, aparte, tus cazos de siempre (1 con gimnasio; 2 sin gimnasio). Antes del pádel, + 1 tostada integral con jamón."
+    "": "Tú: el batido y, aparte, tus cazos de siempre (1 con gimnasio; 2 sin gimnasio). Antes del pádel, + 1 tostada integral con medio plátano."
   };
   // El miércoles sin gimnasio (30 de diciembre) y el domingo sin partido (1 de enero) no hay desayuno: uno de los dos cazos
   // va a las 10:30 con el kiwi de la merienda. Si el domingo corre, el otro cazo es para después de correr.
@@ -578,7 +578,7 @@ main{padding-block:16px 40px}
     if (mie) caz = [["10:30", "1 cazo de proteína, con el kiwi"], act === "carrera" ? ["Al acabar", "El otro cazo de proteína"] : ["Cena", "El otro cazo, de postre"]];
     var com = ["Comida", "5 g de creatina, " + o3 + " y vitamina D3", "La creatina, en un vaso grande de agua. Vitamina D3: 1.000–2.000 UI."];
     var luego = !mie && (act === "carrera" || act === "descanso");
-    var its = [[act === "gym" ? "Desayuno" : mie ? "10:30" : "8–12 h", "Café con filtro de papel", "O soluble. Mejor descafeinado; una taza, dos como mucho, y nunca por la tarde."]].concat(luego ? [com] : [caz[0], com], luego ? caz : caz.slice(1));
+    var its = [[act === "gym" ? "Desayuno" : mie ? "10:30" : "8–12 h", "Café con filtro de papel", "O soluble. Mejor descafeinado; una taza, dos como mucho, y nunca por la tarde."]].concat(luego ? [com] : [caz[0], com], luego ? caz : caz.slice(1)).concat([["Noche", "Hilo dental", "Antes de la serie: así la cocina queda cerrada hasta mañana."]]);
     var sv = (store.get(P + "toca") || "").split("|"), on = sv[0] === today + act ? sv[1].split("") : [];
     var ul = el("ul", { class: "toca" });
     its.forEach(function (x, i) {
@@ -591,7 +591,7 @@ main{padding-block:16px 40px}
       });
       ul.append(el("li", null, lab));
     });
-    host.append(el("section", { class: "before", "aria-labelledby": "h-toca" }, el("b", { id: "h-toca", text: "Hoy te toca: café y suplementos" }), ul));
+    host.append(el("section", { class: "before", "aria-labelledby": "h-toca" }, el("b", { id: "h-toca", text: "Hoy te toca: café, suplementos e hilo dental" }), ul));
   }
   function dayCard(d, salmon) {
     var act = d.yo && mode === "yo" ? actOf(d.fecha) : "";

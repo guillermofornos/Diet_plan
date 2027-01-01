@@ -13,6 +13,7 @@
 - 370 g Pimientos rojos o de colores
 - 160 g Pimientos verdes italianos
 - 580 g Cebollas (incluye cebolleta y morada)
+- 480 g Brócoli (en ramilletes; congelado vale igual)
 - 590 g Zanahorias
 - 500 g Tomates (incluye cherrys)
 - 1,84 kg Patatas
@@ -29,7 +30,7 @@
 - 200 ml Claras de huevo pasteurizadas
 - 660 g Solomillos de pollo
 - 200 g Secreto ibérico
-- 60 g Taquitos de jamón serrano
+- 30 g Taquitos de jamón serrano
 - 320 g Carne picada magra, mitad ternera y mitad cerdo (pídela en la carnicería y cocínala en 24 horas)
 - 360 g Carrilleras de ternera (carrillada de vacuno, 2 o 3 piezas; si son congeladas, a la nevera en cuanto lleguéis)
 
@@ -46,7 +47,7 @@
 - 2,95 L Leche o bebida de soja sin azúcar
 
 ## Pan y tortillas
-- 1,23 kg Pan integral (100% integral)
+- 1,19 kg Pan integral (100% integral)
 - 2 Panes de pita (mejor integrales)
 
 ## Despensa
@@ -72,10 +73,11 @@
 - Mostaza en grano, a la antigua (si no os queda)
 
 ## Congelados
+- 320 g Arándanos congelados (sin azúcar, para la avena de la cena)
 - 200 g Judías verdes troceadas congeladas
 
 ## Especias y condimentos
-- Azafrán, Comino, Curry en polvo, Laurel, Nuez moscada, Pimentón de la Vera, Pimentón dulce (revisa lo que tienes)
+- Azafrán, Canela de Ceilán, Comino, Curry en polvo, Laurel, Nuez moscada, Pimentón de la Vera, Pimentón dulce (revisa lo que tienes)
 - Sal, pimienta, ajo en polvo y cebolla en polvo (básicos)
 
 ## Opcional: Big Mac en casa el sábado (x2)

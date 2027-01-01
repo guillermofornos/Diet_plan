@@ -6,13 +6,13 @@
 
 | Día | Desayuno | Comida | Merienda | Cena | Total del día |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Lunes 18 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Carrilleras de ternera al estilo Pedro Ximénez con puré | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1919 kcal · 119 g prot. |
-| **Martes 19 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Pulpo a la gallega con cachelos | Natillas +Proteínas con plátano y pipas | Ensalada cremosa de huevo y gambas | ≈1833 kcal · 125 g prot. |
+| **Lunes 18 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Carrilleras de ternera al estilo Pedro Ximénez con puré | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈2007 kcal · 123 g prot. |
+| **Martes 19 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Pulpo a la gallega con cachelos | Natillas +Proteínas con plátano y pipas | Ensalada cremosa de huevo y gambas | ≈1825 kcal · 127 g prot. |
 | **Miércoles 20 ene (D)** | Tostada integral con aguacate y huevo | 🤖 Potaje de garbanzos con acelgas y huevo | Batido de proteínas con leche y kiwi | 🎬 Kebab de pollo con patatas y salsa blanca | ≈1635 kcal · 124 g prot. |
-| **Jueves 21 ene (E)** | Batido proteico + tostada integral y kiwi | 🤖 Albóndigas caseras en salsa de tomate con arroz integral | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1920 kcal · 117 g prot. |
+| **Jueves 21 ene (E)** | Batido proteico + tostada integral y kiwi | 🤖 Albóndigas caseras en salsa de tomate con arroz integral | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1965 kcal · 118 g prot. |
 | **Viernes 22 ene (E)** | Tostada integral con aguacate y huevo + batido de yogur y kiwi | 🤖 Arroz caldoso con pollo y judías verdes | Natillas +Proteínas con plátano y pipas | **Cena fuera** + *cervezas* | ≈1246 kcal · 79 g prot. + cena fuera |
 | **Sábado 23 ene (D)** | Tostada integral con aguacate y huevo | Arroz meloso con secreto ibérico | Natillas +Proteínas con kiwi y pipas | **Cena fuera** + *cervezas* — o en casa: 🎬 Big Mac Fit | ≈1182 kcal · 53 g prot. + cena fuera |
-| **Domingo 24 ene (D)** | Tortilla de claras con cebolla y pimiento + tostada | 🎬 Marmitako de rape (guiso de rape y patata) | Batido de proteínas con leche y kiwi | 🤖 Crema de zanahoria con tosta de jamón y mozzarella | ≈1582 kcal · 129 g prot. |
+| **Domingo 24 ene (D)** | Tortilla de claras con cebolla y pimiento + tostada | 🎬 Marmitako de rape (guiso de rape y patata) | Batido de proteínas con leche y kiwi | 🤖 Crema de zanahoria con tosta de jamón y mozzarella | ≈1546 kcal · 125 g prot. |
 
 **Batch cooking del domingo 17 de enero** (paso a paso en `recetas/batch_cooking.md`):
 - Ese día comes la lubina a la sal con pisto (en la tanda de mediodía) y cenas los fingers de pollo, marinados desde anoche.
@@ -24,9 +24,11 @@
   - Al congelador (pásalo a la nevera la noche antes): Pollo del kebab marinado, en bolsa (miércoles; la salsa blanca, el mismo miércoles).
 
 **Recordatorios de la semana:**
+- **Lunes 18:** Comida: el brócoli (240 g), al momento: 3 minutos de microondas, tapado y con dos cucharadas de agua. La mostaza, al servir.
 - **Lunes 18:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Lunes 18 por la noche:** Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena de mañana).
 - **Martes 19:** Comida: abre el pulpo y témplalo con los cachelos (1–2 minutos de microondas, tapado); aceite, pimentón y sal gruesa al servir.
+- **Martes 19:** Comida: el brócoli (240 g), al momento: 3 minutos de microondas, tapado y con dos cucharadas de agua. La mostaza, al servir.
 - **Martes 19:** Cena: ensalada de huevo y gambas, al momento (10 minutos): pela los huevos del batch y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
 - **Martes 19 por la noche:** Pasa el pollo del kebab del congelador a la nevera (cena de mañana).
 - **Miércoles 20:** Kebab: pon las patatas en remojo al llegar a casa y haz la salsa blanca (yogur, especias y limón).

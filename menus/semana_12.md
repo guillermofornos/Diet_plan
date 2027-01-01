@@ -6,9 +6,9 @@
 
 | Día | Desayuno | Comida | Merienda | Cena | Total del día |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Lunes 28 dic (E)** | Batido proteico + tostada integral y kiwi | 🤖 Risotto ligero de pollo, puerro y setas | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1816 kcal · 117 g prot. |
-| **Martes 29 dic (E)** | Batido proteico + tostada integral y kiwi | 🎬 Pulpo a la gallega con cachelos | Natillas +Proteínas con plátano y pipas | 🎬 Crispy chicken burger con mayonesa proteica | ≈1968 kcal · 129 g prot. |
-| **Miércoles 30 dic (D)** | Tostada integral con aguacate y huevo | 🎬 Estofado de ternera con patatas y guisantes | Batido de proteínas con leche y kiwi | Avena con leche y cacao | ≈1540 kcal · 110 g prot. |
+| **Lunes 28 dic (E)** | Batido proteico + tostada integral y kiwi | 🤖 Risotto ligero de pollo, puerro y setas | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1862 kcal · 118 g prot. |
+| **Martes 29 dic (E)** | Batido proteico + tostada integral y kiwi | 🎬 Pulpo a la gallega con cachelos | Natillas +Proteínas con plátano y pipas | 🎬 Crispy chicken burger con mayonesa proteica | ≈1961 kcal · 131 g prot. |
+| **Miércoles 30 dic (D)** | Tostada integral con aguacate y huevo | 🎬 Estofado de ternera con patatas y guisantes | Batido de proteínas con leche y kiwi | Avena con leche y cacao | ≈1585 kcal · 110 g prot. |
 | **Jueves 31 dic (E)** | Batido proteico + tostada integral y kiwi | 🎬 Macarrones a la boloñesa con carne picada | Natillas +Proteínas con plátano y pipas | **Libre** | ≈1455 kcal · 81 g prot. + cena libre |
 | **Viernes 1 ene (E)** | Tostada integral con aguacate y huevo + batido de yogur y kiwi | **Libre** | Natillas +Proteínas con plátano y pipas | **Libre** | ≈676 kcal · 34 g prot. + comida y cena libres |
 | **Sábado 2 ene (D)** | Tostada integral con aguacate y huevo | 🎬 Dorada a la sal con patatas y ensalada de tomate | Natillas +Proteínas con kiwi y pipas | **Cena fuera** + *cervezas* — o en casa: 🎬 Big Mac Fit | ≈1054 kcal · 72 g prot. + cena fuera |

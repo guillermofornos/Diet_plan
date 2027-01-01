@@ -13,6 +13,7 @@
 - 100 g Pimientos rojos o de colores
 - 100 g Pimientos verdes italianos
 - 450 g Cebollas (incluye cebolleta y morada)
+- 240 g Brócoli (en ramilletes; congelado vale igual)
 - 220 g Zanahorias
 - 280 g Tomates (incluye cherrys)
 - 1,8 kg Patatas
@@ -47,7 +48,7 @@
 - 2,06 L Leche o bebida de soja sin azúcar
 
 ## Pan y tortillas
-- 1,1 kg Pan integral (100% integral)
+- 1,06 kg Pan integral (100% integral)
 - 2 Panes de cristal (o de hamburguesa 100% integrales)
 
 ## Despensa
@@ -69,10 +70,11 @@
 - Sal gruesa (unos 2 kg para la costra; si no os queda)
 
 ## Congelados
+- 320 g Arándanos congelados (sin azúcar, para la avena de la cena)
 - 100 g Guisantes finos congelados
 
 ## Especias y condimentos
-- Guindilla, Laurel, Orégano, Pimentón de la Vera, Pimentón dulce (revisa lo que tienes)
+- Canela de Ceilán, Guindilla, Laurel, Orégano, Pimentón de la Vera, Pimentón dulce (revisa lo que tienes)
 - Sal, pimienta, ajo en polvo y cebolla en polvo (básicos)
 
 ## Opcional: Big Mac en casa el sábado (x2)

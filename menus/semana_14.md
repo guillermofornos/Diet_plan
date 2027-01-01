@@ -6,11 +6,11 @@
 
 | Día | Desayuno | Comida | Merienda | Cena | Total del día |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Lunes 11 ene (E)** | Tostada integral con aguacate y huevo + batido de yogur y kiwi | 🤖 Lentejas con jamón y huevo duro | Natillas +Proteínas con plátano y pipas | **Libre** | ≈1358 kcal · 79 g prot. + cena libre |
-| **Martes 12 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Macarrones a la boloñesa con carne picada | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1913 kcal · 117 g prot. |
-| **Miércoles 13 ene (D)** | Tortilla de claras con cebolla y pimiento + tostada | 🎬 Arroz tres delicias con tofu sabroso | Natillas +Proteínas con kiwi y pipas | Ensalada cremosa de huevo y gambas | ≈1713 kcal · 131 g prot. |
-| **Jueves 14 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Estofado de ternera con patatas y guisantes | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1845 kcal · 116 g prot. |
-| **Viernes 15 ene (E)** | Tostada integral con aguacate y huevo + batido de yogur y kiwi | 🎬 Magro de cerdo en salsa con patatas | Natillas +Proteínas con plátano y pipas | **Cena fuera** + *cervezas* | ≈1302 kcal · 80 g prot. + cena fuera |
+| **Lunes 11 ene (E)** | Tostada integral con aguacate y huevo + batido de yogur y kiwi | 🤖 Lentejas con jamón y huevo duro | Natillas +Proteínas con plátano y pipas | **Libre** | ≈1310 kcal · 73 g prot. + cena libre |
+| **Martes 12 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Macarrones a la boloñesa con carne picada | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1958 kcal · 118 g prot. |
+| **Miércoles 13 ene (D)** | Tortilla de claras con cebolla y pimiento + tostada | 🎬 Arroz tres delicias con tofu sabroso | Natillas +Proteínas con kiwi y pipas | Ensalada cremosa de huevo y gambas | ≈1720 kcal · 130 g prot. |
+| **Jueves 14 ene (E)** | Batido proteico + tostada integral y kiwi | 🎬 Estofado de ternera con patatas y guisantes | Batido de proteínas con leche y plátano | Avena con leche y cacao | ≈1891 kcal · 116 g prot. |
+| **Viernes 15 ene (E)** | Tostada integral con aguacate y huevo + batido de yogur y kiwi | 🎬 Magro de cerdo en salsa con patatas | Natillas +Proteínas con plátano y pipas | **Cena fuera** + *cervezas* | ≈1308 kcal · 82 g prot. + cena fuera |
 | **Sábado 16 ene (D)** | Tostada integral con aguacate y huevo | 🎬 Salmón en papillote con verduras y patata | Natillas +Proteínas con kiwi y pipas | **Cena fuera** + *cervezas* — o en casa: 🎬 Big Mac Fit | ≈1054 kcal · 64 g prot. + cena fuera |
 | **Domingo 17 ene (D)** | Tostada integral con aguacate y huevo | 🎬 Lubina a la sal con pisto y patata | Natillas +Proteínas con kiwi y pipas | 🎬 Fingers de pollo crujientes con ensalada | ≈1443 kcal · 122 g prot. |
 
@@ -27,12 +27,13 @@
 - **Lunes 11:** Cumpleaños: cena libre.
 - **Martes 12:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 13 por la mañana:** Compra a las 9:00: todo lo que queda de la lista (de hoy al domingo). Los solomillos de los fingers del domingo, al congelador al llegar; las gambas cocidas, a la nevera.
-- **Miércoles 13:** Comida: arroz tres delicias con tofu, al momento (35 minutos): cuece el arroz con la zanahoria y los guisantes, tuesta el tofu y saltéalo todo. Los pasos, en su receta.
+- **Miércoles 13:** Comida: arroz tres delicias con tofu, al momento (35 minutos): cuece el arroz con la zanahoria y los guisantes, tuesta el tofu y saltéalo todo. El brócoli, 3 minutos de microondas con dos cucharadas de agua, y la mostaza al servir. Los pasos, en su receta.
 - **Miércoles 13:** Por la tarde, cocina para jueves y viernes: el estofado en la Le Creuset (2 h 30 min, casi solo) y el magro en salsa en el robot (1 hora). Los dos, a la nevera. De paso, cuece los 6 huevos de la ensalada de esta noche.
 - **Miércoles 13:** Cena: ensalada de huevo y gambas (10 minutos): pela los huevos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
 - **Jueves 14:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Jueves 14 por la noche:** Haz las patatas del magro de mañana (500 g en dados, tapadas con un poco de agua y sal, 8–10 minutos de microondas).
 - **Viernes 15:** Compra el salmón para la comida del sábado: fresco, o congelado y a la nevera la noche antes.
+- **Viernes 15:** Comida: el brócoli (240 g), al momento: 3 minutos de microondas, tapado y con dos cucharadas de agua. La mostaza, al servir.
 - **Viernes 15 por la noche:** Pasa los solomillos de los fingers del congelador a la nevera (cena del domingo).
 - **Sábado 16:** Con la compra de la semana siguiente, coge las 2 lubinas frescas, enteras y sin escamar, para la comida del domingo.
 - **Sábado 16 por la noche:** Marina los solomillos de los fingers de mañana en el huevo batido con el pimentón, la cebolla y el ajo en polvo y la sal; tapados, a la nevera.
