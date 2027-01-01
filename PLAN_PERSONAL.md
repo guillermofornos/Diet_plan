@@ -47,6 +47,16 @@
 | **Magnesio (bisglicinato), opcional** | 200–250 mg de magnesio «elemental»: es la cifra pequeña de la etiqueta, no la del bisglicinato. | 30 minutos antes de dormir, si duermes mal o te dan calambres después del pádel. El tope europeo para suplementos son 250 mg al día. Con enfermedad de riñón, no sin tu médico; y tampoco el día que tomes ibuprofeno después de sudar mucho. |
 | **Nada de** | Pre-entrenos ni bebidas energéticas (la cafeína sale 50 en tu test), quemagrasas ni BCAA. | Con 170 g de proteína al día, los BCAA no aportan nada. |
 
+## Suplementos: cuándo no, o con cuidado
+
+- Con los riñones sanos y sin medicación, ninguno de los dos canales pone pegas a estas dosis. Lo que avisan, uno a uno:
+- Creatina: no daña el riñón, pero sube la creatinina de los análisis. Di que la tomas antes de la analítica; si hay dudas, se aclara con la cistatina C o la orina de 24 horas. La única cautela que ve el endocrino, y sin pruebas, son las dosis altas con un cáncer avanzado.
+- Proteína whey: con enfermedad de riñón, la proteína del día se limita, y los batidos, con tu médico. Si tienes la tripa sensible, sin edulcorantes.
+- Omega 3: con una enfermedad del corazón o varios factores de riesgo, más de 1.500 mg de EPA y DHA al día dan más arritmias. Tú tomas 600, o 300 las semanas con salmón.
+- Vitamina D: el peligro es pasarse, porque sube el calcio. Nada de dosis enormes de golpe ni de subirla sin analítica; antes se miran el riñón, el intestino y el magnesio.
+- Magnesio, si lo tomas: no sin tu médico con los riñones, el corazón o el hígado enfermos, ni los días de diarrea, de mucho sudor o de ibuprofeno. Estorba a algunos antibióticos.
+- Los vídeos no lo dicen, pero con anticoagulantes o aspirina se consulta el omega 3, y con diuréticos para la tensión (tiazidas), la vitamina D. Si empiezas cualquier medicamento, enseña esta lista a tu médico o a tu farmacéutico.
+
 ## Fin de semana
 
 - Viernes y sábado, cena fuera: en la mesa a las 20:30 como tarde, un plato de proteína con verdura, sin pan ni fritos, y las 3 cervezas de la semana, con un vaso de agua entre una y otra.
@@ -74,7 +84,7 @@
 | Día | Comida (60 %) | Cena (60 %) | Sin entreno | Con pádel | Con gimnasio |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Lunes 30 nov | Solomillo de cerdo en salsa de pimientos del piquillo con patatas (≈790 kcal) | Fajitas de pollo con pan nube (≈558 kcal) | ≈1.875 kcal · 185 g | ≈2.053 kcal · 191 g | ≈2.267 kcal · 179 g |
-| Martes 1 dic | Albóndigas caseras en salsa de tomate con arroz integral (≈795 kcal) | Sopa cremosa de pollo con huevo pochado (≈676 kcal) | ≈1.999 kcal · 187 g | ≈2.177 kcal · 193 g | ≈2.267 kcal · 181 g |
+| Martes 1 dic | Albóndigas caseras en salsa de tomate con arroz integral (≈846 kcal) | Sopa cremosa de pollo con huevo pochado (≈676 kcal) | ≈2.050 kcal · 191 g | ≈2.228 kcal · 197 g | ≈2.318 kcal · 185 g |
 | Miércoles 2 dic | Solomillos al adobo barbacoa con patatas y ensalada de granada (≈767 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.817 kcal · 191 g | ≈1.995 kcal · 197 g | ≈2.054 kcal · 193 g |
 | Jueves 3 dic | Potaje de garbanzos con acelgas y huevo (≈638 kcal) | Kebab de pollo con patatas y salsa blanca (≈695 kcal) | ≈1.861 kcal · 160 g | ≈2.039 kcal · 166 g | ≈2.253 kcal · 154 g |
 | Viernes 4 dic | Arroz caldoso con pollo y judías verdes (≈684 kcal) | Fuera | ≈1.212 kcal · 118 g | ≈1.390 kcal · 124 g | ≈1.480 kcal · 112 g |
@@ -100,7 +110,7 @@
 | Lunes 14 dic | Carrilleras de ternera al estilo Pedro Ximénez con puré (≈845 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.941 kcal · 185 g | ≈2.119 kcal · 191 g | ≈2.332 kcal · 179 g |
 | Martes 15 dic | Pulpo a la gallega con cachelos (≈663 kcal) | Pizza de avena y yogur proteico con jamón cocido (≈660 kcal) | ≈1.851 kcal · 168 g | ≈2.029 kcal · 174 g | ≈2.243 kcal · 162 g |
 | Miércoles 16 dic | Potaje de garbanzos con acelgas y huevo (≈638 kcal) | Kebab de pollo con patatas y salsa blanca (≈695 kcal) | ≈1.846 kcal · 176 g | ≈2.024 kcal · 182 g | ≈1.978 kcal · 164 g |
-| Jueves 17 dic | Albóndigas caseras en salsa de tomate con arroz integral (≈795 kcal) | Tortilla de patata con claras (≈558 kcal) | ≈1.881 kcal · 168 g | ≈2.059 kcal · 174 g | ≈2.272 kcal · 162 g |
+| Jueves 17 dic | Albóndigas caseras en salsa de tomate con arroz integral (≈846 kcal) | Tortilla de patata con claras (≈558 kcal) | ≈1.932 kcal · 172 g | ≈2.110 kcal · 178 g | ≈2.324 kcal · 166 g |
 | Viernes 18 dic | Arroz caldoso con pollo y judías verdes (≈684 kcal) | Fuera | ≈1.212 kcal · 118 g | ≈1.390 kcal · 124 g | ≈1.480 kcal · 112 g |
 | Sábado 19 dic | Arroz meloso con secreto ibérico (≈826 kcal) | Fuera | ≈1.309 kcal · 93 g | ≈1.487 kcal · 99 g | ≈1.440 kcal · 81 g |
 | Domingo 20 dic | Marmitako de rape (guiso de rape y patata) (≈538 kcal) | Crema de zanahoria con tosta de jamón y mozzarella (≈561 kcal) | ≈1.611 kcal · 161 g | ≈1.789 kcal · 167 g | ≈1.849 kcal · 162 g |
@@ -134,10 +144,10 @@
 | Día | Comida (60 %) | Cena (60 %) | Sin entreno | Con pádel | Con gimnasio |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Lunes 4 ene | Gratinado de patata y pollo al curry (≈780 kcal) | Avena con leche y cacao (≈567 kcal) | ≈1.906 kcal · 182 g | ≈2.084 kcal · 188 g | ≈2.297 kcal · 176 g |
-| Martes 5 ene | Solomillo de cerdo en salsa de pimientos del piquillo con patatas (≈790 kcal) | Avena con leche y cacao (≈567 kcal) | ≈1.916 kcal · 164 g | ≈2.094 kcal · 170 g | ≈2.307 kcal · 158 g |
+| Martes 5 ene | Tortitas de tofu especiado al horno con salsa de yogur (≈709 kcal) | Avena con leche y cacao (≈567 kcal) | ≈1.835 kcal · 158 g | ≈2.013 kcal · 164 g | ≈2.227 kcal · 152 g |
 | Miércoles 6 ene | Ternera melosa al miso y ajo con arroz (≈658 kcal) | Avena con leche y cacao (≈567 kcal) | ≈1.738 kcal · 157 g | ≈1.916 kcal · 163 g | ≈1.976 kcal · 159 g |
 | Jueves 7 ene | Potaje de garbanzos con acelgas y huevo (≈638 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.765 kcal · 170 g | ≈1.943 kcal · 176 g | ≈2.157 kcal · 164 g |
-| Viernes 8 ene | Albóndigas caseras en salsa de tomate con arroz integral (≈795 kcal) | Fuera | ≈1.323 kcal · 120 g | ≈1.501 kcal · 126 g | ≈1.590 kcal · 114 g |
+| Viernes 8 ene | Albóndigas caseras en salsa de tomate con arroz integral (≈846 kcal) | Fuera | ≈1.374 kcal · 124 g | ≈1.552 kcal · 130 g | ≈1.642 kcal · 119 g |
 | Sábado 9 ene | Lenguado o gallos al horno con patata panadera y refrito de ajo y limón (≈612 kcal) | Fuera | ≈1.094 kcal · 111 g | ≈1.272 kcal · 117 g | ≈1.225 kcal · 99 g |
 | Domingo 10 ene | Arroz meloso con gambones (≈609 kcal) | Crema de boniato y puerro con pollo y huevo pochado (≈633 kcal) | ≈1.724 kcal · 166 g | ≈1.902 kcal · 172 g | ≈1.961 kcal · 168 g |
 
@@ -159,8 +169,8 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Lunes 18 ene | Carrilleras de ternera al estilo Pedro Ximénez con puré (≈845 kcal) | Avena con leche y cacao (≈567 kcal) | ≈1.971 kcal · 167 g | ≈2.149 kcal · 173 g | ≈2.363 kcal · 161 g |
 | Martes 19 ene | Pulpo a la gallega con cachelos (≈663 kcal) | Ensalada cremosa de huevo y gambas (≈568 kcal) | ≈1.759 kcal · 175 g | ≈1.937 kcal · 181 g | ≈2.150 kcal · 169 g |
-| Miércoles 20 ene | Potaje de garbanzos con acelgas y huevo (≈638 kcal) | Kebab de pollo con patatas y salsa blanca (≈695 kcal) | ≈1.846 kcal · 176 g | ≈2.024 kcal · 182 g | ≈1.978 kcal · 164 g |
-| Jueves 21 ene | Albóndigas caseras en salsa de tomate con arroz integral (≈795 kcal) | Avena con leche y cacao (≈567 kcal) | ≈1.921 kcal · 161 g | ≈2.099 kcal · 167 g | ≈2.312 kcal · 155 g |
+| Miércoles 20 ene | Potaje de garbanzos con acelgas y huevo (≈638 kcal) | Crispy chicken burger con mayonesa proteica (≈731 kcal) | ≈1.882 kcal · 175 g | ≈2.060 kcal · 181 g | ≈2.014 kcal · 164 g |
+| Jueves 21 ene | Tortitas de tofu especiado al horno con salsa de yogur (≈709 kcal) | Avena con leche y cacao (≈567 kcal) | ≈1.835 kcal · 158 g | ≈2.013 kcal · 164 g | ≈2.227 kcal · 152 g |
 | Viernes 22 ene | Arroz caldoso con pollo y judías verdes (≈684 kcal) | Fuera | ≈1.212 kcal · 118 g | ≈1.390 kcal · 124 g | ≈1.480 kcal · 112 g |
 | Sábado 23 ene | Arroz meloso con secreto ibérico (≈826 kcal) | Fuera | ≈1.309 kcal · 93 g | ≈1.487 kcal · 99 g | ≈1.440 kcal · 81 g |
 | Domingo 24 ene | Marmitako de rape (guiso de rape y patata) (≈538 kcal) | Crema de zanahoria con tosta de jamón y mozzarella (≈561 kcal) | ≈1.611 kcal · 161 g | ≈1.789 kcal · 167 g | ≈1.849 kcal · 162 g |

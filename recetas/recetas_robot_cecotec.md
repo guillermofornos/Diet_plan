@@ -129,7 +129,7 @@
 ---
 
 ### Albóndigas caseras en salsa de tomate con arroz integral
-*Fuente: Libro de recetas del robot Cecotec · ≈ 662 kcal · 47 g proteína · 66 g HC · 21 g grasa · por persona*
+*Fuente: Libro de recetas del robot Cecotec · ≈ 705 kcal · 50 g proteína · 71 g HC · 22 g grasa · por persona*
 
 **Ingredientes (Albóndigas):**
 - 320 g de carne picada magra, mitad ternera y mitad cerdo.
@@ -150,18 +150,23 @@
 **Ingredientes (Guarnición (día de entreno)):**
 - 120 g de arroz integral (en crudo).
 
+**Ingredientes (Verdura al lado):**
+- 240 g de brócoli en ramilletes.
+- 1 cucharadita de mostaza, para servir.
+
 **Instrucciones:**
 1. Si compras la carne en pieza, pícala en el robot por tandas, unos 15 segundos a velocidad 7, y resérvala (o pídela picada en la carnicería, magra, mitad ternera y mitad cerdo).
 2. Pon en el robot la cebolla, el ajo, el pan, la leche, el huevo y el perejil: 6 segundos a velocidad 6.
 3. Añade la carne picada y la sal: 15–20 segundos a velocidad 5.
 4. Haz bolitas del tamaño de una nuez (salen unas 12). En vez de rebozarlas en harina y freírlas: airfryer a 190 °C 8–10 minutos, u horno a 200 °C 15 minutos.
 5. Salsa: trocea en el robot la cebolla, la zanahoria y el pimiento (5 segundos a velocidad 5), sofríe con el aceite 8 minutos a 120 °C y velocidad 1 y añade el tomate, el laurel y la sal, 10 minutos a 100 °C. Si la quieres fina, quita el laurel y tritura 30 segundos a velocidad 7.
-6. Arroz: el tiempo del paquete, en mucha agua (al menos 6 partes por una de arroz), y escurrido.
+6. Arroz: lávalo 2 o 3 veces en agua fría, removiéndolo con la mano; cuécelo el tiempo del paquete en mucha agua (al menos 6 partes por una de arroz) y escúrrelo.
 7. Mete las albóndigas en la salsa, en una cazuela, y cuécelas 10 minutos a fuego suave. Sirve con el arroz integral.
+8. Brócoli: en ramilletes, 3–5 minutos al vapor, o 3 en el microondas, tapado y con dos cucharadas de agua. Que quede verde y firme. La mostaza, al servir, y se come lo primero.
 
 *Tupper:* 3 días en la nevera; se congelan muy bien en su salsa.
 *Batch cooking:* En el batch: la mezcla en el robot, las bolitas a la airfryer y la salsa en la sartén; con la salsa y el arroz, al congelador.
-*Cambios respecto a la fuente:* Al horno o en la airfryer en vez de rebozadas en harina y fritas; pan integral en vez de pan de molde; menos ajo; con salsa de tomate y verduras y arroz integral para que sea un plato completo. La ternera y el cerdo magros salen bien en tu test.
+*Cambios respecto a la fuente:* Al horno o en la airfryer en vez de rebozadas en harina y fritas; pan integral en vez de pan de molde; menos ajo; con salsa de tomate y verduras y arroz integral para que sea un plato completo. La ternera y el cerdo magros salen bien en tu test. El brócoli con mostaza lo he puesto yo el 1 de enero; no es de la receta.
 
 ---
 

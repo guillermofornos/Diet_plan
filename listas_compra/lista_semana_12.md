@@ -74,7 +74,7 @@
 - 100 g Guisantes finos congelados
 
 ## Especias y condimentos
-- Canela de Ceilán, Guindilla, Laurel, Orégano, Pimentón de la Vera, Pimentón dulce (revisa lo que tienes)
+- Ajo, Canela de Ceilán, Guindilla, Laurel, Orégano, Pimentón de la Vera, Pimentón dulce (revisa lo que tienes)
 - Sal, pimienta, ajo en polvo y cebolla en polvo (básicos)
 
 ## Opcional: Big Mac en casa el sábado (x2)

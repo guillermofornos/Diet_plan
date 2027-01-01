@@ -107,7 +107,7 @@ Los dos vídeos que marcaste como importantes. El primero: el LDL solo baja si e
 | Un puñado de frutos secos al día: unos 5 puntos menos | [colesterol · 11:50](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=710s) | **Adapto** | 20 g de pistachos o cacahuetes naturales: los días de natillas, en lugar de las pipas; los demás, aparte. Nueces y almendras, fuera por tu test. |
 | Café sin filtrar: pasar a filtro de papel 8 semanas | [colesterol · 7:00](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=420s) | **Adapto** | Una taza por la mañana, con filtro de papel o soluble, y mejor descafeinado (cafeína 50 en tu test). Está arriba del menú, en la pestaña «Tú» y en el título del desayuno en el calendario. |
 | Un huevo al día no cambia la analítica a casi nadie; con 3–4 diarios y LDL alto, reducirlos 6 semanas y repetir | [colesterol · 8:40](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=520s)<br>[colesterol · 9:18](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=558s) | **Adopto** | Tope de 1 al día de media (los 2 de antes eran míos). El menú lleva entre 6 y 11 por semana; si el LDL sale alto, se bajan 6 semanas. |
-| Proteína vegetal en lugar de animal en algunas comidas: unos 6 puntos menos de LDL (112 ensayos) | [colesterol · 11:51](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=711s) | **Tú decides** | Una comida de legumbre o de tofu en lugar de una de carne las semanas 2 y 5 del ciclo. |
+| Proteína vegetal en lugar de animal en algunas comidas: unos 6 puntos menos de LDL (112 ensayos) | [colesterol · 11:51](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=711s) | **Adopto** | Decidido el 1 de enero: tus tortitas de tofu en lugar de una comida de carne las semanas 2 y 5 del ciclo. |
 | Esteroles vegetales, 2 g al día: entre un 6 y un 12 % menos de LDL, sin ensayos que demuestren menos infartos | [colesterol · 12:23](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=743s) | **Con tu médico** | Solo si el LDL sale alto. |
 | Todo junto y cocinando en casa: un 13 % menos de LDL en 6 meses; con la comida entregada, un 28,6 % en un mes; de media, un 17 % | [colesterol · 13:26](https://www.youtube.com/watch?v=6vy9dPQYcFY&t=806s) | **Adopto** | Es lo que cabe esperar del plan: el 13 %, no el 30. |
 | Estatinas; levadura roja de arroz | [colesterol](https://www.youtube.com/watch?v=6vy9dPQYcFY) | **Con tu médico** | La estatina la decide tu médico. La levadura roja, fuera: es una estatina sin control de dosis. |
@@ -430,7 +430,6 @@ No invalidan lo que dice, pero conviene saberlo al leer sus recomendaciones de p
 - La proteína sin edulcorantes durante el mes del intestino.
 - Whey neutra siempre, y productos con edulcorante 2–3 días por semana.
 - La ensalada de huevo con 2 huevos enteros y claras.
-- Legumbre o tofu en lugar de una comida de carne las semanas 2 y 5.
 - Sal con potasio.
 - Dejar las 3 cervezas en cero si el hígado, los triglicéridos o la glucosa salen mal, hasta repetir.
 - La semana más suelta del 15 de febrero.

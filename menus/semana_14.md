@@ -27,7 +27,7 @@
 - **Lunes 11:** Cumpleaños: cena libre.
 - **Martes 12:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 13 por la mañana:** Compra a las 9:00: todo lo que queda de la lista (de hoy al domingo). Los solomillos de los fingers del domingo, al congelador al llegar; las gambas cocidas, a la nevera.
-- **Miércoles 13:** Comida: arroz tres delicias con tofu, al momento (35 minutos): cuece el arroz con la zanahoria y los guisantes, tuesta el tofu y saltéalo todo. El brócoli, 3 minutos de microondas con dos cucharadas de agua, y la mostaza al servir. Los pasos, en su receta.
+- **Miércoles 13:** Comida: arroz tres delicias con tofu, al momento (40 minutos): lava el arroz 2 o 3 veces y cuécelo en mucha agua, con la zanahoria y los guisantes los últimos 2 minutos; escúrrelo, tuesta el tofu y saltéalo todo. El brócoli, 3 minutos de microondas con dos cucharadas de agua, y la mostaza al servir. Los pasos, en su receta.
 - **Miércoles 13:** Por la tarde, cocina para jueves y viernes: el estofado en la Le Creuset (2 h 30 min, casi solo) y el magro en salsa en el robot (1 hora). Los dos, a la nevera. De paso, cuece los 6 huevos de la ensalada de esta noche.
 - **Miércoles 13:** Cena: ensalada de huevo y gambas (10 minutos): pela los huevos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
 - **Jueves 14:** Cena: avena con leche y cacao, al momento (2–3 minutos).

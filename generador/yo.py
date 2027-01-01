@@ -96,6 +96,15 @@ def plan_yo(semanas):
                 "Las calorías son las mismas: solo cambia la hora. Entre la cena de la víspera y la primera toma pasan unas 14 horas el miércoles y 13 el domingo, y no 16 o más.",
                 "Si descansas otro día, los 2 cazos van en la merienda y de postre en la cena.",
             ]),
+            ("Suplementos: cuándo no, o con cuidado", [
+                "Con los riñones sanos y sin medicación, ninguno de los dos canales pone pegas a estas dosis. Lo que avisan, uno a uno:",
+                "Creatina: no daña el riñón, pero sube la creatinina de los análisis. Di que la tomas antes de la analítica; si hay dudas, se aclara con la cistatina C o la orina de 24 horas. La única cautela que ve el endocrino, y sin pruebas, son las dosis altas con un cáncer avanzado.",
+                "Proteína whey: con enfermedad de riñón, la proteína del día se limita, y los batidos, con tu médico. Si tienes la tripa sensible, sin edulcorantes.",
+                "Omega 3: con una enfermedad del corazón o varios factores de riesgo, más de 1.500 mg de EPA y DHA al día dan más arritmias. Tú tomas 600, o 300 las semanas con salmón.",
+                "Vitamina D: el peligro es pasarse, porque sube el calcio. Nada de dosis enormes de golpe ni de subirla sin analítica; antes se miran el riñón, el intestino y el magnesio.",
+                "Magnesio, si lo tomas: no sin tu médico con los riñones, el corazón o el hígado enfermos, ni los días de diarrea, de mucho sudor o de ibuprofeno. Estorba a algunos antibióticos.",
+                "Los vídeos no lo dicen, pero con anticoagulantes o aspirina se consulta el omega 3, y con diuréticos para la tensión (tiazidas), la vitamina D. Si empiezas cualquier medicamento, enseña esta lista a tu médico o a tu farmacéutico.",
+            ]),
             ("Fin de semana", [
                 "Viernes y sábado, cena fuera: en la mesa a las 20:30 como tarde, un plato de proteína con verdura, sin pan ni fritos, y las 3 cervezas de la semana, con un vaso de agua entre una y otra.",
                 "Domingo, vuelta al plan: pescado a mediodía y cena ligera.",
@@ -150,6 +159,7 @@ def reglas():
         ("Tus recetas", [
             "Las que pasas tú (enlace, foto, captura o texto) quedan apuntadas como tuyas y tienen prioridad sobre las demás: entran todas en el ciclo, y si hay que hacer sitio o elegir, se quedan las tuyas.",
             "Fuera del ciclo quedan la ternera a la jardinera, porque es el mismo guiso que tu estofado, y las tres cenas que cedieron su día a la avena: la sopa cremosa, la sopa casera y la Big Mac Fit. La crema de zanahoria entra con una tosta de jamón y mozzarella en vez del calamar, porque el pescado no va de cena.",
+            "El 1 de enero entraron tus tortitas de tofu en el sitio de una comida de carne: el jueves de la semana 2 (había albóndigas, que siguen en la 5) y el martes de la semana 5 (había solomillo al piquillo, que no era tuyo y sale del ciclo). Tu kebab se les parece mucho, así que pasa a la semana 4, y tu crispy, a la 2.",
             "Las comidas de táper que ha buscado Claude (magro en salsa, arroz tres delicias, pastel de carne, solomillos a la barbacoa y gratinado de pollo al curry) no son tuyas: cualquier receta que pases les quita el sitio.",
             "El 29 de diciembre salieron la ensaladilla de pasta y el fish & chips, que no te convencían: en su sitio van los solomillos a la barbacoa (semana 3), el gratinado de pollo al curry (semana 5) y, el sábado de la semana 5, lenguado o gallos al horno (el que haya en la pescadería).",
         ]),

@@ -980,7 +980,7 @@
 - 1 cucharadita de mostaza, para servir.
 
 **Instrucciones:**
-1. Lava el arroz, cuécelo el tiempo del paquete en mucha agua (al menos 6 partes por una de arroz), escúrrelo y extiéndelo en una fuente para que se enfríe (lo ideal es que sea del día anterior). En esa misma agua, hierve 2 minutos la zanahoria y los guisantes.
+1. Lava el arroz 2 o 3 veces en agua fría, removiéndolo con la mano, hasta que el agua salga casi clara. Cuécelo el tiempo del paquete en mucha agua (al menos 6 partes por una de arroz), escúrrelo y extiéndelo en una fuente para que se enfríe; a la nevera antes de 2 horas (lo ideal es que sea del día anterior). En esa misma agua, hierve 2 minutos la zanahoria y los guisantes.
 2. Tofu: quítale el agua apretándolo con papel de cocina, córtalo en filetes y úntalos con el aceite, la cebolla en polvo, el pimentón, la pimienta y la sal.
 3. En una sartén a fuego medio-alto, tuesta los filetes de tofu por los dos lados y sácalos.
 4. En la misma sartén, con el resto del aceite, tuesta los taquitos de jamón 1 minuto y añade el arroz frío; saltéalo un par de minutos.
@@ -1084,7 +1084,7 @@
 1. Pon la carne en la Le Creuset y echa por encima la soja, el miso, la miel, el ajo, el jengibre y la guindilla, mezclados; repártelo bien. Añade el caldo: tiene que llegar a un tercio de la altura de la carne.
 2. Tapa y cuece a fuego mínimo 2 h 30 a 3 horas, dándole la vuelta a la pieza cada hora, hasta que se deshaga al pincharla. La receta la hace 6 horas en olla lenta («LOW»); en el horno también vale: tapada, a 150 °C, unas 3 horas.
 3. Desmenúzala con dos tenedores dentro de su salsa. Si queda muy líquida, destapa y deja que reduzca unos minutos.
-4. Cuece el arroz el tiempo del paquete en mucha agua (al menos 6 partes por una de arroz) y escúrrelo. Las judías verdes, 6–8 minutos al vapor o salteadas.
+4. Lava el arroz 2 o 3 veces en agua fría, removiéndolo con la mano, hasta que el agua salga casi clara. Cuécelo el tiempo del paquete en mucha agua (al menos 6 partes por una de arroz) y escúrrelo. Las judías verdes, 6–8 minutos al vapor o salteadas.
 5. Sirve la carne con su salsa sobre el arroz, las judías al lado y la cebolleta y el sésamo por encima.
 
 *Tupper:* 4 días en la nevera; se congela muy bien con su salsa.
@@ -1173,6 +1173,42 @@
 *Tupper:* 3 días en la nevera, ya mezclados (al recalentar, un chorrito de agua); también se congelan, aunque la pasta queda algo más blanda.
 *Batch cooking:* En el batch: la salsa en la olla o en el robot (unos 50 minutos, casi sola) y la pasta al final; mezclada, 3 días en la nevera o al congelador.
 *Cambios respecto a la fuente:* Sin vino tinto (alcohol 51 en tu test): caldo de carne; sin panceta y con algo más de ternera magra (150 g por persona); mozzarella en vez del parmesano (queso curado 55); sin apio; 80 g de pasta por persona en vez de 100 y el aceite medido. La receta es para 4: cantidades pasadas a 2.
+
+---
+
+### Tortitas de tofu especiado al horno con salsa de yogur
+*Fuente: Receta que pasaste (1 de enero) · ≈ 591 kcal · 44 g proteína · 48 g HC · 23 g grasa · por persona*
+
+**Ingredientes (Tofu especiado):**
+- 400 g de tofu firme, en láminas finas.
+- 2 cucharadas grandes de yogur +Proteínas natural.
+- 1/2 cucharadita de pimentón.
+- 1/2 cucharadita pequeña de comino.
+- 1/2 cucharadita de nuez moscada.
+- 1/2 cucharadita de sal y una pizca pequeña de canela de Ceilán.
+
+**Ingredientes (Salsa):**
+- 180 g de yogur +Proteínas natural.
+- 1 cucharadita de ajo en polvo.
+- 10 ml de AOVE (un chorrito).
+
+**Ingredientes (Para montar):**
+- 5 tortitas de trigo integral (las tortillas integrales de 36 g).
+- 60 g de canónigos.
+- 2 tomates en rama, rallado o triturado, con una pizca de sal.
+
+**Instrucciones:**
+1. Seca bien el tofu, apretándolo entre papel de cocina, y córtalo en láminas finas, de medio centímetro.
+2. Mezcla el yogur con el pimentón, el comino, la nuez moscada, la sal y la canela, unta el tofu por todos los lados y déjalo 1 hora en la nevera.
+3. Horno a 200 °C: el tofu en una bandeja con papel de horno, en una sola capa, 15–20 minutos, con una vuelta a mitad. Dorado, no marrón.
+4. Salsa: mezcla el resto del yogur con el ajo en polvo y el aceite. Con el tofu recién sacado del horno (o recalentado), mézclalo todo.
+5. Calienta las tortitas, unos segundos por lado en una sartén sin aceite.
+6. Monta: canónigos, un poco del tomate y el tofu con su salsa. El tomate, en poca cantidad, para que la tortita no se ablande.
+7. Con pollo en lugar de tofu: 340 g de solomillos en tiras, con el mismo adobo y el mismo horno, hasta que no queden rosas por dentro. Ese día cuenta como plato de pollo (como mucho, 2 a la semana).
+
+*Tupper:* El tofu, ya horneado: 3 días en la nevera o congelado. Las tortitas, la salsa, el tomate y los canónigos, al momento.
+*Batch cooking:* En el batch: el tofu, en su adobo desde el principio y 15–20 minutos de horno al final. A la nevera si es para el martes; al congelador si es para el jueves. El día que se come: tofu recalentado 3–4 minutos en la airfryer, salsa, tomate rallado y montar (10 minutos).
+*Cambios respecto a la fuente:* Es tu receta, con tus especias y tus medidas para los dos. He puesto yo lo que no decías: un bloque de tofu de 400 g, 180 g de yogur para la salsa, 5 tortitas y 2 tomates. Con yogur +Proteínas y no con queso batido, que es queso fresco (45 en tu test). La cucharadita de ajo en polvo es la tuya; el ajo te sale 43: si un día te sienta pesado, la mitad. La canela, de Ceilán.
 
 ---
 

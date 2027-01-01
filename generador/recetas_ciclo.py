@@ -29,7 +29,7 @@ R = {
        ("jamon_serrano", 15, "{15} g de taquitos de jamón serrano"), ("huevo", 55, "{1|huevo|huevos}"),
        ("guisantes", 60, "{60} g de guisantes congelados"), ("zanahoria", 40, "{40} g de zanahoria en daditos"), ("aove", 3, "{3} ml de AOVE")]),
      ("Verdura al lado", [("brocoli", 120, "{120} g de brócoli en ramilletes"), ("mostaza", 3, "{1/2|cucharadita|cucharaditas} de mostaza, para servir")])],
-   pasos=["Lava el arroz, cuécelo el tiempo del paquete en mucha agua (al menos 6 partes por una de arroz), escúrrelo y extiéndelo en una fuente para que se enfríe (lo ideal es que sea del día anterior). En esa misma agua, hierve 2 minutos la zanahoria y los guisantes.",
+   pasos=["Lava el arroz 2 o 3 veces en agua fría, removiéndolo con la mano, hasta que el agua salga casi clara. Cuécelo el tiempo del paquete en mucha agua (al menos 6 partes por una de arroz), escúrrelo y extiéndelo en una fuente para que se enfríe; a la nevera antes de 2 horas (lo ideal es que sea del día anterior). En esa misma agua, hierve 2 minutos la zanahoria y los guisantes.",
           "Tofu: quítale el agua apretándolo con papel de cocina, córtalo en filetes y úntalos con el aceite, la cebolla en polvo, el pimentón, la pimienta y la sal.",
           "En una sartén a fuego medio-alto, tuesta los filetes de tofu por los dos lados y sácalos.",
           "En la misma sartén, con el resto del aceite, tuesta los taquitos de jamón 1 minuto y añade el arroz frío; saltéalo un par de minutos.",

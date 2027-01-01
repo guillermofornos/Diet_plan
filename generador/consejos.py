@@ -65,7 +65,7 @@ METAS = [
              ("La legumbre de bote, bien enjuagada", "Bajo el grifo hasta que deje de hacer espuma: se va buena parte de la sal."),
              ("El táper, a un plato antes de calentar", "Nada de plástico en el microondas: plato o vidrio."),
              ("Arroz, pasta y patata, del día antes", "Cocidos y enfriados en la nevera forman almidón resistente, que alimenta a la flora intestinal. Recalentados siguen valiendo."),
-             ("Arroz suelto: mucha agua y escurrir", "Como la pasta, con 6 partes de agua o más por una de arroz: se va entre un tercio y la mitad del arsénico. Los melosos y caldosos, no: ahí el caldo se come."),
+             ("Arroz suelto: lavar, mucha agua y escurrir", "Lávalo 2 o 3 veces en agua fría: se va el almidón suelto de fuera. Cuécelo como la pasta, con 6 partes de agua o más por una de arroz, y tira esa agua: con ella se va entre un tercio y la mitad del arsénico. Después, a enfriar y a la nevera antes de 2 horas. Los melosos y caldosos, no: ahí el caldo se come y el almidón es la crema."),
              ("Ajo picado, 10 minutos de reposo", "Antes de que toque la sartén: así se forma su compuesto bueno y aguanta mejor el calor. La cantidad, la de siempre."),
              ("La carne, sin partes negras", "Plancha caliente pero sin quemar, y lo chamuscado se quita."),
              ("Brócoli al vapor, 3–5 minutos", "Y mostaza al servir: con ella se absorbe unas cuatro veces más de su compuesto bueno. Ya va en dos comidas de cada semana."),
@@ -113,15 +113,15 @@ PLATOS = {
     # Comidas
     "LENTJ": ("Colesterol", "Legumbre: la fibra que ayuda a bajar el LDL. Si queda soso, pimentón y laurel antes que sal: el jamón, la mitad que antes, ya pone la suya."),
     "POTG": ("Colesterol", "Garbanzos: la fibra que ayuda a bajar el LDL. Enjuágalos bien y se va buena parte de la sal del bote."),
-    "ARR3D": ("Colesterol", "Día de tofu: cambiar carne por soja baja un poco el LDL. Empieza por el brócoli con mostaza y deja el arroz para el final: el azúcar sube menos."),
+    "ARR3D": ("Colesterol", "Día de tofu: cambiar carne por soja baja un poco el LDL. Empieza por el brócoli con mostaza y deja el arroz para el final: el azúcar sube menos. El arroz, lavado, cocido en mucha agua y escurrido."),
     "BOLO": ("Colesterol", "Carne magra, sin nata ni queso curado. Y tomate cocinado con aceite de oliva, que es como mejor se aprovecha su licopeno."),
     "ESTOF": ("Colesterol", "Del táper frío, quita con una cuchara la grasa blanca de arriba antes de calentarlo: es la saturada."),
     "CARRI": ("Colesterol", "Al enfriarse, la salsa suelta una capa de grasa: fuera con una cuchara antes de calentar. La gelatina se queda. Empieza por el brócoli; el puré y el pan, al final."),
-    "MISO": ("Tensión", "La soja y el miso ya son la sal del plato: no añadas más. Las judías verdes, lo primero; el arroz, al final."),
+    "MISO": ("Tensión", "La soja y el miso ya son la sal del plato: no añadas más. Las judías verdes, lo primero; el arroz, al final: va lavado, cocido en mucha agua y escurrido."),
     "TERESC": ("Colesterol", "Carne cocida en su caldo, sin freír: la grasa que suba al enfriarse, fuera. Empieza por los canónigos y deja la patata para el final."),
     "CERSAL": ("Tensión", "Prueba antes de echar sal: el caldo y el pan ya la llevan. El brócoli con mostaza, lo primero, y la patata, al final."),
-    "SOLPIQ": ("Grasa", "El solomillo es el corte más magro del cerdo. Empieza por el brócoli, deja la patata para el final y, después, 15 minutos andando."),
-    "ALBON": ("Colesterol", "Albóndigas a la freidora de aire o al horno, nunca fritas: en una sola capa, vuelta a mitad y fuera cuando estén doradas, no marrones."),
+    "TOFUTOR": ("Colesterol", "Tofu en lugar de carne: cambiar proteína animal por soja baja un poco el LDL. Al horno y sin freír, con la salsa de yogur y no de mayonesa. Dorado, no marrón."),
+    "ALBON": ("Colesterol", "Albóndigas a la freidora de aire o al horno, nunca fritas, y doradas, no marrones. El brócoli con mostaza, lo primero; el arroz, al final: va lavado, cocido en mucha agua y escurrido."),
     "PASTEL": ("Colesterol", "Puré sin mantequilla y gratinado con mozzarella light. Dorado por arriba, no marrón."),
     "PULPO": ("Tensión", "De sal gruesa, una pizca, y que el sabor lo ponga el pimentón. El brócoli con mostaza, lo primero: se absorbe mucho mejor su compuesto bueno."),
     "RISOT": ("Colesterol", "La crema la da el arroz al removerlo: ni mantequilla ni parmesano."),
@@ -174,7 +174,7 @@ BATCH_SALUD = [
     "Campana encendida mientras se cocina, también con la freidora de aire.",
     "El aceite, con cuchara. La sal, al final y después de probar.",
     "Los guisos, a la nevera en cuanto templen (menos de 2 horas). Al día siguiente, la grasa blanca de arriba se quita con una cuchara.",
-    "Arroz, pasta y patata, cocidos hoy y fríos: mejor para el intestino que recién hechos. El arroz suelto, en mucha agua y escurrido.",
+    "Arroz, pasta y patata, cocidos hoy y fríos: mejor para el intestino que recién hechos. El arroz suelto, lavado 2 o 3 veces, en mucha agua y escurrido.",
     "El ajo, lo primero que se pica: 10 minutos de reposo antes de la sartén. También el que se trocea en el robot.",
 ]
 
@@ -210,6 +210,8 @@ FUENTES = [
     ("Patatas en freidora de aire, horno y sartén", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10808661/"),
     ("Brócoli cocinado con mostaza, en personas (ensayo)", "https://doi.org/10.1002/mnfr.201700980"),
     ("Arsénico del arroz según el agua de cocción", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6025416/"),
+    ("Lavar el arroz: qué quita y qué no", "https://theconversation.com/should-you-wash-your-rice-before-cooking-heres-the-science-204692"),
+    ("Soja en lugar de proteína animal y colesterol (46 ensayos)", "https://pubmed.ncbi.nlm.nih.gov/31006811/"),
     ("Ajo: machacarlo antes de cocinarlo (laboratorio)", "https://pubmed.ncbi.nlm.nih.gov/17256959/"),
     ("Orden de la comida y azúcar en sangre (ensayo en prediabetes)", "https://doi.org/10.1111/dom.13503"),
     ("Carne procesada y cáncer de colon (metaanálisis)", "https://doi.org/10.1371/journal.pone.0020456"),
@@ -218,6 +220,7 @@ FUENTES = [
     ("Acrilamida: «Elige dorado, elige salud» (AESAN)", "https://www.aesan.gob.es/AECOSAN/web/seguridad_alimentaria/campanyas/acrilamida.htm"),
 ]
 NOTA = ("La freidora de aire gana por la grasa, no por la acrilamida: en eso los estudios no coinciden, y por eso lo de dorado y no marrón. "
+        "Lavar el arroz lo ha pedido Guillermo: los vídeos dicen cocerlo en mucha agua y enfriarlo, y en los estudios lavarlo cambia poco la textura. "
         "Quitar la grasa de los guisos fríos, enjuagar la legumbre y mirar la sal en las etiquetas no sale de los vídeos: es recomendación general. "
         "Son hábitos, no un tratamiento: si una analítica o la tensión salen altas, manda el médico.")
 

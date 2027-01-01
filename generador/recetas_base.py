@@ -212,8 +212,26 @@ R["MISO"] = dict(tipo="comida", nombre="Ternera melosa al miso y ajo con arroz",
    pasos=["Pon la carne en la Le Creuset y echa por encima la soja, el miso, la miel, el ajo, el jengibre y la guindilla, mezclados; repártelo bien. Añade el caldo: tiene que llegar a un tercio de la altura de la carne.",
           "Tapa y cuece a fuego mínimo 2 h 30 a 3 horas, dándole la vuelta a la pieza cada hora, hasta que se deshaga al pincharla. La receta la hace 6 horas en olla lenta («LOW»); en el horno también vale: tapada, a 150 °C, unas 3 horas.",
           "Desmenúzala con dos tenedores dentro de su salsa. Si queda muy líquida, destapa y deja que reduzca unos minutos.",
-          "Cuece el arroz el tiempo del paquete en mucha agua (al menos 6 partes por una de arroz) y escúrrelo. Las judías verdes, 6–8 minutos al vapor o salteadas.",
+          "Lava el arroz 2 o 3 veces en agua fría, removiéndolo con la mano, hasta que el agua salga casi clara. Cuécelo el tiempo del paquete en mucha agua (al menos 6 partes por una de arroz) y escúrrelo. Las judías verdes, 6–8 minutos al vapor o salteadas.",
           "Sirve la carne con su salsa sobre el arroz, las judías al lado y la cebolleta y el sésamo por encima."])
+# La receta que escribió Guillermo el 1 de enero de 2027: va en las semanas 2 y 5 del ciclo, en el sitio de una comida de carne
+R["TOFUTOR"] = dict(tipo="comida", nombre="Tortitas de tofu especiado al horno con salsa de yogur", fuente="Receta que pasaste (1 de enero)",
+   tupper="El tofu, ya horneado: 3 días en la nevera o congelado. Las tortitas, la salsa, el tomate y los canónigos, al momento",
+   grupos=[("Tofu especiado", [("tofu", 200, "{200} g de tofu firme, en láminas finas"), ("yogur_prot", 30, "{1|cucharada grande|cucharadas grandes} de yogur +Proteínas natural"),
+       ("x:Pimentón dulce", 0, "{1/4|cucharadita|cucharaditas} de pimentón"), ("x:Comino", 0, "{1/4|cucharadita pequeña|cucharaditas pequeñas} de comino"),
+       ("x:Nuez moscada", 0, "{1/4|cucharadita|cucharaditas} de nuez moscada"), ("x:Canela de Ceilán", 0, "{1/4|cucharadita|cucharaditas} de sal y una pizca pequeña de canela de Ceilán")]),
+     ("Salsa", [("yogur_prot", 90, "{90} g de yogur +Proteínas natural"), ("x:Ajo en polvo", 0, "{1/2|cucharadita|cucharaditas} de ajo en polvo"),
+       ("aove", 5, "{5} ml de AOVE (un chorrito)")]),
+     ("Para montar", [("tortilla_int", 90, "{5/2|tortita|tortitas} de trigo integral (las tortillas integrales de 36 g)"), ("hojas", 30, "{30} g de canónigos"),
+       ("tomate", 100, "{1|tomate|tomates} en rama, rallado o triturado, con una pizca de sal")])],
+   pasos=["Seca bien el tofu, apretándolo entre papel de cocina, y córtalo en láminas finas, de medio centímetro.",
+          "Mezcla el yogur con el pimentón, el comino, la nuez moscada, la sal y la canela, unta el tofu por todos los lados y déjalo 1 hora en la nevera.",
+          "Horno a 200 °C: el tofu en una bandeja con papel de horno, en una sola capa, 15–20 minutos, con una vuelta a mitad. Dorado, no marrón.",
+          "Salsa: mezcla el resto del yogur con el ajo en polvo y el aceite. Con el tofu recién sacado del horno (o recalentado), mézclalo todo.",
+          "Calienta las tortitas, unos segundos por lado en una sartén sin aceite.",
+          "Monta: canónigos, un poco del tomate y el tofu con su salsa. El tomate, en poca cantidad, para que la tortita no se ablande.",
+          "Con pollo en lugar de tofu: {170} g de solomillos en tiras, con el mismo adobo y el mismo horno, hasta que no queden rosas por dentro. Ese día cuenta como plato de pollo (como mucho, 2 a la semana)."])
+R["TOFUTOR"]["batch"] = "En el batch: el tofu, en su adobo desde el principio y 15–20 minutos de horno al final. A la nevera si es para el martes; al congelador si es para el jueves. El día que se come: tofu recalentado 3–4 minutos en la airfryer, salsa, tomate rallado y montar (10 minutos)."
 R["MISO"]["batch"] = "En el batch, en la Le Creuset a fuego mínimo desde el principio de la tanda de mediodía (2 h 30 a 3 horas, casi sola): 4 días en la nevera o congelada. Nunca la misma semana que el estofado, que usa la misma olla."
 R["CARRI"] = dict(tipo="comida", nombre="Carrilleras de ternera al estilo Pedro Ximénez con puré",
    fuente="Tu receta (captura del 3 de diciembre); en vídeo, Las Recetas de MJ, y con los tiempos para ternera, Food and Glory",

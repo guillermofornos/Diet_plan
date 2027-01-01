@@ -49,6 +49,23 @@ Objetivo (29/12/2026): bajar del 23,1 % al 14 % de grasa a finales de marzo sin 
 *   **Dosis:** 5 g antes de la comida; a las dos semanas, otros 5 g antes de la cena. Los días de avena de cena, con la toma de mediodía basta.
 *   **Cómo:** en polvo, sin sabor ni edulcorante, con un vaso grande de agua y separado 2 horas de cualquier medicamento.
 
+### Contraindicaciones: qué dicen los médicos de los vídeos
+Repasados los 85 vídeos el 1 de enero de 2027. Con los riñones sanos y sin medicación, ninguno pone pegas a estas dosis. Lo que avisan:
+
+| Suplemento | Cuándo no, o con cuidado | Quién lo dice |
+| :--- | :--- | :--- |
+| Creatina | No daña el riñón, ni siquiera en personas con enfermedad renal. Sube la creatinina de los análisis sin que haya daño: avisa antes y, si hay dudas, cistatina C u orina de 24 horas | Nefrólogo invitado del endocrino ([14:20](https://www.youtube.com/watch?v=JIbl3pQpHgI&t=860s), [71:59](https://www.youtube.com/watch?v=JIbl3pQpHgI&t=4319s)) |
+| Creatina | Dosis altas con un cáncer avanzado: es una conjetura suya, sin pruebas | Endocrino ([8:48](https://www.youtube.com/watch?v=ezacmHvuA8A&t=528s)) |
+| Creatina | Con poca agua, dolor de tripa y diarrea | Endocrino ([3:13](https://www.youtube.com/watch?v=ONelPVEtN3Q&t=193s)) |
+| Proteína whey | Con enfermedad de riñón, alrededor de 1 g de proteína por kilo al día en total, y los batidos, con cuidado | Nefrólogo ([71:44](https://www.youtube.com/watch?v=JIbl3pQpHgI&t=4304s)) |
+| Omega 3 | Más de 1.500 mg de EPA y DHA al día con una enfermedad del corazón o varios factores de riesgo: más fibrilación auricular | «Dr. Veller» ([7:26](https://www.youtube.com/watch?v=JYV4ZWtaf3I&t=446s)) |
+| Vitamina D | El exceso sube el calcio. Nada de dosis enormes y espaciadas, y no subir sin analítica ni médico | Endocrino ([2:20](https://www.youtube.com/watch?v=qQOrg0dJBRE&t=140s), [13:42](https://www.youtube.com/watch?v=HNMkm9C0L8A&t=822s), [17:11](https://www.youtube.com/watch?v=HNMkm9C0L8A&t=1031s)) |
+| Magnesio (opcional) | Se acumula si los riñones filtran poco: enfermedad de riñón, insuficiencia cardíaca, cirrosis, deshidratación o diarrea, y más con ibuprofeno. Cuenta también el de antiácidos y laxantes, y estorba a algunos antibióticos | «Dr. Veller» ([11:15](https://www.youtube.com/watch?v=SpvjaIAPOEg&t=675s), [9:18](https://www.youtube.com/watch?v=7GlKizUU2Cw&t=558s)) |
+| Psyllium (solo propuesto) | Con mucha agua. No con dificultad para tragar ni con dolor o problemas de intestino, y separado de los medicamentos | «Dr. Veller» ([12:55](https://www.youtube.com/watch?v=n-2rkycFjLw&t=775s)) |
+| Glicina (no la tomas) | 3 g: sin problemas graves, en ensayos pequeños | «Dr. Veller» ([9:18](https://www.youtube.com/watch?v=7GlKizUU2Cw&t=558s)) |
+
+Lo que los vídeos no dicen y también cuenta: el omega 3 con anticoagulantes o aspirina, y la vitamina D con [diuréticos del grupo de las tiazidas](https://pmc.ncbi.nlm.nih.gov/articles/PMC6835757/table/nutrients-11-02466-t001), se consultan antes. Si empiezas un medicamento, enseña la lista a tu médico o a tu farmacéutico.
+
 ### Qué no tomar
 *   **Pre-entrenos y bebidas energéticas:** la cafeína sale 50 en tu test de intolerancias. El café, con filtro de papel, mejor descafeinado y solo por la mañana (`PLAN_PERSONAL.md`).
 *   **Quemagrasas, L-carnitina o CLA:** no hacen nada que no haga el déficit.

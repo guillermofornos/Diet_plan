@@ -49,16 +49,18 @@ CICLO_SEMANA, CICLO_LUNES = 9, date(2026, 12, 7)
 ULTIMA_SEMANA = 16
 # 5 semanas de 7 filas (desayuno, comida, merienda, cena), de lunes a domingo. Desde el 27 de diciembre, el día que la
 # comida lleva pollo, ternera o cerdo, la cena es la avena con leche y cacao (comprobar_avena, más abajo).
+# 1 de enero de 2027: las tortitas de tofu de Guillermo (TOFUTOR) entran por una comida de carne en las semanas 2 (jueves, albóndigas) y
+# 5 (martes, solomillo al piquillo). El kebab, que se les parece mucho, pasa a la semana 4 y el crispy, a la 2 (PARECIDOS, más abajo).
 CICLO = [
  [("D4", "LENTJ", "ME_E", "TAC"), ("D1", "BOLO", "ME_E", "CENAC"), ("D2", "ESTOF", "ME_D", "CENAC"), ("D1", "ARR3D", "ME_E", "ENSHUEVO"),
   ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "SALM2", "ME_D", FUERA), ("D4S", "LUBSAL", "ME_D", "FIN")],
- [("D1", "CARRI", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "ENSHUEVO"), ("D4S", "POTG", "ME_D", "KEB"), ("D1", "ALBON", "ME_E", "CENAC"),
+ [("D1", "CARRI", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "ENSHUEVO"), ("D4S", "POTG", "ME_D", "CRI"), ("D1", "TOFUTOR", "ME_E", "CENAC"),
   ("D4", "ARRPOL", "ME_E", FUERA), ("D4S", "ARRSEC", "ME_D", FUERA), ("D2", "RAPE", "ME_D", "CREMZAN2")],
  [("D1", "LENTJ", "ME_E", "FAJ"), ("D4", "BBQ", "ME_E", "CENAC"), ("D4S", "TERESC", "ME_D", "CENAC"), ("D1", "ARR3D", "ME_E", "CREMCAL"),
   ("D4", "PASTEL", "ME_E", FUERA), ("D4S", "SALM1", "ME_D", FUERA), ("D2", "SEPIA", "ME_D", "ENSHUEVO")],
- [("D1", "RISOT", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "CRI"), ("D4S", "ESTOF", "ME_D", "CENAC"), ("D1", "BOLO", "ME_E", "CENAC"),
+ [("D1", "RISOT", "ME_E", "CENAC"), ("D1", "PULPO", "ME_E", "KEB"), ("D4S", "ESTOF", "ME_D", "CENAC"), ("D1", "BOLO", "ME_E", "CENAC"),
   ("D4", "CERSAL", "ME_E", FUERA), ("D4S", "DORSAL", "ME_D", FUERA), ("D2", "GCAL", "ME_D", "ENSHUEVO")],
- [("D1", "CURRY", "ME_E", "CENAC"), ("D1", "SOLPIQ", "ME_E", "CENAC"), ("D2", "MISO", "ME_D", "CENAC"), ("D1", "POTG", "ME_E", "ENSHUEVO"),
+ [("D1", "CURRY", "ME_E", "CENAC"), ("D1", "TOFUTOR", "ME_E", "CENAC"), ("D2", "MISO", "ME_D", "CENAC"), ("D1", "POTG", "ME_E", "ENSHUEVO"),
   ("D4", "ALBON", "ME_E", FUERA), ("D4S", "LENG", "ME_D", FUERA), ("D2", "ARRGAMB", "ME_D", "CASTA")],
 ]
 # Las semanas 9 a 11 (7 a 27 de diciembre) ya pasaron cuando llegó la norma de la avena (27 de diciembre): se quedan con
@@ -71,6 +73,9 @@ CICLO_ANTES = {
  11: [("D1", "LENTJ", "ME_E", "FAJ"), ("D4", "PASTAF", "ME_E", "FF2"), ("D4S", "TERESC", "ME_D", "SOPA"), ("D1", "ARR3D", "ME_E", "CREMCAL"),
       ("D4", "PASTEL", "ME_E", FUERA), ("D4S", "SALM1", "ME_D", FUERA), ("D2", "SEPIA", "ME_D", "ENSHUEVO")],
 }
+# Días sueltos que fueron distintos de lo que dice ahora su semana del ciclo: {semana: {día (0 = lunes): fila}}. La 12 ya estaba en marcha
+# cuando el kebab y el crispy se cambiaron de semana (1 de enero).
+COMO_FUE = {12: {1: ("D1", "PULPO", "ME_E", "CRI")}}
 # Festivos: comida o cena que quedan libres, aviso para ese día y si cierran las tiendas (las compras pasan a la víspera)
 FESTIVOS = {
  date(2026, 12, 24): dict(cena=LIBRE, aviso="Nochebuena: cena libre."),
@@ -90,7 +95,7 @@ PARTIDAS = {
           duracion=["1 h 20 min, aproximadamente, para los dos táperes; después, el arroz meloso con gambones de la comida (unos 50 minutos)", None],
           avisos=[
    (2, "mañana", "Compra a las 9:00: todo lo que queda de la lista (de hoy al domingo). Los solomillos de los fingers del domingo, al congelador al llegar; las gambas cocidas, a la nevera."),
-   (2, "", "Comida: arroz tres delicias con tofu, al momento (35 minutos): cuece el arroz con la zanahoria y los guisantes, tuesta el tofu y saltéalo todo. El brócoli, 3 minutos de microondas con dos cucharadas de agua, y la mostaza al servir. Los pasos, en su receta."),
+   (2, "", "Comida: arroz tres delicias con tofu, al momento (40 minutos): lava el arroz 2 o 3 veces y cuécelo en mucha agua, con la zanahoria y los guisantes los últimos 2 minutos; escúrrelo, tuesta el tofu y saltéalo todo. El brócoli, 3 minutos de microondas con dos cucharadas de agua, y la mostaza al servir. Los pasos, en su receta."),
    (2, "", "Por la tarde, cocina para jueves y viernes: el estofado en la Le Creuset (2 h 30 min, casi solo) y el magro en salsa en el robot (1 hora). Los dos, a la nevera. De paso, cuece los 6 huevos de la ensalada de esta noche."),
    (2, "", "Cena: ensalada de huevo y gambas (10 minutos): pela los huevos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado."),
    (3, "noche", "Haz las patatas del magro de mañana (500 g en dados, tapadas con un poco de agua y sal, 8–10 minutos de microondas)."),
@@ -115,7 +120,7 @@ def semana_ciclo(num):
     titulo = f"{lunes.day} – {dom.day} {MES_CORTO[dom.month]}" if lunes.month == dom.month else f"{lunes.day} {MES_CORTO[lunes.month]} – {dom.day} {MES_CORTO[dom.month]}"
     filas = []
     base = list(CICLO_ANTES.get(num, CICLO[k]))
-    for i, fila in PARTIDAS.get(num, {}).get("filas", {}).items(): base[i] = fila
+    for i, fila in {**COMO_FUE.get(num, {}), **PARTIDAS.get(num, {}).get("filas", {})}.items(): base[i] = fila
     for i, (d, c, m, ce) in enumerate(base):
         f = FESTIVOS.get(lunes + timedelta(days=i), {})
         filas.append(con_batido((d, f.get("comida", c), m, f.get("cena", ce))))
@@ -166,6 +171,9 @@ FAMILIAS = {
  "guisantes con jamón": {"GUIS", "GUIS_D", "GUIS_T"},
  "bacalao a la vizcaína": {"VIZCA", "VIZCA_A"},
 }
+# Platos que no son el mismo pero se parecen tanto que no van en la misma semana (1 de enero): las tortitas de tofu y el kebab llevan el
+# mismo adobo, la misma salsa de yogur y el mismo relleno.
+PARECIDOS = [{"TOFUTOR", "KEB"}]
 def familia(c):
     return next((f for f, cs in FAMILIAS.items() if c in cs), c)
 def nombre_familia(f):
@@ -235,7 +243,8 @@ PROPIAS = {"CRI", "FF2", "TAC", "FAJ", "FIN", "KEB",                        # v�
            "CREMCAL", "CREMZAN", "CREMZAN2",                                # enlaces de Cecotec, 26 de octubre
            "SOPA", "CASTA", "ARRSEC", "ESTOF", "ENSHUEVO",                  # 15 a 25 de noviembre
            "SOPAV", "CENAC", "MISO",                                        # 28 de noviembre: sopa casera, su cena por defecto y la ternera al miso
-           "CARRI"}                                                         # 3 de diciembre: carrilleras al Pedro Ximénez (de ternera)
+           "CARRI",                                                         # 3 de diciembre: carrilleras al Pedro Ximénez (de ternera)
+           "TOFUTOR"}                                                       # 1 de enero de 2027: tortitas de tofu especiado con salsa de yogur
 # Guisos largos que van en la Le Creuset a fuego mínimo durante el batch: como solo hay una, nunca dos la misma semana.
 # No son de la misma familia (no cuentan para no repetir tipo de plato de una semana a otra): son platos distintos.
 LE_CREUSET = {"ESTOF", "MISO", "CARRI"}
@@ -250,6 +259,8 @@ PROPIAS_FUERA = {
          "ensalada de huevo de cada semana. Salió esta por ser de la misma familia que su sopa casera (SOPAV)",
  # 29 de diciembre: no quiso la ensaladilla de pasta (PASTAF) y, al preguntarle, eligió platos con carne en su sitio (BBQ y CURRY)
  # sabiendo que esos dos días la cena pasaba a ser la avena y que salían del ciclo estas dos cenas suyas
+ # 1 de enero: con las tortitas de tofu a mediodía, el jueves de la semana 2 y el martes de la 5 ya no obligan a cenar avena, pero siguen con ella: las
+ # dos sopas llevan pollo y esas semanas ya tienen sus 2 platos, y la Big Mac devolvería la carne que se acaba de quitar
  "FF2": "el martes de la semana 3 hay solomillos a la barbacoa en vez de la ensaladilla de pasta, y con carne a mediodía la cena es "
         "la avena (lo eligió él el 29 de diciembre). Sigue como opción para los sábados que cenen en casa",
  "SOPAV": "el lunes de la semana 5 hay gratinado de pollo al curry en vez de la ensaladilla de pasta, y con carne a mediodía la cena "
@@ -305,6 +316,8 @@ def comprobar_ciclo():
             if n != 1: errores.append(f"Ciclo, semana {a['num']}: {R[k]['nombre']} va una vez a la semana de cena (va {n})")
         con = [c for f in a["filas"] for c in (f[1], f[3]) if lleva_pollo(c)]
         if len(con) > 2: errores.append(f"Ciclo, semana {a['num']}: {len(con)} platos con pollo")
+        for par in PARECIDOS:
+            if par <= platos_semana(a): errores.append(f"Ciclo, semana {a['num']}: {' y '.join(R[c]['nombre'] for c in sorted(par))} la misma semana (se parecen demasiado)")
     platos = set().union(*(platos_semana(s) for s in sem))
     for k in MENSUALES:
         if k not in platos: errores.append(f"Ciclo: falta {R[k]['nombre']} (una vez en cada vuelta)")
@@ -386,11 +399,12 @@ CAMBIOS = {
  "ARR3D": "Cantidades pesadas (el vídeo no las da): 60 g de arroz y 150 g de tofu por persona; con zanahoria, como el tres delicias del segundo vídeo; sin gambas.",
  "PASTEL": "Carne picada magra, 150 g por persona; mozzarella light en vez de queso rallado y tomate triturado natural en vez de frito; medio huevo en el puré, como hace Arguiñano en el suyo de patata, para que aguante el táper y el congelador; sin vino.",
  "CARRI": "De ternera, como dijiste; sin Pedro Ximénez (alcohol 51 en tu test): dos cucharaditas de balsámico y una de miel por persona le dan el punto dulce, y la cocción es igual de lenta; 180 g de carne por persona (la receta pone 1 kg sin decir para cuántos); el aceite, medido; el pimentón y el tomate, que salen en los pasos pero no en los ingredientes, van en la lista; con puré de patata y pan para mojar, para que sea un plato completo de táper.",
+ "TOFUTOR": "Es tu receta, con tus especias y tus medidas para los dos. He puesto yo lo que no decías: un bloque de tofu de 400 g, 180 g de yogur para la salsa, 5 tortitas y 2 tomates. Con yogur +Proteínas y no con queso batido, que es queso fresco (45 en tu test). La cucharadita de ajo en polvo es la tuya; el ajo te sale 43: si un día te sienta pesado, la mitad. La canela, de Ceilán.",
  "PASTAF": "Con huevo duro (la original no lleva) y mahonesa proteica de huevo cocido y yogur en vez de la de huevo crudo, que no aguanta 3 días en el táper; 80 g de jamón por persona y algo menos de pasta; carne de choricero de bote en vez de cocer los pimientos.",
 }
 # 1 de enero de 2027, tras los vídeos del canal «Dr. Veller» (`veller/SINTESIS.md`): brócoli en dos comidas de cada semana del ciclo
 # (ya se aconsejaba y ningún plato lo llevaba), la mitad de jamón, y arándanos y canela en la avena de la cena.
-CON_BROCOLI = ["ARR3D", "CERSAL", "PULPO", "CARRI", "SALM1", "SOLPIQ", "LENG"]
+CON_BROCOLI = ["ARR3D", "CERSAL", "PULPO", "CARRI", "SALM1", "SOLPIQ", "LENG", "ALBON"]
 MITAD_JAMON = ["LENTJ", "ARR3D", "CREMCAL", "CREMZAN2"]
 CAMBIOS.setdefault("CENAC", "Desde el 1 de enero lleva arándanos (fibra y polifenoles) y canela de Ceilán. El cacao, puro y el mismo de siempre.")
 for _k in MITAD_JAMON: CAMBIOS[_k] = (CAMBIOS.get(_k, "") + " Desde el 1 de enero, la mitad de jamón: es carne curada.").strip()

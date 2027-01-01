@@ -127,7 +127,7 @@ M = {
 }
 FRESCOS = {"Limones": "Limones", "Lima": "Limas", "Perejil": "Perejil", "Cilantro": "Cilantro", "Hierbabuena": "Hierbabuena"}
 DESPENSA_X = {"Mostaza en grano": "Mostaza en grano, a la antigua (si no os queda)", "Salsa picante": "Salsa picante (opcional)", "Caldo de pescado": None, "Sal gruesa": "Sal gruesa (unos 2 kg para la costra; si no os queda)"}
-NORMAL = {"Curry": "Curry en polvo", "Sal": None}
+NORMAL = {"Curry": "Curry en polvo", "Sal": None, "Ajo en polvo": None}   # el ajo en polvo ya va en los básicos
 
 def lista(semana, claves=None):
     tot = defaultdict(float); cuenta = defaultdict(int); extras = set()
@@ -136,7 +136,8 @@ def lista(semana, claves=None):
         for clave in fila:
             if clave in NO_PLATO: continue
             for _, ings in R[clave]["grupos"]:
-                for c, q, _t in ings:
+                for c, q, txt in ings:
+                    if "|dientes} de ajo" in txt: extras.add("Ajo")   # casi siempre va en la misma línea que otra especia
                     if not c: continue
                     if c.startswith("x:"): extras.add(c[2:]); continue
                     tot[c] += q * 2

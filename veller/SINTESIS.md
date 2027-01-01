@@ -7,7 +7,7 @@
 1. **Brócoli con mostaza** en dos comidas de cada semana. Se aconsejaba desde diciembre y ningún plato lo llevaba.
 2. **La avena de la cena** lleva ahora 80 g de arándanos y canela de Ceilán.
 3. **La mitad de jamón** en lentejas, arroz tres delicias y las dos cremas; la tostada del pádel, con medio plátano.
-4. **El arroz suelto**, en mucha agua y escurrido.
+4. **El arroz suelto**, lavado, en mucha agua y escurrido. Y **tus tortitas de tofu** en lugar de una comida de carne las semanas 2 y 5.
 5. **En la mesa**, primero la verdura y al final el arroz, la patata o el pan.
 6. **En la compra**, pan con «harina integral» como primer ingrediente y listas cortas.
 7. **Hilo dental** cada noche, a las 21:45.
@@ -23,8 +23,8 @@
 | **Adapto** | Se hace a tu manera: por tu test, tu objetivo o tus decisiones | 15 |
 | **Ya lo haces** | Estaba en el plan; este canal lo confirma | 31 |
 | **Con tu médico** | Suplementos con efecto de medicamento, analíticas y síntomas | 6 |
-| **Tú decides** | Vale, pero es gusto, compra o costumbre | 9 |
-| **Fuera** | No compensa o choca con tu test | 6 |
+| **Tú decides** | Vale, pero es gusto, compra o costumbre | 7 |
+| **Fuera** | No compensa, choca con tu test o no lo quieres | 8 |
 | **Dato** | Para saberlo; no cambia nada | 7 |
 
 ## 1. Colesterol y arterias
@@ -64,10 +64,10 @@
 | Cenar 2–3 horas antes de acostarse, mejor a las 20:00 | [cenas con hidratos · 9:17](https://www.youtube.com/watch?v=XvafFTOKGOk&t=557s) | **Ya lo haces** | Cenas a las 20:00 y apagas la luz a las 23:00. |
 | Cenas con hidratos que valen: huevo con tostada, pescado con arroz, yogur con avena, berenjena rellena, lentejas con huevo | [cenas con hidratos · 1:30](https://www.youtube.com/watch?v=XvafFTOKGOk&t=90s)<br>[cenas con hidratos · 3:34](https://www.youtube.com/watch?v=XvafFTOKGOk&t=214s)<br>[cenas con hidratos · 5:09](https://www.youtube.com/watch?v=XvafFTOKGOk&t=309s)<br>[cenas con hidratos · 6:41](https://www.youtube.com/watch?v=XvafFTOKGOk&t=401s)<br>[cenas con hidratos · 8:15](https://www.youtube.com/watch?v=XvafFTOKGOk&t=495s) | **Adapto** | Tu avena de cena ya es una de ellas; le sumo sus **frutos rojos y la canela**. La berenjena (41), las nueces y el pescado azul que no sea salmón, no. |
 | Cintura a la altura del ombligo, siempre igual, mirando la tendencia | [grasa abdominal, 7 hábitos · 12:53](https://www.youtube.com/watch?v=oXQXUpMoPF8&t=773s)<br>[café y colesterol · 11:47](https://www.youtube.com/watch?v=wwS90cLBkJk&t=707s) | **Ya lo haces** | Los lunes. |
-| Arroz: nunca solo; cocerlo en 6–10 partes de agua y escurrirlo | [cómo comer el arroz · 3:08](https://www.youtube.com/watch?v=L6m3pKudhoU&t=188s)<br>[cómo comer el arroz · 7:16](https://www.youtube.com/watch?v=L6m3pKudhoU&t=436s) | **Adopto** | En el arroz tres delicias, el de la ternera al miso y el de las albóndigas. En los melosos no se puede: el caldo se come. |
+| Arroz: nunca solo; cocerlo en 6–10 partes de agua y escurrirlo | [cómo comer el arroz · 3:08](https://www.youtube.com/watch?v=L6m3pKudhoU&t=188s)<br>[cómo comer el arroz · 7:16](https://www.youtube.com/watch?v=L6m3pKudhoU&t=436s) | **Adopto** | En el arroz tres delicias, el de la ternera al miso y el de las albóndigas. En los melosos no se puede: el caldo se come. Lavarlo antes, 2 o 3 veces, lo pediste tú el 1 de enero: el vídeo no lo dice, quita el almidón suelto y [cambia poco la textura](https://theconversation.com/should-you-wash-your-rice-before-cooking-heres-the-science-204692). |
 | Alternar arroz blanco e integral | [cómo comer el arroz · 6:44](https://www.youtube.com/watch?v=L6m3pKudhoU&t=404s) | **Ya lo haces** | Las albóndigas van con integral; el resto, con blanco. |
 | Arroz cocido y enfriado, y recalentado | [cómo comer el arroz · 9:53](https://www.youtube.com/watch?v=L6m3pKudhoU&t=593s) | **Ya lo haces** | Los táperes del domingo. El efecto es pequeño y los estudios no coinciden. |
-| Quinoa en lugar de arroz | [cómo comer el arroz · 7:47](https://www.youtube.com/watch?v=L6m3pKudhoU&t=467s) | **Tú decides** | No está entre lo que mira tu test. Si la pruebas, poca cantidad el primer día. |
+| Quinoa en lugar de arroz | [cómo comer el arroz · 7:47](https://www.youtube.com/watch?v=L6m3pKudhoU&t=467s) | **Fuera** | No la quieres (1 de enero): el arroz se queda. |
 | Vinagre en la ensalada o diluido antes de comer | [cómo comer el arroz · 5:10](https://www.youtube.com/watch?v=L6m3pKudhoU&t=310s)<br>[grasa abdominal, 7 hábitos · 14:57](https://www.youtube.com/watch?v=oXQXUpMoPF8&t=897s)<br>[Akkermansia · 13:26](https://www.youtube.com/watch?v=WFZ6u6VYi_A&t=806s) | **Adapto** | En el aliño, sin comprar el chino. |
 | Leche sin lactosa, solo si la normal sienta mal; las bebidas de avena y arroz suben más el azúcar | [leche sin lactosa · 2:03](https://www.youtube.com/watch?v=BEpwlLRiczw&t=123s)<br>[leche sin lactosa · 5:40](https://www.youtube.com/watch?v=BEpwlLRiczw&t=340s) | **Dato** | Tu leche no cambia. |
 | Leche, un vaso al día como mucho; mejor yogur o kéfir | [leche sin lactosa · 8:43](https://www.youtube.com/watch?v=BEpwlLRiczw&t=523s)<br>[leche sin lactosa · 8:11](https://www.youtube.com/watch?v=BEpwlLRiczw&t=491s)<br>[leche sin lactosa · 3:36](https://www.youtube.com/watch?v=BEpwlLRiczw&t=216s) | **Dato** | La avena de la cena y el batido pasan de un vaso. Es observación, y a ti la leche te pone proteína. Si quieres bajarla, el batido con kéfir ya está propuesto. |
@@ -77,7 +77,7 @@
 
 | Qué dice | Dónde | Qué hago | Cómo queda en tu plan |
 | :--- | :--- | :--- | :--- |
-| Brócoli al vapor 3–5 minutos, con mostaza al servir | [5 alimentos y cáncer · 5:38](https://www.youtube.com/watch?v=HoKQz96fBN8&t=338s)<br>[10 verduras · 1:02](https://www.youtube.com/watch?v=d2b7ysfPt8k&t=62s) | **Adopto** | **En dos comidas de cada semana del ciclo**: arroz tres delicias, magro en salsa, pulpo, carrilleras, salmón con patatas, solomillo al piquillo y lenguado. En personas, con mostaza se absorbe unas cuatro veces más sulforafano. |
+| Brócoli al vapor 3–5 minutos, con mostaza al servir | [5 alimentos y cáncer · 5:38](https://www.youtube.com/watch?v=HoKQz96fBN8&t=338s)<br>[10 verduras · 1:02](https://www.youtube.com/watch?v=d2b7ysfPt8k&t=62s) | **Adopto** | **En dos comidas de cada semana del ciclo**: arroz tres delicias, magro en salsa, pulpo, carrilleras, salmón con patatas, albóndigas y lenguado. En personas, con mostaza se absorbe unas cuatro veces más sulforafano. |
 | Brotes de brócoli, con mucho más sulforafano | [5 alimentos y cáncer · 7:41](https://www.youtube.com/watch?v=HoKQz96fBN8&t=461s) | **Tú decides** | Crudos y difíciles de encontrar. El brócoli con mostaza ya cubre el papel. |
 | Tomate cocinado con aceite de oliva | [5 alimentos y cáncer · 3:36](https://www.youtube.com/watch?v=HoKQz96fBN8&t=216s)<br>[10 verduras · 4:09](https://www.youtube.com/watch?v=d2b7ysfPt8k&t=249s) | **Ya lo haces** | Boloñesa, albóndigas y pisto. El tomate te sale 42: en la cantidad de siempre, no más. |
 | Ajo picado y en reposo (2–3, 5 o 10 minutos según el vídeo), y añadido al final | [5 alimentos y cáncer · 1:01](https://www.youtube.com/watch?v=HoKQz96fBN8&t=61s)<br>[ajo con limón · 10:22](https://www.youtube.com/watch?v=pxF5vr2UH7A&t=622s)<br>[10 verduras · 8:43](https://www.youtube.com/watch?v=d2b7ysfPt8k&t=523s) | **Adapto** | 10 minutos de reposo, con la cantidad de siempre. |
@@ -88,7 +88,7 @@
 | Probiótico de Akkermansia, 3 meses | [Akkermansia · 16:01](https://www.youtube.com/watch?v=WFZ6u6VYi_A&t=961s) | **Fuera** | Caro y con ensayos pequeños. |
 | Setas, mejor si les ha dado el sol | [5 alimentos y cáncer · 9:44](https://www.youtube.com/watch?v=HoKQz96fBN8&t=584s)<br>[10 verduras · 12:22](https://www.youtube.com/watch?v=d2b7ysfPt8k&t=742s) | **Adapto** | Las del risotto, de cardo u ostra. El champiñón te sale 43. |
 | Zanahoria y boniato con piel; pimiento y berenjena con piel | [10 verduras · 9:45](https://www.youtube.com/watch?v=d2b7ysfPt8k&t=585s)<br>[10 verduras · 6:10](https://www.youtube.com/watch?v=d2b7ysfPt8k&t=370s) | **Adapto** | Zanahoria, boniato y pimiento, sí. Berenjena, no (41). |
-| Legumbre en remojo y edamame | [10 verduras · 10:46](https://www.youtube.com/watch?v=d2b7ysfPt8k&t=646s) | **Tú decides** | El edamame es soja, negativa en tu test: sirve para variar. |
+| Legumbre en remojo y edamame | [10 verduras · 10:46](https://www.youtube.com/watch?v=d2b7ysfPt8k&t=646s) | **Fuera** | El edamame no lo quieres (1 de enero). La legumbre es de bote o en olla a presión: no hace falta remojo. |
 | Aguacate, aceitunas | [10 verduras · 14:23](https://www.youtube.com/watch?v=d2b7ysfPt8k&t=863s) | **Ya lo haces** | Aguacate en el desayuno. |
 | Batidos verdes de apio, jengibre y fruta, sin colar | [5 alimentos y cáncer · 11:48](https://www.youtube.com/watch?v=HoKQz96fBN8&t=708s)<br>[5 bebidas y riñón · 5:10](https://www.youtube.com/watch?v=IGWyrxmiuqU&t=310s) | **Tú decides** | Mejor la fruta entera: sacia más. No aporta nada que no dé el plato. |
 | Emulsionantes E-466 y E-433; lista de ingredientes corta | [inflamación · 5:12](https://www.youtube.com/watch?v=MVU4uS77qNc&t=312s) | **Adopto** | En los consejos de la compra. |
@@ -125,7 +125,7 @@
 | Magnesio: glicinato, mirando los miligramos de «elemental» | [magnesio · 5:44](https://www.youtube.com/watch?v=SpvjaIAPOEg&t=344s)<br>[magnesio · 13:25](https://www.youtube.com/watch?v=SpvjaIAPOEg&t=805s)<br>[magnesio · 13:56](https://www.youtube.com/watch?v=SpvjaIAPOEg&t=836s)<br>[glicina · 7:43](https://www.youtube.com/watch?v=7GlKizUU2Cw&t=463s) | **Adapto** | Opcional, 200–250 mg. Él habla de 350 al día; el tope europeo para suplementos es 250. |
 | Magnesio: peligroso con el riñón dañado; ojo con deshidratarse y tomar ibuprofeno; sumar antiácidos y laxantes | [magnesio · 10:50](https://www.youtube.com/watch?v=SpvjaIAPOEg&t=650s)<br>[magnesio · 11:53](https://www.youtube.com/watch?v=SpvjaIAPOEg&t=713s)<br>[magnesio · 14:26](https://www.youtube.com/watch?v=SpvjaIAPOEg&t=866s) | **Adopto** | Aviso puesto en la guía de suplementos y en la rutina. |
 | Qué gasta magnesio, y por qué la analítica engaña | [magnesio · 2:05](https://www.youtube.com/watch?v=SpvjaIAPOEg&t=125s)<br>[magnesio · 7:49](https://www.youtube.com/watch?v=SpvjaIAPOEg&t=469s) | **Dato** | — |
-| Glicina, 3 g antes de dormir | [glicina · 2:35](https://www.youtube.com/watch?v=7GlKizUU2Cw&t=155s)<br>[glicina · 4:36](https://www.youtube.com/watch?v=7GlKizUU2Cw&t=276s) | **Tú decides** | Estudios de una decena de personas. Las carrilleras y el estofado ya llevan. |
+| Glicina, 3 g antes de dormir | [glicina · 2:35](https://www.youtube.com/watch?v=7GlKizUU2Cw&t=155s)<br>[glicina · 4:36](https://www.youtube.com/watch?v=7GlKizUU2Cw&t=276s) | **Tú decides** | Solo lo cuenta este canal, y quien habla dice ser nutricionista. Un estudio de 11 personas; sin problemas graves. Las carrilleras y el estofado ya llevan. |
 | Creatina, 3–5 g al día | [café y memoria · 12:25](https://www.youtube.com/watch?v=6eWprww1dyE&t=745s) | **Ya lo haces** | 5 g con la comida. |
 
 ## 6. Hábitos, sueño y longevidad
@@ -201,16 +201,16 @@ El brócoli entra en «otras verduras», que sale negativo. Los arándanos y la 
 
 ## Para que decidas tú y para tu médico
 
-- Una comida de legumbre o de tofu en lugar de una de carne en las semanas 2 y 5 del ciclo. Es lo que más falta para acercarse a la dieta que describen los dos canales.
-- Cebada perlada, edamame o quinoa, para variar del arroz.
 - Infusión de hibisco por la tarde.
 - Glicina antes de dormir, si el sueño no mejora con el horario.
 - **Con tu médico:** psyllium, esteroles vegetales, magnesio si hay algún problema de riñón, y cualquier cambio en el omega 3.
+
+**Ya decidido el 1 de enero:** sí a una comida de tofu en lugar de una de carne las semanas 2 y 5, con tu receta (`TOFUTOR`); no a la cebada, el edamame y la quinoa.
 
 ## Lo que he puesto yo
 
 - Las cantidades: 120 g de brócoli por persona, 80 g de arándanos, un cuarto de cucharadita de canela y la mitad exacta de jamón.
 - En qué platos va el brócoli. En las carrilleras, que es receta tuya, va al lado: la receta no cambia.
-- Menos pan en el pulpo, el solomillo al piquillo y el magro, para que el brócoli no sume calorías.
+- Menos pan en el pulpo y el magro, para que el brócoli no sume calorías.
 - Medio plátano en la tostada del pádel, en lugar de jamón.
 - Que el hilo dental vaya a las 21:45, los talones con el estudio y las piernas en alto con la serie.

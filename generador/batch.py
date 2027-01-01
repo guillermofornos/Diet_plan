@@ -274,7 +274,7 @@ CERSAL_ROBOT = ("Trocea el ajo, la cebolla, el pimiento rojo y la zanahoria del 
                 "Pon la mariposa, añade la carne dorada, el laurel, el tomillo y el caldo (300 ml) y programa 45 min/100 °C/vel 1 con giro inverso.")
 CERSAL_FIN = "El magro ya está: comprueba que la carne está tierna (si no, 10 minutos más), rectifica de sal y pásalo a un táper."
 CERSAL_JUEVES = "Pasa el magro en salsa del viernes a la nevera y haz sus patatas (500 g en dados, tapadas con un poco de agua y sal, 8–10 minutos de microondas)."
-ARR3D_PREP = "Lava el basmati; quítale el agua al tofu apretándolo entre papel de cocina con un peso encima."
+ARR3D_PREP = "Lava el basmati 2 o 3 veces en agua fría, hasta que salga casi clara; quítale el agua al tofu apretándolo entre papel de cocina con un peso encima."
 ARR3D_ARROZ = ("Arroz del tres delicias: 120 g de basmati en 1,2 litros de agua, 10–12 minutos; los últimos 2, añade la zanahoria en daditos (80 g) y los guisantes (120 g). "
                "Escúrrelo todo y extiéndelo en una fuente para que se enfríe.")
 ARR3D_TOFU = "Corta el tofu del tres delicias (300 g) en filetes y úntalos con el aceite, la cebolla en polvo, el pimentón, la pimienta y la sal."
@@ -317,7 +317,7 @@ MISO_INICIO = ("Ternera al miso (2 raciones): la pieza (340 g) en la Le Creuset,
                "a fuego mínimo 2 h 30, dándole la vuelta cada hora.")
 MISO_FINAL = ("Ternera al miso: desmenúzala dentro de su salsa con dos tenedores (si sigue dura, 15 minutos más; si está muy líquida, destapa y reduce). "
               "Repártela con el arroz y las judías verdes; la cebolleta y el sésamo, al servir.")
-MISO_ARROZ = "Arroz de la ternera al miso: 150 g de basmati en 1,5 litros de agua, el tiempo del paquete, y escurrido. Las judías verdes (160 g), 6–8 minutos en el microondas con un poco de agua."
+MISO_ARROZ = "Arroz de la ternera al miso: lava 150 g de basmati 2 o 3 veces en agua fría; cuécelo en 1,5 litros de agua, el tiempo del paquete, escúrrelo y extiéndelo para que se enfríe. Las judías verdes (160 g), 6–8 minutos en el microondas con un poco de agua."
 SOPAV_ROBOT = ("Sopa casera de pollo y verduras (2 raciones), con la mariposa: las verduras en trozos, las pechugas enteras (300 g), el aceite, el ajo, "
                "las especias y el agua (900 ml), 30 min/100 °C/vel 1/giro inverso. Saca las pechugas, tritura 1 minuto subiendo de vel 5 a 10, "
                "desmiga el pollo y vuelve a echarlo, 2 min/90 °C/vel 1/giro inverso.")
@@ -333,6 +333,11 @@ CARRI_FINAL = ("Carrilleras: comprueba que se cortan con la cuchara (si no, 15 m
 CARRI_TAPER = "Deja templar las carrilleras con su salsa y repártelas (3 cazos para Guillermo y 2 para Indi), a la nevera con el puré: son la comida del lunes."
 CRI_LECHE = "Crispy del martes: los solomillos (300 g), un poco aplastados, con la leche, el pimentón y la sal, en un táper a la nevera."
 CRI_MAYO = "Haz la mayonesa proteica del crispy de mañana: el huevo cocido del batch, el yogur, el aceite, sal y limón (batidora)."
+TOFU_ADOBO = ("Tortitas de tofu: seca el tofu (400 g) entre papel de cocina y córtalo en láminas finas; mezcla 2 cucharadas grandes de yogur +Proteínas con media cucharadita de pimentón, "
+              "otra de comino (pequeña), otra de nuez moscada y otra de sal, y una pizca de canela; úntalo por todos los lados y a la nevera 1 hora.")
+TOFU_HORNO = "Tofu de las tortitas en una bandeja con papel de horno, en una sola capa, 15–20 minutos a 200 °C, con una vuelta a mitad: dorado, no marrón."
+TOFU_HOY = ("Comida: tortitas de tofu (10 minutos): recalienta el tofu 3–4 minutos en la airfryer a 180 °C (o 1 en el microondas); mezcla la salsa (180 g de yogur +Proteínas, "
+            "1 cucharadita de ajo en polvo y 10 ml de aceite) y échale el tofu; ralla los 2 tomates, calienta las 5 tortitas y monta con los canónigos.")
 CRI_HOY = "Cena: crispy chicken burger: reboza los solomillos del batch (harina de avena, huevo y copos de maíz) y a la airfryer, 5–6 minutos por lado."
 FIN_HOY = "Cena: fingers de pollo: reboza los solomillos en los copos de maíz triturados y a la airfryer (180 °C, 7 minutos por lado); con la ensalada."
 
@@ -398,43 +403,38 @@ CICLO_BATCH = {
     dict(nombre="Mediodía (táperes)", duracion="3 h 15 min, aproximadamente, por las carrilleras: a la 1 h 30 están los demás táperes y a la 1 h 40 coméis la lubina a la sal; luego las carrilleras acaban solas, a fuego mínimo (en ese rato cabe la tanda de cenas)",
      nevera=[[("CARRI", "Carrilleras de ternera con su salsa y su puré, 2 raciones (lunes)")], [("PULPO", "Cachelos del pulpo, cocidos y pelados (martes; el pulpo, en su envase)")],
              [("POTG", "Potaje de garbanzos con acelgas, 2 raciones, y 2 huevos duros con cáscara (miércoles)")]],
-     congelador=[[("ALBON", "Albóndigas en salsa con su arroz, 2 raciones (jueves)")], [("ARRPOL", "Arroz con pollo y judías verdes, 2 raciones (viernes)")],
+     congelador=[[("TOFUTOR", "Tofu especiado ya horneado, 2 raciones (jueves; las tortitas, la salsa y el tomate, al momento)")], [("ARRPOL", "Arroz con pollo y judías verdes, 2 raciones (viernes)")],
                  [("ARRSEC", "Secreto ibérico crudo del arroz del sábado, en bolsa")]],
      pasos=[
-      ("0:00", "Preparación", [("CARRI", CARRI_PREP), L("Lava ", [("ALBON", "el arroz integral"), ("ARRPOL", "el arroz redondo")])]),
+      ("0:00", "Preparación", [("CARRI", CARRI_PREP), ("TOFUTOR", TOFU_ADOBO), ("ARRPOL", "Lava el arroz redondo.")]),
       ("0:05", "Fuego 1 · Le Creuset", [("CARRI", CARRI_INICIO)]),
-      ("0:05", "Robot y tabla", [("ALBON", ALBON_ROBOT),
-                                 L("Luego trocea, por tandas (4–5 s/vel 5) y guardando cada cosa aparte, ", [("ALBON", "la cebolla, la zanahoria y el pimiento de la salsa de las albóndigas"), ("ARRPOL", "los pimientos y el tomate del arroz con pollo")]),
+      ("0:05", "Robot y tabla", [("ARRPOL", "Trocea en el robot los pimientos y el tomate del arroz con pollo (4–5 s/vel 5) y guárdalos."),
                                  L("A cuchillo: ", [("POTG", "las acelgas en tiras"), ("ARRPOL", "el pollo del arroz en dados"), ("LUBSAL", "los pimientos, la cebolla y el tomate del pisto, en dados")])]),
       ("0:15", "Robot", [("POTG", POTAJE_ROBOT)]),
-      ("0:15", "Fuego 2 · olla", [("ALBON", ARROZ_ALBON)]),
-      ("0:15", "Fuego 3 · sartén", [("ALBON", ALBON_SALSA)]),
-      ("0:20", "Airfryer", [("ALBON", ALBON_AIRFRYER)]),
-      ("0:40", "Fuego 3 · sartén", [("ALBON", ALBON_COCER)]),
       ("0:45", "Robot", [("POTG", "Pasa el potaje a sus táperes y lava el vaso.")]),
       ("0:45", "Fuego 2 · olla", [("PULPO", CACHELOS)]),
       ("0:50", "Robot", [("ARRPOL", ARRPOL_ROBOT)]),
-      ("0:50", "Fuego 3 · sartén", [("ALBON", "Pasa las albóndigas a sus táperes.")]),
+      ("0:55", "Horno", [("TOFUTOR", "Precalienta a 200 °C.")]),
       ("1:00", "Microondas", [("CARRI", CARRI_PURE)]),
       ("1:00", "Fuego 3 · sartén", [("LUBSAL", "Pisto: pimiento verde 5 minutos, pimiento rojo y cebolla 10 y tomate 10 más.")]),
       ("1:05", "Fuego 2 · cazo", [("POTG", HUEVOS_POTG)]),
-      ("1:10", "Horno", [("LUBSAL", "Precalienta a 200 °C para la lubina.")]),
-      ("1:20", "Horno", [("LUBSAL", "Lubinas a la sal: mezcla la sal gruesa con las hierbas y las pimientas, humedécela, haz una cama en una bandeja, pon las lubinas sin escamar y cúbrelas bien; 18–20 minutos. La patata de la lubina, en dados, 6–7 minutos de microondas.")]),
+      ("1:05", "Horno", [("TOFUTOR", TOFU_HORNO), ("LUBSAL", "Deja el horno a 200 °C para la lubina.")]),
+      ("1:20", "Horno", [("TOFUTOR", "Saca el tofu (si le falta color, 5 minutos más en otra altura, con la lubina)."), ("LUBSAL", "Lubinas a la sal: mezcla la sal gruesa con las hierbas y las pimientas, humedécela, haz una cama en una bandeja, pon las lubinas sin escamar y cúbrelas bien; 18–20 minutos. La patata de la lubina, en dados, 6–7 minutos de microondas.")]),
       ("1:30", "Táperes", [(None, REPARTO), ("ARRPOL", "El arroz con pollo, antes, extendido en una fuente para que se enfríe rápido."),
                            L("Nevera: ", [("CARRI", "el puré de las carrilleras"), ("PULPO", "los cachelos"), ("POTG", "el potaje con sus huevos")]),
-                           L("Congelador: ", [("ALBON", "las albóndigas con su arroz"), ("ARRPOL", "el arroz con pollo"), ("ARRSEC", "el secreto (crudo, en bolsa)")]),
+                           L("Congelador: ", [("TOFUTOR", "el tofu de las tortitas"), ("ARRPOL", "el arroz con pollo"), ("ARRSEC", "el secreto (crudo, en bolsa)")]),
                            ("CARRI", "Las carrilleras siguen solas, a fuego mínimo.")]),
       ("1:40", "Horno", [("LUBSAL", "Saca las lubinas, rompe la costra de sal y a comer, con el pisto y la patata.")]),
       ("3:00", "Fuego 1 · Le Creuset", [("CARRI", CARRI_FINAL)]),
       ("3:15", "Táperes", [("CARRI", CARRI_TAPER)]),
      ]),
     dict(nombre="Cenas", duracion="20 min, aproximadamente. Cabe después de comer",
-     nevera=[[("ENSHUEVO", "6 huevos cocidos con cáscara para la ensalada (martes)")]],
-     congelador=[[("KEB", "Pollo del kebab marinado, en bolsa (miércoles; la salsa blanca, el mismo miércoles)")]],
+     nevera=[[("ENSHUEVO", "6 huevos cocidos con cáscara para la ensalada (martes)")], [("CRI", "1 huevo cocido para la mayonesa del crispy (miércoles)")]],
+     congelador=[[("CRI", "Solomillos del crispy en la leche, en bolsa (miércoles)")]],
      pasos=[
-      ("0:00", "Encimera", [("KEB", "Kebab del miércoles: marina los solomillos (360 g) con las especias y el yogur en una bolsa de congelación, al congelador.")]),
-      ("0:05", "Fuego 2 · olla", [("ENSHUEVO", "Cuece 6 huevos 10 minutos para la ensalada del martes y guárdalos con cáscara.")]),
-      ("0:20", "Táperes", [L("Guarda en la nevera ", [("ENSHUEVO", "los 6 huevos")]),
+      ("0:00", "Encimera", [("CRI", "Crispy del miércoles: los solomillos (300 g), un poco aplastados, con la leche, el pimentón y la sal, en una bolsa al congelador.")]),
+      ("0:05", "Fuego 2 · olla", [L("Cuece 10 minutos y guarda con cáscara ", [("ENSHUEVO", "6 huevos para la ensalada del martes"), ("CRI", "1 para la mayonesa del crispy")])]),
+      ("0:20", "Táperes", [L("Guarda en la nevera ", [("ENSHUEVO", "los huevos")]),
                            ("FIN", "Para cenar, los fingers de pollo: reboza los solomillos marinados en los copos de maíz triturados y a la airfryer (180 °C, 7 minutos por lado); con la ensalada.")]),
      ]),
    ],
@@ -444,9 +444,11 @@ CICLO_BATCH = {
     (1, "", "PULPO", PULPO_HOY),
     (1, "", "PULPO", BROCOLI_HOY),
     (1, "", "ENSHUEVO", ENSALADA_HOY),
-    (1, "noche", "KEB", "Pasa el pollo del kebab del congelador a la nevera (cena de mañana)."),
-    (2, "", "KEB", "Kebab: pon las patatas en remojo al llegar a casa y haz la salsa blanca (yogur, especias y limón)."),
-    (2, "noche", "ALBON", "Pasa las albóndigas del jueves a la nevera."),
+    (1, "noche", "CRI", "Pasa los solomillos del crispy del congelador a la nevera (cena de mañana)."),
+    (1, "noche", "CRI", CRI_MAYO),
+    (2, "", "CRI", CRI_HOY),
+    (2, "noche", "TOFUTOR", "Pasa el tofu de las tortitas de mañana del congelador a la nevera."),
+    (3, "", "TOFUTOR", TOFU_HOY),
     (3, "noche", "ARRPOL", "Pasa el arroz con pollo del viernes a la nevera."),
     (4, "noche", "ARRSEC", "Pasa el secreto ibérico a la nevera (arroz meloso del sábado, en la Le Creuset)."),
     (5, "noche", "RAPE", "Pasa el rape del congelador a la nevera (marmitako del domingo)."),
@@ -532,12 +534,12 @@ CICLO_BATCH = {
       ("2:35", "Táperes", [("ESTOF", ESTOF_TAPER)]),
      ]),
     dict(nombre="Cenas", duracion="15 min, aproximadamente. Cabe después de comer",
-     nevera=[[("CRI", "Solomillos del crispy en la leche, y 1 huevo cocido para su mayonesa (martes)")]],
+     nevera=[[("CRI", "Solomillos del crispy en la leche, y 1 huevo cocido para su mayonesa (martes)")], [("KEB", "Pollo del kebab marinado (martes; la salsa blanca, el mismo martes)")]],
      congelador=[],
      pasos=[
       ("0:00", "Fuego 2 · olla", [L("Cuece 10 minutos: ", [("ENSHUEVO", "6 huevos para la ensalada de esta noche (se enfrían y se pelan)"), ("CRI", "1 huevo para la mayonesa del crispy")])]),
-      ("0:05", "Encimera", [("CRI", CRI_LECHE)]),
-      ("0:15", "Táperes", [L("Guarda en la nevera ", [("CRI", "los solomillos del crispy y su huevo")]),
+      ("0:05", "Encimera", [("CRI", CRI_LECHE), ("KEB", "Kebab del martes: marina los solomillos (360 g) con las especias y el yogur, en un táper a la nevera.")]),
+      ("0:15", "Táperes", [L("Guarda en la nevera ", [("CRI", "los solomillos del crispy y su huevo"), ("KEB", "el pollo del kebab")]),
                            ("ENSHUEVO", "Para cenar, la ensalada de huevo y gambas: machaca los 6 huevos pelados con el yogur y las mostazas y añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.")]),
      ]),
    ],
@@ -546,6 +548,7 @@ CICLO_BATCH = {
     (1, "", "PULPO", PULPO_HOY),
     (1, "", "PULPO", BROCOLI_HOY),
     (1, "", "CRI", CRI_HOY),
+    (1, "", "KEB", "Kebab: pon las patatas en remojo al llegar a casa y haz la salsa blanca (yogur, especias y limón)."),
     (2, "noche", "BOLO", "Pasa los macarrones a la boloñesa del jueves a la nevera."),
     (3, "noche", "CERSAL", CERSAL_JUEVES),
     (4, "", "CERSAL", BROCOLI_HOY),
@@ -556,34 +559,34 @@ CICLO_BATCH = {
    ]),
  5: dict(nota_dia="Ese día comes el guiso de calamares y cenas la ensalada de huevo y gambas (los huevos se cuecen en la tanda de mediodía).",
    tandas=[
-    dict(nombre="Mediodía (táperes)", duracion="2 h 45 min, aproximadamente, por la ternera al miso: a la 1 h 15 están los táperes y hacia las 2 horas coméis el guiso de calamares; luego la ternera acaba sola, a fuego mínimo (en ese rato cabe la tanda de cenas)",
-     nevera=[[("CURRY", "Gratinado de patata y pollo al curry, 2 raciones (lunes; la ensalada, al momento)")], [("SOLPIQ", "Solomillo de cerdo en salsa de piquillos, 2 raciones, y sus patatas (martes)")],
+    dict(nombre="Mediodía (táperes)", duracion="2 h 45 min, aproximadamente, por la ternera al miso: a la 1 h 20 están los táperes y hacia las 2 horas coméis el guiso de calamares; luego la ternera acaba sola, a fuego mínimo (en ese rato cabe la tanda de cenas)",
+     nevera=[[("CURRY", "Gratinado de patata y pollo al curry, 2 raciones (lunes; la ensalada, al momento)")], [("TOFUTOR", "Tofu especiado ya horneado, 2 raciones (martes; las tortitas, la salsa y el tomate, al momento)")],
              [("MISO", "Ternera al miso con su arroz y sus judías, 2 raciones (miércoles)")], [("POTG", "2 huevos duros con cáscara para el potaje (jueves)")]],
      congelador=[[("POTG", "Potaje de garbanzos con acelgas, 2 raciones (jueves; congelado, la patata queda algo más harinosa)")], [("ALBON", "Albóndigas en salsa con su arroz, 2 raciones (viernes)")]],
      pasos=[
-      ("0:00", "Preparación", [("MISO", MISO_SALSA), ("ALBON", "Lava el arroz integral."), ("SOLPIQ", "Corta el solomillo de cerdo en medallones."),
+      ("0:00", "Preparación", [("MISO", MISO_SALSA), ("TOFUTOR", TOFU_ADOBO), ("ALBON", "Lava el arroz integral 2 o 3 veces en agua fría."),
                                ("CURRY", "Precalienta el horno a 200 °C; corta en rodajas finas la patata del gratinado (500 g) y en tiras los solomillos de pollo (360 g).")]),
       ("0:05", "Fuego 1 · Le Creuset", [("MISO", MISO_INICIO)]),
       ("0:05", "Robot y tabla", [("ALBON", ALBON_ROBOT),
                                  L("Luego trocea, por tandas (4–5 s/vel 5) y guardando cada cosa aparte, ", [("ALBON", "la cebolla, la zanahoria y el pimiento de la salsa de las albóndigas")]),
                                  L("A cuchillo: ", [("POTG", "las acelgas en tiras")])]),
       ("0:10", "Horno", [("CURRY", "Gratinado al curry: la patata en una fuente, con spray y sal, 20 minutos.")]),
-      ("0:15", "Robot", [("SOLPIQ", SALSA_PIQUILLOS + " Pásala a un bol y lava el vaso.")]),
+      ("0:15", "Robot", [("POTG", POTAJE_ROBOT)]),
       ("0:15", "Fuego 2 · olla", [("ALBON", ARROZ_ALBON)]),
       ("0:15", "Fuego 3 · sartén", [("ALBON", ALBON_SALSA)]),
       ("0:20", "Airfryer", [("ALBON", ALBON_AIRFRYER)]),
       ("0:30", "Horno", [("CURRY", "Echa sobre la patata el pollo del curry mezclado con los 2 huevos, la leche (80 ml), el curry, sal y pimienta, 12–15 minutos; luego la mozzarella (80 g), 3–4 minutos más.")]),
-      ("0:35", "Robot", [("POTG", POTAJE_ROBOT)]),
       ("0:40", "Fuego 3 · sartén", [("ALBON", ALBON_COCER)]),
+      ("0:45", "Robot", [("POTG", "Pasa el potaje a sus táperes y lava el vaso.")]),
       ("0:45", "Fuego 2 · cazo", [L("Cuece 10 minutos (en dos tandas si no caben): ", [("POTG", "2 huevos para el potaje (con cáscara)"), ("ENSHUEVO", "12 para las dos ensaladas (6 para la de esta noche, que se enfrían y se pelan, y 6 para la del jueves, con cáscara)")])]),
-      ("0:50", "Horno", [("CURRY", "Saca el gratinado y deja que temple. Apaga el horno.")]),
-      ("0:50", "Fuego 3 · sartén", [("ALBON", "Pasa las albóndigas a sus táperes."), ("SOLPIQ", SOLOMILLO)]),
-      ("1:00", "Microondas", [("SOLPIQ", "Patatas del solomillo: 600 g en rodajas, tapadas con un poco de agua y sal, 8–10 minutos.")]),
-      ("1:05", "Robot", [("POTG", "Pasa el potaje a sus táperes y lava el vaso.")]),
-      ("1:15", "Táperes", [(None, REPARTO), L("Nevera: ", [("CURRY", "el gratinado al curry"), ("SOLPIQ", "el solomillo de cerdo con sus patatas"), ("POTG", "los 2 huevos del potaje"), ("ENSHUEVO", "los huevos de las dos ensaladas")]),
+      ("0:50", "Horno", [("CURRY", "Saca el gratinado y deja que temple."), ("TOFUTOR", "Deja el horno a 200 °C para el tofu.")]),
+      ("0:50", "Fuego 3 · sartén", [("ALBON", "Pasa las albóndigas a sus táperes.")]),
+      ("1:00", "Horno", [("TOFUTOR", TOFU_HORNO)]),
+      ("1:20", "Horno", [("TOFUTOR", "Saca el tofu y apaga el horno.")]),
+      ("1:20", "Táperes", [(None, REPARTO), L("Nevera: ", [("CURRY", "el gratinado al curry"), ("TOFUTOR", "el tofu de las tortitas"), ("POTG", "los 2 huevos del potaje"), ("ENSHUEVO", "los huevos de las dos ensaladas")]),
                            L("Congelador: ", [("ALBON", "las albóndigas con su arroz"), ("POTG", "el potaje")]), ("MISO", "La ternera al miso sigue sola, a fuego mínimo.")]),
-      ("1:15", "Fuego 2 · olla a presión", [("GCAL", "Guiso de calamares para comer hoy (unos 35 minutos): rehoga el ajo, la cebolleta y el pimiento verde 8–10 minutos; añade el calamar, 2–3 minutos, el choricero y la guindilla; la patata chascada y agua hasta cubrir justo; cierra y cuece 5 minutos desde que suba la válvula. Deja que baje la presión sola.")]),
-      ("1:50", "Fuego 3 · sartén", [("GCAL", "Dora los ajos frescos 3–4 minutos y a comer el guiso de calamares, con los ajos por encima.")]),
+      ("1:20", "Fuego 2 · olla a presión", [("GCAL", "Guiso de calamares para comer hoy (unos 35 minutos): rehoga el ajo, la cebolleta y el pimiento verde 8–10 minutos; añade el calamar, 2–3 minutos, el choricero y la guindilla; la patata chascada y agua hasta cubrir justo; cierra y cuece 5 minutos desde que suba la válvula. Deja que baje la presión sola.")]),
+      ("1:55", "Fuego 3 · sartén", [("GCAL", "Dora los ajos frescos 3–4 minutos y a comer el guiso de calamares, con los ajos por encima.")]),
       ("2:20", "Fuego 2 · olla", [("MISO", MISO_ARROZ)]),
       ("2:35", "Fuego 1 · Le Creuset", [("MISO", MISO_FINAL)]),
       ("2:45", "Táperes", [("MISO", "Deja templar la ternera al miso con su arroz y sus judías y a la nevera: es la comida del miércoles.")]),
@@ -598,11 +601,12 @@ CICLO_BATCH = {
    ],
    recordatorios=[
     (0, "", "CURRY", "Comida: la ensalada del gratinado (canónigos y tomate), al momento."),
-    (1, "", "SOLPIQ", BROCOLI_HOY),
+    (1, "", "TOFUTOR", TOFU_HOY),
     (2, "noche", "POTG", "Pasa el potaje del jueves a la nevera."),
     (2, "noche", "ENSHUEVO", GAMBAS_NOCHE),
     (3, "", "ENSHUEVO", ENSALADA_HOY),
     (3, "noche", "ALBON", "Pasa las albóndigas del viernes a la nevera."),
+    (4, "", "ALBON", BROCOLI_HOY),
     (4, "", "LENG", "Compra los lenguados o los gallos para la comida del sábado: frescos, hoy o mañana mismo (el que haya).", "compra"),
     (5, "noche", "ARRGAMB", "Pasa los gambones del congelador a la nevera (arroz del domingo)."),
     (5, "noche", "CASTA", "Pasa a la nevera la pechuga de la crema de boniato (cena del domingo)."),

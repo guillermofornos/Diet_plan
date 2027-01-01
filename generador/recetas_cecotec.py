@@ -102,14 +102,16 @@ R["ALBON"] = dict(tipo="comida", nombre="Albóndigas caseras en salsa de tomate 
      ("Salsa de tomate y verduras", [("tomate_trit", 150, "{150} g de tomate triturado natural"), ("cebolla", 40, "{40} g de cebolla"),
        ("zanahoria", 40, "{40} g de zanahoria"), ("pimiento", 40, "{40} g de pimiento rojo"), ("aove", 8, "{8} ml de AOVE"),
        ("x:Laurel", 0, "{1/2|hoja|hojas} de laurel y sal")]),
-     ("Guarnición (día de entreno)", [("arroz_int", 60, "{60} g de arroz integral (en crudo)")])],
+     ("Guarnición (día de entreno)", [("arroz_int", 60, "{60} g de arroz integral (en crudo)")]),
+     ("Verdura al lado", [("brocoli", 120, "{120} g de brócoli en ramilletes"), ("mostaza", 3, "{1/2|cucharadita|cucharaditas} de mostaza, para servir")])],
    pasos=["Si compras la carne en pieza, pícala en el robot por tandas, unos 15 segundos a velocidad 7, y resérvala (o pídela picada en la carnicería, magra, mitad ternera y mitad cerdo).",
           "Pon en el robot la cebolla, el ajo, el pan, la leche, el huevo y el perejil: 6 segundos a velocidad 6.",
           "Añade la carne picada y la sal: 15–20 segundos a velocidad 5.",
           "Haz bolitas del tamaño de una nuez (salen unas {6}). En vez de rebozarlas en harina y freírlas: airfryer a 190 °C 8–10 minutos, u horno a 200 °C 15 minutos.",
           "Salsa: trocea en el robot la cebolla, la zanahoria y el pimiento (5 segundos a velocidad 5), sofríe con el aceite 8 minutos a 120 °C y velocidad 1 y añade el tomate, el laurel y la sal, 10 minutos a 100 °C. Si la quieres fina, quita el laurel y tritura 30 segundos a velocidad 7.",
-          "Arroz: el tiempo del paquete, en mucha agua (al menos 6 partes por una de arroz), y escurrido.",
-          "Mete las albóndigas en la salsa, en una cazuela, y cuécelas 10 minutos a fuego suave. Sirve con el arroz integral."])
+          "Arroz: lávalo 2 o 3 veces en agua fría, removiéndolo con la mano; cuécelo el tiempo del paquete en mucha agua (al menos 6 partes por una de arroz) y escúrrelo.",
+          "Mete las albóndigas en la salsa, en una cazuela, y cuécelas 10 minutos a fuego suave. Sirve con el arroz integral.",
+          "Brócoli: en ramilletes, 3–5 minutos al vapor, o 3 en el microondas, tapado y con dos cucharadas de agua. Que quede verde y firme. La mostaza, al servir, y se come lo primero."])
 R["ALBON"]["batch"] = "En el batch: la mezcla en el robot, las bolitas a la airfryer y la salsa en la sartén; con la salsa y el arroz, al congelador."
 
 WEB = "Recetas Cecotec (web)"

@@ -12,16 +12,16 @@
 - 1 Aguacates (unos 120 g de pulpa)
 - 340 g Pimientos rojos o de colores
 - 140 g Pimientos verdes italianos
-- 880 g Cebollas (incluye cebolleta y morada)
+- 760 g Cebollas (incluye cebolleta y morada)
 - 480 g Brócoli (en ramilletes; congelado vale igual)
 - 80 g Zanahorias
-- 220 g Tomates (incluye cherrys)
-- 1,8 kg Patatas
+- 420 g Tomates (incluye cherrys)
+- 1,2 kg Patatas
 - 300 g Boniatos
 - 280 g Puerros
 - 1 Apio (paquete de ramas o una mata pequeña; se usan 150 g)
 - 200 g Acelgas
-- 1 bolsa Rúcula o canónigos (unos 60 g)
+- 1 bolsa Rúcula o canónigos (unos 120 g)
 - Limones
 - Perejil
 
@@ -30,8 +30,8 @@
 - 400 ml Claras de huevo pasteurizadas
 - 360 g Pechuga de pollo
 - 360 g Solomillos de pollo
+- 400 g Tofu firme (1 bloque de 400 g)
 - 320 g Carne picada magra, mitad ternera y mitad cerdo (pídela en la carnicería y cocínala en 24 horas)
-- 340 g Solomillo de cerdo (una pieza grande o dos pequeñas)
 - 340 g Ternera para guisar en tacos (jarrete (morcillo), aguja o llana, sin grasa visible)
 
 ## Pescado
@@ -41,16 +41,16 @@
 
 ## Lácteos
 - 8 Yogures naturales sin azúcar (de 125 g)
-- 1 Yogur +Proteínas natural (vasitos de 120 g, en packs de 4)
+- 3 Yogur +Proteínas natural (vasitos de 120 g, en packs de 4)
 - 6 Natillas +Proteínas (2 packs de 4)
 - 1 bola Mozzarella fresca (se usan 80 g)
 - 3,5 L Leche o bebida de soja sin azúcar
 
 ## Pan y tortillas
-- 1,05 kg Pan integral (100% integral)
+- 1,01 kg Pan integral (100% integral)
+- 5 Tortillas integrales (paquete de 10)
 
 ## Despensa
-- 1 bote Pimientos del piquillo (bote o lata) (se usan 160 g)
 - 400 g Garbanzos cocidos (escurridos, unos 2 botes)
 - 120 g Arroz integral
 - 140 g Arroz redondo
@@ -66,9 +66,8 @@
 - 1 brik de 1 L Caldo de carne bajo en sal (se usan 120 ml)
 - 1 Salsa de soja baja en sodio (si no te queda)
 - 1 Mostaza (si no te queda)
-- 1 brik de 1 L Caldo de pollo bajo en sal (se usan 200 ml)
 - 1 brik de 1 L Caldo de verduras bajo en sal (se usan 500 ml)
-- 130 ml Aceite de oliva virgen extra (se usan esta semana)
+- 120 ml Aceite de oliva virgen extra (se usan esta semana)
 - Mostaza en grano, a la antigua (si no os queda)
 
 ## Congelados
@@ -76,7 +75,7 @@
 - 160 g Judías verdes troceadas congeladas
 
 ## Especias y condimentos
-- Ajo, Azafrán, Canela de Ceilán, Curry en polvo, Jengibre, Laurel, Sésamo, Vinagre (revisa lo que tienes)
+- Ajo, Azafrán, Canela de Ceilán, Comino, Curry en polvo, Jengibre, Laurel, Nuez moscada, Pimentón dulce, Sésamo, Vinagre (revisa lo que tienes)
 - Sal, pimienta, ajo en polvo y cebolla en polvo (básicos)
 
 ## Opcional: Big Mac en casa el sábado (x2)

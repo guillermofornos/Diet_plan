@@ -10,28 +10,28 @@
 - 14 Plátanos (desayunos y meriendas)
 - 14 Kiwis (desayunos y meriendas)
 - 2 Aguacates (unos 180 g de pulpa)
-- 370 g Pimientos rojos o de colores
+- 290 g Pimientos rojos o de colores
 - 160 g Pimientos verdes italianos
-- 580 g Cebollas (incluye cebolleta y morada)
+- 440 g Cebollas (incluye cebolleta y morada)
 - 480 g Brócoli (en ramilletes; congelado vale igual)
-- 590 g Zanahorias
-- 500 g Tomates (incluye cherrys)
-- 1,84 kg Patatas
+- 510 g Zanahorias
+- 600 g Tomates (incluye cherrys)
+- 1,54 kg Patatas
 - 50 g Ajos frescos (ajetes) (un manojo pequeño)
 - 210 g Puerros
 - 1 Apio (paquete de ramas o una mata pequeña; se usan 150 g)
 - 200 g Acelgas
-- 1 bolsa Rúcula o canónigos (unos 40 g)
+- 1 bolsa Rúcula o canónigos (unos 90 g)
 - Limones
 - Perejil
 
 ## Carne, huevos y tofu
-- docena y media Huevos (se usan 17)
+- 2 docenas Huevos (se usan 18)
 - 200 ml Claras de huevo pasteurizadas
-- 660 g Solomillos de pollo
+- 600 g Solomillos de pollo
 - 200 g Secreto ibérico
 - 30 g Taquitos de jamón serrano
-- 320 g Carne picada magra, mitad ternera y mitad cerdo (pídela en la carnicería y cocínala en 24 horas)
+- 400 g Tofu firme (1 bloque de 400 g)
 - 360 g Carrilleras de ternera (carrillada de vacuno, 2 o 3 piezas; si son congeladas, a la nevera en cuanto lleguéis)
 
 ## Pescado
@@ -40,27 +40,28 @@
 - 360 g Rape limpio congelado (cola o medallones, sin espina)
 
 ## Lácteos
-- 10 Yogures naturales sin azúcar (de 125 g)
-- 3 Yogur +Proteínas natural (vasitos de 120 g, en packs de 4)
+- 9 Yogures naturales sin azúcar (de 125 g)
+- 5 Yogur +Proteínas natural (vasitos de 120 g, en packs de 4)
 - 6 Natillas +Proteínas (2 packs de 4)
 - 1 bola Mozzarella fresca light (se usan 100 g)
-- 2,95 L Leche o bebida de soja sin azúcar
+- 2,99 L Leche o bebida de soja sin azúcar
 
 ## Pan y tortillas
-- 1,19 kg Pan integral (100% integral)
-- 2 Panes de pita (mejor integrales)
+- 1,16 kg Pan integral (100% integral)
+- 2 Panes de cristal (o de hamburguesa 100% integrales)
+- 5 Tortillas integrales (paquete de 10)
 
 ## Despensa
 - 400 g Garbanzos cocidos (escurridos, unos 2 botes)
-- 120 g Arroz integral
 - 280 g Arroz redondo
 - 1 bote Miel (si no te queda; se usan 15 g)
-- 460 g Copos de avena
+- 480 g Copos de avena
+- 40 g Copos de maíz sin azúcar (para los rebozados)
 - 1 paquete Harina de trigo (si no te queda; se usan 10 g)
 - 90 g Pipas de calabaza sin sal
 - 1 bote Cacao puro en polvo, sin azúcar (si no os queda; se usan 30 g)
 - 240 g Proteína whey en polvo (para los batidos de la merienda; mira cuánta os queda)
-- 400 g Tomate triturado natural
+- 100 g Tomate triturado natural
 - 1 Tomate concentrado (tubo o lata pequeña; si no te queda)
 - 1 bote Carne de pimiento choricero (se usan 15 g)
 - 2 briks de 1 L Caldo de carne bajo en sal (se usan 1,1 L)
@@ -69,7 +70,7 @@
 - 1 Vinagre balsámico (si no te queda; no crema de balsámico)
 - 1 brik de 1 L Caldo de pollo bajo en sal (se usan 700 ml)
 - 1 brik de 1 L Caldo de verduras bajo en sal (se usan 800 ml)
-- 160 ml Aceite de oliva virgen extra (se usan esta semana)
+- 150 ml Aceite de oliva virgen extra (se usan esta semana)
 - Mostaza en grano, a la antigua (si no os queda)
 
 ## Congelados
@@ -77,7 +78,7 @@
 - 200 g Judías verdes troceadas congeladas
 
 ## Especias y condimentos
-- Azafrán, Canela de Ceilán, Comino, Curry en polvo, Laurel, Nuez moscada, Pimentón de la Vera, Pimentón dulce (revisa lo que tienes)
+- Ajo, Azafrán, Canela de Ceilán, Comino, Laurel, Nuez moscada, Pimentón de la Vera, Pimentón dulce (revisa lo que tienes)
 - Sal, pimienta, ajo en polvo y cebolla en polvo (básicos)
 
 ## Opcional: Big Mac en casa el sábado (x2)

@@ -346,7 +346,7 @@
 
 | Hora | Dónde | Qué hacer |
 | :--- | :--- | :--- |
-| 0:00 | Preparación | Lava las lentejas (en la olla a presión no hace falta remojarlas) y trocea en el robot su verdura (ajo, tomate, zanahoria, pimiento verde y cebolla; 5 s/vel 5). Trocea en el robot el ajo, la cebolleta y la zanahoria de la boloñesa (5 s/vel 5). Lava el basmati; quítale el agua al tofu apretándolo entre papel de cocina con un peso encima. Corta la carne del estofado (340 g) en dados y salpiméntala, y trocea en el robot su cebolla, su ajo y su zanahoria (4–5 s/vel 5). Salpimienta el magro de cerdo (340 g), en dados de 3 cm. |
+| 0:00 | Preparación | Lava las lentejas (en la olla a presión no hace falta remojarlas) y trocea en el robot su verdura (ajo, tomate, zanahoria, pimiento verde y cebolla; 5 s/vel 5). Trocea en el robot el ajo, la cebolleta y la zanahoria de la boloñesa (5 s/vel 5). Lava el basmati 2 o 3 veces en agua fría, hasta que salga casi clara; quítale el agua al tofu apretándolo entre papel de cocina con un peso encima. Corta la carne del estofado (340 g) en dados y salpiméntala, y trocea en el robot su cebolla, su ajo y su zanahoria (4–5 s/vel 5). Salpimienta el magro de cerdo (340 g), en dados de 3 cm. |
 | 0:05 | Fuego 1 · Le Creuset | Estofado (2 raciones): dora la carne 4–5 minutos y sácala; en la misma grasa, pocha la cebolla, el ajo y la zanahoria 10 minutos y el tomate rallado 5. Vuelve a meter la carne con el balsámico, cubre justo con el caldo (700 ml) y pon las hierbas; cuando hierva, tapa y a fuego suave 1 h 30 min, moviendo la olla de vez en cuando. |
 | 0:05 | Fuego 2 · olla | Arroz del tres delicias: 120 g de basmati en 1,2 litros de agua, 10–12 minutos; los últimos 2, añade la zanahoria en daditos (80 g) y los guisantes (120 g). Escúrrelo todo y extiéndelo en una fuente para que se enfríe. |
 | 0:05 | Fuego 3 · sartén | Magro en salsa: dora la carne con la mitad del aceite, 4–5 minutos, y resérvala. |
@@ -505,7 +505,7 @@
 
 | Hora | Dónde | Qué hacer |
 | :--- | :--- | :--- |
-| 0:00 | Preparación | Lava las lentejas (en la olla a presión no hace falta remojarlas) y trocea en el robot su verdura (ajo, tomate, zanahoria, pimiento verde y cebolla; 5 s/vel 5). Lava el basmati; quítale el agua al tofu apretándolo entre papel de cocina con un peso encima. Salpimienta la pieza de ternera (340 g). |
+| 0:00 | Preparación | Lava las lentejas (en la olla a presión no hace falta remojarlas) y trocea en el robot su verdura (ajo, tomate, zanahoria, pimiento verde y cebolla; 5 s/vel 5). Lava el basmati 2 o 3 veces en agua fría, hasta que salga casi clara; quítale el agua al tofu apretándolo entre papel de cocina con un peso encima. Salpimienta la pieza de ternera (340 g). |
 | 0:05 | Fuego 1 · olla | Ternera escalfada: la pieza con la zanahoria y la cebolla en cuartos, el ajo, el laurel, el caldo (300 ml) y el balsámico; cuando rompa a hervir, tapa y baja al mínimo, 1 hora, dándole la vuelta a la media hora (en el libro va en el robot: 95 °C, 1 hora, sin velocidad). |
 | 0:20 | Fuego 2 · olla a presión | Lentejas con jamón (2 raciones): sofríe su verdura troceada con el aceite 8–10 minutos; añade las lentejas, el jamón, la patata chascada, el caldo, el pimentón y el laurel, cierra y cuece 12–15 minutos desde que suba la válvula. Apártala y deja que baje la presión sola. |
 | 0:35 | Tabla | Corta el tofu del tres delicias (300 g) en filetes y úntalos con el aceite, la cebolla en polvo, el pimentón, la pimienta y la sal. |
@@ -632,11 +632,11 @@
 
 ### Mediodía (táperes)
 
-*Duración: 2 h 45 min, aproximadamente, por la ternera al miso: a la 1 h 15 están los táperes y hacia las 2 horas coméis el guiso de calamares; luego la ternera acaba sola, a fuego mínimo (en ese rato cabe la tanda de cenas).*
+*Duración: 2 h 45 min, aproximadamente, por la ternera al miso: a la 1 h 20 están los táperes y hacia las 2 horas coméis el guiso de calamares; luego la ternera acaba sola, a fuego mínimo (en ese rato cabe la tanda de cenas).*
 
 **A la nevera:**
 - Gratinado de patata y pollo al curry, 2 raciones (lunes; la ensalada, al momento)
-- Solomillo de cerdo en salsa de piquillos, 2 raciones, y sus patatas (martes)
+- Tofu especiado ya horneado, 2 raciones (martes; las tortitas, la salsa y el tomate, al momento)
 - Ternera al miso con su arroz y sus judías, 2 raciones (miércoles)
 - 2 huevos duros con cáscara para el potaje (jueves)
 
@@ -648,26 +648,26 @@
 
 | Hora | Dónde | Qué hacer |
 | :--- | :--- | :--- |
-| 0:00 | Preparación | Mezcla la salsa de la ternera al miso: la soja, el miso, la miel, el ajo picado, el jengibre rallado y la guindilla. Lava el arroz integral. Corta el solomillo de cerdo en medallones. Precalienta el horno a 200 °C; corta en rodajas finas la patata del gratinado (500 g) y en tiras los solomillos de pollo (360 g). |
+| 0:00 | Preparación | Mezcla la salsa de la ternera al miso: la soja, el miso, la miel, el ajo picado, el jengibre rallado y la guindilla. Tortitas de tofu: seca el tofu (400 g) entre papel de cocina y córtalo en láminas finas; mezcla 2 cucharadas grandes de yogur +Proteínas con media cucharadita de pimentón, otra de comino (pequeña), otra de nuez moscada y otra de sal, y una pizca de canela; úntalo por todos los lados y a la nevera 1 hora. Lava el arroz integral 2 o 3 veces en agua fría. Precalienta el horno a 200 °C; corta en rodajas finas la patata del gratinado (500 g) y en tiras los solomillos de pollo (360 g). |
 | 0:05 | Fuego 1 · Le Creuset | Ternera al miso (2 raciones): la pieza (340 g) en la Le Creuset, con la salsa por encima y el caldo (120 ml); cuando hierva, tapa y a fuego mínimo 2 h 30, dándole la vuelta cada hora. |
 | 0:05 | Robot y tabla | Mezcla de las albóndigas en el robot: cebolla, ajo, pan, leche, huevo y perejil 6 s/vel 6, y la carne con la sal 15–20 s/vel 5; a la nevera. Luego trocea, por tandas (4–5 s/vel 5) y guardando cada cosa aparte, la cebolla, la zanahoria y el pimiento de la salsa de las albóndigas. A cuchillo: las acelgas en tiras. |
 | 0:10 | Horno | Gratinado al curry: la patata en una fuente, con spray y sal, 20 minutos. |
-| 0:15 | Robot | Salsa de piquillos del solomillo: trocea la cebolla y el ajo 4 s/vel 5 y sofríelos con la mitad del aceite 8 min/120 °C/vel 1; añade los piquillos y el caldo, 5 min/100 °C/vel 1, y tritura 30 s, subiendo de vel 5 a 10. Pásala a un bol y lava el vaso. |
+| 0:15 | Robot | Potaje de garbanzos (2 raciones): pica la cebolla y el ajo 10 s/vel 5; añade la patata chascada, el aceite, el caldo, el tomate concentrado, el pimentón y el laurel, 20 min/100 °C/vel 1/giro inverso, y luego los garbanzos y las acelgas, 10 minutos más. |
 | 0:15 | Fuego 2 · olla | Arroz integral de las albóndigas: 120 g en 1,2 litros de agua, el tiempo del paquete; escúrrelo y resérvalo. |
 | 0:15 | Fuego 3 · sartén | Salsa de las albóndigas: sofríe sus verduras con el aceite 8 minutos y añade el tomate y el laurel, 10 minutos; apártala del fuego. |
 | 0:20 | Airfryer | Haz las albóndigas (unas 12, del tamaño de una nuez) y ponlas a 190 °C 8–10 minutos, en dos tandas si no caben. |
 | 0:30 | Horno | Echa sobre la patata el pollo del curry mezclado con los 2 huevos, la leche (80 ml), el curry, sal y pimienta, 12–15 minutos; luego la mozzarella (80 g), 3–4 minutos más. |
-| 0:35 | Robot | Potaje de garbanzos (2 raciones): pica la cebolla y el ajo 10 s/vel 5; añade la patata chascada, el aceite, el caldo, el tomate concentrado, el pimentón y el laurel, 20 min/100 °C/vel 1/giro inverso, y luego los garbanzos y las acelgas, 10 minutos más. |
 | 0:40 | Fuego 3 · sartén | Quita el laurel de la salsa, mete las albóndigas y cuécelas 10 minutos a fuego suave. Repártelas con el arroz. |
+| 0:45 | Robot | Pasa el potaje a sus táperes y lava el vaso. |
 | 0:45 | Fuego 2 · cazo | Cuece 10 minutos (en dos tandas si no caben): 2 huevos para el potaje (con cáscara) y 12 para las dos ensaladas (6 para la de esta noche, que se enfrían y se pelan, y 6 para la del jueves, con cáscara). |
-| 0:50 | Horno | Saca el gratinado y deja que temple. Apaga el horno. |
-| 0:50 | Fuego 3 · sartén | Pasa las albóndigas a sus táperes. Solomillo en salsa de piquillos (2 raciones): dora los medallones (340 g), salpimentados, 2 minutos por lado con el resto del aceite; echa la salsa del robot y cuécelos 4–5 minutos a fuego suave. |
-| 1:00 | Microondas | Patatas del solomillo: 600 g en rodajas, tapadas con un poco de agua y sal, 8–10 minutos. |
-| 1:05 | Robot | Pasa el potaje a sus táperes y lava el vaso. |
-| 1:15 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. Nevera: el gratinado al curry, el solomillo de cerdo con sus patatas, los 2 huevos del potaje y los huevos de las dos ensaladas. Congelador: las albóndigas con su arroz y el potaje. La ternera al miso sigue sola, a fuego mínimo. |
-| 1:15 | Fuego 2 · olla a presión | Guiso de calamares para comer hoy (unos 35 minutos): rehoga el ajo, la cebolleta y el pimiento verde 8–10 minutos; añade el calamar, 2–3 minutos, el choricero y la guindilla; la patata chascada y agua hasta cubrir justo; cierra y cuece 5 minutos desde que suba la válvula. Deja que baje la presión sola. |
-| 1:50 | Fuego 3 · sartén | Dora los ajos frescos 3–4 minutos y a comer el guiso de calamares, con los ajos por encima. |
-| 2:20 | Fuego 2 · olla | Arroz de la ternera al miso: 150 g de basmati en 1,5 litros de agua, el tiempo del paquete, y escurrido. Las judías verdes (160 g), 6–8 minutos en el microondas con un poco de agua. |
+| 0:50 | Horno | Saca el gratinado y deja que temple. Deja el horno a 200 °C para el tofu. |
+| 0:50 | Fuego 3 · sartén | Pasa las albóndigas a sus táperes. |
+| 1:00 | Horno | Tofu de las tortitas en una bandeja con papel de horno, en una sola capa, 15–20 minutos a 200 °C, con una vuelta a mitad: dorado, no marrón. |
+| 1:20 | Horno | Saca el tofu y apaga el horno. |
+| 1:20 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. Nevera: el gratinado al curry, el tofu de las tortitas, los 2 huevos del potaje y los huevos de las dos ensaladas. Congelador: las albóndigas con su arroz y el potaje. La ternera al miso sigue sola, a fuego mínimo. |
+| 1:20 | Fuego 2 · olla a presión | Guiso de calamares para comer hoy (unos 35 minutos): rehoga el ajo, la cebolleta y el pimiento verde 8–10 minutos; añade el calamar, 2–3 minutos, el choricero y la guindilla; la patata chascada y agua hasta cubrir justo; cierra y cuece 5 minutos desde que suba la válvula. Deja que baje la presión sola. |
+| 1:55 | Fuego 3 · sartén | Dora los ajos frescos 3–4 minutos y a comer el guiso de calamares, con los ajos por encima. |
+| 2:20 | Fuego 2 · olla | Arroz de la ternera al miso: lava 150 g de basmati 2 o 3 veces en agua fría; cuécelo en 1,5 litros de agua, el tiempo del paquete, escúrrelo y extiéndelo para que se enfríe. Las judías verdes (160 g), 6–8 minutos en el microondas con un poco de agua. |
 | 2:35 | Fuego 1 · Le Creuset | Ternera al miso: desmenúzala dentro de su salsa con dos tenedores (si sigue dura, 15 minutos más; si está muy líquida, destapa y reduce). Repártela con el arroz y las judías verdes; la cebolleta y el sésamo, al servir. |
 | 2:45 | Táperes | Deja templar la ternera al miso con su arroz y sus judías y a la nevera: es la comida del miércoles. |
 
@@ -692,13 +692,14 @@
 **Recordatorios de la semana:**
 - **Lunes 4:** Comida: la ensalada del gratinado (canónigos y tomate), al momento.
 - **Lunes 4:** Cena: avena con leche y cacao, al momento (2–3 minutos).
-- **Martes 5:** Comida: el brócoli (240 g), al momento: 3 minutos de microondas, tapado y con dos cucharadas de agua. La mostaza, al servir.
+- **Martes 5:** Comida: tortitas de tofu (10 minutos): recalienta el tofu 3–4 minutos en la airfryer a 180 °C (o 1 en el microondas); mezcla la salsa (180 g de yogur +Proteínas, 1 cucharadita de ajo en polvo y 10 ml de aceite) y échale el tofu; ralla los 2 tomates, calienta las 5 tortitas y monta con los canónigos.
 - **Martes 5:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 6:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 6 por la noche:** Pasa el potaje del jueves a la nevera.
 - **Miércoles 6 por la noche:** Pasa las gambas cocidas del congelador a la nevera (ensalada de la cena de mañana).
 - **Jueves 7:** Cena: ensalada de huevo y gambas, al momento (10 minutos): pela los huevos del batch y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
 - **Jueves 7 por la noche:** Pasa las albóndigas del viernes a la nevera.
+- **Viernes 8:** Comida: el brócoli (240 g), al momento: 3 minutos de microondas, tapado y con dos cucharadas de agua. La mostaza, al servir.
 - **Viernes 8:** Compra los lenguados o los gallos para la comida del sábado: frescos, hoy o mañana mismo (el que haya).
 - **Sábado 9 por la noche:** Pasa los gambones del congelador a la nevera (arroz del domingo).
 - **Sábado 9 por la noche:** Pasa a la nevera la pechuga de la crema de boniato (cena del domingo).
@@ -758,7 +759,7 @@
 - **Lunes 11:** Cumpleaños: cena libre.
 - **Martes 12:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Miércoles 13 por la mañana:** Compra a las 9:00: todo lo que queda de la lista (de hoy al domingo). Los solomillos de los fingers del domingo, al congelador al llegar; las gambas cocidas, a la nevera.
-- **Miércoles 13:** Comida: arroz tres delicias con tofu, al momento (35 minutos): cuece el arroz con la zanahoria y los guisantes, tuesta el tofu y saltéalo todo. El brócoli, 3 minutos de microondas con dos cucharadas de agua, y la mostaza al servir. Los pasos, en su receta.
+- **Miércoles 13:** Comida: arroz tres delicias con tofu, al momento (40 minutos): lava el arroz 2 o 3 veces y cuécelo en mucha agua, con la zanahoria y los guisantes los últimos 2 minutos; escúrrelo, tuesta el tofu y saltéalo todo. El brócoli, 3 minutos de microondas con dos cucharadas de agua, y la mostaza al servir. Los pasos, en su receta.
 - **Miércoles 13:** Por la tarde, cocina para jueves y viernes: el estofado en la Le Creuset (2 h 30 min, casi solo) y el magro en salsa en el robot (1 hora). Los dos, a la nevera. De paso, cuece los 6 huevos de la ensalada de esta noche.
 - **Miércoles 13:** Cena: ensalada de huevo y gambas (10 minutos): pela los huevos y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
 - **Jueves 14:** Cena: avena con leche y cacao, al momento (2–3 minutos).
@@ -786,7 +787,7 @@
 - Potaje de garbanzos con acelgas, 2 raciones, y 2 huevos duros con cáscara (miércoles)
 
 **Al congelador** (pásalo a la nevera la noche antes):
-- Albóndigas en salsa con su arroz, 2 raciones (jueves)
+- Tofu especiado ya horneado, 2 raciones (jueves; las tortitas, la salsa y el tomate, al momento)
 - Arroz con pollo y judías verdes, 2 raciones (viernes)
 - Secreto ibérico crudo del arroz del sábado, en bolsa
 
@@ -794,24 +795,20 @@
 
 | Hora | Dónde | Qué hacer |
 | :--- | :--- | :--- |
-| 0:00 | Preparación | Limpia las carrilleras (360 g) de grasa y telillas, salpiméntalas y pásalas ligeramente por la harina; trocea en el robot su cebolla, su zanahoria y su puerro (5 s/vel 5) y guárdalos. Lava el arroz integral y el arroz redondo. |
+| 0:00 | Preparación | Limpia las carrilleras (360 g) de grasa y telillas, salpiméntalas y pásalas ligeramente por la harina; trocea en el robot su cebolla, su zanahoria y su puerro (5 s/vel 5) y guárdalos. Tortitas de tofu: seca el tofu (400 g) entre papel de cocina y córtalo en láminas finas; mezcla 2 cucharadas grandes de yogur +Proteínas con media cucharadita de pimentón, otra de comino (pequeña), otra de nuez moscada y otra de sal, y una pizca de canela; úntalo por todos los lados y a la nevera 1 hora. Lava el arroz redondo. |
 | 0:05 | Fuego 1 · Le Creuset | Carrilleras (2 raciones): dóralas con el aceite bien caliente por los dos lados y sácalas; en la misma olla, sofríe su verdura 10 minutos, hasta que coja color, y añade el pimentón y el tomate, 2–3 minutos. El balsámico y la miel, 1 minuto; vuelve a meter las carrilleras, cúbrelas justo con el caldo (unos 500 ml), pon el laurel, tapa y a fuego mínimo 2 h 30, dándoles la vuelta a mitad. |
-| 0:05 | Robot y tabla | Mezcla de las albóndigas en el robot: cebolla, ajo, pan, leche, huevo y perejil 6 s/vel 6, y la carne con la sal 15–20 s/vel 5; a la nevera. Luego trocea, por tandas (4–5 s/vel 5) y guardando cada cosa aparte, la cebolla, la zanahoria y el pimiento de la salsa de las albóndigas y los pimientos y el tomate del arroz con pollo. A cuchillo: las acelgas en tiras, el pollo del arroz en dados y los pimientos, la cebolla y el tomate del pisto, en dados. |
+| 0:05 | Robot y tabla | Trocea en el robot los pimientos y el tomate del arroz con pollo (4–5 s/vel 5) y guárdalos. A cuchillo: las acelgas en tiras, el pollo del arroz en dados y los pimientos, la cebolla y el tomate del pisto, en dados. |
 | 0:15 | Robot | Potaje de garbanzos (2 raciones): pica la cebolla y el ajo 10 s/vel 5; añade la patata chascada, el aceite, el caldo, el tomate concentrado, el pimentón y el laurel, 20 min/100 °C/vel 1/giro inverso, y luego los garbanzos y las acelgas, 10 minutos más. |
-| 0:15 | Fuego 2 · olla | Arroz integral de las albóndigas: 120 g en 1,2 litros de agua, el tiempo del paquete; escúrrelo y resérvalo. |
-| 0:15 | Fuego 3 · sartén | Salsa de las albóndigas: sofríe sus verduras con el aceite 8 minutos y añade el tomate y el laurel, 10 minutos; apártala del fuego. |
-| 0:20 | Airfryer | Haz las albóndigas (unas 12, del tamaño de una nuez) y ponlas a 190 °C 8–10 minutos, en dos tandas si no caben. |
-| 0:40 | Fuego 3 · sartén | Quita el laurel de la salsa, mete las albóndigas y cuécelas 10 minutos a fuego suave. Repártelas con el arroz. |
 | 0:45 | Robot | Pasa el potaje a sus táperes y lava el vaso. |
 | 0:45 | Fuego 2 · olla | Cachelos del pulpo del martes: 500 g de patata con piel, en agua con sal, unos 20 minutos, hasta que se pinchen bien; pélalos en caliente y córtalos en 4. |
 | 0:50 | Robot | Arroz con pollo (2 raciones), con la mariposa: el aceite, el pollo, los pimientos, el tomate, las judías y el caldo, a 120 °C y vel 1 hasta que hierva (10–15 minutos); luego el arroz redondo (140 g), 15 min/100 °C/vel 0, y 5 minutos de reposo. |
-| 0:50 | Fuego 3 · sartén | Pasa las albóndigas a sus táperes. |
+| 0:55 | Horno | Precalienta a 200 °C. |
 | 1:00 | Microondas | Puré de las carrilleras: 360 g de patata en dados, tapados con un poco de agua y sal, 8–10 minutos; escúrrelos y aplástalos con la leche caliente (80 ml), sal y nuez moscada. |
 | 1:00 | Fuego 3 · sartén | Pisto: pimiento verde 5 minutos, pimiento rojo y cebolla 10 y tomate 10 más. |
 | 1:05 | Fuego 2 · cazo | Cuece 2 huevos 10 minutos para el potaje y guárdalos con cáscara. |
-| 1:10 | Horno | Precalienta a 200 °C para la lubina. |
-| 1:20 | Horno | Lubinas a la sal: mezcla la sal gruesa con las hierbas y las pimientas, humedécela, haz una cama en una bandeja, pon las lubinas sin escamar y cúbrelas bien; 18–20 minutos. La patata de la lubina, en dados, 6–7 minutos de microondas. |
-| 1:30 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. El arroz con pollo, antes, extendido en una fuente para que se enfríe rápido. Nevera: el puré de las carrilleras, los cachelos y el potaje con sus huevos. Congelador: las albóndigas con su arroz, el arroz con pollo y el secreto (crudo, en bolsa). Las carrilleras siguen solas, a fuego mínimo. |
+| 1:05 | Horno | Tofu de las tortitas en una bandeja con papel de horno, en una sola capa, 15–20 minutos a 200 °C, con una vuelta a mitad: dorado, no marrón. Deja el horno a 200 °C para la lubina. |
+| 1:20 | Horno | Saca el tofu (si le falta color, 5 minutos más en otra altura, con la lubina). Lubinas a la sal: mezcla la sal gruesa con las hierbas y las pimientas, humedécela, haz una cama en una bandeja, pon las lubinas sin escamar y cúbrelas bien; 18–20 minutos. La patata de la lubina, en dados, 6–7 minutos de microondas. |
+| 1:30 | Táperes | Deja templar y reparte: 3 de cada 5 cazos para Guillermo y 2 para Indi. El arroz con pollo, antes, extendido en una fuente para que se enfríe rápido. Nevera: el puré de las carrilleras, los cachelos y el potaje con sus huevos. Congelador: el tofu de las tortitas, el arroz con pollo y el secreto (crudo, en bolsa). Las carrilleras siguen solas, a fuego mínimo. |
 | 1:40 | Horno | Saca las lubinas, rompe la costra de sal y a comer, con el pisto y la patata. |
 | 3:00 | Fuego 1 · Le Creuset | Carrilleras: comprueba que se cortan con la cuchara (si no, 15 minutos más). Sácalas con el laurel, cuela la salsa y redúcela a fuego medio 10–15 minutos, hasta que quede brillante; vuelve a meter las carrilleras. |
 | 3:15 | Táperes | Deja templar las carrilleras con su salsa y repártelas (3 cazos para Guillermo y 2 para Indi), a la nevera con el puré: son la comida del lunes. |
@@ -822,17 +819,18 @@
 
 **A la nevera:**
 - 6 huevos cocidos con cáscara para la ensalada (martes)
+- 1 huevo cocido para la mayonesa del crispy (miércoles)
 
 **Al congelador** (pásalo a la nevera la noche antes):
-- Pollo del kebab marinado, en bolsa (miércoles; la salsa blanca, el mismo miércoles)
+- Solomillos del crispy en la leche, en bolsa (miércoles)
 
 **Paso a paso:**
 
 | Hora | Dónde | Qué hacer |
 | :--- | :--- | :--- |
-| 0:00 | Encimera | Kebab del miércoles: marina los solomillos (360 g) con las especias y el yogur en una bolsa de congelación, al congelador. |
-| 0:05 | Fuego 2 · olla | Cuece 6 huevos 10 minutos para la ensalada del martes y guárdalos con cáscara. |
-| 0:20 | Táperes | Guarda en la nevera los 6 huevos. Para cenar, los fingers de pollo: reboza los solomillos marinados en los copos de maíz triturados y a la airfryer (180 °C, 7 minutos por lado); con la ensalada. |
+| 0:00 | Encimera | Crispy del miércoles: los solomillos (300 g), un poco aplastados, con la leche, el pimentón y la sal, en una bolsa al congelador. |
+| 0:05 | Fuego 2 · olla | Cuece 10 minutos y guarda con cáscara 6 huevos para la ensalada del martes y 1 para la mayonesa del crispy. |
+| 0:20 | Táperes | Guarda en la nevera los huevos. Para cenar, los fingers de pollo: reboza los solomillos marinados en los copos de maíz triturados y a la airfryer (180 °C, 7 minutos por lado); con la ensalada. |
 
 
 **Recordatorios de la semana:**
@@ -842,9 +840,11 @@
 - **Martes 19:** Comida: abre el pulpo y témplalo con los cachelos (1–2 minutos de microondas, tapado); aceite, pimentón y sal gruesa al servir.
 - **Martes 19:** Comida: el brócoli (240 g), al momento: 3 minutos de microondas, tapado y con dos cucharadas de agua. La mostaza, al servir.
 - **Martes 19:** Cena: ensalada de huevo y gambas, al momento (10 minutos): pela los huevos del batch y machácalos con el yogur y las mostazas; añade las gambas escurridas, el apio y la cebolla morada. Con el pan tostado.
-- **Martes 19 por la noche:** Pasa el pollo del kebab del congelador a la nevera (cena de mañana).
-- **Miércoles 20:** Kebab: pon las patatas en remojo al llegar a casa y haz la salsa blanca (yogur, especias y limón).
-- **Miércoles 20 por la noche:** Pasa las albóndigas del jueves a la nevera.
+- **Martes 19 por la noche:** Pasa los solomillos del crispy del congelador a la nevera (cena de mañana).
+- **Martes 19 por la noche:** Haz la mayonesa proteica del crispy de mañana: el huevo cocido del batch, el yogur, el aceite, sal y limón (batidora).
+- **Miércoles 20:** Cena: crispy chicken burger: reboza los solomillos del batch (harina de avena, huevo y copos de maíz) y a la airfryer, 5–6 minutos por lado.
+- **Miércoles 20 por la noche:** Pasa el tofu de las tortitas de mañana del congelador a la nevera.
+- **Jueves 21:** Comida: tortitas de tofu (10 minutos): recalienta el tofu 3–4 minutos en la airfryer a 180 °C (o 1 en el microondas); mezcla la salsa (180 g de yogur +Proteínas, 1 cucharadita de ajo en polvo y 10 ml de aceite) y échale el tofu; ralla los 2 tomates, calienta las 5 tortitas y monta con los canónigos.
 - **Jueves 21:** Cena: avena con leche y cacao, al momento (2–3 minutos).
 - **Jueves 21 por la noche:** Pasa el arroz con pollo del viernes a la nevera.
 - **Viernes 22 por la noche:** Pasa el secreto ibérico a la nevera (arroz meloso del sábado, en la Le Creuset).
@@ -873,7 +873,7 @@
 
 | Hora | Dónde | Qué hacer |
 | :--- | :--- | :--- |
-| 0:00 | Preparación | Lava las lentejas (en la olla a presión no hace falta remojarlas) y trocea en el robot su verdura (ajo, tomate, zanahoria, pimiento verde y cebolla; 5 s/vel 5). Trocea también la cebolla, el ajo y la zanahoria del pastel de carne; pela y trocea el boniato (500 g) y precalienta el horno a 200 °C. Lava el basmati; quítale el agua al tofu apretándolo entre papel de cocina con un peso encima. Salpimienta la pieza de ternera (340 g). Mezcla el adobo de la barbacoa, unta los solomillos (360 g) y déjalos marinando en la nevera. |
+| 0:00 | Preparación | Lava las lentejas (en la olla a presión no hace falta remojarlas) y trocea en el robot su verdura (ajo, tomate, zanahoria, pimiento verde y cebolla; 5 s/vel 5). Trocea también la cebolla, el ajo y la zanahoria del pastel de carne; pela y trocea el boniato (500 g) y precalienta el horno a 200 °C. Lava el basmati 2 o 3 veces en agua fría, hasta que salga casi clara; quítale el agua al tofu apretándolo entre papel de cocina con un peso encima. Salpimienta la pieza de ternera (340 g). Mezcla el adobo de la barbacoa, unta los solomillos (360 g) y déjalos marinando en la nevera. |
 | 0:05 | Fuego 1 · olla | Ternera escalfada: la pieza con la zanahoria y la cebolla en cuartos, el ajo, el laurel, el caldo (300 ml) y el balsámico; cuando rompa a hervir, tapa y baja al mínimo, 1 hora, dándole la vuelta a la media hora (en el libro va en el robot: 95 °C, 1 hora, sin velocidad). |
 | 0:05 | Fuego 2 · olla | Boniato del pastel: cuécelo en agua con sal 10–15 minutos, hasta que esté tierno; escúrrelo y aplástalo con la leche, el huevo batido, sal y pimienta. |
 | 0:10 | Fuego 3 · sartén | Carne del pastel: pocha la cebolla, el ajo y la zanahoria con el aceite 10 minutos; añade la carne picada (300 g), salpimienta y suéltala 4–5 minutos; el tomate y el orégano, 5–6 minutos más, hasta que quede seca. |
