@@ -173,7 +173,9 @@
 
 **Lo accionable.**
 - Con reflujo o gastritis, mejor después de desayunar [0:30](https://www.youtube.com/watch?v=wwS90cLBkJk&t=30s).
-- Filtro de papel; el soluble también lleva poco. Prensa y puchero, lo que más [6:09](https://www.youtube.com/watch?v=wwS90cLBkJk&t=369s).
+- No quema grasa por sí solo: la cafeína la moviliza, pero sin déficit no se pierde [2:10](https://www.youtube.com/watch?v=wwS90cLBkJk&t=130s).
+- Puede subir un rato el azúcar y la tensión; a la larga, quien toma café tiene menos diabetes tipo 2, también con descafeinado [3:18](https://www.youtube.com/watch?v=wwS90cLBkJk&t=198s).
+- Filtro de papel. Prensa y puchero, lo que más. El soluble lleva muy poco, aunque muchos son de mala calidad [6:09](https://www.youtube.com/watch?v=wwS90cLBkJk&t=369s).
 - Hígado: quien toma café tiene alrededor de un 20 % menos de hígado graso y un 30 % menos de fibrosis, también con descafeinado y dé igual en ayunas o no [4:36](https://www.youtube.com/watch?v=wwS90cLBkJk&t=276s).
 - Con 1–2 tazas basta; el límite general son 400 mg de cafeína [8:12](https://www.youtube.com/watch?v=wwS90cLBkJk&t=492s).
 - Solo no rompe el ayuno, pero no se toma antes de una analítica [9:14](https://www.youtube.com/watch?v=wwS90cLBkJk&t=554s).

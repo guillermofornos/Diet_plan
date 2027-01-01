@@ -25,7 +25,7 @@ python3 gen_docs.py 5    # HTML de los Google Docs de la semana 5 en salida/docs
 ## Dónde está cada cosa
 
 - `recetas_*.py`: las recetas, con las cantidades **por persona** (`{n}` y `{n|singular|plural}` se multiplican por 2 al escribirlas).
-- `nutri.py`: tabla nutricional (por 100 g). `shop.py`: cómo sale cada ingrediente en la lista de la compra.
+- `nutri.py`: tabla nutricional (por 100 g). `shop.py`: cómo sale cada ingrediente en la lista de la compra, y lo fijo de cada semana que no sale de ninguna receta (`FIJOS`: el café descafeinado de tueste natural y los filtros de papel).
 - `plan.py`: qué se come cada día (`SEMANAS`: hasta la 8, escritas a mano; desde la 9, sacadas de `CICLO`), los cambios respecto a cada fuente (`CAMBIOS`) y las notas de la compra (`NOTA_COMPRA`).
 - `batch.py`: el batch cooking de cada domingo y los recordatorios de cada noche (hasta la semana 8, uno por semana; desde la 9, uno por semana del ciclo, con las fechas puestas al generar).
 - `consejos.py`: los consejos de salud por objetivo, por plato y por momento del día. Alimenta la pestaña «Salud», los tres de cada día, la línea verde de cada plato, `TIPS_Y_HABITOS.md` y la primera línea de los eventos del calendario. Todo plato del ciclo tiene que tener el suyo (`comprobar`).

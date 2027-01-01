@@ -457,7 +457,7 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 - Los primeros 7–10 días la báscula puede subir 1 kg: es agua y comida en camino. Si la cintura no sube, vas bien. Si sube dos semanas seguidas, te quedas en la cantidad de la semana anterior.
 - Si llegas al 14 % antes, se empieza antes. Si el 29 de marzo te falta poco, también se empieza: no alargues el déficit.
 
-*Vídeos: [testosterona paso a paso](https://www.youtube.com/watch?v=xPzPz4cc7OA) · [testosterona a los 62](https://www.youtube.com/watch?v=amKp_yhOzDM) · [7 expertos en obesidad](https://www.youtube.com/watch?v=DNps3U9TiW4) · [hormonas después de los 35](https://www.youtube.com/watch?v=wMIlL824Ses) · [testosterona y pérdida de peso (metaanálisis)](https://pubmed.ncbi.nlm.nih.gov/24092765/) · [dietas bajas en grasa y testosterona (6 ensayos)](https://arxiv.org/pdf/2204.00007).*
+*Vídeos: [testosterona paso a paso](https://www.youtube.com/watch?v=xPzPz4cc7OA) · [testosterona a los 62](https://www.youtube.com/watch?v=amKp_yhOzDM) · [7 expertos en obesidad](https://www.youtube.com/watch?v=DNps3U9TiW4) · [hormonas después de los 35](https://www.youtube.com/watch?v=wMIlL824Ses) · [testosterona y pérdida de peso (metaanálisis)](https://pubmed.ncbi.nlm.nih.gov/23482592/) · [dietas bajas en grasa y testosterona (6 ensayos)](https://arxiv.org/pdf/2204.00007).*
 
 ## Matices en tus recetas
 
@@ -586,7 +586,7 @@ Para gases y heces sueltas sin un diagnóstico detrás, el endocrino propone qui
 ### Cuándo repetir
 
 - Dos veces este año: ahora y en junio, no a finales de marzo. Al acabar el déficit las hormonas salen más bajas de lo que son; en junio llevarás dos meses comiendo normal.
-- El día: un jueves a primera hora, en ayunas. El miércoles no hay gimnasio, y una sesión dura del día antes mueve la testosterona y las transaminasas. El desayuno y el gimnasio de ese jueves, después de la extracción.
+- El día: un jueves a primera hora, en ayunas y solo con agua: tampoco café, ni descafeinado. El miércoles no hay gimnasio, y una sesión dura del día antes mueve la testosterona y las transaminasas. El desayuno y el gimnasio de ese jueves, después de la extracción.
 - Si el LDL de ahora sale alto, el colesterol se repite a las 8 semanas del plan, sin esperar a junio. La vitamina D, a los 3 meses de cualquier cambio de dosis. Riñón y dentista, una vez al año: las encías inflamadas suben el riesgo de ictus.
 - Testosterona, opcional, y se habla con tu médico: si la pides, total y libre, en ayunas y antes de las 10:00. Con síntomas (menos deseo, menos erecciones al despertar) deja de ser opcional. Una cifra baja se repite otro día antes de darla por buena.
 

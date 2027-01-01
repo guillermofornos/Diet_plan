@@ -69,6 +69,8 @@
 - 1 brik de 1 L Caldo de verduras bajo en sal (se usan 500 ml)
 - 120 ml Aceite de oliva virgen extra (se usan esta semana)
 - Mostaza en grano, a la antigua (si no os queda)
+- 1 paquete Café molido descafeinado, de tueste natural (si no os queda; ni torrefacto ni «mezcla». El descafeinado de Hacendado es natural)
+- 1 caja Filtros de papel para el café (si no os quedan; sin cafetera de filtro ni cono, mejor café soluble descafeinado, 100 % café)
 
 ## Congelados
 - 480 g Arándanos congelados (sin azúcar, para la avena de la cena)

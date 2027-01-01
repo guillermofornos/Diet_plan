@@ -130,6 +130,11 @@ M = {
 }
 FRESCOS = {"Limones": "Limones", "Lima": "Limas", "Perejil": "Perejil", "Cilantro": "Cilantro", "Hierbabuena": "Hierbabuena"}
 DESPENSA_X = {"Mostaza en grano": "Mostaza en grano, a la antigua (si no os queda)", "Salsa picante": "Salsa picante (opcional)", "Caldo de pescado": None, "Sal gruesa": "Sal gruesa (unos 2 kg para la costra; si no os queda)"}
+# Lo fijo de cada semana que no sale de ninguna receta (1 de enero de 2027): el café de la mañana. El plan lo pide con filtro de papel y
+# descafeinado, pero no estaba en la lista. Desde la semana 13, que es la primera que queda por comprar.
+FIJOS_SEMANA = 13
+FIJOS = {"Despensa": [dict(id="x-cafe", cant="1 paquete", nombre="Café molido descafeinado, de tueste natural", nota="si no os queda; ni torrefacto ni «mezcla». El descafeinado de Hacendado es natural"),
+                      dict(id="x-filtros", cant="1 caja", nombre="Filtros de papel para el café", nota="si no os quedan; sin cafetera de filtro ni cono, mejor café soluble descafeinado, 100 % café")]}
 NORMAL = {"Curry": "Curry en polvo", "Sal": None, "Ajo en polvo": None}   # el ajo en polvo ya va en los básicos
 
 def lista(semana, claves=None):
@@ -162,6 +167,8 @@ def lista(semana, claves=None):
         orden = list(M.keys())
         for s in out: out[s].sort(key=lambda it: orden.index(it["id"]) if it["id"] in orden else 999)
         return OrderedDict((s, v) for s, v in out.items() if v)
+    if semana["num"] >= FIJOS_SEMANA:
+        for s, items in FIJOS.items(): out[s] += [dict(it) for it in items]
     esp = sorted({NORMAL.get(x, x) for x in extras if x not in FRESCOS and x not in DESPENSA_X} - {None})
     out["Especias y condimentos"].append(dict(id="x-especias", cant="—", nombre=", ".join(esp), nota="revisa lo que tienes"))
     out["Especias y condimentos"].append(dict(id="x-basicos", cant="—", nombre="Sal, pimienta, ajo en polvo y cebolla en polvo", nota="básicos"))

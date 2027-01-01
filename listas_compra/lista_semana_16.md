@@ -68,6 +68,8 @@
 - 140 ml Aceite de oliva virgen extra (se usan esta semana)
 - Mostaza en grano, a la antigua (si no os queda)
 - Salsa picante (opcional)
+- 1 paquete Café molido descafeinado, de tueste natural (si no os queda; ni torrefacto ni «mezcla». El descafeinado de Hacendado es natural)
+- 1 caja Filtros de papel para el café (si no os quedan; sin cafetera de filtro ni cono, mejor café soluble descafeinado, 100 % café)
 
 ## Congelados
 - 320 g Arándanos congelados (sin azúcar, para la avena de la cena)

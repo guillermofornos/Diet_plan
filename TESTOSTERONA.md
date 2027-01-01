@@ -46,7 +46,7 @@ El tercer vídeo que pasó, el de la [libido](https://www.youtube.com/watch?v=WC
 
 | Qué | Lo que se ha visto | Fuente |
 | :--- | :--- | :--- |
-| Perder peso y testosterona | Con sobrepeso, sube al perderlo | [metaanálisis](https://pubmed.ncbi.nlm.nih.gov/24092765/) |
+| Perder peso y testosterona | Con obesidad, sube al perder peso, y más cuanto más se pierde (24 estudios) | [metaanálisis](https://pubmed.ncbi.nlm.nih.gov/23482592/) |
 | Muy poca grasa en la dieta | Un 10–15 % menos en 6 ensayos pequeños, con 206 hombres en total | [revisión](https://arxiv.org/pdf/2204.00007) |
 | Dormir 5 horas una semana | Un 10–15 % menos durante el día, en 10 hombres jóvenes | [ensayo](https://pubmed.ncbi.nlm.nih.gov/21632481/) |
 | Intervalos 4 × 4 | El VO2 máx. subió un 7,2 % en 8 semanas con tres sesiones por semana, más que con cardio suave; eran 40 hombres | [ensayo](https://pubmed.ncbi.nlm.nih.gov/17414804/) |
